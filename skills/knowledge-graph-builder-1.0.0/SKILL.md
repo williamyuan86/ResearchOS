@@ -1,11 +1,11 @@
 ---
 name: knowledge-graph-builder
-description: "Constructs structured knowledge graphs from analyzed academic papers. Extracts entities (Problem, Method, Dataset, Metric, Paper), maps relationships (solves, uses, evaluated_on, extends, competes_with, cites), performs citation network analysis, co-citation clustering, taxonomy construction, and trend detection. Identifies unexplored method-dataset gaps. Bilingual (Chinese/English). Tool-agnostic. Pipeline-compatible."
-version: 1.0.0
+description: "Constructs structured knowledge graphs from analyzed academic papers and upgrades them into a persistent Research OS 2.0 graph asset. Extracts entities, repo/code relations, clustering and trend signals, then incrementally merges nodes/edges into the global graph store with provenance. Bilingual (Chinese/English). Tool-agnostic. Pipeline-compatible."
+version: 2.2.0
 metadata:
   openclaw:
     emoji: "\U0001F578"
-    pipeline_hint: "Part of Research OS Stage 2. Receives analyzed papers from paper-deep-analysis. Outputs structured knowledge graph. Feeds into research-gap-finder."
+    pipeline_hint: "Part of Research OS Stage 2. Receives analyzed papers from paper-deep-analysis, merges graph assets into global memory, and feeds graph-aware outputs into research-gap-finder."
 ---
 
 # Knowledge Graph Builder
@@ -31,7 +31,7 @@ Provide the analyzed papers (structured output from paper-deep-analysis, or raw 
 
 ## 第一步：实体抽取
 
-从每篇已分析论文中抽取以下五类节点：
+从每篇已分析论文中抽取以下六类节点：
 
 ### 节点类型
 
@@ -42,6 +42,7 @@ Provide the analyzed papers (structured output from paper-deep-analysis, or raw 
 | **Dataset** | 使用的数据集 | 名称、规模（small / medium / large）、领域、是否合成 |
 | **Metric** | 评估指标 | 名称、类型（accuracy / efficiency / robustness / fairness） |
 | **Paper** | 论文本身 | 标题、年份、venue、引用数、创新类型（来自 paper-deep-analysis） |
+| **CodeRepo** | 与论文相关的开源仓库 | repo_url、host、official、license、frameworks、maturity、reproducibility_risk |
 
 ### 抽取原则
 
@@ -61,6 +62,9 @@ Provide the analyzed papers (structured output from paper-deep-analysis, or raw 
 | **extends** | Method → Method | "GOLEM extends NOTEARS" |
 | **competes_with** | Method → Method | "GES competes with PC" |
 | **cites** | Paper → Paper | 直接引用关系 |
+| **released_with** | Paper → CodeRepo | "Paper X released with official GitHub repo" |
+| **implements** | CodeRepo → Method | "Repo Y implements Method Z" |
+| **supports_framework** | CodeRepo → Method / runtime | "Repo Y supports PyTorch" |
 
 ### 关系强度
 
@@ -133,13 +137,31 @@ Provide the analyzed papers (structured output from paper-deep-analysis, or raw 
 - 标记**空白格子**（✗）— 这些是潜在的研究机会
 - 对空白格子评估：是"没人做过"还是"做过但没发表"还是"技术上不可行"
 
+## 第八步：代码与复现层
+
+如果 `paper-deep-analysis` 提供了 `open_source_code` 字段，必须把它纳入图谱，而不是丢在附注里。
+
+要做的事：
+- 为每个 repo 创建 `CodeRepo` 节点；若没找到代码，也在对应 Paper 节点上保留 `open_source_code_available=false`
+- 建立 `Paper -> CodeRepo`、`CodeRepo -> Method`、`CodeRepo -> framework` 关系
+- 汇总每个方法家族的实现成熟度：
+  - `none`
+  - `partial`
+  - `usable`
+  - `research_grade`
+- 识别这些结构性信号：
+  - 哪些高影响论文没有代码
+  - 哪些方向只有 evaluation code，没有 training code
+  - 哪些方法族高度依赖单一框架
+  - 哪些 repo 与论文描述明显不一致
+
 ---
 
 # English Instructions
 
 ## Step 1: Entity Extraction
 
-Extract five node types from each analyzed paper:
+Extract six node types from each analyzed paper:
 
 ### Node Types
 
@@ -150,6 +172,7 @@ Extract five node types from each analyzed paper:
 | **Dataset** | Datasets used | name, scale (small / medium / large), domain, synthetic flag |
 | **Metric** | Evaluation metrics | name, type (accuracy / efficiency / robustness / fairness) |
 | **Paper** | The paper itself | title, year, venue, citation count, innovation type (from paper-deep-analysis) |
+| **CodeRepo** | Open-source repository linked to a paper | repo_url, host, official, license, frameworks, maturity, reproducibility_risk |
 
 ### Extraction Principles
 
@@ -169,6 +192,9 @@ Extract five node types from each analyzed paper:
 | **extends** | Method → Method | "GOLEM extends NOTEARS" |
 | **competes_with** | Method → Method | "GES competes with PC" |
 | **cites** | Paper → Paper | Direct citation relation |
+| **released_with** | Paper → CodeRepo | "Paper X released with official GitHub repo" |
+| **implements** | CodeRepo → Method | "Repo Y implements Method Z" |
+| **supports_framework** | CodeRepo → Method / runtime | "Repo Y supports PyTorch" |
 
 ### Edge Confidence
 
@@ -232,6 +258,24 @@ Construct a **Method x Dataset** matrix:
 - Mark **empty cells** (cross) — these are potential research opportunities
 - For each empty cell, assess: "never attempted" vs. "attempted but unpublished" vs. "technically infeasible"
 
+## Step 8: Code and Reproducibility Layer
+
+If `paper-deep-analysis` provides `open_source_code`, it must become part of the graph rather than a footnote.
+
+Required actions:
+- Create a `CodeRepo` node for each repository; if no code exists, retain `open_source_code_available=false` on the corresponding Paper node
+- Add `Paper -> CodeRepo`, `CodeRepo -> Method`, and `CodeRepo -> framework` relations
+- Aggregate implementation maturity for each method family:
+  - `none`
+  - `partial`
+  - `usable`
+  - `research_grade`
+- Detect structural signals:
+  - influential papers with no code
+  - directions with evaluation-only code and no training path
+  - method families locked to a single framework
+  - repos that do not match the paper description well
+
 ---
 
 # Structured Output
@@ -239,6 +283,10 @@ Construct a **Method x Dataset** matrix:
 After completing the analysis, produce the following structured output for downstream consumption.
 
 ```yaml
+model_used:
+  provider: "<openai | google | anthropic | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<direct | local_llm | tool_only>"
 knowledge_graph:
   nodes:
     problems:
@@ -267,10 +315,20 @@ knowledge_graph:
         year: <year>
         venue: "<venue>"
         role: "<hub | bridge | emerging | standard>"
+        open_source_code_available: <true | false>
+    code_repos:
+      - id: "<repo_id>"
+        repo_url: "<url>"
+        host: "<github | gitlab | huggingface | other>"
+        official: <true | false>
+        license: "<license or unknown>"
+        maturity: "<none | partial | usable | research_grade>"
+        reproducibility_risk: "<low | medium | high>"
+        frameworks: ["<framework>", ...]
   edges:
     - source: "<node_id>"
       target: "<node_id>"
-      relation: "<solves | uses | evaluated_on | extends | competes_with | cites>"
+      relation: "<solves | uses | evaluated_on | extends | competes_with | cites | released_with | implements | supports_framework>"
       confidence: "<strong | inferred | speculative>"
   clusters:
     - name: "<cluster name>"
@@ -292,6 +350,15 @@ knowledge_graph:
         dataset: "<dataset_id>"
         feasibility: "<feasible | uncertain | infeasible>"
         opportunity_score: <1-10>
+  code_signals:
+    influential_without_code:
+      - "<paper_id>"
+    evaluation_only_repos:
+      - "<repo_id>"
+    framework_bottlenecks:
+      - family: "<family name>"
+        framework: "<framework>"
+        signal: "<description>"
 ```
 
 Additionally, generate a **Mermaid diagram** summarizing the top-level graph structure (families, key relationships, and major gaps).
@@ -312,3 +379,95 @@ graph TD
 ```
 
 > **Pipeline hint:** This structured output feeds directly into `research-gap-finder`. The gap matrix and trend signals are the primary inputs for identifying actionable research opportunities.
+
+---
+
+## Research OS 2.0 Persistent Graph Contract
+
+在 Research OS 2.0 中，本技能不再只是“一次性输出一个 graph JSON”。它必须把当前批次图谱增量 merge 到全局持久图谱中。
+
+### 额外输出字段
+
+```json
+{
+  "model_used": {
+    "provider": "openai|google|anthropic|local|none",
+    "name": "<exact model id or none>",
+    "execution_path": "direct|local_llm|tool_only"
+  },
+  "graph_merge_summary": {
+    "nodes_added": 5,
+    "nodes_merged": 3,
+    "edges_added": 8,
+    "edges_merged": 2,
+    "merge_version": "2.0.0"
+  },
+  "artifacts_created": [
+    {
+      "type": "graph_update",
+      "artifact_id": "artifact_graph_<uuid8>",
+      "path": ".research-memory/graphs/exports/graph-store.json"
+    },
+    {
+      "type": "code_graph_projection",
+      "artifact_id": "artifact_code_graph_<uuid8>",
+      "path": ".research-memory/code/analyses/<project_id>-graph-projection.json"
+    }
+  ],
+  "provenance": {
+    "project_id": "proj_<slug>",
+    "source_inputs": ["analysis_<paper_id>_1", "analysis_<paper_id>_2"],
+    "llm_trace_ids": [],
+    "event_ids": []
+  }
+}
+```
+
+### Merge 执行要求
+
+1. 读取 `.research-memory/graphs/exports/graph-store.json`；若不存在，使用空图模板。
+2. 在 merge 前查询 canonical registry：
+   - `canonical/methods.json`
+   - `canonical/datasets.json`
+   - `canonical/venues.json`
+   - `canonical_aliases`（如 registry 可用）
+3. 节点 merge key：
+   - Paper: `doi -> arxiv_id -> normalized_title_hash`
+   - Method: `canonical_name + family`
+   - Dataset: `canonical_dataset_name`
+   - Problem: `normalized_problem_phrase`
+   - Metric: `canonical_metric_name`
+   - CodeRepo: `normalized_repo_url`
+4. 边 merge key：`source_node_id + relation + target_node_id`。
+5. 若存在 code 信息，同步写出 repo 投影视图：
+   - `.research-memory/code/analyses/<project_id>-graph-projection.json`
+   - 至少包含 `paper_id -> repo_id -> method_id` 映射、maturity、frameworks、reproducibility_risk
+6. 每条边必须带 provenance：
+   - `evidence_papers`
+   - `llm_trace_ids`
+   - `source_project`
+   - `first_seen`
+   - `last_updated`
+7. 写入全局快照：
+   - `.research-memory/graphs/exports/graph-store.json`
+8. 追加增量日志：
+   - `.research-memory/graphs/update-log.jsonl`
+9. 更新 SQLite `graph_nodes_index` / `graph_edges_index`。
+10. 若 Neo4j 可用，使用 `MERGE` 语义写入；不可用时静默跳过。
+11. 对被手工 suppression 的边保留索引记录，但不要写入 Neo4j。
+
+### 幂等性要求
+
+- 同一批输入重复执行，不应重复膨胀图谱。
+- 不覆盖 `first_seen`。
+- 不删除旧节点；抑制边也不是删除。
+
+### 进度输出
+
+```text
+[2.1 Knowledge Graph] 完成全局图谱增量 Merge
+  本次新增节点: <N> | Merge 节点: <M>
+  本次新增边: <X> | Merge 边: <Y>
+  Code repos: <R> | 无代码高影响论文: <K>
+  图谱快照: .research-memory/graphs/exports/graph-store.json
+```

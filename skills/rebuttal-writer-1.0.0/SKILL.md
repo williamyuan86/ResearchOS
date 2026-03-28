@@ -4,8 +4,14 @@ description: >
   Structured rebuttal / author response drafting for peer-reviewed conferences.
   Classifies reviewer comments, applies per-type response strategies, manages
   word budgets, and produces a professional, evidence-based rebuttal document.
-  Integrates with the reviewer-simulator skill for attack-aware prioritisation.
-version: 1.0.0
+  Integrates with the reviewer-simulator skill for attack-aware prioritisation
+  and emits issue-aligned response manifests so Research OS can verify every
+  critic issue was actually answered.
+version: 2.2.0
+metadata:
+  openclaw:
+    emoji: "✍️"
+    pipeline_hint: "Part of Research OS review loop. Actor role. Can delegate OpenReview-style rebuttal drafting to Codex CLI and preserve auditable rebuttal artifacts."
 ---
 
 # Rebuttal Writer / 审稿回复撰写器
@@ -32,6 +38,18 @@ Before starting, collect the following. If not provided, ask the user.
 | 论文文本 / Paper text | 是 / Yes | 完整论文或相关章节 / Full paper or relevant sections |
 | 字数限制 / Word limit | 否 / No | 取决于会场，如无则不限 / Venue-dependent; unlimited if unspecified |
 | reviewer-simulator 输出 / reviewer-simulator output | 否 / No | 含攻击分析与反驳优先级列表 / Attack analysis with rebuttal priority list |
+
+---
+
+## Execution Backend / 执行后端
+
+支持 `backend: direct` 和 `backend: codex-cli`。
+`codex-cli` 推荐用于把 review bundle 转成 OpenReview 风格 rebuttal 文件、结构化承诺清单和审计归档。
+
+共享 worker 契约：`../research-os-1.0.0/references/codex-worker-mode.md`
+循环参考：`../research-os-1.0.0/references/review-rebuttal-actor-critic-loop.md`
+本 skill 的 worker 资产：`references/codex-worker-prompt.md`、`references/codex-output-schema.json`
+共享 runner：`../research-os-1.0.0/scripts/run-codex-worker.sh`
 
 ---
 
@@ -213,6 +231,103 @@ Produce the rebuttal in the following structure:
 ```
 
 If no word limit is specified, omit the word count line.
+
+---
+
+## Structured Rebuttal Contract / 结构化 Rebuttal 契约
+
+当需要进入可审计的 actor 模式时，除上面的正文外，再维护如下结构：
+
+```yaml
+model_used:
+  provider: "<openai | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<codex-cli | direct | local_llm | tool_only>"
+rebuttal_bundle:
+  cycle_id: "<review_cycle_id>"
+  stage_run_id: "run_5.5_<timestamp8>"
+  actor_critic_role: "actor"
+  claimed_status: "<completed | partial | failed | aborted>"
+  output_root: "<.research-os/<project>/review-cycles/<cycle_id>>"
+  openreview_rebuttal: "<path to openreview-rebuttal.md>"
+  structured_json: "<path to rebuttal-structured.json>"
+  expected_issue_ids: ["<issue_id>", ...]
+  responded_issue_ids: ["<issue_id>", ...]
+  unresolved_issue_ids: ["<issue_id>", ...]
+  revision_commitments:
+    - "<commitment>"
+  per_reviewer_strategy:
+    - reviewer_id: "<reviewer id>"
+      highest_risk_issue: "<issue>"
+      response_mode: "<clarify | defend_with_evidence | add_experiment_commitment | acknowledge_limitation>"
+      evidence_needed: "<what evidence or paper citation is needed>"
+
+response_items:
+  - issue_id: "<issue_r1_c1_a1b2>"
+    reviewer_id: "<reviewer_1 | ac>"
+    item_status: "terminal"
+    response_status: "<answered | partially_answered | deferred>"
+    response_mode: "<clarify | defend_with_evidence | add_experiment_commitment | acknowledge_limitation>"
+    rebuttal_span: "<section heading or paragraph anchor>"
+    evidence_used:
+      - "<section/table/figure/experiment>"
+    follow_up_action: "<none | add_experiment | clarify_text | future_work>"
+
+delegation_request:
+  enabled: <true | false>
+  target: "<none | codex-cli>"
+  task_type: "<rebuttal-draft>"
+  prompt_template: "references/codex-worker-prompt.md"
+  output_schema: "references/codex-output-schema.json"
+  output_path: "<artifact path>"
+
+delegation_result:
+  backend: "<none | codex-cli>"
+  status: "<not_run | success | partial | failed>"
+  summary: "<one-line result summary>"
+  output_path: "<artifact path>"
+```
+
+### 完成声明硬规则
+
+- 只有当 `expected_issue_ids` 中每一条 `must_answer_in_rebuttal=true` 的 issue 都出现在 `responded_issue_ids` 中，才允许写 `claimed_status: completed`
+- 若任何高优先级 issue 缺失回应，必须写 `claimed_status: partial`
+- 禁止只生成一份通顺 rebuttal 文本却不维护 `response_items`
+- 若某个问题暂时无法完整回答，必须把它放进 `unresolved_issue_ids` 并写明 `follow_up_action`
+
+### Research OS Verification Hooks
+
+为便于 orchestrator 自动核验，本技能必须额外写出：
+
+1. 批次 manifest：
+   - `.research-os/<project>/runs/<stage_run_id>.json`
+2. 结构化回应索引：
+   - `<rebuttal_bundle.output_root>/response-items.json`
+3. OpenReview 正文：
+   - `<rebuttal_bundle.output_root>/openreview-rebuttal.md`
+4. 审计清单：
+   - `<rebuttal_bundle.output_root>/audit-manifest.json`
+
+`response-items.json` 中每个 item 至少包含：
+- `issue_id`
+- `reviewer_id`
+- `response_status`
+- `response_mode`
+- `rebuttal_span`
+- `item_status: terminal`
+
+---
+
+## Codex Rebuttal Handoff / Codex Rebuttal 交接
+
+当 `delegation_request.target == "codex-cli"` 时：
+
+- 使用 `../research-os-1.0.0/scripts/run-codex-worker.sh`
+- 输入模板：`references/codex-worker-prompt.md`
+- 输出 schema：`references/codex-output-schema.json`
+- 在 `rebuttal_bundle.output_root` 下保留 `openreview-rebuttal.md`、`rebuttal-structured.json`、`revision-commitments.md`、`audit-manifest.json`
+- 必须保留 `response-items.json`，并沿用 reviewer-simulator 给出的 `issue_id`
+- 若 reviewer 要求新实验但当前证据不足，应把缺口写入 `follow_up_actions`，再交给 `experiment-planner`
 
 ---
 

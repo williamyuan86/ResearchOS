@@ -3,8 +3,14 @@ name: reviewer-simulator
 description: >
   Adversarial paper review simulation. Systematically attacks a manuscript from
   8+1 dimensions to surface every plausible rejection reason, then prioritises
-  fixes. Supports ICML, NeurIPS, ICLR, ACL, EMNLP, CVPR, KDD, and custom venues.
-version: 1.0.0
+  fixes. Supports ICML, NeurIPS, ICLR, ACL, EMNLP, CVPR, KDD, and custom venues,
+  and emits issue-level review manifests so Research OS can verify the critic
+  stage and hand off rebuttal work items one by one.
+version: 2.2.0
+metadata:
+  openclaw:
+    emoji: "🧑‍⚖️"
+    pipeline_hint: "Part of Research OS review loop. Critic role. Can delegate reviewer + AC simulation to Gemini CLI and preserve a full audit trail for rebuttal and human inspection."
 ---
 
 # Reviewer Simulator / 审稿人模拟器
@@ -16,6 +22,18 @@ version: 1.0.0
 >
 > 本技能输出结构化评审意见与排序后的反驳优先级列表。可将输出直接传入
 > **rebuttal-writer** 技能以自动起草 rebuttal。
+
+---
+
+## Execution Backend / 执行后端
+
+支持 `backend: direct` 和 `backend: gemini-cli`。
+`gemini-cli` 推荐用于需要 actor-critic 式审稿循环、单独 reviewer/AC 文件以及可审计归档的场景。
+
+共享 worker 契约：`../research-os-1.0.0/references/gemini-worker-mode.md`
+循环参考：`../research-os-1.0.0/references/review-rebuttal-actor-critic-loop.md`
+本 skill 的 worker 资产：`references/gemini-worker-prompt.md`、`references/gemini-output-schema.json`
+共享 runner：`../research-os-1.0.0/scripts/run-gemini-worker.sh`
 
 ---
 
@@ -226,6 +244,10 @@ output format below).
 After completing all dimensions, produce the following block **exactly**:
 
 ```yaml
+model_used:
+  provider: "<google | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<gemini-cli | direct | local_llm | tool_only>"
 venue: <TARGET_VENUE>
 scores:
   novelty:            <1-10>
@@ -273,7 +295,87 @@ rebuttal_priority:
     dimension: <0-7>
     action_zh: "<具体反驳行动>"
     action_en: "<specific rebuttal action>"
+
+review_cycle:
+  cycle_id: "<review_cycle_id>"
+  stage_run_id: "run_5.4_<timestamp8>"
+  actor_critic_role: "critic"
+  claimed_status: "<completed | partial | failed | aborted>"
+  expected_issue_ids: ["<issue_id>", ...]
+  emitted_issue_ids: ["<issue_id>", ...]
+  missing_issue_ids: ["<issue_id>", ...]
+  audit_root: "<.research-os/<project>/review-cycles/<cycle_id>>"
+  manuscript_snapshot: "<path to manuscript snapshot>"
+
+review_issue_index:
+  - issue_id: "<issue_r1_c1_a1b2>"
+    reviewer_id: "<reviewer_1 | ac>"
+    source_type: "<reviewer_comment | area_chair_summary>"
+    item_status: "terminal"
+    severity: "<fatal | major | minor>"
+    probability_pct: <0-100>
+    must_answer_in_rebuttal: <true | false>
+    summary_zh: "<一句话问题摘要>"
+    summary_en: "<one sentence issue summary>"
+    evidence_path: "<path to reviewer markdown or structured source>"
+
+delegation_request:
+  enabled: <true | false>
+  target: "<none | gemini-cli>"
+  task_type: "<review-simulation>"
+  prompt_template: "references/gemini-worker-prompt.md"
+  output_schema: "references/gemini-output-schema.json"
+  output_path: "<artifact path>"
+
+delegation_result:
+  backend: "<none | gemini-cli>"
+  status: "<not_run | success | partial | failed>"
+  summary: "<one-line result summary>"
+  output_path: "<artifact path>"
 ```
+
+### 完成声明硬规则
+
+- 只有当所有需要 rebuttal 的 reviewer / AC issue 都被编号并写入 `review_issue_index`，才允许写 `claimed_status: completed`
+- 若 reviewer markdown、AC 总结、`review_issue_index`、`audit-manifest.json` 中任一关键件缺失，必须写 `claimed_status: partial`
+- 禁止只输出 overall recommendation 而不输出可交接给 rebuttal 的 issue 清单
+- `research-os` 会根据 issue 清单和审计文件再次核验；本技能没有最终解释权
+
+### Research OS Verification Hooks
+
+为便于 orchestrator 自动核验，本技能必须额外写出：
+
+1. 批次 manifest：
+   - `.research-os/<project>/runs/<stage_run_id>.json`
+2. issue 索引：
+   - `<review_cycle.audit_root>/review-issues.json`
+3. 主结构化输出：
+   - `<review_cycle.audit_root>/review-structured.yaml`
+4. 审计清单：
+   - `<review_cycle.audit_root>/audit-manifest.json`
+
+若启用 `gemini-cli`：
+- 还必须保留单独 reviewer 文件、`area-chair.md`、`follow-up-actions.md`
+
+`review-issues.json` 中每个 issue 至少包含：
+- `issue_id`
+- `reviewer_id`
+- `severity`
+- `must_answer_in_rebuttal`
+- `summary_zh` / `summary_en`
+- `item_status: terminal`
 
 > **Downstream / 下游**:  Pass the `rebuttal_priority` block to the
 > **rebuttal-writer** skill. / 将 `rebuttal_priority` 块传给 **rebuttal-writer** 技能。
+
+---
+
+## Gemini Critic Handoff / Gemini Critic 交接
+
+当 `delegation_request.target == "gemini-cli"` 时：
+
+- 使用 `../research-os-1.0.0/scripts/run-gemini-worker.sh`
+- 输入模板：`references/gemini-worker-prompt.md`
+- 输出 schema：`references/gemini-output-schema.json`
+- 在 `review_cycle.audit_root` 下保留单独的 reviewer markdown、`area-chair.md`、`follow-up-actions.md` 与 `audit-manifest.json`
+- 将同一 `cycle_id` 与完整 `issue_id` 列表交给 `rebuttal-writer`，确保 rebuttal 与 review bundle 一一对应

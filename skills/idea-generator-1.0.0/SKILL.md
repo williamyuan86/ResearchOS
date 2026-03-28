@@ -1,11 +1,11 @@
 ---
 name: idea-generator
-description: "Innovation catalyst for human researchers. Systematically searches the Idea Space across 6 dimensions (Problem, Method, Knowledge Transfer, Efficiency, Reliability, Scaling), identifies 5 innovation trigger sources, generates ranked candidate innovation points, and filters out already-published ideas. Does NOT replace human creativity — it expands the search space so humans can make better-informed creative decisions. Bilingual (Chinese/English). Tool-agnostic. Pipeline-compatible."
-version: 1.0.0
+description: "Innovation catalyst for human researchers. Systematically searches the Idea Space across 6 dimensions, identifies 5 innovation trigger sources, generates ranked candidate innovation points, filters out already-published ideas, and can delegate bounded local synthesis/refinement work to Codex CLI worker mode. Bilingual (Chinese/English). Pipeline-compatible."
+version: 2.1.0
 metadata:
   openclaw:
     emoji: "\U0001F4A1"
-    pipeline_hint: "Part of Research OS Stage 3. Sits between research-gap-finder and topic-assessor. Receives gaps + knowledge graph, outputs ranked innovation candidates for human selection. HUMAN-IN-THE-LOOP: AI proposes, human decides."
+    pipeline_hint: "Part of Research OS Stage 3. Sits between research-gap-finder and topic-assessor. Receives gaps + knowledge graph, outputs ranked innovation candidates, and may delegate bounded synthesis/refinement work to Codex CLI worker mode."
 ---
 
 # Idea Generator — 创新点辅助生成器
@@ -31,6 +31,27 @@ metadata:
 - 需要验证一个创新点子是否已被他人发表
 
 ---
+
+## Execution Backend / 执行后端
+
+本技能支持两种执行后端：
+
+- `backend: direct`
+  - 由 OpenClaw 直接完成完整推理
+- `backend: codex-cli`
+  - 将局部、边界清晰的本地综合任务交给 Codex worker
+
+优先在这些场景下使用 `codex-cli`：
+- 已经有 gap / KG / 检索证据文件，需要本地综合与重组
+- 需要对候选方向做 bounded refinement，而不是重新做全流程研究
+- 需要把结果强制收敛成结构化 JSON 资产
+
+不要把 `codex-cli` 当成文献检索替代品。检索与证据收集应先由上游 skill 完成，再把本地 artifact 交给 worker。
+
+共享 worker 契约：`../research-os-1.0.0/references/codex-worker-mode.md`
+本 skill 的 worker 资产：
+- `references/codex-worker-prompt.md`
+- `references/codex-output-schema.json`
 
 # 中文指令
 
@@ -289,6 +310,10 @@ Score: `idea_score = novelty × 0.25 + feasibility × 0.25 + impact × 0.20 + st
 # Structured Output
 
 ```yaml
+model_used:
+  provider: "<openai | google | anthropic | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<direct | codex-cli | local_llm | tool_only>"
 idea_generation:
   pressure_analysis:
     - trigger: "<performance_plateau | theory_gap | assumption_mismatch | new_environment | compute_constraint>"
@@ -325,6 +350,20 @@ idea_generation:
     dominant_trigger: "<most common trigger source>"
     dominant_dimension: "<most productive idea space dimension>"
 
+  delegation_request:
+    enabled: <true | false>
+    target: "<none | codex-cli>"
+    task_type: "<idea-synthesis | candidate-refinement | novelty-argument-pack | selected-idea-deepening>"
+    prompt_template: "references/codex-worker-prompt.md"
+    output_schema: "references/codex-output-schema.json"
+    output_path: "<artifact path>"
+
+  delegation_result:
+    backend: "<none | codex-cli>"
+    status: "<not_run | success | partial | failed>"
+    summary: "<one-line result summary>"
+    output_path: "<artifact path>"
+
   human_prompt: |
     以上是 AI 系统性搜索后发现的候选创新点。
     请注意：
@@ -342,3 +381,14 @@ idea_generation:
 ```
 
 > **Pipeline hint:** This skill sits between `research-gap-finder` and `topic-assessor` in the Research OS pipeline. It transforms abstract research gaps into concrete, actionable innovation candidates. The `novelty_status` field is critical — it prevents the human researcher from unknowingly pursuing already-published ideas. After human selection, the chosen idea feeds into `topic-assessor` for survival-rate evaluation.
+
+## Codex Worker Handoff
+
+当 `delegation_request.target == "codex-cli"` 时：
+
+1. 用 `references/codex-worker-prompt.md` 生成 worker prompt
+2. 用 `references/codex-output-schema.json` 约束最终输出
+3. 通过共享 runner 调用：
+   - `../research-os-1.0.0/scripts/run-codex-worker.sh`
+4. 将 worker 输出合并回 `candidates`、`summary` 和 `delegation_result`
+5. 若 worker 仅得到局部证据，必须明确标注 `partial`，不要伪装成完整 novelty 结论

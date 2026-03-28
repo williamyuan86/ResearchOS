@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experiment Planner Codex Worker Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "backend",
+    "task_type",
+    "status",
+    "summary",
+    "used_artifacts",
+    "writes_performed",
+    "baseline_findings",
+    "environment_findings",
+    "plan_patches",
+    "follow_up_actions"
+  ],
+  "properties": {
+    "backend": {
+      "type": "string",
+      "const": "codex-cli"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "baseline-repo-inspection",
+        "environment-feasibility-check",
+        "experiment-config-scaffold",
+        "ablation-matrix-draft",
+        "runbook-generation"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "partial",
+        "failed",
+        "skipped"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "used_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "writes_performed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "kind",
+          "description"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "created",
+              "modified"
+            ]
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "baseline_findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "baseline_id",
+          "name",
+          "source",
+          "local_status",
+          "setup_status",
+          "run_status",
+          "repo_path",
+          "notes",
+          "risks"
+        ],
+        "properties": {
+          "baseline_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "local_status": {
+            "type": "string",
+            "enum": [
+              "registered",
+              "repo_found",
+              "config_only",
+              "missing"
+            ]
+          },
+          "setup_status": {
+            "type": "string",
+            "enum": [
+              "success",
+              "not_tried",
+              "blocked",
+              "failed",
+              "unknown"
+            ]
+          },
+          "run_status": {
+            "type": "string",
+            "enum": [
+              "success",
+              "not_tried",
+              "blocked",
+              "failed",
+              "unknown"
+            ]
+          },
+          "repo_path": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "environment_findings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "feasible",
+        "blockers",
+        "dependencies",
+        "estimated_effort"
+      ],
+      "properties": {
+        "feasible": {
+          "type": "boolean"
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "estimated_effort": {
+          "type": "string"
+        }
+      }
+    },
+    "plan_patches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "section",
+          "recommendation",
+          "rationale",
+          "priority"
+        ],
+        "properties": {
+          "section": {
+            "type": "string",
+            "enum": [
+              "baselines",
+              "datasets",
+              "metrics",
+              "ablations",
+              "robustness",
+              "compute_budget",
+              "runbook",
+              "configs"
+            ]
+          },
+          "recommendation": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          }
+        }
+      }
+    },
+    "follow_up_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

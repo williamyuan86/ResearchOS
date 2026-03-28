@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Idea Generator Codex Worker Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "backend",
+    "task_type",
+    "status",
+    "summary",
+    "used_artifacts",
+    "candidates",
+    "notes",
+    "follow_up_actions"
+  ],
+  "properties": {
+    "backend": {
+      "type": "string",
+      "const": "codex-cli"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "idea-synthesis",
+        "candidate-refinement",
+        "novelty-argument-pack",
+        "selected-idea-deepening"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "partial",
+        "failed",
+        "skipped"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "used_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "trigger_source",
+          "idea_space_dimension",
+          "genesis_pathway",
+          "description",
+          "mechanism",
+          "novelty_status",
+          "similar_work",
+          "scores",
+          "idea_score",
+          "recommended_next_step"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trigger_source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "idea_space_dimension": {
+            "type": "string",
+            "enum": [
+              "problem",
+              "method",
+              "knowledge_transfer",
+              "efficiency",
+              "reliability",
+              "scaling"
+            ]
+          },
+          "genesis_pathway": {
+            "type": "string",
+            "enum": [
+              "problem_reframing",
+              "method_hybridization",
+              "perspective_shift",
+              "assumption_relaxation"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mechanism": {
+            "type": "string",
+            "minLength": 1
+          },
+          "novelty_status": {
+            "type": "string",
+            "enum": [
+              "NOVEL",
+              "PARTIALLY_EXPLORED",
+              "ALREADY_PUBLISHED"
+            ]
+          },
+          "similar_work": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "paper",
+                "difference"
+              ],
+              "properties": {
+                "paper": {
+                  "type": "string"
+                },
+                "difference": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "scores": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "novelty",
+              "feasibility",
+              "impact",
+              "story",
+              "competition_window"
+            ],
+            "properties": {
+              "novelty": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "feasibility": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "impact": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "story": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "competition_window": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              }
+            }
+          },
+          "idea_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "recommended_next_step": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "follow_up_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

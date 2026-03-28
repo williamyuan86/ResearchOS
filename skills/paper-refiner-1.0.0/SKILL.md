@@ -1,11 +1,25 @@
 ---
 name: paper-refiner
 description: Refine academic writing for computer science research papers targeting top-tier venues (NeurIPS, ICLR, ICML, AAAI, IJCAI, ACL, EMNLP, NAACL, CVPR, WWW, KDD, SIGIR, CIKM, and similar). Use this skill whenever a user asks to improve, polish, refine, edit, or proofread academic or research writing — including paper drafts, abstracts, introductions, related work sections, methodology descriptions, experiment write-ups, or conclusion sections. Also trigger when users paste LaTeX content and ask for writing help, mention "camera-ready", "rebuttal", "paper revision", or reference any academic venue or conference. This skill handles both full paper refinement and section-by-section editing.
+version: 2.1.0
+metadata:
+  openclaw:
+    emoji: "🪄"
+    pipeline_hint: "Part of Research OS manuscript pipeline. Can delegate local refinement and file-aware editing to Claude Code worker mode."
 ---
 
 > **Research OS pipeline hint**: This skill is part of the Research OS pipeline. It sits between paper-writer and reviewer-simulator. Input: draft text. Output: polished text + change log.
 
 # Academic Writing Refiner
+
+## Execution Backend / 执行后端
+
+支持 `backend: direct` 和 `backend: claude-code`。
+`claude-code` 推荐用于在本地 manuscript 文件上做精修、LaTeX 保真修改和审计化变更记录。
+
+共享 worker 契约：`../research-os-1.0.0/references/claude-code-worker-mode.md`
+本 skill 的 worker 资产：`references/claude-code-worker-prompt.md`、`references/claude-code-output-schema.json`
+共享 runner：`../research-os-1.0.0/scripts/run-claude-code-worker.sh`
 
 This skill transforms rough or intermediate academic drafts into polished, publication-ready prose for top-tier CS conferences. The goal is writing that is clear, precise, and accessible to a broad technical audience — the kind of writing that reviewers at venues like NeurIPS, ICML, or ACL appreciate because it respects their time and communicates ideas efficiently.
 
@@ -122,3 +136,39 @@ When presenting refined text:
 | WWW, KDD, SIGIR, CIKM | Problem-driven motivation. Scalability and practical impact often expected. Dataset descriptions need care. |
 
 These are tendencies, not rigid rules — good writing is good writing regardless of venue.
+
+---
+
+## Claude Code Delegation Contract / Claude Code 交接契约
+
+```yaml
+model_used:
+  provider: "<anthropic | openai | google | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<claude-code | direct | local_llm | tool_only>"
+refinement_bundle:
+  output_root: "<manuscript root>"
+  refined_files:
+    - path: "<path to refined file>"
+      scope: "<full-manuscript | section | latex-pass | rebuttal-polish>"
+      description: "<what changed>"
+
+delegation_request:
+  enabled: <true | false>
+  target: "<none | claude-code>"
+  task_type: "<section-refine | full-manuscript-refine | latex-language-pass | rebuttal-polish>"
+  prompt_template: "references/claude-code-worker-prompt.md"
+  output_schema: "references/claude-code-output-schema.json"
+  output_path: "<artifact path>"
+  workdir: "<absolute path>"
+  writable_roots:
+    - "<absolute path>"
+
+delegation_result:
+  backend: "<none | claude-code>"
+  status: "<not_run | success | partial | failed>"
+  summary: "<one-line result summary>"
+  output_path: "<artifact path>"
+  writes_performed:
+    - "<path>"
+```

@@ -1,7 +1,7 @@
 ---
 name: research-gap-finder
-description: "Systematically identifies research opportunities from a knowledge graph using three strategies: gap detection (unexplored method-dataset combinations), assumption relaxation (challenging strong assumptions), and idea combination (cross-pollinating methods from different families). Scores each gap on novelty, feasibility, and impact. Includes loop control for orchestrator routing. Bilingual (Chinese/English). Tool-agnostic. Pipeline-compatible."
-version: 1.0.0
+description: "Systematically identifies research opportunities from a knowledge graph using gap detection, assumption relaxation, idea combination, and code/reproducibility signals. Scores each gap on novelty, feasibility, and impact, and surfaces implementation bottlenecks such as missing or weak open-source support. Includes loop control for orchestrator routing. Bilingual (Chinese/English). Tool-agnostic. Pipeline-compatible."
+version: 1.2.0
 metadata:
   openclaw:
     emoji: "\U0001F50D"
@@ -51,6 +51,15 @@ Provide the knowledge graph output (from knowledge-graph-builder) and optionally
 **被遗忘的数据集**
 - 检查是否有数据集**只被极少数方法评估过**
 - 这些数据集可能包含未被发现的挑战
+
+**实现与复现空白**
+- 检查高影响 Paper / Method 是否缺少官方代码
+- 检查是否只有 evaluation code、没有 training / data preprocessing / checkpoint
+- 若图谱显示“论文重要但 repo 不可用或不完整”，把它视为 `implementation_gap` 或 `reproducibility_gap`
+- 这类 gap 通常适合：
+  - 做更强、更完整的开源实现
+  - 复现并系统化 benchmark
+  - 降低进入门槛，形成社区标准基线
 
 ### 策略二：假设松弛（Assumption Relaxation）
 
@@ -104,12 +113,13 @@ Provide the knowledge graph output (from knowledge-graph-builder) and optionally
 |------|------|
 | **description** | 一句话描述缺失了什么 |
 | **evidence** | 哪些论文暗示了这个gap？引用具体的知识图谱边或节点 |
-| **gap_type** | `method_missing` / `assumption_unrealistic` / `setting_untested` / `theory_gap` / `combination_unexplored` |
+| **gap_type** | `method_missing` / `assumption_unrealistic` / `setting_untested` / `theory_gap` / `combination_unexplored` / `implementation_gap` / `reproducibility_gap` |
 | **gap_quality_score** | 0-10，计算公式：novelty(0-10) x feasibility(0-10) x impact(0-10) / 100 |
 | **competition_level** | `blue_ocean`（几乎无人关注）/ `moderate`（少量竞争者）/ `crowded`（大量活跃竞争者） |
 | **novelty** | 0-10：10=从未有人提出，1=已被广泛讨论 |
 | **feasibility** | 0-10：10=用现有工具即可实现，1=需要根本性突破 |
 | **impact** | 0-10：10=改变领域格局，1=边际改进 |
+| **implementation_signal** | `missing_code` / `partial_repo` / `repo_mismatch` / `well_supported` |
 
 ### 回路控制
 
@@ -150,6 +160,15 @@ Starting from the knowledge graph's gap matrix:
 
 **Forgotten Datasets**
 - Check for datasets evaluated by very few methods — they may contain undiscovered challenges
+
+**Implementation and Reproducibility Gaps**
+- Check whether influential papers or methods lack official code
+- Check whether only evaluation code exists, without training / preprocessing / checkpoints
+- If the graph shows "important paper but weak or missing repo support", treat it as an `implementation_gap` or `reproducibility_gap`
+- These gaps are often suitable for:
+  - a stronger and more complete open-source implementation
+  - systematic reproduction plus benchmark cleanup
+  - lowering field entry barriers and creating a community baseline
 
 ### Strategy 2: Assumption Relaxation
 
@@ -196,12 +215,13 @@ For every identified gap, produce the following assessment:
 |-------|-------------|
 | **description** | One-sentence description of what is missing |
 | **evidence** | Which papers hint at this gap? Cite specific knowledge graph edges or nodes |
-| **gap_type** | `method_missing` / `assumption_unrealistic` / `setting_untested` / `theory_gap` / `combination_unexplored` |
+| **gap_type** | `method_missing` / `assumption_unrealistic` / `setting_untested` / `theory_gap` / `combination_unexplored` / `implementation_gap` / `reproducibility_gap` |
 | **gap_quality_score** | 0-10, formula: novelty(0-10) x feasibility(0-10) x impact(0-10) / 100 |
 | **competition_level** | `blue_ocean` / `moderate` / `crowded` |
 | **novelty** | 0-10 |
 | **feasibility** | 0-10 |
 | **impact** | 0-10 |
+| **implementation_signal** | `missing_code` / `partial_repo` / `repo_mismatch` / `well_supported` |
 
 ### Loop Control
 
@@ -224,6 +244,10 @@ This tells the orchestrator that the current literature coverage is insufficient
 # Structured Output
 
 ```yaml
+model_used:
+  provider: "<openai | google | anthropic | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<direct | local_llm | tool_only>"
 research_gaps:
   gaps:
     - id: "<unique_id>"
@@ -231,19 +255,26 @@ research_gaps:
       evidence:
         - paper: "<paper_id or title>"
           signal: "<what in this paper hints at the gap>"
-      gap_type: "<method_missing | assumption_unrealistic | setting_untested | theory_gap | combination_unexplored>"
+      gap_type: "<method_missing | assumption_unrealistic | setting_untested | theory_gap | combination_unexplored | implementation_gap | reproducibility_gap>"
       strategy: "<gap_detection | assumption_relaxation | idea_combination>"
       novelty: <0-10>
       feasibility: <0-10>
       impact: <0-10>
       gap_quality_score: <0-10>
       competition_level: "<blue_ocean | moderate | crowded>"
+      implementation_signal: "<missing_code | partial_repo | repo_mismatch | well_supported>"
+      code_evidence:
+        repo_id: "<repo_id or null>"
+        maturity: "<none | partial | usable | research_grade>"
+        reproducibility_risk: "<low | medium | high | unknown>"
       recommended_direction: "<one-paragraph research direction>"
   summary:
     total_gaps_found: <N>
     high_quality_gaps: <count where score >= 6>
     top_gap: "<id of highest scoring gap>"
     field_maturity: "<nascent | growing | mature | saturated>"
+    implementation_bottlenecks:
+      - "<one-line summary>"
   loop_control:
     action: "<proceed_to_topic_assessor | route_back_to_paper_discovery>"
     reason: "<explanation>"
@@ -252,3 +283,30 @@ research_gaps:
 ```
 
 > **Pipeline hint:** This output feeds into `topic-assessor`. The ranked gap list and quality scores are the primary inputs for selecting a research topic. If `loop_control.action` is `route_back_to_paper_discovery`, the orchestrator should re-enter the literature search loop before proceeding.
+
+若当前 gap finding 只是基于已有 graph 规则和人工逻辑执行，也必须显式输出：
+`provider: none`、`name: none`、`execution_path: tool_only`。
+
+## Research OS 2.0 Persistence Contract
+
+当本技能由 `research-os` 调用时，除了输出排序后的 gap 列表，还必须把 gap report 与 code-aware evidence 写入磁盘，便于后续 idea generation 和人工审计。
+
+### 必须落盘
+
+1. 项目层：
+   - `.research-os/<project>/outputs/2.2-gap-finding/gaps.json`
+   - `.research-os/<project>/summaries/2.2-gap-finding.md`
+2. 全局层：
+   - `.research-memory/gaps/by-project/<project_id>.json`
+   - `.research-memory/code/analyses/<project_id>-gap-signals.json`
+3. 记录 `model_used`、`source_inputs`、`event_ids`。
+4. 若 gap 主要由缺失代码或弱实现触发，必须把相关 `paper_id` / `repo_id` 写入 code gap 信号文件，而不是只在自然语言里出现。
+
+### 进度输出
+
+```text
+[2.2 Gap Finding] 完成 gap report 落盘
+  高质量 gap: <N> | 实现层 gap: <M>
+  Gap report: .research-os/<project>/outputs/2.2-gap-finding/gaps.json
+  Code signals: .research-memory/code/analyses/<project_id>-gap-signals.json
+```

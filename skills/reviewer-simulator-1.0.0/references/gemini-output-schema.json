@@ -1,0 +1,376 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reviewer Simulator Gemini Worker Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "backend",
+    "task_type",
+    "status",
+    "project_id",
+    "cycle_id",
+    "venue",
+    "review_summary",
+    "reviewers",
+    "ac_meta_review",
+    "follow_up_actions",
+    "used_artifacts",
+    "audit_artifacts"
+  ],
+  "properties": {
+    "backend": {
+      "type": "string",
+      "const": "gemini-cli"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "review-simulation"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "partial",
+        "failed",
+        "skipped"
+      ]
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "venue": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scores",
+        "recommendation",
+        "confidence",
+        "top_3_reject_reasons",
+        "two_day_fix",
+        "rebuttal_priority"
+      ],
+      "properties": {
+        "scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "novelty",
+            "technical_quality",
+            "empirical_rigour",
+            "clarity",
+            "overall"
+          ],
+          "properties": {
+            "novelty": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "technical_quality": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "empirical_rigour": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "clarity": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "overall": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            }
+          }
+        },
+        "recommendation": {
+          "type": "string",
+          "enum": [
+            "Accept",
+            "Weak Accept",
+            "Borderline",
+            "Weak Reject",
+            "Reject"
+          ]
+        },
+        "confidence": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "top_3_reject_reasons": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "dimension",
+              "summary_zh",
+              "summary_en",
+              "severity",
+              "probability_pct"
+            ],
+            "properties": {
+              "dimension": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 7
+              },
+              "summary_zh": {
+                "type": "string"
+              },
+              "summary_en": {
+                "type": "string"
+              },
+              "severity": {
+                "type": "string",
+                "enum": [
+                  "fatal",
+                  "major",
+                  "minor"
+                ]
+              },
+              "probability_pct": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              }
+            }
+          }
+        },
+        "two_day_fix": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "description_zh",
+            "description_en",
+            "issues"
+          ],
+          "properties": {
+            "description_zh": {
+              "type": "string"
+            },
+            "description_en": {
+              "type": "string"
+            },
+            "issues": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "rebuttal_priority": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "rank",
+              "dimension",
+              "action_zh",
+              "action_en"
+            ],
+            "properties": {
+              "rank": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "dimension": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 7
+              },
+              "action_zh": {
+                "type": "string"
+              },
+              "action_en": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "reviewers": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reviewer_id",
+          "focus",
+          "overall_rating",
+          "confidence",
+          "summary",
+          "strengths",
+          "weaknesses",
+          "questions",
+          "requested_experiments"
+        ],
+        "properties": {
+          "reviewer_id": {
+            "type": "string"
+          },
+          "focus": {
+            "type": "string"
+          },
+          "overall_rating": {
+            "type": "string",
+            "enum": [
+              "Accept",
+              "Weak Accept",
+              "Borderline",
+              "Weak Reject",
+              "Reject"
+            ]
+          },
+          "confidence": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "summary": {
+            "type": "string"
+          },
+          "strengths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "weaknesses": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "questions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "requested_experiments": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "ac_meta_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "overall_assessment",
+        "accept_signal",
+        "main_blockers",
+        "author_strategy",
+        "confidence"
+      ],
+      "properties": {
+        "overall_assessment": {
+          "type": "string"
+        },
+        "accept_signal": {
+          "type": "string",
+          "enum": [
+            "support",
+            "borderline",
+            "reject"
+          ]
+        },
+        "main_blockers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "author_strategy": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        }
+      }
+    },
+    "follow_up_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "used_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "audit_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "format",
+          "content"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "text",
+              "markdown",
+              "json"
+            ]
+          },
+          "content": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object"
+              },
+              {
+                "type": "array"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

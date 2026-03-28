@@ -1,11 +1,11 @@
 ---
 name: experiment-planner
-description: "Designs rigorous, reviewer-preemptive experiment plans for academic research. Covers baseline selection (fairness-checked), dataset selection (multi-scale), metric selection (with statistical testing), ablation design (hypothesis-driven), and robustness checks. Uses ICML reviewer framework as a checklist. Includes HUMAN CHECKPOINT before execution. Bilingual (Chinese/English). Tool-agnostic. Pipeline-compatible."
-version: 1.0.0
+description: "Designs rigorous, reviewer-preemptive experiment plans for academic research and upgrades them into Research OS experiment assets. Queries existing baseline registry first, marks reusable baselines, registers new baselines, creates experiment-run records, and can delegate bounded local repo/config/runbook work to Codex CLI worker mode. Bilingual (Chinese/English). Pipeline-compatible."
+version: 2.3.0
 metadata:
   openclaw:
     emoji: "\U0001F9EA"
-    pipeline_hint: "Part of Research OS Stage 4. Receives chosen topic + knowledge graph. Designs rigorous experiments. HUMAN CHECKPOINT: human must approve the plan before execution."
+    pipeline_hint: "Part of Research OS Stage 4. Receives chosen topic + knowledge graph, reuses baseline assets, creates experiment-run records, delegates bounded planning work to Codex CLI, and emits a Claude Code implementation handoff when experiment code must be written."
 ---
 
 # Experiment Planner
@@ -22,9 +22,19 @@ Use this skill when:
 
 ## How to Use
 
-Provide the research topic, proposed methodology, and optionally the knowledge graph (from knowledge-graph-builder) and reviewer concerns (from reviewer-simulator). No special tools required — this skill is tool-agnostic and works with any LLM interface.
+Provide the research topic, proposed methodology, and optionally the knowledge graph (from knowledge-graph-builder) and reviewer concerns (from reviewer-simulator). This skill supports direct reasoning and optional `codex-cli` delegation for bounded local inspection/scaffolding tasks.
 
 ---
+
+## Execution Backend / 执行后端
+
+支持 `backend: direct` 和 `backend: codex-cli`。
+`codex-cli` 只用于 bounded local planning work，例如 baseline repo inspection、environment feasibility check、experiment config scaffold、ablation matrix draft、runbook generation。
+共享 worker 契约：`../research-os-1.0.0/references/codex-worker-mode.md`
+本 skill 的 worker 资产：`references/codex-worker-prompt.md`、`references/codex-output-schema.json`
+实验代码实现由 Claude Code 下游执行，不在本 skill 中直接改写实验代码。
+共享 Claude worker 契约：`../research-os-1.0.0/references/claude-code-worker-mode.md`
+Claude 实现资产：`references/claude-code-implementation-prompt.md`、`references/claude-code-implementation-output-schema.json`
 
 # 中文指令
 
@@ -342,6 +352,10 @@ For each experiment, estimate:
 # Structured Output
 
 ```yaml
+model_used:
+  provider: "<openai | google | anthropic | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<direct | codex-cli | claude-code | local_llm | tool_only>"
 experiment_plan:
   research_topic: "<topic description>"
   methodology_summary: "<one-paragraph method summary>"
@@ -404,6 +418,118 @@ experiment_plan:
       - "Ablation hypothesis validity"
       - "Compute budget feasibility"
       - "Missing critical experiments"
+
+  delegation_request:
+    enabled: <true | false>
+    target: "<none | codex-cli>"
+    task_type: "<baseline-repo-inspection | environment-feasibility-check | experiment-config-scaffold | ablation-matrix-draft | runbook-generation>"
+    prompt_template: "references/codex-worker-prompt.md"
+    output_schema: "references/codex-output-schema.json"
+    output_path: "<artifact path>"
+
+  delegation_result:
+    backend: "<none | codex-cli>"
+    status: "<not_run | success | partial | failed>"
+    summary: "<one-line result summary>"
+    output_path: "<artifact path>"
+
+  implementation_request:
+    enabled: <true | false>
+    target: "<none | claude-code>"
+    task_type: "<experiment-code-implementation>"
+    planner_backend: "<direct | codex-cli>"
+    prompt_template: "references/claude-code-implementation-prompt.md"
+    output_schema: "references/claude-code-implementation-output-schema.json"
+    output_path: "<artifact path>"
+    workdir: "<absolute path>"
+
+  implementation_result:
+    backend: "<none | claude-code>"
+    status: "<not_run | success | partial | failed>"
+    summary: "<one-line result summary>"
+    output_path: "<artifact path>"
 ```
 
 > **Pipeline hint:** This plan must receive `human_checkpoint.status: APPROVED` before the orchestrator proceeds to experiment execution. The structured output can be consumed by experiment-runner or equivalent execution skills. Reviewer concerns from reviewer-simulator should be cross-checked against the ablation and robustness sections.
+
+---
+
+## Research OS 2.0 Baseline / Experiment Contract
+
+在 Research OS 2.0 中，本技能在“设计实验方案”之前，必须先查询现有 baseline 资产，而不是默认从零重新找 baseline。
+
+### 额外输出字段
+
+```json
+{
+  "model_used": {
+    "provider": "openai|google|anthropic|local|none",
+    "name": "<exact model id or none>",
+    "execution_path": "direct|codex-cli|claude-code|local_llm|tool_only"
+  },
+  "baseline_query_results": {
+    "known_baselines": [],
+    "new_baselines": []
+  },
+  "artifacts_created": [
+    {
+      "type": "baseline_entry",
+      "artifact_id": "baseline_<id>",
+      "path": "SQLite baselines table"
+    },
+    {
+      "type": "experiment_run",
+      "artifact_id": "exp_<project_slug>_<timestamp8>",
+      "path": "SQLite experiment_runs table"
+    }
+  ],
+  "provenance": {
+    "project_id": "proj_<slug>",
+    "source_inputs": ["gap_output_id", "kg_output_id"],
+    "llm_trace_ids": [],
+    "event_ids": []
+  }
+}
+```
+
+### 执行要求
+
+1. 在方案设计前，查询全局 baseline registry：
+   - SQLite `baselines`
+   - `.research-memory/baselines/notes/`
+2. 在推荐列表中标注 baseline 状态：
+   - 已注册且可运行
+   - 已注册但未验证
+   - 未注册，需要新建
+3. 对新 baseline：
+   - 分配 `baseline_id`
+   - 写入 `baselines` 表
+   - 创建 `.research-memory/baselines/notes/<baseline_id>.md`
+4. 为当前计划创建 `experiment_id = exp_<project_slug>_<timestamp8>` 并写入 `experiment_runs`。
+5. 将 baseline 命中情况和 experiment run 注册结果写入 envelope。
+6. 在 CP2 展示中，额外显示 baseline 资产状态。
+7. 在 experiment exec 完成或失败后，允许 orchestrator 回写 `experiment_runs.status`。
+
+### 进度输出
+
+```text
+[4.1 Experiment Plan] 完成资产落盘
+  新注册 Baseline: <N>
+  已知 Baseline 命中: <M>
+  实验运行记录已创建: <experiment_id>
+```
+
+### Codex Worker Handoff
+
+当 `delegation_request.target == "codex-cli"` 时，使用 `references/codex-worker-prompt.md`、`references/codex-output-schema.json` 和共享 runner `../research-os-1.0.0/scripts/run-codex-worker.sh`，再将 worker 结果回填到实验计划和 `delegation_result`。
+
+### Claude Code Implementation Handoff
+
+当实验计划已经通过 HUMAN CHECKPOINT，且 `implementation_request.target == "claude-code"` 时：
+
+- 先由本技能产出结构化 experiment plan
+- 再把已批准的 plan、目标 repo/workdir、可写路径交给 Claude Code
+- 使用 `references/claude-code-implementation-prompt.md`
+- 使用 `references/claude-code-implementation-output-schema.json`
+- 通过共享 runner `../research-os-1.0.0/scripts/run-claude-code-worker.sh`
+- Claude Code 负责实现实验代码、配置、runbook 或脚本，不负责重做实验设计

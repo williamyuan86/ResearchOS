@@ -1,0 +1,7 @@
+{
+  "slug": "research-asset-indexer",
+  "version": "2.0.0",
+  "description": "Scans and indexes all assets in .research-memory/ for Research OS 2.x. Reports paper library, cache, baseline, failure, and graph health, and powers asset-list/memory/cache-stats/graph-status views.",
+  "author": "Research OS 2.0",
+  "tags": ["research", "indexer", "asset-management", "diagnostics"]
+}

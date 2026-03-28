@@ -5,7 +5,11 @@ description: >
   end-to-end academic paper drafting. Produces publication-ready manuscripts
   with proper structure, citations, and scholarly writing style.
   Use when the user asks to write, draft, or outline a research paper.
-version: 1.0.0
+version: 2.1.0
+metadata:
+  openclaw:
+    emoji: "📝"
+    pipeline_hint: "Part of Research OS manuscript pipeline. Can delegate file-aware drafting to Claude Code worker mode, then hand the draft to paper-refiner."
 ---
 
 # Paper Writer
@@ -20,6 +24,17 @@ Feeds into `reference-checker` then `paper-refiner`.
 属于 **Research OS** 流水线。
 从 `deep-researcher` 接收研究发现或原始实验结果，输出完整论文草稿，
 随后交由 `reference-checker` 和 `paper-refiner` 进一步处理。
+
+---
+
+## Execution Backend / 执行后端
+
+支持 `backend: direct` 和 `backend: claude-code`。
+`claude-code` 推荐用于需要把草稿写入本地 manuscript 文件、section 文件或可继续精修的写作资产时。
+
+共享 worker 契约：`../research-os-1.0.0/references/claude-code-worker-mode.md`
+本 skill 的 worker 资产：`references/claude-code-worker-prompt.md`、`references/claude-code-output-schema.json`
+共享 runner：`../research-os-1.0.0/scripts/run-claude-code-worker.sh`
 
 ---
 
@@ -280,3 +295,39 @@ Use Markdown for all formatting. Structure with proper heading levels:
 - **User provides the research content.** This skill structures, organizes,
   and writes; the user supplies the technical contributions and findings.
   用户提供研究内容，本技能负责组织和撰写。
+
+---
+
+## Claude Code Delegation Contract / Claude Code 交接契约
+
+```yaml
+model_used:
+  provider: "<anthropic | openai | google | local | none>"
+  name: "<exact model id or none>"
+  execution_path: "<claude-code | direct | local_llm | tool_only>"
+manuscript_bundle:
+  output_root: "<manuscript root>"
+  draft_files:
+    - path: "<path to draft file>"
+      role: "<main-manuscript | section-draft | appendix>"
+      description: "<what this file contains>"
+
+delegation_request:
+  enabled: <true | false>
+  target: "<none | claude-code>"
+  task_type: "<outline-expansion | section-draft | full-manuscript-draft>"
+  prompt_template: "references/claude-code-worker-prompt.md"
+  output_schema: "references/claude-code-output-schema.json"
+  output_path: "<artifact path>"
+  workdir: "<absolute path>"
+  writable_roots:
+    - "<absolute path>"
+
+delegation_result:
+  backend: "<none | claude-code>"
+  status: "<not_run | success | partial | failed>"
+  summary: "<one-line result summary>"
+  output_path: "<artifact path>"
+  writes_performed:
+    - "<path>"
+```

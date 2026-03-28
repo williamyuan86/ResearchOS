@@ -1,7 +1,7 @@
 ---
 name: reference-checker
 description: Cross-verify every citation in an academic manuscript against 7 databases to catch hallucinated or fabricated references
-version: 1.0.0
+version: 1.1.0
 ---
 
 # 引用查验器 -- 消灭幻觉引用
@@ -126,6 +126,24 @@ verified_pct: 83.3%
 ### 行动清单
 
 自动生成需要人工关注的引用列表，包含所有 `not_found` 条目以及存在差异项的 `possible_match` 条目。
+
+### 模型记录 / Model Used
+
+最终报告必须显式包含：
+
+```yaml
+model_used:
+  provider: "<none | openai | google | anthropic | local>"
+  name: "<none | exact model id>"
+  execution_path: "<tool_only | direct | local_llm>"
+```
+
+默认 `bibcheck` 纯工具执行时，应写为：
+- `provider: none`
+- `name: none`
+- `execution_path: tool_only`
+
+只有当你额外用 LLM 生成解释、归类风险或改写修复建议时，才改写为真实模型标识。
 
 ---
 

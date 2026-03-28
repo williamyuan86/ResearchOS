@@ -1,7 +1,11 @@
 ---
 name: paper-discovery
-description: Discover relevant academic papers through online search, local PDFs, and citation chain tracking
-version: 1.0.0
+description: "Research OS paper discovery with three acquisition paths plus paper/code asset registration. Discovers relevant academic papers, produces ranked candidate lists, mirrors search logs into project/global stores, registers papers, and initializes per-paper open-source-code manifests for downstream analysis. Bilingual (Chinese/English)."
+version: 2.2.0
+metadata:
+  openclaw:
+    emoji: "\U0001F50E"
+    pipeline_hint: "Part of Research OS Stage 1. Discovers papers, writes search logs, and registers papers into global research memory before paper-triage."
 ---
 
 # 论文发现：三路采集
@@ -56,6 +60,31 @@ version: 1.0.0
 - 引用数 >= 50
 - 来自公认的顶级实验室（如 Google Brain/DeepMind, Meta FAIR, OpenAI, MSR 等）
 - 发表时间距今 < 3 个月（极新论文）
+
+### 开源代码采集规范
+
+对每篇候选论文，都要同步检查是否存在开源代码，并把结果写成稳定结构，而不是只在文字描述里顺手一提。
+
+优先检查来源：
+- 论文正文、脚注、附录、project page 中的 repo 链接
+- Papers with Code 对应条目
+- arXiv / OpenReview 页面中的 code 或 supplemental 链接
+- GitHub / GitLab / Hugging Face 上与论文标题、作者、项目页匹配的官方仓库
+
+若发现代码，至少提取：
+- `repo_url`
+- `repo_host`
+- `official`
+- `discovered_via`
+- `stars`（若可获得）
+- `license`（若可获得）
+- `frameworks`（若可初步判断）
+- `artifacts`（training / evaluation / checkpoints / demo 等）
+- `reproducibility_status`（`official | community | partial`）
+
+若未发现代码：
+- 仍必须为该论文写 `open_source_code.available: false`
+- 记录 `notes`，说明是“未发现”还是“存在项目页但未公开代码”
 
 ---
 
@@ -113,6 +142,7 @@ version: 1.0.0
 
 ```
 - title: 论文标题
+  paper_id: 稳定 paper_id
   authors: 作者列表
   venue: 发表场所
   year: 年份
@@ -121,6 +151,12 @@ version: 1.0.0
   relevance_score: 相关性得分
   source: online / local / citation_chain
   citation_count: 引用数
+  open_source_code:
+    available: true / false
+    repo_url: 仓库链接或 null
+    official: true / false / unknown
+    stars: GitHub stars 或 null
+    reproducibility_status: official / community / partial / missing
 ```
 
 ### 统计摘要
@@ -195,6 +231,31 @@ Pure arXiv preprints (not published at any venue) are filtered out by default, *
 - From a recognized top lab (e.g., Google Brain/DeepMind, Meta FAIR, OpenAI, MSR, etc.)
 - Published less than 3 months ago (very recent work)
 
+### Open-Source Code Capture Rule
+
+For every candidate paper, check whether code exists and persist the result as a structured manifest rather than a casual note.
+
+Priority sources:
+- Repo links in the paper body, footnotes, appendix, or project page
+- Papers with Code entries
+- Code or supplemental links on arXiv or OpenReview
+- GitHub, GitLab, or Hugging Face repos matching the paper title, authors, or project page
+
+If code is found, extract at minimum:
+- `repo_url`
+- `repo_host`
+- `official`
+- `discovered_via`
+- `stars` when available
+- `license` when available
+- `frameworks` when inferable
+- `artifacts` such as training / evaluation / checkpoints / demo
+- `reproducibility_status` (`official | community | partial`)
+
+If no code is found:
+- Still write `open_source_code.available: false`
+- Record whether code is absent, unclear, or referenced but not released
+
 ---
 
 ## Path 2: Local PDF Directory
@@ -251,6 +312,7 @@ Ranked by composite score in descending order. Each entry contains:
 
 ```
 - title: Paper title
+  paper_id: Stable paper_id
   authors: Author list
   venue: Publication venue
   year: Year
@@ -259,6 +321,12 @@ Ranked by composite score in descending order. Each entry contains:
   relevance_score: Relevance score
   source: online / local / citation_chain
   citation_count: Citation count
+  open_source_code:
+    available: true / false
+    repo_url: Repo link or null
+    official: true / false / unknown
+    stars: GitHub stars or null
+    reproducibility_status: official / community / partial / missing
 ```
 
 ### Summary Statistics
@@ -281,3 +349,129 @@ Ranked by composite score in descending order. Each entry contains:
 ## Pipeline Hint
 
 After discovery, pass the ranked paper list to **paper-triage** for 20-minute kill-or-read decisions on each candidate.
+
+---
+
+## Research OS 2.0 Asset Contract
+
+当本技能由 `research-os` 调用时，除了原有发现职责，还必须把发现结果沉淀为可复用资产。
+
+### 必填输出字段
+
+```json
+{
+  "search_run_id": "search_<YYYYMMDD>_<queryhash8>",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  },
+  "artifacts_created": [
+    {
+      "type": "search_log",
+      "artifact_id": "artifact_search_<uuid8>",
+      "path": ".research-memory/searches/<search_run_id>.csv"
+    },
+    {
+      "type": "paper_code_manifest",
+      "artifact_id": "artifact_code_<paper_id>_<uuid8>",
+      "path": ".research-memory/code/by-paper/<paper_id>.json"
+    }
+  ],
+  "cache_keys": [],
+  "provenance": {
+    "project_id": "proj_<slug>",
+    "source_inputs": [],
+    "llm_trace_ids": [],
+    "event_ids": []
+  }
+}
+```
+
+### 执行要求
+
+1. 生成 `search_run_id = search_<timestamp>_<queryhash8>`。
+2. 双写搜索日志：
+   - 项目层：`.research-os/<project>/searches/<search_run_id>.csv|json`
+   - 全局层：`.research-memory/searches/<search_run_id>.csv|json`
+3. 对每篇论文都必须写入 code manifest：
+   - 项目层：`.research-os/<project>/code/manifests/<paper_id>.json`
+   - 全局层：`.research-memory/code/by-paper/<paper_id>.json`
+   - 若识别出 repo，再额外写入 `.research-memory/code/repos/<repo_id>.json`
+   - 即使没有代码，也要写 `available: false`
+4. 将每篇论文注册到全局论文库：
+   - 新论文：写入 SQLite `papers` 表并创建 `.research-memory/papers/by-id/<paper_id>.json`
+   - 已知论文：追加 `paper_project_status` / `project_refs`，不覆盖主档案
+5. 将搜索结果明细写入 `search_runs` 与 `search_results` registry。
+6. 若 code manifest 有变化，追加 `.research-memory/code/update-log.jsonl`。
+7. 追加事件：
+   - `search_completed`
+   - `paper_discovered`（对每篇新论文）
+   - `paper_code_manifest_updated`
+8. 输出中必须区分：
+   - `new_papers_count`
+   - `reused_from_library_count`
+   - `after_dedup_count`
+   - `included_in_triage`
+
+### 结构化 JSON 建议
+
+```json
+{
+  "search_run_id": "search_20260317_a3f2b1c0",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  },
+  "query_text": "...",
+  "source": "Google Scholar | arXiv | Semantic Scholar | manual",
+  "filters": {},
+  "raw_count": 55,
+  "after_dedup_count": 47,
+  "after_rerank_count": 47,
+  "reused_from_library_count": 16,
+  "new_papers_count": 31,
+  "results": [
+    {
+      "paper_id": "paper_arxiv_2401_12345",
+      "title": "...",
+      "open_source_code": {
+        "available": true,
+        "repo_id": "repo_github_a1b2c3d4",
+        "repo_url": "https://github.com/org/repo",
+        "repo_host": "github",
+        "official": true,
+        "discovered_via": "papers_with_code",
+        "stars": 321,
+        "license": "MIT",
+        "frameworks": ["pytorch"],
+        "artifacts": ["training_code", "evaluation_code"],
+        "reproducibility_status": "official",
+        "registry_path": ".research-memory/code/by-paper/paper_arxiv_2401_12345.json"
+      }
+    }
+  ]
+}
+```
+
+若 discovery 后续引入 LLM rerank 或 query rewriting，必须把 `model_used` 改写为真实模型标识；禁止继续保留 `tool_only`。
+
+### 进度输出
+
+```text
+[1.1 Discovery] 完成资产落盘
+  搜索批次: <search_run_id>
+  新论文注册: <N> 篇 | 全局库命中: <M> 篇
+  Code manifests: <K> 篇 | 发现 repo: <R> 个
+  搜索日志: .research-memory/searches/<search_run_id>.csv
+```
+
+### Standalone 兼容
+
+即使不是由 orchestrator 调用，也应尽量输出：
+- 稳定 `paper_id`
+- `open_source_code` manifest（即使为 negative record）
+- 搜索上下文
+- 去重后候选列表
+- 可供下游 triage 直接消费的排序结果

@@ -1,7 +1,7 @@
 ---
 name: topic-assessor
 description: PhD topic viability assessment -- evaluate whether a research direction is worth 1-3 years of doctoral investment. Runs 8 survival checks covering advisor fit, competition, failure resilience, and identity building. Bilingual (Chinese / English).
-version: 1.0.0
+version: 1.1.0
 ---
 
 # PhD Topic Viability Assessor / 博士选题存活率评估
@@ -207,6 +207,11 @@ Return results in the following structure:
 ### Input
 - Paper/Topic: [title or description]
 - Source: [direct input | research-gap-finder]
+
+### Model Used
+- Provider: [google | openai | anthropic | local | none]
+- Name: [exact model id or none]
+- Execution path: [direct | local_llm | tool_only]
 
 ### Survival Quick Check
 - Still important in 1 year: [Yes/No]

@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rebuttal Writer Codex Worker Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "backend",
+    "task_type",
+    "status",
+    "project_id",
+    "cycle_id",
+    "venue",
+    "summary",
+    "used_artifacts",
+    "word_budget",
+    "rebuttal_document",
+    "revision_commitments",
+    "per_reviewer_strategy",
+    "follow_up_actions",
+    "writes_performed",
+    "audit_artifacts"
+  ],
+  "properties": {
+    "backend": {
+      "type": "string",
+      "const": "codex-cli"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "rebuttal-draft"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "partial",
+        "failed",
+        "skipped"
+      ]
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "venue": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "used_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "word_budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "limit",
+        "estimated_words",
+        "within_limit"
+      ],
+      "properties": {
+        "limit": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "estimated_words": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "within_limit": {
+          "type": "boolean"
+        }
+      }
+    },
+    "rebuttal_document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "general_response",
+        "reviewer_sections",
+        "closing_summary",
+        "openreview_markdown"
+      ],
+      "properties": {
+        "general_response": {
+          "type": "string"
+        },
+        "reviewer_sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "reviewer_id",
+              "responses"
+            ],
+            "properties": {
+              "reviewer_id": {
+                "type": "string"
+              },
+              "responses": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "comment_label",
+                    "classification",
+                    "concern_summary",
+                    "response"
+                  ],
+                  "properties": {
+                    "comment_label": {
+                      "type": "string"
+                    },
+                    "classification": {
+                      "type": "string",
+                      "enum": [
+                        "Factual Misunderstanding",
+                        "Missing Experiment",
+                        "Conceptual Disagreement",
+                        "Acknowledged Limitation"
+                      ]
+                    },
+                    "concern_summary": {
+                      "type": "string"
+                    },
+                    "response": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "closing_summary": {
+          "type": "string"
+        },
+        "openreview_markdown": {
+          "type": "string"
+        }
+      }
+    },
+    "revision_commitments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "per_reviewer_strategy": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reviewer_id",
+          "highest_risk_issue",
+          "response_mode",
+          "evidence_needed"
+        ],
+        "properties": {
+          "reviewer_id": {
+            "type": "string"
+          },
+          "highest_risk_issue": {
+            "type": "string"
+          },
+          "response_mode": {
+            "type": "string",
+            "enum": [
+              "clarify",
+              "defend_with_evidence",
+              "add_experiment_commitment",
+              "acknowledge_limitation"
+            ]
+          },
+          "evidence_needed": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "follow_up_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "writes_performed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "kind",
+          "description"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "created",
+              "modified"
+            ]
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "audit_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "format",
+          "content"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "text",
+              "markdown",
+              "json"
+            ]
+          },
+          "content": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object"
+              },
+              {
+                "type": "array"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
