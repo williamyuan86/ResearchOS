@@ -7,6 +7,18 @@ description: "Multi search engine integration with local SearXNG + CN + global e
 
 Integration of local SearXNG plus multiple CN/global search engines for web crawling.
 
+## Browser Resource Policy
+
+When a search route uses a browser-rendered search page rather than a pure HTTP/API response, treat every opened page as leased.
+
+Hard rules:
+- Reuse one search-result tab per engine/domain; do not open one tab per query or result page.
+- Extract search results, persist URLs/snippets, then navigate the same tab to the next query or close it.
+- Candidate detail pages are transient. Read them, extract metadata, then close/recycle the tab.
+- Keep at most 6 total browser tabs and at most 2 tabs per domain during search workflows.
+- Close blank pages, CAPTCHA/error pages, duplicate domain tabs, and task-created pages before opening another page.
+- If using `web-pilot`, prefer `read_page.py` for one-shot reads and `browser_session.py cleanup` between batches.
+
 ## Workspace Default
 
 - **Primary**: Local SearXNG → `http://localhost:54280/search` with `engines=baidu,360search,bing,mojeek`
@@ -60,6 +72,18 @@ web_fetch({"url": "https://duckduckgo.com/html/?q=privacy+tools"})
 // Knowledge calculation
 web_fetch({"url": "https://www.wolframalpha.com/input?i=100+USD+to+CNY"})
 ```
+
+## Academic Venue Search Defaults
+
+For paper discovery, do not default to arXiv-only search. Top-conference searches should use venue-first site queries before arXiv fallback:
+
+- `site:openreview.net <query>`
+- `site:openreview.net/forum?id= <query>`
+- `site:papers.nips.cc <query>`
+- `site:proceedings.mlr.press <query>`
+- Robotics as relevant: `site:roboticsconference.org`, `site:corl.org`, `site:ieee-ras.org`, `site:ras.papercept.net`
+
+Use arXiv for newest preprints, PDF/ID lookup, and deduplication, not as the only source unless explicitly requested.
 
 ## Advanced Operators
 
