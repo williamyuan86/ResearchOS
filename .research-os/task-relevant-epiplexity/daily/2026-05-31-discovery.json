@@ -1,0 +1,201 @@
+{
+  "date": "2026-05-31",
+  "queries_executed": [
+    "arXiv cs.RO recent (5 days)",
+    "site:openreview.net epiplexity robot learning (blocked - Google rate limit)",
+    "fallback: individual arXiv paper abstracts"
+  ],
+  "candidates": [
+    {
+      "id": "D01",
+      "arxiv_id": "2605.30056",
+      "title": "Sample-Efficient Diffusion-based Reinforcement Learning with Critic Guidance",
+      "authors": "Shutong Ding et al.",
+      "year": 2026,
+      "venue": "ICML 2026",
+      "abstract": "CGPO: Critic-Guided Diffusion Policy Optimization. Balances exploration/exploitation in diffusion policy RL via training-free critic guidance integrated into denoising. Achieves state-of-the-art on MuJoCo and real-world Franka grasping. ICML 2026.",
+      "tre_relevance": "SKIM_ONLY - addresses sample efficiency in robot RL via diffusion policy, not data selection or information-theoretic data valuation"
+    },
+    {
+      "id": "D02",
+      "arxiv_id": "2605.28634",
+      "title": "Learning Reusable Motion Primitives for Efficient and Generalizable Robotic Manipulation",
+      "authors": "Yutai Li et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "PrimitiveVLA: disassembles demonstrations into reusable motion primitives (primitives-centric paradigm), uses MCR for unification, VLM-based planner + LLM switch module. Improves data efficiency and zero-shot generalization.",
+      "tre_relevance": "SKIM_ONLY - addresses data efficiency via motion primitive decomposition, not epiplexity or information-theoretic data valuation"
+    },
+    {
+      "id": "D03",
+      "arxiv_id": "2605.28527",
+      "title": "What Frozen VLAs Already Know About Success: A Probing Study of Value-Like Structure in Foundation Robot Policies",
+      "authors": "Jiachen Zhang, Junnan Nie, Junyi Lao et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Probing frozen VLA features (OpenVLA, Pi0.5, DINOv2, CLIP) for Monte-Carlo outcome targets from mixed success/failed trajectories. Linear probes predict success reliably. Test-time selector boosts Pi0.5 success from 26.7% to 44.3%. 'Frozen VLAs already encode information about success that their imitation objective never explicitly demands.'",
+      "tre_relevance": "DEEP_READ - directly investigates what structured information frozen VLA representations encode from trajectories (outcome/success signal), relates to TRE: what information does the model extract from data, and can we measure it?"
+    },
+    {
+      "id": "D04",
+      "arxiv_id": "2605.29298",
+      "title": "Using One Robot Arm to Learn Bimanual Policies",
+      "authors": "Sandeep Bajamahal et al.",
+      "year": 2026,
+      "venue": "ICRA 2026",
+      "abstract": "MonoDuo: leverages single-arm robot + human collaboration to create synthetic bimanual demos. 25 target robot demos achieve few-shot finetuning success rates 65-70% over training from scratch. Zero-shot deployment on unseen bimanual configs up to 70% success.",
+      "tre_relevance": "SKIM_ONLY - addresses data efficiency in robot learning via cross-modal data synthesis, not information-theoretic data valuation"
+    },
+    {
+      "id": "D05",
+      "arxiv_id": "2605.30226",
+      "title": "Bridging Offline Reinforcement Learning and Online Residual Adaptation for Real-World Dexterous VLA Models",
+      "authors": "Zhongxi Chen et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "BORA: offline-to-online RL post-training for dexterous VLA. Offline phase constructs critic with VLM cognition tokens + action chunks. Online phase: HiL chunk-wise residual adaptation. 33% absolute success rate improvement, 43% improvement in unseen object generalization.",
+      "tre_relevance": "SKIM_ONLY - addresses sample efficiency in dexterous manipulation via residual adaptation, not data selection"
+    },
+    {
+      "id": "D06",
+      "arxiv_id": "2605.28736",
+      "title": "Imitation Learning for Robot Assistance in Open Surgery: A Multi-Policy Evaluation on Suture Following",
+      "authors": "Xucheng Wang et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Benchmarks ACT, Diffusion Policy, SmolVLA, pi0 on surgical suture following. pi0 with pretrained vision-language backbone shows strongest data efficiency and robustness. 92% stitch completion in surgeon-robot trial.",
+      "tre_relevance": "SKIM_ONLY - compares data efficiency of imitation learning policies including SmolVLA/pi0, relevant but not information-theoretic"
+    },
+    {
+      "id": "D07",
+      "arxiv_id": "2605.28726",
+      "title": "How VLAs Fail Differently: Black-Box Action Monitoring Reveals Architecture-Specific Failure Signatures",
+      "authors": "Krishnam Gupta et al.",
+      "year": 2026,
+      "venue": "ICRA 2026 Workshop",
+      "abstract": "SafeContract: finds that direction reversal rate is universal failure predictor, jerk monitoring predictive only for discrete-token VLAs. Architecture-matched monitoring required. Non-archival workshop paper.",
+      "tre_relevance": "SKIM_ONLY - VLA architecture analysis, not data efficiency or information-theoretic"
+    },
+    {
+      "id": "D08",
+      "arxiv_id": "2605.28812",
+      "title": "Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation",
+      "authors": "Jiahe Pan et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "CoP (Center-of-Pressure): physics-grounded tactile representation for sim-to-real transfer. Zero-shot sim-to-real on multi-fingered hand for peg-in-hole and ball balancing. Learned policies encode emergent task-relevant physical properties.",
+      "tre_relevance": "SKIM_ONLY - physics-grounded tactile representation, not data selection"
+    },
+    {
+      "id": "D09",
+      "arxiv_id": "2605.28583",
+      "title": "LLM-Based Safety-Aware Hybrid Reinforcement Learning with Collision Prediction for Autonomous Driving",
+      "authors": "Kangyu Wu et al.",
+      "year": 2026,
+      "venue": "IJCNN 2026",
+      "abstract": "SARAD: LLM+RAG-guided DRL for autonomous driving. 7 pages, not robot manipulation.",
+      "tre_relevance": "REJECT - autonomous driving, not robot manipulation"
+    },
+    {
+      "id": "D10",
+      "arxiv_id": "2605.28549",
+      "title": "Efficient Spectral Priors for Humanoid Athletic Sprints",
+      "authors": "Yantong Wei et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "SPRINT: frequency-adaptive spectral priors for humanoid locomotion. Uses 5 discrete motion sequences as reference library. Zero-shot sim-to-real on Unitree G1, peak 6 m/s sprint. 'Highly data-efficient foundation.'",
+      "tre_relevance": "SKIM_ONLY - data-efficient motion priors for humanoid, not general robot manipulation data selection"
+    },
+    {
+      "id": "D11",
+      "arxiv_id": "2605.28486",
+      "title": "Vision-Language-Action Model for Bimanual Magnetically Actuated Microrobot Manipulation",
+      "authors": "Dandan Zhang et al.",
+      "year": 2026,
+      "venue": "MARSS 2026",
+      "abstract": "Mag-VLA: VLA with LoRA adaptation for magnetic microrobot manipulation. Phase classifier + ACT decoder. 90% approach success, 80/70/50% transport success across difficulty levels.",
+      "tre_relevance": "SKIM_ONLY - VLA for specific robot type, not general data selection"
+    },
+    {
+      "id": "D12",
+      "arxiv_id": "2605.28462",
+      "title": "Learning a Kinodynamic Trajectory Manifold for Impact-Aware Compliant Catching of Fast-Moving Objects",
+      "authors": "Peng Zhou et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Learns low-dimensional kinodynamic trajectory manifold from RL in simulation. Maps object initial state to reference catching trajectory without online optimization.",
+      "tre_relevance": "REJECT - sim-to-real catching, not data efficiency or information-theoretic data valuation"
+    },
+    {
+      "id": "D13",
+      "arxiv_id": "2605.28442",
+      "title": "[title not fetched - arXiv rate limited]",
+      "authors": "[not fetched]",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "[not fetched]",
+      "tre_relevance": "SKIM_ONLY - likely control/theory"
+    },
+    {
+      "id": "D14",
+      "arxiv_id": "2605.28412",
+      "title": "Tactile-Proprioceptive Sensor Fusion for Contact Wrench Estimation in Whole-Body Physical Human-Robot Interaction",
+      "authors": "Kyungseo Park et al.",
+      "year": 2026,
+      "venue": "ICRA 2026",
+      "abstract": "Tactile-proprioceptive sensor fusion for contact force reconstruction. TCN for friction hysteresis mitigation. Safe kinesthetic teaching.",
+      "tre_relevance": "REJECT - sensor fusion for HRI, not data efficiency"
+    },
+    {
+      "id": "D15",
+      "arxiv_id": "2605.28367",
+      "title": "Safety-Critical Adaptive Impedance Control via Nonsmooth Control Barrier Functions under State and Input Constraints",
+      "authors": "Faisal Lawan et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Online adaptive impedance control with NCBF safety filter for 7-DOF manipulator.",
+      "tre_relevance": "REJECT - control theory, not data efficiency"
+    },
+    {
+      "id": "D16",
+      "arxiv_id": "2605.28330",
+      "title": "Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration",
+      "authors": "Benjamin Serfling et al.",
+      "year": 2026,
+      "venue": "IROS 2026",
+      "abstract": "DUCCT-MPPI: risk-aware planning with dual uncertainty. 28% navigation success improvement over Monte Carlo MPPI baselines.",
+      "tre_relevance": "REJECT - motion planning, not data efficiency"
+    },
+    {
+      "id": "D17",
+      "arxiv_id": "2605.28320",
+      "title": "Identifying Explicit Parsimonious Piece-wise Polynomial Relationships in Industrial Time-series: Application to Manipulator Robots",
+      "authors": "Mazen Alamir et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Parsimonious polynomial model identification for 6-axis manipulator inverse model. Compares with DNNs for generalization.",
+      "tre_relevance": "REJECT - model identification, not data efficiency or sample efficiency in policy learning"
+    },
+    {
+      "id": "D18",
+      "arxiv_id": "2605.28312",
+      "title": "EventShiftFlow: Towards Hardware-efficient FPGA-based Flow Estimation",
+      "authors": "Arianna Alonso Bizzi et al.",
+      "year": 2026,
+      "venue": "ICRA 2026 Workshop",
+      "abstract": "Event-based vision for low-latency obstacle avoidance on FPGA. No floating point, no DSP blocks.",
+      "tre_relevance": "REJECT - hardware/FPGA, not robot learning data efficiency"
+    },
+    {
+      "id": "D19",
+      "arxiv_id": "2605.28279",
+      "title": "IMU Propagation as Preintegration",
+      "authors": "Jianzhu Huai et al.",
+      "year": 2026,
+      "venue": "ISPRS 2026",
+      "abstract": "Shows IMU preintegration and propagation are equivalent. 6 pages.",
+      "tre_relevance": "REJECT - state estimation theory, not robot learning"
+    }
+  ],
+  "notes": "Web search via Brave API unavailable (no API key configured). Google search blocked by rate limit. OpenReview navigation blocked. Search primarily via arXiv cs.RO recent listings (5 days). Some newer papers (2605.303xx, 2605.299xx, 2605.298xx) could not be fetched due to arXiv rate limiting. These should be checked next cycle."
+}

@@ -1,0 +1,1504 @@
+{
+  "causal robot manipulation": [
+    {
+      "title": "A Human-Centered Approach for Bootstrapping Causal Graph Creation",
+      "url": "http://arxiv.org/abs/2403.01622v1",
+      "arxiv_id": "2403.01622v1",
+      "summary": "Causal inference, a cornerstone in disciplines such as economics, genomics, and medicine, is increasingly being recognized as fundamental to advancing the field of robotics. In particular, the ability to reason about cause and effect from observational data is crucial for robust generalization in robotic systems. However, the construction of a causal graphical model, a mechanism for representing causal relations, presents an immense challenge. Currently, a nuanced grasp of causal inference, coup"
+    },
+    {
+      "title": "Causal Reasoning in Simulation for Structure and Transfer Learning of Robot Manipulation Policies",
+      "url": "http://arxiv.org/abs/2103.16772v2",
+      "arxiv_id": "2103.16772v2",
+      "summary": "We present CREST, an approach for causal reasoning in simulation to learn the relevant state space for a robot manipulation policy. Our approach conducts interventions using internal models, which are simulations with approximate dynamics and simplified assumptions. These interventions elicit the structure between the state and action spaces, enabling construction of neural network policies with only relevant states as input. These policies are pretrained using the internal model with domain ran"
+    },
+    {
+      "title": "COBRA-PPM: A Causal Bayesian Reasoning Architecture Using Probabilistic Programming for Robot Manipulation Under Uncertainty",
+      "url": "http://arxiv.org/abs/2403.14488v4",
+      "arxiv_id": "2403.14488v4",
+      "summary": "Manipulation tasks require robots to reason about cause and effect when interacting with objects. Yet, many data-driven approaches lack causal semantics and thus only consider correlations. We introduce COBRA-PPM, a novel causal Bayesian reasoning architecture that combines causal Bayesian networks and probabilistic programming to perform interventional inference for robot manipulation under uncertainty. We demonstrate its capabilities through high-fidelity Gazebo-based experiments on an exempla"
+    },
+    {
+      "title": "OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning",
+      "url": "http://arxiv.org/abs/2504.06538v2",
+      "arxiv_id": "2504.06538v2",
+      "summary": "We present OPAL (Operant Physical Agent with Language), a novel vision-language-action architecture that introduces topological constraints to flow matching for robotic control. To do so, we further introduce topological attention. Our approach models action sequences as topologically-structured representations with non-trivial constraints. Experimental results across 10 complex manipulation tasks demonstrate OPAL's superior performance compared to previous approaches, including Octo, OpenVLA, a"
+    },
+    {
+      "title": "CAGE: Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2410.14974v2",
+      "arxiv_id": "2410.14974v2",
+      "summary": "Generalization in robotic manipulation remains a critical challenge, particularly when scaling to new environments with limited demonstrations. This paper introduces CAGE, a novel robotic manipulation policy designed to overcome these generalization barriers by integrating a causal attention mechanism. CAGE utilizes the powerful feature extraction capabilities of the vision foundation model DINOv2, combined with LoRA fine-tuning for robust environment understanding. The policy further employs a"
+    },
+    {
+      "title": "Autonomous Robotic Arm Manipulation for Planetary Missions using Causal Machine Learning",
+      "url": "http://arxiv.org/abs/2403.00470v1",
+      "arxiv_id": "2403.00470v1",
+      "summary": "Autonomous robotic arm manipulators have the potential to make planetary exploration and in-situ resource utilization missions more time efficient and productive, as the manipulator can handle the objects itself and perform goal-specific actions. We train a manipulator to autonomously study objects of which it has no prior knowledge, such as planetary rocks. This is achieved using causal machine learning in a simulated planetary environment. Here, the manipulator interacts with objects, and clas"
+    },
+    {
+      "title": "CausalWorld: A Robotic Manipulation Benchmark for Causal Structure and Transfer Learning",
+      "url": "http://arxiv.org/abs/2010.04296v2",
+      "arxiv_id": "2010.04296v2",
+      "summary": "Despite recent successes of reinforcement learning (RL), it remains a challenge for agents to transfer learned skills to related environments. To facilitate research addressing this problem, we propose CausalWorld, a benchmark for causal structure and transfer learning in a robotic manipulation environment. The environment is a simulation of an open-source robotic platform, hence offering the possibility of sim-to-real transfer. Tasks consist of constructing 3D shapes from a given set of blocks"
+    },
+    {
+      "title": "Causal Policy Gradient for Whole-Body Mobile Manipulation",
+      "url": "http://arxiv.org/abs/2305.04866v4",
+      "arxiv_id": "2305.04866v4",
+      "summary": "Developing the next generation of household robot helpers requires combining locomotion and interaction capabilities, which is generally referred to as mobile manipulation (MoMa). MoMa tasks are difficult due to the large action space of the robot and the common multi-objective nature of the task, e.g., efficiently reaching a goal while avoiding obstacles. Current approaches often segregate tasks into navigation without manipulation and stationary manipulation without locomotion by manually matc"
+    },
+    {
+      "title": "Causal versus Marginal Shapley Values for Robotic Lever Manipulation Controlled using Deep Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2111.02936v1",
+      "arxiv_id": "2111.02936v1",
+      "summary": "We investigate the effect of including domain knowledge about a robotic system's causal relations when generating explanations. To this end, we compare two methods from explainable artificial intelligence, the popular KernelSHAP and the recent causal SHAP, on a deep neural network trained using deep reinforcement learning on the task of controlling a lever using a robotic manipulator. A primary disadvantage of KernelSHAP is that its explanations represent only the features' direct effects on a m"
+    },
+    {
+      "title": "Learning Robotic Manipulation through Visual Planning and Acting",
+      "url": "http://arxiv.org/abs/1905.04411v1",
+      "arxiv_id": "1905.04411v1",
+      "summary": "Planning for robotic manipulation requires reasoning about the changes a robot can affect on objects. When such interactions can be modelled analytically, as in domains with rigid objects, efficient planning algorithms exist. However, in both domestic and industrial domains, the objects of interest can be soft, or deformable, and hard to model analytically. For such cases, we posit that a data-driven modelling approach is more suitable. In recent years, progress in deep generative models has pro"
+    },
+    {
+      "title": "Towards a Causal Probabilistic Framework for Prediction, Action-Selection & Explanations for Robot Block-Stacking Tasks",
+      "url": "http://arxiv.org/abs/2308.06203v2",
+      "arxiv_id": "2308.06203v2",
+      "summary": "Uncertainties in the real world mean that is impossible for system designers to anticipate and explicitly design for all scenarios that a robot might encounter. Thus, robots designed like this are fragile and fail outside of highly-controlled environments. Causal models provide a principled framework to encode formal knowledge of the causal relationships that govern the robot's interaction with its environment, in addition to probabilistic representations of noise and uncertainty typically encou"
+    },
+    {
+      "title": "The Law of Task-Achieving Body Motion: Axiomatizing Success of Robot Manipulation Actions",
+      "url": "http://arxiv.org/abs/2602.06572v1",
+      "arxiv_id": "2602.06572v1",
+      "summary": "Autonomous agents that perform everyday manipulation actions need to ensure that their body motions are semantically correct with respect to a task request, causally effective within their environment, and feasible for their embodiment. In order to enable robots to verify these properties, we introduce the Law of Task-Achieving Body Motion as an axiomatic correctness specification for body motions. To that end we introduce scoped Task-Environment-Embodiment (TEE) classes that represent world sta"
+    },
+    {
+      "title": "Autoregressive Action Sequence Learning for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2410.03132v5",
+      "arxiv_id": "2410.03132v5",
+      "summary": "Designing a universal policy architecture that performs well across diverse robots and task configurations remains a key challenge. In this work, we address this by representing robot actions as sequential data and generating actions through autoregressive sequence modeling. Existing autoregressive architectures generate end-effector waypoints sequentially as word tokens in language modeling, which are limited to low-frequency control tasks. Unlike language, robot actions are heterogeneous and o"
+    },
+    {
+      "title": "Improving Generalization Ability of Robotic Imitation Learning by Resolving Causal Confusion in Observations",
+      "url": "http://arxiv.org/abs/2507.22380v1",
+      "arxiv_id": "2507.22380v1",
+      "summary": "Recent developments in imitation learning have considerably advanced robotic manipulation. However, current techniques in imitation learning can suffer from poor generalization, limiting performance even under relatively minor domain shifts. In this work, we aim to enhance the generalization capabilities of complex imitation learning algorithms to handle unpredictable changes from the training environments to deployment environments. To avoid confusion caused by observations that are not relevan"
+    },
+    {
+      "title": "Physical Autoregressive Model for Robotic Manipulation without Action Pretraining",
+      "url": "http://arxiv.org/abs/2508.09822v4",
+      "arxiv_id": "2508.09822v4",
+      "summary": "The scarcity of manipulation data has motivated the use of pretrained large models from other modalities in robotics. In this work, we build upon autoregressive video generation models to propose a Physical Autoregressive Model (PAR), where physical tokens combine frames and actions to represent the joint evolution of the robot and its environment. PAR leverages the world knowledge embedded in video pretraining to understand physical dynamics without requiring action pretraining, enabling accura"
+    },
+    {
+      "title": "Learning Physics from Pretrained Video Models: A Multimodal Continuous and Sequential World Interaction Models for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2603.00110v1",
+      "arxiv_id": "2603.00110v1",
+      "summary": "The scarcity of large-scale robotic data has motivated the repurposing of foundation models from other modalities for policy learning. In this work, we introduce PhysGen (Learning Physics from Pretrained Video Generation Models), a scalable continuous and sequential world interaction framework that leverages autoregressive video generation to solve robotic manipulation tasks. By treating the pretrained video model as a proxy for a physics simulator, PhysGen models the dynamic interplay between t"
+    },
+    {
+      "title": "Goal-Aware Generative Adversarial Imitation Learning from Imperfect Demonstration for Robotic Cloth Manipulation",
+      "url": "http://arxiv.org/abs/2209.10149v1",
+      "arxiv_id": "2209.10149v1",
+      "summary": "Generative Adversarial Imitation Learning (GAIL) can learn policies without explicitly defining the reward function from demonstrations. GAIL has the potential to learn policies with high-dimensional observations as input, e.g., images. By applying GAIL to a real robot, perhaps robot policies can be obtained for daily activities like washing, folding clothes, cooking, and cleaning. However, human demonstration data are often imperfect due to mistakes, which degrade the performance of the resulti"
+    },
+    {
+      "title": "Causal World Modeling for Robot Control",
+      "url": "http://arxiv.org/abs/2601.21998v1",
+      "arxiv_id": "2601.21998v1",
+      "summary": "This work highlights that video world modeling, alongside vision-language pre-training, establishes a fresh and independent foundation for robot learning. Intuitively, video world models provide the ability to imagine the near future by understanding the causality between actions and visual dynamics. Inspired by this, we introduce LingBot-VA, an autoregressive diffusion framework that learns frame prediction and policy execution simultaneously. Our model features three carefully crafted designs:"
+    },
+    {
+      "title": "From semantics to execution: Integrating action planning with reinforcement learning for robotic causal problem-solving",
+      "url": "http://arxiv.org/abs/1905.09683v2",
+      "arxiv_id": "1905.09683v2",
+      "summary": "Reinforcement learning is an appropriate and successful method to robustly perform low-level robot control under noisy conditions. Symbolic action planning is useful to resolve causal dependencies and to break a causally complex problem down into a sequence of simpler high-level actions. A problem with the integration of both approaches is that action planning is based on discrete high-level action- and state spaces, whereas reinforcement learning is usually driven by a continuous reward functio"
+    },
+    {
+      "title": "ROPES: Robotic Pose Estimation via Score-Based Causal Representation Learning",
+      "url": "http://arxiv.org/abs/2510.20884v1",
+      "arxiv_id": "2510.20884v1",
+      "summary": "Causal representation learning (CRL) has emerged as a powerful unsupervised framework that (i) disentangles the latent generative factors underlying high-dimensional data, and (ii) learns the cause-and-effect interactions among the disentangled variables. Despite extensive recent advances in identifiability and some practical progress, a substantial gap remains between theory and real-world practice. This paper takes a step toward closing that gap by bringing CRL to robotics, a domain that has m"
+    },
+    {
+      "title": "Causal Counterfactuals for Improving the Robustness of Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2211.05551v3",
+      "arxiv_id": "2211.05551v3",
+      "summary": "Reinforcement learning (RL) is used in various robotic applications. RL enables agents to learn tasks autonomously by interacting with the environment. The more critical the tasks are, the higher the demand for the robustness of the RL systems. Causal RL combines RL and causal inference to make RL more robust. Causal RL agents use a causal representation to capture the invariant causal mechanisms that can be transferred from one task to another. Currently, there is limited research in Causal RL,"
+    },
+    {
+      "title": "CAIMAN: Causal Action Influence Detection for Sample-efficient Loco-manipulation",
+      "url": "http://arxiv.org/abs/2502.00835v4",
+      "arxiv_id": "2502.00835v4",
+      "summary": "Enabling legged robots to perform non-prehensile loco-manipulation is crucial for enhancing their versatility. Learning behaviors such as whole-body object pushing often requires sophisticated planning strategies or extensive task-specific reward shaping, especially in unstructured environments. In this work, we present CAIMAN, a practical reinforcement learning framework that encourages the agent to gain control over other entities in the environment. CAIMAN leverages causal action influence as"
+    },
+    {
+      "title": "Empirical Estimates on Hand Manipulation are Recoverable: A Step Towards Individualized and Explainable Robotic Support in Everyday Activities",
+      "url": "http://arxiv.org/abs/2201.11824v1",
+      "arxiv_id": "2201.11824v1",
+      "summary": "A key challenge for robotic systems is to figure out the behavior of another agent. The capability to draw correct inferences is crucial to derive human behavior from examples.   Processing correct inferences is especially challenging when (confounding) factors are not controlled experimentally (observational evidence). For this reason, robots that rely on inferences that are correlational risk a biased interpretation of the evidence.   We propose equipping robots with the necessary tools to con"
+    },
+    {
+      "title": "Curious Causality-Seeking Agents Learn Meta Causal World",
+      "url": "http://arxiv.org/abs/2506.23068v3",
+      "arxiv_id": "2506.23068v3",
+      "summary": "When building a world model, a common assumption is that the environment has a single, unchanging underlying causal rule, like applying Newton's laws to every situation. In reality, what appears as a drifting causal mechanism is often the manifestation of a fixed underlying mechanism seen through a narrow observational window. This brings about a problem that, when building a world model, even subtle shifts in policy or environment states can alter the very observed causal mechanisms. In this wo"
+    },
+    {
+      "title": "Weakly supervised causal representation learning",
+      "url": "http://arxiv.org/abs/2203.16437v3",
+      "arxiv_id": "2203.16437v3",
+      "summary": "Learning high-level causal representations together with a causal model from unstructured low-level data such as pixels is impossible from observational data alone. We prove under mild assumptions that this representation is however identifiable in a weakly supervised setting. This involves a dataset with paired samples before and after random, unknown interventions, but no further labels. We then introduce implicit latent causal models, variational autoencoders that represent causal variables a"
+    }
+  ],
+  "active perception robot": [
+    {
+      "title": "Users' Perception on Appropriateness of Robotic Coaching Assistant's Disclosure Behaviors",
+      "url": "http://arxiv.org/abs/2410.10550v1",
+      "arxiv_id": "2410.10550v1",
+      "summary": "Social robots have emerged as valuable contributors to individuals' well-being coaching. Notably, their integration into long-term human coaching trials shows particular promise, emphasizing a complementary role alongside human coaches rather than outright replacement. In this context, robots serve as supportive entities during coaching sessions, offering insights based on their knowledge about users' well-being and activity. Traditionally, such insights have been gathered through methods like w"
+    },
+    {
+      "title": "Robots in the Danger Zone: Exploring Public Perception through Engagement",
+      "url": "http://arxiv.org/abs/2004.00689v1",
+      "arxiv_id": "2004.00689v1",
+      "summary": "Public perceptions of Robotics and Artificial Intelligence (RAI) are important in the acceptance, uptake, government regulation and research funding of this technology. Recent research has shown that the public's understanding of RAI can be negative or inaccurate. We believe effective public engagement can help ensure that public opinion is better informed. In this paper, we describe our first iteration of a high throughput in-person public engagement activity. We describe the use of a light tou"
+    },
+    {
+      "title": "Active-O3: Empowering Multimodal Large Language Models with Active Perception via GRPO",
+      "url": "http://arxiv.org/abs/2505.21457v1",
+      "arxiv_id": "2505.21457v1",
+      "summary": "Active vision, also known as active perception, refers to the process of actively selecting where and how to look in order to gather task-relevant information. It is a critical component of efficient perception and decision-making in humans and advanced embodied agents. Recently, the use of Multimodal Large Language Models (MLLMs) as central planning and decision-making modules in robotic systems has gained extensive attention. However, despite the importance of active perception in embodied int"
+    },
+    {
+      "title": "Robot Perception enables Complex Navigation Behavior via Self-Supervised Learning",
+      "url": "http://arxiv.org/abs/2006.08967v1",
+      "arxiv_id": "2006.08967v1",
+      "summary": "Learning visuomotor control policies in robotic systems is a fundamental problem when aiming for long-term behavioral autonomy. Recent supervised-learning-based vision and motion perception systems, however, are often separately built with limited capabilities, while being restricted to few behavioral skills such as passive visual odometry (VO) or mobile robot visual localization. Here we propose an approach to unify those successful robot perception systems for active target-driven navigation t"
+    },
+    {
+      "title": "Active inference body perception and action for humanoid robots",
+      "url": "http://arxiv.org/abs/1906.03022v3",
+      "arxiv_id": "1906.03022v3",
+      "summary": "Providing artificial agents with the same computational models of biological systems is a way to understand how intelligent behaviours may emerge. We present an active inference body perception and action model working for the first time in a humanoid robot. The model relies on the free energy principle proposed for the brain, where both perception and action goal is to minimise the prediction error through gradient descent on the variational free energy bound. The body state (latent variable) i"
+    },
+    {
+      "title": "APREBot: Active Perception System for Reflexive Evasion Robot",
+      "url": "http://arxiv.org/abs/2509.24733v1",
+      "arxiv_id": "2509.24733v1",
+      "summary": "Reliable onboard perception is critical for quadruped robots navigating dynamic environments, where obstacles can emerge from any direction under strict reaction-time constraints. Single-sensor systems face inherent limitations: LiDAR provides omnidirectional coverage but lacks rich texture information, while cameras capture high-resolution detail but suffer from restricted field of view. We introduce APREBot (Active Perception System for Reflexive Evasion Robot), a novel framework that integrat"
+    },
+    {
+      "title": "Active Perception and Representation for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2003.06734v1",
+      "arxiv_id": "2003.06734v1",
+      "summary": "The vast majority of visual animals actively control their eyes, heads, and/or bodies to direct their gaze toward different parts of their environment. In contrast, recent applications of reinforcement learning in robotic manipulation employ cameras as passive sensors. These are carefully placed to view a scene from a fixed pose. Active perception allows animals to gather the most relevant information about the world and focus their computational resources where needed. It also enables them to v"
+    },
+    {
+      "title": "Enhanced Human-Machine Interaction by Combining Proximity Sensing with Global Perception",
+      "url": "http://arxiv.org/abs/1910.02445v3",
+      "arxiv_id": "1910.02445v3",
+      "summary": "The raise of collaborative robotics has led to wide range of sensor technologies to detect human-machine interactions: at short distances, proximity sensors detect nontactile gestures virtually occlusion-free, while at medium distances, active depth sensors are frequently used to infer human intentions. We describe an optical system for large workspaces to capture human pose based on a single panoramic color camera. Despite the two-dimensional input, our system is able to predict metric 3D pose"
+    },
+    {
+      "title": "Perceptual Factors for Environmental Modeling in Robotic Active Perception",
+      "url": "http://arxiv.org/abs/2309.10620v2",
+      "arxiv_id": "2309.10620v2",
+      "summary": "Accurately assessing the potential value of new sensor observations is a critical aspect of planning for active perception. This task is particularly challenging when reasoning about high-level scene understanding using measurements from vision-based neural networks. Due to appearance-based reasoning, the measurements are susceptible to several environmental effects such as the presence of occluders, variations in lighting conditions, and redundancy of information due to similarity in appearance"
+    },
+    {
+      "title": "ActiveUMI: Robotic Manipulation with Active Perception from Robot-Free Human Demonstrations",
+      "url": "http://arxiv.org/abs/2510.01607v1",
+      "arxiv_id": "2510.01607v1",
+      "summary": "We present ActiveUMI, a framework for a data collection system that transfers in-the-wild human demonstrations to robots capable of complex bimanual manipulation. ActiveUMI couples a portable VR teleoperation kit with sensorized controllers that mirror the robot's end-effectors, bridging human-robot kinematics via precise pose alignment. To ensure mobility and data quality, we introduce several key techniques, including immersive 3D model rendering, a self-contained wearable computer, and effici"
+    },
+    {
+      "title": "ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2601.08325v1",
+      "arxiv_id": "2601.08325v1",
+      "summary": "Recent advances in robot manipulation have leveraged pre-trained vision-language models (VLMs) and explored integrating 3D spatial signals into these models for effective action prediction, giving rise to the promising vision-language-action (VLA) paradigm. However, most existing approaches overlook the importance of active perception: they typically rely on static, wrist-mounted cameras that provide an end-effector-centric viewpoint. As a result, these models are unable to adaptively select opt"
+    },
+    {
+      "title": "Heuristic Satisficing Inferential Decision Making in Human and Robot Active Perception",
+      "url": "http://arxiv.org/abs/2309.07720v1",
+      "arxiv_id": "2309.07720v1",
+      "summary": "Inferential decision-making algorithms typically assume that an underlying probabilistic model of decision alternatives and outcomes may be learned a priori or online. Furthermore, when applied to robots in real-world settings they often perform unsatisfactorily or fail to accomplish the necessary tasks because this assumption is violated and/or they experience unanticipated external pressures and constraints. Cognitive studies presented in this and other papers show that humans cope with comple"
+    },
+    {
+      "title": "Object SLAM-Based Active Mapping and Robotic Grasping",
+      "url": "http://arxiv.org/abs/2012.01788v3",
+      "arxiv_id": "2012.01788v3",
+      "summary": "This paper presents the first active object mapping framework for complex robotic manipulation and autonomous perception tasks. The framework is built on an object SLAM system integrated with a simultaneous multi-object pose estimation process that is optimized for robotic grasping. Aiming to reduce the observation uncertainty on target objects and increase their pose estimation accuracy, we also design an object-driven exploration strategy to guide the object mapping process, enabling autonomou"
+    },
+    {
+      "title": "A General One-Shot Multimodal Active Perception Framework for Robotic Manipulation: Learning to Predict Optimal Viewpoint",
+      "url": "http://arxiv.org/abs/2601.13639v1",
+      "arxiv_id": "2601.13639v1",
+      "summary": "Active perception in vision-based robotic manipulation aims to move the camera toward more informative observation viewpoints, thereby providing high-quality perceptual inputs for downstream tasks. Most existing active perception methods rely on iterative optimization, leading to high time and motion costs, and are tightly coupled with task-specific objectives, which limits their transferability. In this paper, we propose a general one-shot multimodal active perception framework for robotic mani"
+    },
+    {
+      "title": "Incremental Learning for Robot Perception through HRI",
+      "url": "http://arxiv.org/abs/1701.04693v1",
+      "arxiv_id": "1701.04693v1",
+      "summary": "Scene understanding and object recognition is a difficult to achieve yet crucial skill for robots. Recently, Convolutional Neural Networks (CNN), have shown success in this task. However, there is still a gap between their performance on image datasets and real-world robotics scenarios. We present a novel paradigm for incrementally improving a robot's visual perception through active human interaction. In this paradigm, the user introduces novel objects to the robot by means of pointing and voic"
+    },
+    {
+      "title": "Real-World Reinforcement Learning of Active Perception Behaviors",
+      "url": "http://arxiv.org/abs/2512.01188v1",
+      "arxiv_id": "2512.01188v1",
+      "summary": "A robot's instantaneous sensory observations do not always reveal task-relevant state information. Under such partial observability, optimal behavior typically involves explicitly acting to gain the missing information. Today's standard robot learning techniques struggle to produce such active perception behaviors. We propose a simple real-world robot learning recipe to efficiently train active perception policies. Our approach, asymmetric advantage weighted regression (AAWR), exploits access to"
+    },
+    {
+      "title": "Active Perception with Neural Networks",
+      "url": "http://arxiv.org/abs/2109.02744v1",
+      "arxiv_id": "2109.02744v1",
+      "summary": "Active perception has been employed in many domains, particularly in the field of robotics. The idea of active perception is to utilize the input data to predict the next action that can help robots to improve their performance. The main challenge lies in understanding the input data to be coupled with the action, and gathering meaningful information of the environment in an efficient way is necessary and desired. With recent developments of neural networks, interpreting the perceived data has b"
+    },
+    {
+      "title": "SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics",
+      "url": "http://arxiv.org/abs/2603.12193v1",
+      "arxiv_id": "2603.12193v1",
+      "summary": "Active perception and manipulation are crucial for robots to interact with complex scenes. Existing methods struggle to unify semantic-driven active perception with robust, viewpoint-invariant execution. We propose SaPaVe, an end-to-end framework that jointly learns these capabilities in a data-efficient manner. Our approach decouples camera and manipulation actions rather than placing them in a shared action space, and follows a bottom-up training strategy: we first train semantic camera contro"
+    },
+    {
+      "title": "Perception for Humanoid Robots",
+      "url": "http://arxiv.org/abs/2309.15616v1",
+      "arxiv_id": "2309.15616v1",
+      "summary": "Purpose of Review: The field of humanoid robotics, perception plays a fundamental role in enabling robots to interact seamlessly with humans and their surroundings, leading to improved safety, efficiency, and user experience. This scientific study investigates various perception modalities and techniques employed in humanoid robots, including visual, auditory, and tactile sensing by exploring recent state-of-the-art approaches for perceiving and understanding the internal state, the environment,"
+    },
+    {
+      "title": "An Active Perception Game for Robust Information Gathering",
+      "url": "http://arxiv.org/abs/2404.00769v4",
+      "arxiv_id": "2404.00769v4",
+      "summary": "Active perception approaches select future viewpoints by using some estimate of the information gain. An inaccurate estimate can be detrimental in critical situations, e.g., locating a person in distress. However the true information gained can only be calculated post hoc, i.e., after the observation is realized. We present an approach to estimate the discrepancy between the estimated information gain (which is the expectation over putative future observations while neglecting correlations among"
+    },
+    {
+      "title": "GraspView: Active Perception Scoring and Best-View Optimization for Robotic Grasping in Cluttered Environments",
+      "url": "http://arxiv.org/abs/2511.04199v1",
+      "arxiv_id": "2511.04199v1",
+      "summary": "Robotic grasping is a fundamental capability for autonomous manipulation, yet remains highly challenging in cluttered environments where occlusion, poor perception quality, and inconsistent 3D reconstructions often lead to unstable or failed grasps. Conventional pipelines have widely relied on RGB-D cameras to provide geometric information, which fail on transparent or glossy objects and degrade at close range. We present GraspView, an RGB-only robotic grasping pipeline that achieves accurate ma"
+    },
+    {
+      "title": "Active Shadowing (ASD): Manipulating Perception of Robotic Behaviors via Implicit Virtual Communication",
+      "url": "http://arxiv.org/abs/2407.01468v4",
+      "arxiv_id": "2407.01468v4",
+      "summary": "Explicit communication is often valued for its directness in presenting information but requires attention during exchange, resulting in cognitive interruptions. On the other hand, implicit communication contributes to tacit and smooth interaction, making it more suitable for teaming, but requires inference for interpretation. This paper studies a novel type of implicit visual communication (IVC) using shadows via visual projection with augmented reality, referred to as active shadowing (ASD). P"
+    },
+    {
+      "title": "Neuroscience-inspired perception-action in robotics: applying active inference for state estimation, control and self-perception",
+      "url": "http://arxiv.org/abs/2105.04261v1",
+      "arxiv_id": "2105.04261v1",
+      "summary": "Unlike robots, humans learn, adapt and perceive their bodies by interacting with the world. Discovering how the brain represents the body and generates actions is of major importance for robotics and artificial intelligence. Here we discuss how neuroscience findings open up opportunities to improve current estimation and control algorithms in robotics. In particular, how active inference, a mathematical formulation of how the brain resists a natural tendency to disorder, provides a unified recip"
+    },
+    {
+      "title": "Reinforcement Learning for Active Perception in Autonomous Navigation",
+      "url": "http://arxiv.org/abs/2602.01266v1",
+      "arxiv_id": "2602.01266v1",
+      "summary": "This paper addresses the challenge of active perception within autonomous navigation in complex, unknown environments. Revisiting the foundational principles of active perception, we introduce an end-to-end reinforcement learning framework in which a robot must not only reach a goal while avoiding obstacles, but also actively control its onboard camera to enhance situational awareness. The policy receives observations comprising the robot state, the current depth frame, and a particularly local"
+    },
+    {
+      "title": "Adaptive Robot Perception in Construction Environments using 4D BIM",
+      "url": "http://arxiv.org/abs/2409.13837v1",
+      "arxiv_id": "2409.13837v1",
+      "summary": "Human Activity Recognition (HAR) is a pivotal component of robot perception for physical Human Robot Interaction (pHRI) tasks. In construction robotics, it is vital that robots have an accurate and robust perception of worker activities. This enhanced perception is the foundation of trustworthy and safe Human-Robot Collaboration (HRC) in an industrial setting. Many developed HAR algorithms lack the robustness and adaptability to ensure seamless HRC. Recent works have employed multi-modal approac"
+    }
+  ],
+  "occlusion aware manipulation": [
+    {
+      "title": "Find the Fruit: Zero-Shot Sim2Real RL for Occlusion-Aware Plant Manipulation",
+      "url": "http://arxiv.org/abs/2505.16547v3",
+      "arxiv_id": "2505.16547v3",
+      "summary": "Autonomous harvesting in the open presents a complex manipulation problem. In most scenarios, an autonomous system has to deal with significant occlusion and require interaction in the presence of large structural uncertainties (every plant is different). Perceptual and modeling uncertainty make design of reliable manipulation controllers for harvesting challenging, resulting in poor performance during deployment. We present a sim2real reinforcement learning (RL) framework for occlusion-aware pl"
+    },
+    {
+      "title": "Safe, Occlusion-Aware Manipulation for Online Object Reconstruction in Confined Spaces",
+      "url": "http://arxiv.org/abs/2205.11719v2",
+      "arxiv_id": "2205.11719v2",
+      "summary": "Recent work in robotic manipulation focuses on object retrieval in cluttered spaces under occlusion. Nevertheless, the majority of efforts lack an analysis of conditions for the completeness of the approaches or the methods apply only when objects can be removed from the workspace. This work formulates the general, occlusion-aware manipulation task, and focuses on safe object reconstruction in a confined space with in-place rearrangement. It proposes a framework that ensures safety with complete"
+    },
+    {
+      "title": "Uncertainty-Aware Non-Prehensile Manipulation with Mobile Manipulators under Object-Induced Occlusion",
+      "url": "http://arxiv.org/abs/2602.01731v1",
+      "arxiv_id": "2602.01731v1",
+      "summary": "Non-prehensile manipulation using onboard sensing presents a fundamental challenge: the manipulated object occludes the sensor's field of view, creating occluded regions that can lead to collisions. We propose CURA-PPO, a reinforcement learning framework that addresses this challenge by explicitly modeling uncertainty under partial observability. By predicting collision possibility as a distribution, we extract both risk and uncertainty to guide the robot's actions. The uncertainty term encourag"
+    },
+    {
+      "title": "Learning Environment-Aware Affordance for 3D Articulated Object Manipulation under Occlusions",
+      "url": "http://arxiv.org/abs/2309.07510v5",
+      "arxiv_id": "2309.07510v5",
+      "summary": "Perceiving and manipulating 3D articulated objects in diverse environments is essential for home-assistant robots. Recent studies have shown that point-level affordance provides actionable priors for downstream manipulation tasks. However, existing works primarily focus on single-object scenarios with homogeneous agents, overlooking the realistic constraints imposed by the environment and the agent's morphology, e.g., occlusions and physical limitations. In this paper, we propose an environment-"
+    },
+    {
+      "title": "Learning Visuotactile Estimation and Control for Non-prehensile Manipulation under Occlusions",
+      "url": "http://arxiv.org/abs/2412.13157v1",
+      "arxiv_id": "2412.13157v1",
+      "summary": "Manipulation without grasping, known as non-prehensile manipulation, is essential for dexterous robots in contact-rich environments, but presents many challenges relating with underactuation, hybrid-dynamics, and frictional uncertainty. Additionally, object occlusions in a scenario of contact uncertainty and where the motion of the object evolves independently from the robot becomes a critical problem, which previous literature fails to address. We present a method for learning visuotactile stat"
+    },
+    {
+      "title": "Occlusion-Aware Search for Object Retrieval in Clutter",
+      "url": "http://arxiv.org/abs/2011.03334v4",
+      "arxiv_id": "2011.03334v4",
+      "summary": "We address the manipulation task of retrieving a target object from a cluttered shelf. When the target object is hidden, the robot must search through the clutter for retrieving it. Solving this task requires reasoning over the likely locations of the target object. It also requires physics reasoning over multi-object interactions and future occlusions. In this work, we present a data-driven hybrid planner for generating occlusion-aware actions in closed-loop. The hybrid planner explores likely"
+    },
+    {
+      "title": "TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation",
+      "url": "http://arxiv.org/abs/2603.12665v1",
+      "arxiv_id": "2603.12665v1",
+      "summary": "Vision-Language-Action (VLA) models have demonstrated significant advantages in robotic manipulation. However, their reliance on vision and language often leads to suboptimal performance in tasks involving visual occlusion, fine-grained manipulation, and physical contact. To address these challenges, we propose TacVLA, a fine-tuned VLA model by incorporating tactile modalities into the transformer-based policy to enhance fine-grained manipulation capabilities. Specifically, we introduce a contac"
+    },
+    {
+      "title": "ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation",
+      "url": "http://arxiv.org/abs/2505.22159v3",
+      "arxiv_id": "2505.22159v3",
+      "summary": "Vision-Language-Action (VLA) models have advanced general-purpose robotic manipulation by leveraging pretrained visual and linguistic representations. However, they struggle with contact-rich tasks that require fine-grained control involving force, especially under visual occlusion or dynamic uncertainty. To address these limitations, we propose ForceVLA, a novel end-to-end manipulation framework that treats external force sensing as a first-class modality within VLA systems. ForceVLA introduces"
+    },
+    {
+      "title": "3D-Aware Visual Question Answering about Parts, Poses and Occlusions",
+      "url": "http://arxiv.org/abs/2310.17914v1",
+      "arxiv_id": "2310.17914v1",
+      "summary": "Despite rapid progress in Visual question answering (VQA), existing datasets and models mainly focus on testing reasoning in 2D. However, it is important that VQA models also understand the 3D structure of visual scenes, for example to support tasks like navigation or manipulation. This includes an understanding of the 3D object pose, their parts and occlusions. In this work, we introduce the task of 3D-aware VQA, which focuses on challenging questions that require a compositional reasoning over"
+    },
+    {
+      "title": "GrabAR: Occlusion-aware Grabbing Virtual Objects in AR",
+      "url": "http://arxiv.org/abs/1912.10637v3",
+      "arxiv_id": "1912.10637v3",
+      "summary": "Existing augmented reality (AR) applications often ignore occlusion between real hands and virtual objects when incorporating virtual objects in our views. The challenges come from the lack of accurate depth and mismatch between real and virtual depth. This paper presents GrabAR, a new approach that directly predicts the real-and-virtual occlusion, and bypasses the depth acquisition and inference. Our goal is to enhance AR applications with interactions between hand (real) and grabbable objects"
+    },
+    {
+      "title": "Unseen Object Amodal Instance Segmentation via Hierarchical Occlusion Modeling",
+      "url": "http://arxiv.org/abs/2109.11103v2",
+      "arxiv_id": "2109.11103v2",
+      "summary": "Instance-aware segmentation of unseen objects is essential for a robotic system in an unstructured environment. Although previous works achieved encouraging results, they were limited to segmenting the only visible regions of unseen objects. For robotic manipulation in a cluttered scene, amodal perception is required to handle the occluded objects behind others. This paper addresses Unseen Object Amodal Instance Segmentation (UOAIS) to detect 1) visible masks, 2) amodal masks, and 3) occlusions"
+    },
+    {
+      "title": "FlowBotHD: History-Aware Diffuser Handling Ambiguities in Articulated Objects Manipulation",
+      "url": "http://arxiv.org/abs/2410.07078v3",
+      "arxiv_id": "2410.07078v3",
+      "summary": "We introduce a novel approach for manipulating articulated objects which are visually ambiguous, such doors which are symmetric or which are heavily occluded. These ambiguities can cause uncertainty over different possible articulation modes: for instance, when the articulation direction (e.g. push, pull, slide) or location (e.g. left side, right side) of a fully closed door are uncertain, or when distinguishing features like the plane of the door are occluded due to the viewing angle. To tackle"
+    },
+    {
+      "title": "Force Aware Branch Manipulation To Assist Agricultural Tasks",
+      "url": "http://arxiv.org/abs/2503.07497v2",
+      "arxiv_id": "2503.07497v2",
+      "summary": "This study presents a methodology to safely manipulate branches to aid various agricultural tasks. Humans in a real agricultural environment often manipulate branches to perform agricultural tasks effectively, but current agricultural robots lack this capability. This proposed strategy to manipulate branches can aid in different precision agriculture tasks, such as fruit picking in dense foliage, pollinating flowers under occlusion, and moving overhanging vines and branches for navigation. The p"
+    },
+    {
+      "title": "Ambiguity-Aware Multi-Object Pose Optimization for Visually-Assisted Robot Manipulation",
+      "url": "http://arxiv.org/abs/2211.00960v1",
+      "arxiv_id": "2211.00960v1",
+      "summary": "6D object pose estimation aims to infer the relative pose between the object and the camera using a single image or multiple images. Most works have focused on predicting the object pose without associated uncertainty under occlusion and structural ambiguity (symmetricity). However, these works demand prior information about shape attributes, and this condition is hardly satisfied in reality; even asymmetric objects may be symmetric under the viewpoint change. In addition, acquiring and fusing d"
+    },
+    {
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "url": "http://arxiv.org/abs/2509.03889v1",
+      "arxiv_id": "2509.03889v1",
+      "summary": "Manipulating clothing is challenging due to complex configurations, variable material dynamics, and frequent self-occlusion. Prior systems often flatten garments or assume visibility of key features. We present a dual-arm visuotactile framework that combines confidence-aware dense visual correspondence and tactile-supervised grasp affordance to operate directly on crumpled and suspended garments. The correspondence model is trained on a custom, high-fidelity simulated dataset using a distributio"
+    },
+    {
+      "title": "Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2508.05186v5",
+      "arxiv_id": "2508.05186v5",
+      "summary": "Recent vision-language-action (VLA) models for multi-task robot manipulation often rely on fixed camera setups and shared visual encoders, which limit their performance under occlusions and during cross-task transfer. To address these challenges, we propose Task-aware Virtual View Exploration (TVVE), a framework that learns to select task-relevant virtual camera viewpoints and dynamically re-render observations from a reconstructed scene representation using the selected viewpoints. To enable ef"
+    },
+    {
+      "title": "SE(3)-PoseFlow: Estimating 6D Pose Distributions for Uncertainty-Aware Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2511.01501v1",
+      "arxiv_id": "2511.01501v1",
+      "summary": "Object pose estimation is a fundamental problem in robotics and computer vision, yet it remains challenging due to partial observability, occlusions, and object symmetries, which inevitably lead to pose ambiguity and multiple hypotheses consistent with the same observation. While deterministic deep networks achieve impressive performance under well-constrained conditions, they are often overconfident and fail to capture the multi-modality of the underlying pose distribution. To address these cha"
+    },
+    {
+      "title": "Neural feels with neural fields: Visuo-tactile perception for in-hand manipulation",
+      "url": "http://arxiv.org/abs/2312.13469v1",
+      "arxiv_id": "2312.13469v1",
+      "summary": "To achieve human-level dexterity, robots must infer spatial awareness from multimodal sensing to reason over contact interactions. During in-hand manipulation of novel objects, such spatial awareness involves estimating the object's pose and shape. The status quo for in-hand perception primarily employs vision, and restricts to tracking a priori known objects. Moreover, visual occlusion of objects in-hand is imminent during manipulation, preventing current systems to push beyond tasks without oc"
+    },
+    {
+      "title": "Deformable Cluster Manipulation via Whole-Arm Policy Learning",
+      "url": "http://arxiv.org/abs/2507.17085v2",
+      "arxiv_id": "2507.17085v2",
+      "summary": "Manipulating clusters of deformable objects presents a substantial challenge with widespread applicability, but requires contact-rich whole-arm interactions. A potential solution must address the limited capacity for realistic model synthesis, high uncertainty in perception, and the lack of efficient spatial abstractions, among others. We propose a novel framework for learning model-free policies integrating two modalities: 3D point clouds and proprioceptive touch indicators, emphasising manipul"
+    },
+    {
+      "title": "Adaptive Manipulation Potential and Haptic Estimation for Tool-Mediated Interaction",
+      "url": "http://arxiv.org/abs/2603.10352v1",
+      "arxiv_id": "2603.10352v1",
+      "summary": "Achieving human-level dexterity in contact-rich, tool-mediated manipulation remains a significant challenge due to visual occlusion and the underdetermined nature of haptic sensing. This paper introduces a parameterized Equilibrium Manifold (EM) as a unified representation for tool-mediated interaction, and develops a closed-loop framework that integrates haptic estimation, online planning, and adaptive stiffness control. We establish a physical-geometric duality using an adaptive manipulation p"
+    },
+    {
+      "title": "G3Flow: Generative 3D Semantic Flow for Pose-aware and Generalizable Object Manipulation",
+      "url": "http://arxiv.org/abs/2411.18369v3",
+      "arxiv_id": "2411.18369v3",
+      "summary": "Recent advances in imitation learning for 3D robotic manipulation have shown promising results with diffusion-based policies. However, achieving human-level dexterity requires seamless integration of geometric precision and semantic understanding. We present G3Flow, a novel framework that constructs real-time semantic flow, a dynamic, object-centric 3D semantic representation by leveraging foundation models. Our approach uniquely combines 3D generative models for digital twin creation, vision fo"
+    },
+    {
+      "title": "PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies",
+      "url": "http://arxiv.org/abs/2504.19341v1",
+      "arxiv_id": "2504.19341v1",
+      "summary": "Achieving robust dexterous manipulation in unstructured domestic environments remains a significant challenge in robotics. Even with state-of-the-art robot learning methods, haptic-oblivious control strategies (i.e. those relying only on external vision and/or proprioception) often fall short due to occlusions, visual complexities, and the need for precise contact interaction control. To address these limitations, we introduce PolyTouch, a novel robot finger that integrates camera-based tactile"
+    },
+    {
+      "title": "VERM: Leveraging Foundation Models to Create a Virtual Eye for Efficient 3D Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2512.16724v1",
+      "arxiv_id": "2512.16724v1",
+      "summary": "When performing 3D manipulation tasks, robots have to execute action planning based on perceptions from multiple fixed cameras. The multi-camera setup introduces substantial redundancy and irrelevant information, which increases computational costs and forces the model to spend extra training time extracting crucial task-relevant details. To filter out redundant information and accurately extract task-relevant features, we propose the VERM (Virtual Eye for Robotic Manipulation) method, leveragin"
+    },
+    {
+      "title": "RTFF: Random-to-Target Fabric Flattening Policy using Dual-Arm Manipulator",
+      "url": "http://arxiv.org/abs/2510.00814v1",
+      "arxiv_id": "2510.00814v1",
+      "summary": "Robotic fabric manipulation in garment production for sewing, cutting, and ironing requires reliable flattening and alignment, yet remains challenging due to fabric deformability, effectively infinite degrees of freedom, and frequent occlusions from wrinkles, folds, and the manipulator's End-Effector (EE) and arm. To address these issues, this paper proposes the first Random-to-Target Fabric Flattening (RTFF) policy, which aligns a random wrinkled fabric state to an arbitrary wrinkle-free target"
+    },
+    {
+      "title": "OmniDP: Beyond-FOV Large-Workspace Humanoid Manipulation with Omnidirectional 3D Perception",
+      "url": "http://arxiv.org/abs/2603.05355v2",
+      "arxiv_id": "2603.05355v2",
+      "summary": "The deployment of humanoid robots for dexterous manipulation in unstructured environments remains challenging due to perceptual limitations that constrain the effective workspace. In scenarios where physical constraints prevent the robot from repositioning itself, maintaining omnidirectional awareness becomes far more critical than color or semantic information.While recent advances in visuomotor policy learning have improved manipulation capabilities, conventional RGB-D solutions suffer from na"
+    }
+  ],
+  "world model robot": [
+    {
+      "title": "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+      "url": "http://arxiv.org/abs/1711.10137v2",
+      "arxiv_id": "1711.10137v2",
+      "summary": "Recently, model-free reinforcement learning algorithms have been shown to solve challenging problems by learning from extensive interaction with the environment. A significant issue with transferring this success to the robotics domain is that interaction with the real world is costly, but training on limited experience is prone to overfitting. We present a method for learning to navigate, to a fixed goal and in a known environment, on a mobile robot. The robot leverages an interactive world mod"
+    },
+    {
+      "title": "World-Gymnast: Training Robots with Reinforcement Learning in a World Model",
+      "url": "http://arxiv.org/abs/2602.02454v1",
+      "arxiv_id": "2602.02454v1",
+      "summary": "Robot learning from interacting with the physical world is fundamentally bottlenecked by the cost of physical interaction. The two alternatives, supervised finetuning (SFT) from expert demonstrations and reinforcement learning (RL) in a software-based simulator, are limited by the amount of expert data available and the sim-to-real gap for manipulation. With the recent emergence of world models learned from real-world video-action data, we ask the question of whether training a policy in a world"
+    },
+    {
+      "title": "WorldGym: World Model as An Environment for Policy Evaluation",
+      "url": "http://arxiv.org/abs/2506.00613v3",
+      "arxiv_id": "2506.00613v3",
+      "summary": "Evaluating robot control policies is difficult: real-world testing is costly, and handcrafted simulators require manual effort to improve in realism and generality. We propose a world-model-based policy evaluation environment (WorldGym), an autoregressive, action-conditioned video generation model which serves as a proxy to real world environments. Policies are evaluated via Monte Carlo rollouts in the world model, with a vision-language model providing rewards. We evaluate a set of VLA-based re"
+    },
+    {
+      "title": "PlayWorld: Learning Robot World Models from Autonomous Play",
+      "url": "http://arxiv.org/abs/2603.09030v2",
+      "arxiv_id": "2603.09030v2",
+      "summary": "Action-conditioned video models offer a promising path to building general-purpose robot simulators that can improve directly from data. Yet, despite training on large-scale robot datasets, current state-of-the-art video models still struggle to predict physically consistent robot-object interactions that are crucial in robotic manipulation. To close this gap, we present PlayWorld, a simple, scalable, and fully autonomous pipeline for training high-fidelity video world simulators from interactio"
+    },
+    {
+      "title": "Generative World Modelling for Humanoids: 1X World Model Challenge Technical Report",
+      "url": "http://arxiv.org/abs/2510.07092v1",
+      "arxiv_id": "2510.07092v1",
+      "summary": "World models are a powerful paradigm in AI and robotics, enabling agents to reason about the future by predicting visual observations or compact latent states. The 1X World Model Challenge introduces an open-source benchmark of real-world humanoid interaction, with two complementary tracks: sampling, focused on forecasting future image frames, and compression, focused on predicting future discrete latent codes. For the sampling track, we adapt the video generation foundation model Wan-2.2 TI2V-5"
+    },
+    {
+      "title": "GWM: Towards Scalable Gaussian World Models for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2508.17600v2",
+      "arxiv_id": "2508.17600v2",
+      "summary": "Training robot policies within a learned world model is trending due to the inefficiency of real-world interactions. The established image-based world models and policies have shown prior success, but lack robust geometric information that requires consistent spatial and physical understanding of the three-dimensional world, even pre-trained on internet-scale video sources. To this end, we propose a novel branch of world model named Gaussian World Model (GWM) for robotic manipulation, which reco"
+    },
+    {
+      "title": "AVID: Adapting Video Diffusion Models to World Models",
+      "url": "http://arxiv.org/abs/2410.12822v2",
+      "arxiv_id": "2410.12822v2",
+      "summary": "Large-scale generative models have achieved remarkable success in a number of domains. However, for sequential decision-making problems, such as robotics, action-labelled data is often scarce and therefore scaling-up foundation models for decision-making remains a challenge. A potential solution lies in leveraging widely-available unlabelled videos to train world models that simulate the consequences of actions. If the world model is accurate, it can be used to optimize decision-making in downst"
+    },
+    {
+      "title": "RealD$^2$iff: Bridging Real-World Gap in Robot Manipulation via Depth Diffusion",
+      "url": "http://arxiv.org/abs/2511.22505v2",
+      "arxiv_id": "2511.22505v2",
+      "summary": "Robot manipulation in the real world is fundamentally constrained by the visual sim2real gap, where depth observations collected in simulation fail to reflect the complex noise patterns inherent to real sensors. In this work, inspired by the denoising capability of diffusion models, we invert the conventional perspective and propose a clean-to-noisy paradigm that learns to synthesize noisy depth, thereby bridging the visual sim2real gap through purely simulation-driven robotic learning. Building"
+    },
+    {
+      "title": "MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions",
+      "url": "http://arxiv.org/abs/2601.17507v1",
+      "arxiv_id": "2601.17507v1",
+      "summary": "Humanoid robot loco-manipulation remains constrained by the semantic-physical gap. Current methods face three limitations: Low sample efficiency in reinforcement learning, poor generalization in imitation learning, and physical inconsistency in VLMs. We propose MetaWorld, a hierarchical world model that integrates semantic planning and physical control via expert policy transfer. The framework decouples tasks into a VLM-driven semantic layer and a latent dynamics model operating in a compact sta"
+    },
+    {
+      "title": "DDP-WM: Disentangled Dynamics Prediction for Efficient World Models",
+      "url": "http://arxiv.org/abs/2602.01780v4",
+      "arxiv_id": "2602.01780v4",
+      "summary": "World models are essential for autonomous robotic planning. However, the substantial computational overhead of existing dense Transformerbased models significantly hinders real-time deployment. To address this efficiency-performance bottleneck, we introduce DDP-WM, a novel world model centered on the principle of Disentangled Dynamics Prediction (DDP). We hypothesize that latent state evolution in observed scenes is heterogeneous and can be decomposed into sparse primary dynamics driven by physi"
+    },
+    {
+      "title": "Structured World Models from Human Videos",
+      "url": "http://arxiv.org/abs/2308.10901v1",
+      "arxiv_id": "2308.10901v1",
+      "summary": "We tackle the problem of learning complex, general behaviors directly in the real world. We propose an approach for robots to efficiently learn manipulation skills using only a handful of real-world interaction trajectories from many different settings. Inspired by the success of learning from large-scale datasets in the fields of computer vision and natural language, our belief is that in order to efficiently learn, a robot must be able to leverage internet-scale, human video data. Humans inter"
+    },
+    {
+      "title": "Manipulate-Anything: Automating Real-World Robots using Vision-Language Models",
+      "url": "http://arxiv.org/abs/2406.18915v3",
+      "arxiv_id": "2406.18915v3",
+      "summary": "Large-scale endeavors like and widespread community efforts such as Open-X-Embodiment have contributed to growing the scale of robot demonstration data. However, there is still an opportunity to improve the quality, quantity, and diversity of robot demonstration data. Although vision-language models have been shown to automatically generate demonstration data, their utility has been limited to environments with privileged state information, they require hand-designed skills, and are limited to i"
+    },
+    {
+      "title": "Robot Design: Formalisms, Representations, and the Role of the Designer",
+      "url": "http://arxiv.org/abs/1806.05157v1",
+      "arxiv_id": "1806.05157v1",
+      "summary": "The objective of this paper is to distill the following essential idea from the RSS 2016 Workshop on Minimality and Design Automation and the RSS 2017 Workshop on Minimality and Trade-offs in Automated Robot Design:   The information abstractions popular within robotics, designed as they were to address insulated sub-problems, are currently inadequate for design automation.   This paper's first aim is to draw together multiple threads---specifically those of formalization, minimality, automation"
+    },
+    {
+      "title": "Simulating the Visual World with Artificial Intelligence: A Roadmap",
+      "url": "http://arxiv.org/abs/2511.08585v4",
+      "arxiv_id": "2511.08585v4",
+      "summary": "The landscape of video generation is shifting, from a focus on generating visually appealing clips to building virtual environments that support interaction and maintain physical plausibility. These developments point toward the emergence of video foundation models that function not only as visual generators but also as implicit world models, models that simulate the physical dynamics, agent-environment interactions, and task planning that govern real or imagined worlds. This survey provides a s"
+    },
+    {
+      "title": "Full-Body Visual Self-Modeling of Robot Morphologies",
+      "url": "http://arxiv.org/abs/2111.06389v2",
+      "arxiv_id": "2111.06389v2",
+      "summary": "Internal computational models of physical bodies are fundamental to the ability of robots and animals alike to plan and control their actions. These \"self-models\" allow robots to consider outcomes of multiple possible future actions, without trying them out in physical reality. Recent progress in fully data-driven self-modeling has enabled machines to learn their own forward kinematics directly from task-agnostic interaction data. However, forward-kinema\\-tics models can only predict limited asp"
+    },
+    {
+      "title": "RLVR-World: Training World Models with Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2505.13934v2",
+      "arxiv_id": "2505.13934v2",
+      "summary": "World models predict state transitions in response to actions and are increasingly developed across diverse modalities. However, standard training objectives such as maximum likelihood estimation (MLE) often misalign with task-specific goals of world models, i.e., transition prediction metrics like accuracy or perceptual quality. In this paper, we present RLVR-World, a unified framework that leverages reinforcement learning with verifiable rewards (RLVR) to directly optimize world models for suc"
+    },
+    {
+      "title": "OK-Robot: What Really Matters in Integrating Open-Knowledge Models for Robotics",
+      "url": "http://arxiv.org/abs/2401.12202v2",
+      "arxiv_id": "2401.12202v2",
+      "summary": "Remarkable progress has been made in recent years in the fields of vision, language, and robotics. We now have vision models capable of recognizing objects based on language queries, navigation systems that can effectively control mobile systems, and grasping models that can handle a wide range of objects. Despite these advancements, general-purpose applications of robotics still lag behind, even though they rely on these fundamental capabilities of recognition, navigation, and grasping. In this"
+    },
+    {
+      "title": "Benchmarking Reinforcement Learning Algorithms on Real-World Robots",
+      "url": "http://arxiv.org/abs/1809.07731v1",
+      "arxiv_id": "1809.07731v1",
+      "summary": "Through many recent successes in simulation, model-free reinforcement learning has emerged as a promising approach to solving continuous control robotic tasks. The research community is now able to reproduce, analyze and build quickly on these results due to open source implementations of learning algorithms and simulated benchmark tasks. To carry forward these successes to real-world applications, it is crucial to withhold utilizing the unique advantages of simulations that do not transfer to t"
+    },
+    {
+      "title": "Generalist Robot Manipulation beyond Action Labeled Data",
+      "url": "http://arxiv.org/abs/2509.19958v1",
+      "arxiv_id": "2509.19958v1",
+      "summary": "Recent advances in generalist robot manipulation leverage pre-trained Vision-Language Models (VLMs) and large-scale robot demonstrations to tackle diverse tasks in a zero-shot manner. A key challenge remains: scaling high-quality, action-labeled robot demonstration data, which existing methods rely on for robustness and generalization. To address this, we propose a method that benefits from videos without action labels - featuring humans and/or robots in action - enhancing open-vocabulary perfor"
+    },
+    {
+      "title": "Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response",
+      "url": "http://arxiv.org/abs/2312.11460v3",
+      "arxiv_id": "2312.11460v3",
+      "summary": "Robust locomotion control depends on accurate state estimations. However, the sensors of most legged robots can only provide partial and noisy observations, making the estimation particularly challenging, especially for external states like terrain frictions and elevation maps. Inspired by the classical Internal Model Control principle, we consider these external states as disturbances and introduce Hybrid Internal Model (HIM) to estimate them according to the response of the robot. The response"
+    },
+    {
+      "title": "Advancing Open-source World Models",
+      "url": "http://arxiv.org/abs/2601.20540v1",
+      "arxiv_id": "2601.20540v1",
+      "summary": "We present LingBot-World, an open-sourced world simulator stemming from video generation. Positioned as a top-tier world model, LingBot-World offers the following features. (1) It maintains high fidelity and robust dynamics in a broad spectrum of environments, including realism, scientific contexts, cartoon styles, and beyond. (2) It enables a minute-level horizon while preserving contextual consistency over time, which is also known as \"long-term memory\". (3) It supports real-time interactivity"
+    },
+    {
+      "title": "RoboNet: Large-Scale Multi-Robot Learning",
+      "url": "http://arxiv.org/abs/1910.11215v2",
+      "arxiv_id": "1910.11215v2",
+      "summary": "Robot learning has emerged as a promising tool for taming the complexity and diversity of the real world. Methods based on high-capacity models, such as deep networks, hold the promise of providing effective generalization to a wide range of open-world environments. However, these same methods typically require large amounts of diverse training data to generalize effectively. In contrast, most robotic learning experiments are small-scale, single-domain, and single-robot. This leads to a frequent"
+    },
+    {
+      "title": "Pandora: Towards General World Model with Natural Language Actions and Video States",
+      "url": "http://arxiv.org/abs/2406.09455v1",
+      "arxiv_id": "2406.09455v1",
+      "summary": "World models simulate future states of the world in response to different actions. They facilitate interactive content creation and provides a foundation for grounded, long-horizon reasoning. Current foundation models do not fully meet the capabilities of general world models: large language models (LLMs) are constrained by their reliance on language modality and their limited understanding of the physical world, while video models lack interactive action control over the world simulations. This"
+    },
+    {
+      "title": "Fine-Tuning Generative Models as an Inference Method for Robotic Tasks",
+      "url": "http://arxiv.org/abs/2310.12862v1",
+      "arxiv_id": "2310.12862v1",
+      "summary": "Adaptable models could greatly benefit robotic agents operating in the real world, allowing them to deal with novel and varying conditions. While approaches such as Bayesian inference are well-studied frameworks for adapting models to evidence, we build on recent advances in deep generative models which have greatly affected many areas of robotics. Harnessing modern GPU acceleration, we investigate how to quickly adapt the sample generation of neural network models to observations in robotic tas"
+    },
+    {
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "url": "http://arxiv.org/abs/2507.02864v2",
+      "arxiv_id": "2507.02864v2",
+      "summary": "Robots must integrate multiple sensory modalities to act effectively in the real world. Yet, learning such multimodal policies at scale remains challenging. Simulation offers a viable solution, but while vision has benefited from high-fidelity simulators, other modalities (e.g. sound) can be notoriously difficult to simulate. As a result, sim-to-real transfer has succeeded primarily in vision-based tasks, with multimodal transfer still largely unrealized. In this work, we tackle these challenges"
+    }
+  ],
+  "POMDP manipulation": [
+    {
+      "title": "Robotic manipulation of multiple objects as a POMDP",
+      "url": "http://arxiv.org/abs/1402.0649v2",
+      "arxiv_id": "1402.0649v2",
+      "summary": "This paper investigates manipulation of multiple unknown objects in a crowded environment. Because of incomplete knowledge due to unknown objects and occlusions in visual observations, object observations are imperfect and action success is uncertain, making planning challenging. We model the problem as a partially observable Markov decision process (POMDP), which allows a general reward based optimization objective and takes uncertainty in temporal evolution and partial observations into accoun"
+    },
+    {
+      "title": "Task-Directed Exploration in Continuous POMDPs for Robotic Manipulation of Articulated Objects",
+      "url": "http://arxiv.org/abs/2212.04554v1",
+      "arxiv_id": "2212.04554v1",
+      "summary": "Representing and reasoning about uncertainty is crucial for autonomous agents acting in partially observable environments with noisy sensors. Partially observable Markov decision processes (POMDPs) serve as a general framework for representing problems in which uncertainty is an important factor. Online sample-based POMDP methods have emerged as efficient approaches to solving large POMDPs and have been shown to extend to continuous domains. However, these solutions struggle to find long-horizon"
+    },
+    {
+      "title": "POMDP Manipulation Planning under Object Composition Uncertainty",
+      "url": "http://arxiv.org/abs/2010.13565v1",
+      "arxiv_id": "2010.13565v1",
+      "summary": "Manipulating unknown objects in a cluttered environment is difficult because segmentation of the scene into objects, that is, object composition is uncertain. Due to this uncertainty, earlier work has concentrated on either identifying the \"best\" object composition and deciding on manipulation actions accordingly, or, tried to greedily gather information about the \"best\" object composition. Contrary to earlier work, we 1) utilize different possible object compositions in planning, 2) take advant"
+    },
+    {
+      "title": "Efficient Hierarchical Robot Motion Planning Under Uncertainty and Hybrid Dynamics",
+      "url": "http://arxiv.org/abs/1802.04205v4",
+      "arxiv_id": "1802.04205v4",
+      "summary": "Noisy observations coupled with nonlinear dynamics pose one of the biggest challenges in robot motion planning. By decomposing nonlinear dynamics into a discrete set of local dynamics models, hybrid dynamics provide a natural way to model nonlinear dynamics, especially in systems with sudden discontinuities in dynamics due to factors such as contacts. We propose a hierarchical POMDP planner that develops cost-optimized motion plans for hybrid dynamics models. The hierarchical planner first devel"
+    },
+    {
+      "title": "Trust-Aware Decision Making for Human-Robot Collaboration: Model Learning and Planning",
+      "url": "http://arxiv.org/abs/1801.04099v3",
+      "arxiv_id": "1801.04099v3",
+      "summary": "Trust in autonomy is essential for effective human-robot collaboration and user adoption of autonomous systems such as robot assistants. This paper introduces a computational model which integrates trust into robot decision-making. Specifically, we learn from data a partially observable Markov decision process (POMDP) with human trust as a latent variable. The trust-POMDP model provides a principled approach for the robot to (i) infer the trust of a human teammate through interaction, (ii) reaso"
+    },
+    {
+      "title": "Towards Plug'n Play Task-Level Autonomy for Robotics Using POMDPs and Generative Models",
+      "url": "http://arxiv.org/abs/2207.09713v1",
+      "arxiv_id": "2207.09713v1",
+      "summary": "To enable robots to achieve high level objectives, engineers typically write scripts that apply existing specialized skills, such as navigation, object detection and manipulation to achieve these goals. Writing good scripts is challenging since they must intelligently balance the inherent stochasticity of a physical robot's actions and sensors, and the limited information it has. In principle, AI planning can be used to address this challenge and generate good behavior policies automatically. Bu"
+    },
+    {
+      "title": "LEGS-POMDP: Language and Gesture-Guided Object Search in Partially Observable Environments",
+      "url": "http://arxiv.org/abs/2603.04705v1",
+      "arxiv_id": "2603.04705v1",
+      "summary": "To assist humans in open-world environments, robots must interpret ambiguous instructions to locate desired objects. Foundation model-based approaches excel at multimodal grounding, but they lack a principled mechanism for modeling uncertainty in long-horizon tasks. In contrast, Partially Observable Markov Decision Processes (POMDPs) provide a systematic framework for planning under uncertainty but are often limited in supported modalities and rely on restrictive environment assumptions. We intr"
+    },
+    {
+      "title": "Multi-Group Equivariant Augmentation for Reinforcement Learning in Robot Manipulation",
+      "url": "http://arxiv.org/abs/2508.11204v1",
+      "arxiv_id": "2508.11204v1",
+      "summary": "Sampling efficiency is critical for deploying visuomotor learning in real-world robotic manipulation. While task symmetry has emerged as a promising inductive bias to improve efficiency, most prior work is limited to isometric symmetries -- applying the same group transformation to all task objects across all timesteps. In this work, we explore non-isometric symmetries, applying multiple independent group transformations across spatial and temporal dimensions to relax these constraints. We intro"
+    },
+    {
+      "title": "Configuration Lattices for Planar Contact Manipulation Under Uncertainty",
+      "url": "http://arxiv.org/abs/1605.00169v1",
+      "arxiv_id": "1605.00169v1",
+      "summary": "This work addresses the challenge of a robot using real-time feedback from contact sensors to reliably manipulate a movable object on a cluttered tabletop. We formulate contact manipulation as a partially observable Markov decision process (POMDP) in the joint space of robot configurations and object poses. The POMDP formulation enables the robot to actively gather information and reduce the uncertainty on the object pose. Further, it incorporates all major constraints for robot manipulation: ki"
+    },
+    {
+      "title": "Partially Observable Markov Decision Processes in Robotics: A Survey",
+      "url": "http://arxiv.org/abs/2209.10342v1",
+      "arxiv_id": "2209.10342v1",
+      "summary": "Noisy sensing, imperfect control, and environment changes are defining characteristics of many real-world robot tasks. The partially observable Markov decision process (POMDP) provides a principled mathematical framework for modeling and solving robot decision and control tasks under uncertainty. Over the last decade, it has seen many successful applications, spanning localization and navigation, search and tracking, autonomous driving, multi-robot systems, manipulation, and human-robot interact"
+    },
+    {
+      "title": "A POMDP-based hierarchical planning framework for manipulation under pose uncertainty",
+      "url": "http://arxiv.org/abs/2409.18775v1",
+      "arxiv_id": "2409.18775v1",
+      "summary": "Robots often face challenges in domestic environments where visual feedback is ineffective, such as retrieving objects obstructed by occlusions or finding a light switch in the dark. In these cases, utilizing contacts to localize the target object can be effective. We propose an online planning framework using binary contact signals for manipulation tasks with pose uncertainty, formulated as a Partially Observable Markov Decision Process (POMDP). Naively representing the belief as a particle set"
+    },
+    {
+      "title": "Stochastic Finite State Control of POMDPs with LTL Specifications",
+      "url": "http://arxiv.org/abs/2001.07679v1",
+      "arxiv_id": "2001.07679v1",
+      "summary": "Partially observable Markov decision processes (POMDPs) provide a modeling framework for autonomous decision making under uncertainty and imperfect sensing, e.g. robot manipulation and self-driving cars. However, optimal control of POMDPs is notoriously intractable. This paper considers the quantitative problem of synthesizing sub-optimal stochastic finite state controllers (sFSCs) for POMDPs such that the probability of satisfying a set of high-level specifications in terms of linear temporal l"
+    },
+    {
+      "title": "Map Space Belief Prediction for Manipulation-Enhanced Mapping",
+      "url": "http://arxiv.org/abs/2502.20606v3",
+      "arxiv_id": "2502.20606v3",
+      "summary": "Searching for objects in cluttered environments requires selecting efficient viewpoints and manipulation actions to remove occlusions and reduce uncertainty in object locations, shapes, and categories. In this work, we address the problem of manipulation-enhanced semantic mapping, where a robot has to efficiently identify all objects in a cluttered shelf. Although Partially Observable Markov Decision Processes~(POMDPs) are standard for decision-making under uncertainty, representing unstructured"
+    },
+    {
+      "title": "Lazy Heuristic Search for Solving POMDPs with Expensive-to-Compute Belief Transitions",
+      "url": "http://arxiv.org/abs/2506.00285v1",
+      "arxiv_id": "2506.00285v1",
+      "summary": "Heuristic search solvers like RTDP-Bel and LAO* have proven effective for computing optimal and bounded sub-optimal solutions for Partially Observable Markov Decision Processes (POMDPs), which are typically formulated as belief MDPs. A belief represents a probability distribution over possible system states. Given a parent belief and an action, computing belief state transitions involves Bayesian updates that combine the transition and observation models of the POMDP to determine successor belie"
+    },
+    {
+      "title": "MEMBOT: Memory-Based Robot in Intermittent POMDP",
+      "url": "http://arxiv.org/abs/2509.11225v1",
+      "arxiv_id": "2509.11225v1",
+      "summary": "Robotic systems deployed in real-world environments often operate under conditions of partial and often intermittent observability, where sensor inputs may be noisy, occluded, or entirely unavailable due to failures or environmental constraints. Traditional reinforcement learning (RL) approaches that assume full state observability are ill-equipped for such challenges. In this work, we introduce MEMBOT, a modular memory-based architecture designed to address intermittent partial observability in"
+    },
+    {
+      "title": "Monte-Carlo Robot Path Planning",
+      "url": "http://arxiv.org/abs/2208.02673v1",
+      "arxiv_id": "2208.02673v1",
+      "summary": "Path planning is a crucial algorithmic approach for designing robot behaviors. Sampling-based approaches, like rapidly exploring random trees (RRTs) or probabilistic roadmaps, are prominent algorithmic solutions for path planning problems. Despite its exponential convergence rate, RRT can only find suboptimal paths. On the other hand, $\\textrm{RRT}^*$, a widely-used extension to RRT, guarantees probabilistic completeness for finding optimal paths but suffers in practice from slow convergence in"
+    },
+    {
+      "title": "Enhancing Robustness in Language-Driven Robotics: A Modular Approach to Failure Reduction",
+      "url": "http://arxiv.org/abs/2411.05474v2",
+      "arxiv_id": "2411.05474v2",
+      "summary": "Recent advances in large language models (LLMs) have led to significant progress in robotics, enabling embodied agents to better understand and execute open-ended tasks. However, existing approaches using LLMs face limitations in grounding their outputs within the physical environment and aligning with the capabilities of the robot. This challenge becomes even more pronounced with smaller language models, which are more computationally efficient but less robust in task planning and execution. In"
+    },
+    {
+      "title": "Adaptive Compensation for Robotic Joint Failures Using Partially Observable Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2409.14435v1",
+      "arxiv_id": "2409.14435v1",
+      "summary": "Robotic manipulators are widely used in various industries for complex and repetitive tasks. However, they remain vulnerable to unexpected hardware failures. In this study, we address the challenge of enabling a robotic manipulator to complete tasks despite joint malfunctions. Specifically, we develop a reinforcement learning (RL) framework to adaptively compensate for a non-functional joint during task execution. Our experimental platform is the Franka robot with 7 degrees of freedom (DOFs). We"
+    },
+    {
+      "title": "Prioritized Planning for Target-Oriented Manipulation via Hierarchical Stacking Relationship Prediction",
+      "url": "http://arxiv.org/abs/2303.07828v2",
+      "arxiv_id": "2303.07828v2",
+      "summary": "In scenarios involving the grasping of multiple targets, the learning of stacking relationships between objects is fundamental for robots to execute safely and efficiently. However, current methods lack subdivision for the hierarchy of stacking relationship types. In scenes where objects are mostly stacked in an orderly manner, they are incapable of performing human-like and high-efficient grasping decisions. This paper proposes a perception-planning method to distinguish different stacking type"
+    },
+    {
+      "title": "When To Seek Help: Trust-Aware Assistance Seeking in Human-Supervised Autonomy",
+      "url": "http://arxiv.org/abs/2410.20496v3",
+      "arxiv_id": "2410.20496v3",
+      "summary": "Our goal is to model and experimentally assess trust evolution to predict future beliefs and behaviors of human-robot teams in dynamic environments. Research suggests that maintaining trust among team members in a human-robot team is vital for successful team performance. Research suggests that trust is a multi-dimensional and latent entity that relates to past experiences and future actions in a complex manner. Employing a human-robot collaborative task, we design an optimal assistance-seeking"
+    },
+    {
+      "title": "Learning to Represent Haptic Feedback for Partially-Observable Tasks",
+      "url": "http://arxiv.org/abs/1705.06243v1",
+      "arxiv_id": "1705.06243v1",
+      "summary": "The sense of touch, being the earliest sensory system to develop in a human body [1], plays a critical part of our daily interaction with the environment. In order to successfully complete a task, many manipulation interactions require incorporating haptic feedback. However, manually designing a feedback mechanism can be extremely challenging. In this work, we consider manipulation tasks that need to incorporate tactile sensor feedback in order to modify a provided nominal plan. To incorporate p"
+    },
+    {
+      "title": "Learning Hybrid Object Kinematics for Efficient Hierarchical Planning Under Uncertainty",
+      "url": "http://arxiv.org/abs/1907.09014v3",
+      "arxiv_id": "1907.09014v3",
+      "summary": "Sudden changes in the dynamics of robotic tasks, such as contact with an object or the latching of a door, are often viewed as inconvenient discontinuities that make manipulation difficult. However, when these transitions are well-understood, they can be leveraged to reduce uncertainty or aid manipulation---for example, wiggling a screw to determine if it is fully inserted or not. Current model-free reinforcement learning approaches require large amounts of data to learn to leverage such dynamic"
+    },
+    {
+      "title": "Simultaneous Navigation and Construction Benchmarking Environments",
+      "url": "http://arxiv.org/abs/2103.16732v1",
+      "arxiv_id": "2103.16732v1",
+      "summary": "We need intelligent robots for mobile construction, the process of navigating in an environment and modifying its structure according to a geometric design. In this task, a major robot vision and learning challenge is how to exactly achieve the design without GPS, due to the difficulty caused by the bi-directional coupling of accurate robot localization and navigation together with strategic environment manipulation. However, many existing robot vision and learning tasks such as visual navigatio"
+    },
+    {
+      "title": "Offline Reinforcement Learning from Images with Latent Space Models",
+      "url": "http://arxiv.org/abs/2012.11547v1",
+      "arxiv_id": "2012.11547v1",
+      "summary": "Offline reinforcement learning (RL) refers to the problem of learning policies from a static dataset of environment interactions. Offline RL enables extensive use and re-use of historical datasets, while also alleviating safety concerns associated with online exploration, thereby expanding the real-world applicability of RL. Most prior work in offline RL has focused on tasks with compact state representations. However, the ability to learn directly from rich observation spaces like images is cri"
+    },
+    {
+      "title": "Non-Linearity Measure for POMDP-based Motion Planning",
+      "url": "http://arxiv.org/abs/2005.14406v1",
+      "arxiv_id": "2005.14406v1",
+      "summary": "Motion planning under uncertainty is essential for reliable robot operation. Despite substantial advances over the past decade, the problem remains difficult for systems with complex dynamics. Most state-of-the-art methods perform search that relies on a large number of forward simulations. For systems with complex dynamics, this generally require costly numerical integrations which significantly slows down the planning process. Linearization-based methods have been proposed that can alleviate t"
+    }
+  ],
+  "counterfactual policy": [
+    {
+      "title": "Unifying Online and Counterfactual Learning to Rank",
+      "url": "http://arxiv.org/abs/2012.04426v1",
+      "arxiv_id": "2012.04426v1",
+      "summary": "Optimizing ranking systems based on user interactions is a well-studied problem. State-of-the-art methods for optimizing ranking systems based on user interactions are divided into online approaches - that learn by directly interacting with users - and counterfactual approaches - that learn from historical interactions. Existing online methods are hindered without online interventions and thus should not be applied counterfactually. Conversely, counterfactual methods cannot directly benefit from"
+    },
+    {
+      "title": "Counterfactual Explanation Policies in RL",
+      "url": "http://arxiv.org/abs/2307.13192v1",
+      "arxiv_id": "2307.13192v1",
+      "summary": "As Reinforcement Learning (RL) agents are increasingly employed in diverse decision-making problems using reward preferences, it becomes important to ensure that policies learned by these frameworks in mapping observations to a probability distribution of the possible actions are explainable. However, there is little to no work in the systematic understanding of these complex policies in a contrastive manner, i.e., what minimal changes to the policy would improve/worsen its performance to a desi"
+    },
+    {
+      "title": "Counterfactual Policy Evaluation for Decision-Making in Autonomous Driving",
+      "url": "http://arxiv.org/abs/2003.11919v3",
+      "arxiv_id": "2003.11919v3",
+      "summary": "Learning-based approaches, such as reinforcement and imitation learning are gaining popularity in decision-making for autonomous driving. However, learned policies often fail to generalize and cannot handle novel situations well. Asking and answering questions in the form of \"Would a policy perform well if the other agents had behaved differently?\" can shed light on whether a policy has seen similar situations during training and generalizes well. In this work, a counterfactual policy evaluation"
+    },
+    {
+      "title": "Local projections identify the same policy counterfactuals as empirical and structural models",
+      "url": "http://arxiv.org/abs/2409.09577v2",
+      "arxiv_id": "2409.09577v2",
+      "summary": "We study policy counterfactuals that impose path restrictions on a policy instrument over a finite window. Under a sequential intervention design, we define two counterfactual objects, policy-peg impulse responses and policy-path effects, and we provide a novel local projection identification method. Under policy invariance and a linear moving average envelope, the local projection estimands coincide with the counterfactual outcomes implied by empirical vector autoregressions and linearized forw"
+    },
+    {
+      "title": "Counterfactual Learning with General Data-generating Policies",
+      "url": "http://arxiv.org/abs/2212.01925v1",
+      "arxiv_id": "2212.01925v1",
+      "summary": "Off-policy evaluation (OPE) attempts to predict the performance of counterfactual policies using log data from a different policy. We extend its applicability by developing an OPE method for a class of both full support and deficient support logging policies in contextual-bandit settings. This class includes deterministic bandit (such as Upper Confidence Bound) as well as deterministic decision-making based on supervised and unsupervised learning. We prove that our method's prediction converges"
+    },
+    {
+      "title": "Doubly-Robust Estimation of Counterfactual Policy Mean Embeddings",
+      "url": "http://arxiv.org/abs/2506.02793v2",
+      "arxiv_id": "2506.02793v2",
+      "summary": "Estimating the distribution of outcomes under counterfactual policies is critical for decision-making in domains such as recommendation, advertising, and healthcare. We propose and analyze a novel framework-Counterfactual Policy Mean Embedding (CPME)-that represents the entire counterfactual outcome distribution in a reproducing kernel Hilbert space (RKHS), enabling flexible and nonparametric distributional off-policy evaluation. We introduce both a plug-in estimator and a doubly robust estimato"
+    },
+    {
+      "title": "Evaluating Counterfactual Policies Using Instruments",
+      "url": "http://arxiv.org/abs/2512.24096v2",
+      "arxiv_id": "2512.24096v2",
+      "summary": "We study settings in which a researcher has an instrumental variable (IV) and seeks to evaluate the effects of a counterfactual policy that alters treatment assignment, such as a directive encouraging randomly assigned judges to release more defendants. We develop a general and computationally tractable framework for computing sharp bounds on the effects of such policies. Our approach does not require the often tenuous IV monotonicity assumption. Moreover, for an important class of policy exerci"
+    },
+    {
+      "title": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+      "url": "http://arxiv.org/abs/1811.06272v1",
+      "arxiv_id": "1811.06272v1",
+      "summary": "Learning policies on data synthesized by models can in principle quench the thirst of reinforcement learning algorithms for large amounts of real experience, which is often costly to acquire. However, simulating plausible experience de novo is a hard problem for many complex environments, often resulting in biases for model-based policy evaluation and search. Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under count"
+    },
+    {
+      "title": "Plug-and-Play Model-Agnostic Counterfactual Policy Synthesis for Deep Reinforcement Learning based Recommendation",
+      "url": "http://arxiv.org/abs/2208.05142v3",
+      "arxiv_id": "2208.05142v3",
+      "summary": "Recent advances in recommender systems have proved the potential of Reinforcement Learning (RL) to handle the dynamic evolution processes between users and recommender systems. However, learning to train an optimal RL agent is generally impractical with commonly sparse user feedback data in the context of recommender systems. To circumvent the lack of interaction of current RL-based recommender systems, we propose to learn a general Model-Agnostic Counterfactual Synthesis (MACS) Policy for count"
+    },
+    {
+      "title": "Model-agnostic Counterfactual Synthesis Policy for Interactive Recommendation",
+      "url": "http://arxiv.org/abs/2204.00308v1",
+      "arxiv_id": "2204.00308v1",
+      "summary": "Interactive recommendation is able to learn from the interactive processes between users and systems to confront the dynamic interests of users. Recent advances have convinced that the ability of reinforcement learning to handle the dynamic process can be effectively applied in the interactive recommendation. However, the sparsity of interactive data may hamper the performance of the system. We propose to train a Model-agnostic Counterfactual Synthesis Policy to generate counterfactual data and"
+    },
+    {
+      "title": "Counterfactual Multi-Agent Policy Gradients",
+      "url": "http://arxiv.org/abs/1705.08926v3",
+      "arxiv_id": "1705.08926v3",
+      "summary": "Cooperative multi-agent systems can be naturally used to model many real world problems, such as network packet routing and the coordination of autonomous vehicles. There is a great need for new reinforcement learning methods that can efficiently learn decentralised policies for such systems. To this end, we propose a new multi-agent actor-critic method called counterfactual multi-agent (COMA) policy gradients. COMA uses a centralised critic to estimate the Q-function and decentralised actors to"
+    },
+    {
+      "title": "Counterfactuals and Policy Analysis in Structural Models",
+      "url": "http://arxiv.org/abs/1302.4929v1",
+      "arxiv_id": "1302.4929v1",
+      "summary": "Evaluation of counterfactual queries (e.g., \"If A were true, would C have been true?\") is important to fault diagnosis, planning, determination of liability, and policy analysis.  We present a method of revaluating counterfactuals when the underlying causal model is represented by structural models - a nonlinear generalization of the simultaneous equations models commonly used in econometrics and social sciences.  This new method provides a coherent means for evaluating policies involving the co"
+    },
+    {
+      "title": "Counterfactually Guided Off-policy Transfer in Clinical Settings",
+      "url": "http://arxiv.org/abs/2006.11654v3",
+      "arxiv_id": "2006.11654v3",
+      "summary": "Domain shift, encountered when using a trained model for a new patient population, creates significant challenges for sequential decision making in healthcare since the target domain may be both data-scarce and confounded. In this paper, we propose a method for off-policy transfer by modeling the underlying generative process with a causal mechanism. We use informative priors from the source domain to augment counterfactual trajectories in the target in a principled manner. We demonstrate how th"
+    },
+    {
+      "title": "Measuring the Effectiveness of US Monetary Policy during the COVID-19 Recession",
+      "url": "http://arxiv.org/abs/2007.15419v1",
+      "arxiv_id": "2007.15419v1",
+      "summary": "The COVID-19 recession that started in March 2020 led to an unprecedented decline in economic activity across the globe. To fight this recession, policy makers in central banks engaged in expansionary monetary policy. This paper asks whether the measures adopted by the US Federal Reserve (Fed) have been effective in boosting real activity and calming financial markets. To measure these effects at high frequencies, we propose a novel mixed frequency vector autoregressive (MF-VAR) model. This mode"
+    },
+    {
+      "title": "Counterfactual Off-Policy Evaluation with Gumbel-Max Structural Causal Models",
+      "url": "http://arxiv.org/abs/1905.05824v3",
+      "arxiv_id": "1905.05824v3",
+      "summary": "We introduce an off-policy evaluation procedure for highlighting episodes where applying a reinforcement learned (RL) policy is likely to have produced a substantially different outcome than the observed policy. In particular, we introduce a class of structural causal models (SCMs) for generating counterfactual trajectories in finite partially observable Markov Decision Processes (POMDPs). We see this as a useful procedure for off-policy \"debugging\" in high-risk settings (e.g., healthcare); by d"
+    },
+    {
+      "title": "Counterfactual Off-Policy Training for Neural Response Generation",
+      "url": "http://arxiv.org/abs/2004.14507v2",
+      "arxiv_id": "2004.14507v2",
+      "summary": "Open-domain dialogue generation suffers from the data insufficiency problem due to the vast size of potential responses. In this paper, we propose to explore potential responses by counterfactual reasoning. Given an observed response, the counterfactual reasoning model automatically infers the outcome of an alternative policy that could have been taken. The resulting counterfactual response synthesized in hindsight is of higher quality than the response synthesized from scratch. Training on the"
+    },
+    {
+      "title": "Policy Learning with Asymmetric Counterfactual Utilities",
+      "url": "http://arxiv.org/abs/2206.10479v3",
+      "arxiv_id": "2206.10479v3",
+      "summary": "Data-driven decision making plays an important role even in high stakes settings like medicine and public policy. Learning optimal policies from observed data requires a careful formulation of the utility function whose expected value is maximized across a population. Although researchers typically use utilities that depend on observed outcomes alone, in many settings the decision maker's utility function is more properly characterized by the joint set of potential outcomes under all actions. Fo"
+    },
+    {
+      "title": "Counterfactual Self-Questioning for Stable Policy Optimization in Language Models",
+      "url": "http://arxiv.org/abs/2601.00885v1",
+      "arxiv_id": "2601.00885v1",
+      "summary": "Recent work on language model self-improvement shows that models can refine their own reasoning through reflection, verification, debate, or self-generated rewards. However, most existing approaches rely on external critics, learned reward models, or ensemble sampling, which increases complexity and training instability. We propose Counterfactual Self-Questioning, a framework in which a single language model generates and evaluates counterfactual critiques of its own reasoning. The method produc"
+    },
+    {
+      "title": "Towards Generalizable Reasoning: Group Causal Counterfactual Policy Optimization for LLM Reasoning",
+      "url": "http://arxiv.org/abs/2602.06475v1",
+      "arxiv_id": "2602.06475v1",
+      "summary": "Large language models (LLMs) excel at complex tasks with advances in reasoning capabilities. However, existing reward mechanisms remain tightly coupled to final correctness and pay little attention to the underlying reasoning process: trajectories with sound reasoning but wrong answers receive low credit, while lucky guesses with flawed logic may be highly rewarded, affecting reasoning generalization. From a causal perspective, we interpret multi-candidate reasoning for a fixed question as a fam"
+    },
+    {
+      "title": "Learning Efficient and Effective Exploration Policies with Counterfactual Meta Policy",
+      "url": "http://arxiv.org/abs/1905.11583v1",
+      "arxiv_id": "1905.11583v1",
+      "summary": "A fundamental issue in reinforcement learning algorithms is the balance between exploration of the environment and exploitation of information already obtained by the agent. Especially, exploration has played a critical role for both efficiency and efficacy of the learning process. However, Existing works for exploration involve task-agnostic design, that is performing well in one environment, but be ill-suited to another. To the purpose of learning an effective and efficient exploration policy"
+    },
+    {
+      "title": "Policy effect evaluation under counterfactual neighborhood interventions in the presence of spillover",
+      "url": "http://arxiv.org/abs/2303.06227v1",
+      "arxiv_id": "2303.06227v1",
+      "summary": "Policy interventions can spill over to units of a population that are not directly exposed to the policy but are geographically close to the units receiving the intervention. In recent work, investigations of spillover effects on neighboring regions have focused on estimating the average treatment effect of a particular policy in an observed setting. Our research question broadens this scope by asking what policy consequences would the treated units have experienced under hypothetical exposure s"
+    },
+    {
+      "title": "Off-Policy Evaluation and Counterfactual Methods in Dynamic Auction Environments",
+      "url": "http://arxiv.org/abs/2501.05278v1",
+      "arxiv_id": "2501.05278v1",
+      "summary": "Counterfactual estimators are critical for learning and refining policies using logged data, a process known as Off-Policy Evaluation (OPE). OPE allows researchers to assess new policies without costly experiments, speeding up the evaluation process. Online experimental methods, such as A/B tests, are effective but often slow, thus delaying the policy selection and optimization process.   In this work, we explore the application of OPE methods in the context of resource allocation in dynamic auc"
+    },
+    {
+      "title": "Causal Discovery and Counterfactual Reasoning to Optimize Persuasive Dialogue Policies",
+      "url": "http://arxiv.org/abs/2503.16544v1",
+      "arxiv_id": "2503.16544v1",
+      "summary": "Tailoring persuasive conversations to users leads to more effective persuasion. However, existing dialogue systems often struggle to adapt to dynamically evolving user states. This paper presents a novel method that leverages causal discovery and counterfactual reasoning for optimizing system persuasion capability and outcomes. We employ the Greedy Relaxation of the Sparsest Permutation (GRaSP) algorithm to identify causal relationships between user and system utterance strategies, treating user"
+    },
+    {
+      "title": "RNN-based counterfactual prediction, with an application to homestead policy and public schooling",
+      "url": "http://arxiv.org/abs/1712.03553v7",
+      "arxiv_id": "1712.03553v7",
+      "summary": "This paper proposes a method for estimating the effect of a policy intervention on an outcome over time. We train recurrent neural networks (RNNs) on the history of control unit outcomes to learn a useful representation for predicting future outcomes. The learned representation of control units is then applied to the treated units for predicting counterfactual outcomes. RNNs are specifically structured to exploit temporal dependencies in panel data, and are able to learn negative and nonlinear i"
+    },
+    {
+      "title": "CANDOR: Counterfactual ANnotated DOubly Robust Off-Policy Evaluation",
+      "url": "http://arxiv.org/abs/2412.08052v1",
+      "arxiv_id": "2412.08052v1",
+      "summary": "Off-policy evaluation (OPE) provides safety guarantees by estimating the performance of a policy before deployment. Recent work introduced IS+, an importance sampling (IS) estimator that uses expert-annotated counterfactual samples to improve behavior dataset coverage. However, IS estimators are known to have high variance; furthermore, the performance of IS+ deteriorates when annotations are imperfect. In this work, we propose a family of OPE estimators inspired by the doubly robust (DR) princi"
+    }
+  ],
+  "action conditioned vision": [
+    {
+      "title": "Evaluation of Vision-LLMs in Surveillance Video",
+      "url": "http://arxiv.org/abs/2510.23190v1",
+      "arxiv_id": "2510.23190v1",
+      "summary": "The widespread use of cameras in our society has created an overwhelming amount of video data, far exceeding the capacity for human monitoring. This presents a critical challenge for public safety and security, as the timely detection of anomalous or criminal events is crucial for effective response and prevention. The ability for an embodied agent to recognize unexpected events is fundamentally tied to its capacity for spatial reasoning. This paper investigates the spatial reasoning of vision-l"
+    },
+    {
+      "title": "VISTA: Enhancing Visual Conditioning via Track-Following Preference Optimization in Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2602.05049v1",
+      "arxiv_id": "2602.05049v1",
+      "summary": "Vision-Language-Action (VLA) models have demonstrated strong performance across a wide range of robotic manipulation tasks. Despite the success, extending large pretrained Vision-Language Models (VLMs) to the action space can induce vision-action misalignment, where action predictions exhibit weak dependence on the current visual state, leading to unreliable action outputs. In this work, we study VLA models through the lens of visual conditioning and empirically show that successful rollouts con"
+    },
+    {
+      "title": "Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2603.15618v2",
+      "arxiv_id": "2603.15618v2",
+      "summary": "Vision-Language-Action (VLA) models have recently emerged as a promising paradigm for robotic manipulation, in which reliable action prediction critically depends on accurately interpreting and integrating visual observations conditioned on language instructions. Although recent works have sought to enhance the visual capabilities of VLA models, most approaches treat the LLM backbone as a black box, providing limited insight into how visual information is grounded into action generation. Therefo"
+    },
+    {
+      "title": "Weakly-Supervised Action Localization by Generative Attention Modeling",
+      "url": "http://arxiv.org/abs/2003.12424v2",
+      "arxiv_id": "2003.12424v2",
+      "summary": "Weakly-supervised temporal action localization is a problem of learning an action localization model with only video-level action labeling available. The general framework largely relies on the classification activation, which employs an attention model to identify the action-related frames and then categorizes them into different classes. Such method results in the action-context confusion issue: context frames near action clips tend to be recognized as action frames themselves, since they are"
+    },
+    {
+      "title": "LangForce: Bayesian Decomposition of Vision Language Action Models via Latent Action Queries",
+      "url": "http://arxiv.org/abs/2601.15197v5",
+      "arxiv_id": "2601.15197v5",
+      "summary": "Vision-Language-Action (VLA) models have shown promise in robot manipulation but often struggle to generalize to new instructions or complex multi-task scenarios. We identify a critical pathology in current training paradigms where goal-driven data collection creates a dataset bias. In such datasets, language instructions are highly predictable from visual observations alone, causing the conditional mutual information between instructions and actions to vanish, a phenomenon we term Information C"
+    },
+    {
+      "title": "Vision and Inertial Sensing Fusion for Human Action Recognition : A Review",
+      "url": "http://arxiv.org/abs/2008.00380v1",
+      "arxiv_id": "2008.00380v1",
+      "summary": "Human action recognition is used in many applications such as video surveillance, human computer interaction, assistive living, and gaming. Many papers have appeared in the literature showing that the fusion of vision and inertial sensing improves recognition accuracies compared to the situations when each sensing modality is used individually. This paper provides a survey of the papers in which vision and inertial sensing are used simultaneously within a fusion framework in order to perform hum"
+    },
+    {
+      "title": "VITA: Vision-to-Action Flow Matching Policy",
+      "url": "http://arxiv.org/abs/2507.13231v4",
+      "arxiv_id": "2507.13231v4",
+      "summary": "Conventional flow matching and diffusion-based policies sample via iterative denoising from standard noise distributions (e.g., Gaussian), and require conditioning modules to repeatedly incorporate visual information during the generative process, incurring substantial time and memory overhead. To reduce the complexity, we develop VITA, VIsion-To-Action policy, a noise-free and conditioning-free flow matching policy learning framework that directly flows from visual representations to latent act"
+    },
+    {
+      "title": "CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2411.19650v1",
+      "arxiv_id": "2411.19650v1",
+      "summary": "The advancement of large Vision-Language-Action (VLA) models has significantly improved robotic manipulation in terms of language-guided task execution and generalization to unseen scenarios. While existing VLAs adapted from pretrained large Vision-Language-Models (VLM) have demonstrated promising generalizability, their task performance is still unsatisfactory as indicated by the low tasks success rates in different environments. In this paper, we present a new advanced VLA architecture derived"
+    },
+    {
+      "title": "VLA-R: Vision-Language Action Retrieval toward Open-World End-to-End Autonomous Driving",
+      "url": "http://arxiv.org/abs/2511.12405v1",
+      "arxiv_id": "2511.12405v1",
+      "summary": "Exploring open-world situations in an end-to-end manner is a promising yet challenging task due to the need for strong generalization capabilities. In particular, end-to-end autonomous driving in unstructured outdoor environments often encounters conditions that were unfamiliar during training. In this work, we present Vision-Language Action Retrieval (VLA-R), an open-world end-to-end autonomous driving (OW-E2EAD) framework that integrates open-world perception with a novel vision-action retriev"
+    },
+    {
+      "title": "Action-conditioned video data improves predictability",
+      "url": "http://arxiv.org/abs/2404.05439v1",
+      "arxiv_id": "2404.05439v1",
+      "summary": "Long-term video generation and prediction remain challenging tasks in computer vision, particularly in partially observable scenarios where cameras are mounted on moving platforms. The interaction between observed image frames and the motion of the recording agent introduces additional complexities. To address these issues, we introduce the Action-Conditioned Video Generation (ACVG) framework, a novel approach that investigates the relationship between actions and generated image frames through"
+    },
+    {
+      "title": "HybridVLA: Collaborative Diffusion and Autoregression in a Unified Vision-Language-Action Model",
+      "url": "http://arxiv.org/abs/2503.10631v3",
+      "arxiv_id": "2503.10631v3",
+      "summary": "A fundamental objective of manipulation policy design is to endow robots to comprehend human instructions, reason about scene cues, and execute generalized actions in dynamic environments. Recent autoregressive vision-language-action (VLA) methods inherit common-sense reasoning capabilities from vision-language models (VLMs) for next action-token prediction. However, these methods quantize actions into discrete bins, which disrupts the continuity required for precise control. In contrast, existi"
+    },
+    {
+      "title": "From Spatial to Actions: Grounding Vision-Language-Action Model in Spatial Foundation Priors",
+      "url": "http://arxiv.org/abs/2510.17439v3",
+      "arxiv_id": "2510.17439v3",
+      "summary": "Existing vision-language-action (VLA) models act in 3D real-world but are typically built on 2D encoders, leaving a spatial reasoning gap that limits generalization and adaptability. Recent 3D integration techniques for VLAs either require specialized sensors and transfer poorly across modalities, or inject weak cues that lack geometry and degrade vision-language alignment. In this work, we introduce FALCON (From Spatial to Action), a novel paradigm that injects rich 3D spatial tokens into the a"
+    },
+    {
+      "title": "SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2602.04208v1",
+      "arxiv_id": "2602.04208v1",
+      "summary": "Vision-Language-Action (VLA) models have emerged as a promising paradigm for general-purpose robotic control, with test-time scaling (TTS) gaining attention to enhance robustness beyond training. However, existing TTS methods for VLAs require additional training, verifiers, and multiple forward passes, making them impractical for deployment. Moreover, they intervene only at action decoding while keeping visual representations fixed-insufficient under perceptual ambiguity, where reconsidering how"
+    },
+    {
+      "title": "DINO-CVA: A Multimodal Goal-Conditioned Vision-to-Action Model for Autonomous Catheter Navigation",
+      "url": "http://arxiv.org/abs/2510.17038v1",
+      "arxiv_id": "2510.17038v1",
+      "summary": "Cardiac catheterization remains a cornerstone of minimally invasive interventions, yet it continues to rely heavily on manual operation. Despite advances in robotic platforms, existing systems are predominantly follow-leader in nature, requiring continuous physician input and lacking intelligent autonomy. This dependency contributes to operator fatigue, more radiation exposure, and variability in procedural outcomes. This work moves towards autonomous catheter navigation by introducing DINO-CVA,"
+    },
+    {
+      "title": "Human Action Recognition: Pose-based Attention draws focus to Hands",
+      "url": "http://arxiv.org/abs/1712.08002v1",
+      "arxiv_id": "1712.08002v1",
+      "summary": "We propose a new spatio-temporal attention based mechanism for human action recognition able to automatically attend to the hands most involved into the studied action and detect the most discriminative moments in an action. Attention is handled in a recurrent manner employing Recurrent Neural Network (RNN) and is fully-differentiable. In contrast to standard soft-attention based mechanisms, our approach does not use the hidden RNN state as input to the attention model. Instead, attention distri"
+    },
+    {
+      "title": "Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy",
+      "url": "http://arxiv.org/abs/2503.19757v2",
+      "arxiv_id": "2503.19757v2",
+      "summary": "While recent vision-language-action models trained on diverse robot datasets exhibit promising generalization capabilities with limited in-domain data, their reliance on compact action heads to predict discretized or continuous actions constrains adaptability to heterogeneous action spaces. We present Dita, a scalable framework that leverages Transformer architectures to directly denoise continuous action sequences through a unified multimodal diffusion process. Departing from prior methods that"
+    },
+    {
+      "title": "CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games",
+      "url": "http://arxiv.org/abs/2503.09527v2",
+      "arxiv_id": "2503.09527v2",
+      "summary": "Recent advances in Vision-Language-Action models (VLAs) have expanded the capabilities of embodied intelligence. However, significant challenges remain in real-time decision-making in complex 3D environments, which demand second-level responses, high-resolution perception, and tactical reasoning under dynamic conditions. To advance the field, we introduce CombatVLA, an efficient VLA model optimized for combat tasks in 3D action role-playing games(ARPGs). Specifically, our CombatVLA is a 3B model"
+    },
+    {
+      "title": "F1: A Vision-Language-Action Model Bridging Understanding and Generation to Actions",
+      "url": "http://arxiv.org/abs/2509.06951v2",
+      "arxiv_id": "2509.06951v2",
+      "summary": "Executing language-conditioned tasks in dynamic visual environments remains a central challenge in embodied AI. Existing Vision-Language-Action (VLA) models predominantly adopt reactive state-to-action mappings, often leading to short-sighted behaviors and poor robustness in dynamic scenes. In this paper, we introduce F1, a pretrained VLA framework which integrates the visual foresight generation into decision-making pipeline. F1 adopts a Mixture-of-Transformer architecture with dedicated module"
+    },
+    {
+      "title": "Continuous Vision-Language-Action Co-Learning with Semantic-Physical Alignment for Behavioral Cloning",
+      "url": "http://arxiv.org/abs/2511.14396v5",
+      "arxiv_id": "2511.14396v5",
+      "summary": "Language-conditioned manipulation facilitates human-robot interaction via behavioral cloning (BC), which learns control policies from human demonstrations and serves as a cornerstone of embodied AI. Overcoming compounding errors in sequential action decisions remains a central challenge to improving BC performance. Existing approaches mitigate compounding errors through data augmentation, expressive representation, or temporal abstraction. However, they suffer from physical discontinuities and s"
+    },
+    {
+      "title": "Towards the Vision-Sound-Language-Action Paradigm: The HEAR Framework for Sound-Centric Manipulation",
+      "url": "http://arxiv.org/abs/2603.16086v1",
+      "arxiv_id": "2603.16086v1",
+      "summary": "While recent Vision-Language-Action (VLA) models have begun to incorporate audio, they typically treat sound as static pre-execution prompts or focus exclusively on human speech. This leaves a significant gap in real-time, sound-centric manipulation where fleeting environmental acoustics provide critical state verification during task execution. Consequently, key sounds are easily missed due to low-frequency updates or system latency. This problem is exacerbated by action chunking with open-loop"
+    },
+    {
+      "title": "Vision and Intention Boost Large Language Model in Long-Term Action Anticipation",
+      "url": "http://arxiv.org/abs/2505.01713v1",
+      "arxiv_id": "2505.01713v1",
+      "summary": "Long-term action anticipation (LTA) aims to predict future actions over an extended period. Previous approaches primarily focus on learning exclusively from video data but lack prior knowledge. Recent researches leverage large language models (LLMs) by utilizing text-based inputs which suffer severe information loss. To tackle these limitations single-modality methods face, we propose a novel Intention-Conditioned Vision-Language (ICVL) model in this study that fully leverages the rich semantic"
+    },
+    {
+      "title": "Explainable Adversarial-Robust Vision-Language-Action Model for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2512.11865v1",
+      "arxiv_id": "2512.11865v1",
+      "summary": "Smart farming has emerged as a key technology for advancing modern agriculture through automation and intelligent control. However, systems relying on RGB cameras for perception and robotic manipulators for control, common in smart farming, are vulnerable to photometric perturbations such as hue, illumination, and noise changes, which can cause malfunction under adversarial attacks. To address this issue, we propose an explainable adversarial-robust Vision-Language-Action model based on the Open"
+    },
+    {
+      "title": "Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy",
+      "url": "http://arxiv.org/abs/2512.11218v1",
+      "arxiv_id": "2512.11218v1",
+      "summary": "The pursuit of out-of-distribution generalization in Vision-Language-Action (VLA) models is often hindered by catastrophic forgetting of the Vision-Language Model (VLM) backbone during fine-tuning. While co-training with external reasoning data helps, it requires experienced tuning and data-related overhead. Beyond such external dependencies, we identify an intrinsic cause within VLA datasets: modality imbalance, where language diversity is much lower than visual and action diversity. This imbal"
+    },
+    {
+      "title": "Sparse resultant based minimal solvers in computer vision and their connection with the action matrix",
+      "url": "http://arxiv.org/abs/2301.06443v2",
+      "arxiv_id": "2301.06443v2",
+      "summary": "Many computer vision applications require robust and efficient estimation of camera geometry from a minimal number of input data measurements, i.e., solving minimal problems in a RANSAC framework. Minimal problems are usually formulated as complex systems of sparse polynomials. The systems usually are overdetermined and consist of polynomials with algebraically constrained coefficients. Most state-of-the-art efficient polynomial solvers are based on the action matrix method that has been automat"
+    },
+    {
+      "title": "ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning",
+      "url": "http://arxiv.org/abs/2507.16815v2",
+      "arxiv_id": "2507.16815v2",
+      "summary": "Vision-language-action (VLA) reasoning tasks require agents to interpret multimodal instructions, perform long-horizon planning, and act adaptively in dynamic environments. Existing approaches typically train VLA models in an end-to-end fashion, directly mapping inputs to actions without explicit reasoning, which hinders their ability to plan over multiple steps or adapt to complex task variations. In this paper, we propose ThinkAct, a dual-system framework that bridges high-level reasoning with"
+    }
+  ],
+  "failure recovery robot": [
+    {
+      "title": "RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning",
+      "url": "http://arxiv.org/abs/2409.14674v1",
+      "arxiv_id": "2409.14674v1",
+      "summary": "Developing robust and correctable visuomotor policies for robotic manipulation is challenging due to the lack of self-recovery mechanisms from failures and the limitations of simple language instructions in guiding robot actions. To address these issues, we propose a scalable data generation pipeline that automatically augments expert demonstrations with failure recovery trajectories and fine-grained language annotations for training. We then introduce Rich languAge-guided failure reCovERy (RACE"
+    },
+    {
+      "title": "Enabling Failure Recovery for On-The-Move Mobile Manipulation",
+      "url": "http://arxiv.org/abs/2305.08351v1",
+      "arxiv_id": "2305.08351v1",
+      "summary": "We present a robot base placement and control method that enables a mobile manipulator to gracefully recover from manipulation failures while performing tasks on-the-move. A mobile manipulator in motion has a limited window to complete a task, unlike when stationary where it can make repeated attempts until successful. Existing approaches to manipulation on-the-move are typically based on open-loop execution of planned trajectories which does not allow the base controller to react to manipulatio"
+    },
+    {
+      "title": "Failure-Aware RL: Reliable Offline-to-Online Reinforcement Learning with Self-Recovery for Real-World Manipulation",
+      "url": "http://arxiv.org/abs/2601.07821v1",
+      "arxiv_id": "2601.07821v1",
+      "summary": "Post-training algorithms based on deep reinforcement learning can push the limits of robotic models for specific objectives, such as generalizability, accuracy, and robustness. However, Intervention-requiring Failures (IR Failures) (e.g., a robot spilling water or breaking fragile glass) during real-world exploration happen inevitably, hindering the practical deployment of such a paradigm. To tackle this, we introduce Failure-Aware Offline-to-Online Reinforcement Learning (FARL), a new paradigm"
+    },
+    {
+      "title": "A Failure Identification and Recovery Framework for a Planar Reconfigurable Cable Driven Parallel Robot",
+      "url": "http://arxiv.org/abs/2209.01260v1",
+      "arxiv_id": "2209.01260v1",
+      "summary": "In cable driven parallel robots (CDPRs), a single cable malfunction usually induces complete failure of the entire robot. However, the lost static workspace (due to failure) can often be recovered through reconfiguration of the cable attachment points on the frame. This capability is introduced by adding kinematic redundancies to the robot in the form of moving linear sliders that are manipulated in a real-time redundancy resolution controller. The presented work combines this controller with an"
+    },
+    {
+      "title": "A Human-in-the-Loop Confidence-Aware Failure Recovery Framework for Modular Robot Policies",
+      "url": "http://arxiv.org/abs/2602.10289v2",
+      "arxiv_id": "2602.10289v2",
+      "summary": "Robots operating in unstructured human environments inevitably encounter failures, especially in robot caregiving scenarios. While humans can often help robots recover, excessive or poorly targeted queries impose unnecessary cognitive and physical workload on the human partner. We present a human-in-the-loop failure-recovery framework for modular robotic policies, where a policy is composed of distinct modules such as perception, planning, and control, any of which may fail and often require dif"
+    },
+    {
+      "title": "Automating Robot Failure Recovery Using Vision-Language Models With Optimized Prompts",
+      "url": "http://arxiv.org/abs/2409.03966v1",
+      "arxiv_id": "2409.03966v1",
+      "summary": "Current robot autonomy struggles to operate beyond the assumed Operational Design Domain (ODD), the specific set of conditions and environments in which the system is designed to function, while the real-world is rife with uncertainties that may lead to failures. Automating recovery remains a significant challenge. Traditional methods often rely on human intervention to manually address failures or require exhaustive enumeration of failure cases and the design of specific recovery policies for e"
+    },
+    {
+      "title": "Adaptable Recovery Behaviors in Robotics: A Behavior Trees and Motion Generators(BTMG) Approach for Failure Management",
+      "url": "http://arxiv.org/abs/2404.06129v2",
+      "arxiv_id": "2404.06129v2",
+      "summary": "In dynamic operational environments, particularly in collaborative robotics, the inevitability of failures necessitates robust and adaptable recovery strategies. Traditional automated recovery strategies, while effective for predefined scenarios, often lack the flexibility required for on-the-fly task management and adaptation to expected failures. Addressing this gap, we propose a novel approach that models recovery behaviors as adaptable robotic skills, leveraging the Behavior Trees and Motion"
+    },
+    {
+      "title": "Automatic Failure Recovery for End-User Programs on Service Mobile Robots",
+      "url": "http://arxiv.org/abs/1909.02778v1",
+      "arxiv_id": "1909.02778v1",
+      "summary": "For service mobile robots to be most effective, it must be possible for non-experts and even end-users to program them to do new tasks. Regardless of the programming method (e.g., by demonstration or traditional programming), robot task programs are challenging to write, because they rely on multiple actions to succeed, including human-robot interactions. Unfortunately, interactions are prone to fail, because a human may perform the wrong action (e.g., if the robot's request is not clear). Moreo"
+    },
+    {
+      "title": "RFM-HRI : A Multimodal Dataset of Medical Robot Failure, User Reaction and Recovery Preferences for Item Retrieval Tasks",
+      "url": "http://arxiv.org/abs/2603.05641v1",
+      "arxiv_id": "2603.05641v1",
+      "summary": "While robots deployed in real-world environments inevitably experience interaction failures, understanding how users respond through verbal and non-verbal behaviors remains under-explored in human-robot interaction (HRI). This gap is particularly significant in healthcare-inspired settings, where interaction failures can directly affect task performance and user trust. We present the Robot Failures in Medical HRI (RFM-HRI) Dataset, a multimodal dataset capturing dyadic interactions between human"
+    },
+    {
+      "title": "Adaptive Compliant Robot Control with Failure Recovery for Object Press-Fitting",
+      "url": "http://arxiv.org/abs/2307.08274v1",
+      "arxiv_id": "2307.08274v1",
+      "summary": "Loading of shipping containers for dairy products often includes a press-fit task, which involves manually stacking milk cartons in a container without using pallets or packaging. Automating this task with a mobile manipulator can reduce worker strain, and also enhance the efficiency and safety of the container loading process. This paper proposes an approach called Adaptive Compliant Control with Integrated Failure Recovery (ACCIFR), which enables a mobile manipulator to reliably perform the pr"
+    },
+    {
+      "title": "Robust and Resilient Soft Robotic Object Insertion with Compliance-Enabled Contact Formation and Failure Recovery",
+      "url": "http://arxiv.org/abs/2509.17666v1",
+      "arxiv_id": "2509.17666v1",
+      "summary": "Object insertion tasks are prone to failures under pose uncertainties and environmental variations, traditionally requiring manual finetuning or controller retraining. We present a novel approach for robust and resilient object insertion using a passively compliant soft wrist that enables safe contact absorption through large deformations, without high-frequency control or force sensing. Our method structures insertion as compliance-enabled contact formations, sequential contact states that prog"
+    },
+    {
+      "title": "Elly: A Real-Time Failure Recovery and Data Collection System for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2208.11845v1",
+      "arxiv_id": "2208.11845v1",
+      "summary": "Even the most robust autonomous behaviors can fail. The goal of this research is to both recover and collect data from failures, during autonomous task execution, so they can be prevented in the future. We propose haptic intervention for real-time failure recovery and data collection. Elly is a system that allows for seamless transitions between autonomous robot behaviors and human intervention while collecting sensory information from the human's recovery strategy. The system and our design cho"
+    },
+    {
+      "title": "Explainable AI for Robot Failures: Generating Explanations that Improve User Assistance in Fault Recovery",
+      "url": "http://arxiv.org/abs/2101.01625v1",
+      "arxiv_id": "2101.01625v1",
+      "summary": "With the growing capabilities of intelligent systems, the integration of robots in our everyday life is increasing. However, when interacting in such complex human environments, the occasional failure of robotic systems is inevitable. The field of explainable AI has sought to make complex-decision making systems more interpretable but most existing techniques target domain experts. On the contrary, in many failure cases, robots will require recovery assistance from non-expert users. In this work"
+    },
+    {
+      "title": "Gazing at Failure: Investigating Human Gaze in Response to Robot Failure in Collaborative Tasks",
+      "url": "http://arxiv.org/abs/2502.16899v1",
+      "arxiv_id": "2502.16899v1",
+      "summary": "Robots are prone to making errors, which can negatively impact their credibility as teammates during collaborative tasks with human users. Detecting and recovering from these failures is crucial for maintaining effective level of trust from users. However, robots may fail without being aware of it. One way to detect such failures could be by analysing humans' non-verbal behaviours and reactions to failures. This study investigates how human gaze dynamics can signal a robot's failure and examines"
+    },
+    {
+      "title": "Few common failure cases in mobile robots",
+      "url": "http://arxiv.org/abs/1508.03000v1",
+      "arxiv_id": "1508.03000v1",
+      "summary": "A mobile robot deployed for remote inspection, surveying or rescue missions can fail due to various possibilities and can be hardware or software related. These failure scenarios necessitate manual recovery (self-rescue) of the robot from the environment. It would bring unforeseen challenges to recover the mobile robot if the environment where it was deployed had hazardous or harmful conditions (e.g. ionizing radiations). While it is not fully possible to predict all the failures in the robot, f"
+    },
+    {
+      "title": "STAR: A Foundation Model-driven Framework for Robust Task Planning and Failure Recovery in Robotic Systems",
+      "url": "http://arxiv.org/abs/2503.06060v1",
+      "arxiv_id": "2503.06060v1",
+      "summary": "Modern robotic systems, deployed across domains from industrial automation to domestic assistance, face a critical challenge: executing tasks with precision and adaptability in dynamic, unpredictable environments. To address this, we propose STAR (Smart Task Adaptation and Recovery), a novel framework that synergizes Foundation Models (FMs) with dynamically expanding Knowledge Graphs (KGs) to enable resilient task planning and autonomous failure recovery. While FMs offer remarkable generalizatio"
+    },
+    {
+      "title": "Learning Actionable Manipulation Recovery via Counterfactual Failure Synthesis",
+      "url": "http://arxiv.org/abs/2603.13528v1",
+      "arxiv_id": "2603.13528v1",
+      "summary": "While recent foundation models have significantly advanced robotic manipulation, these systems still struggle to autonomously recover from execution errors. Current failure-learning paradigms rely on either costly and unsafe real-world data collection or simulator-based perturbations, which introduce a severe sim-to-real gap. Furthermore, existing visual analyzers predominantly output coarse, binary diagnoses rather than the executable, trajectory-level corrections required for actual recovery."
+    },
+    {
+      "title": "Recover: A Neuro-Symbolic Framework for Failure Detection and Recovery",
+      "url": "http://arxiv.org/abs/2404.00756v1",
+      "arxiv_id": "2404.00756v1",
+      "summary": "Recognizing failures during task execution and implementing recovery procedures is challenging in robotics. Traditional approaches rely on the availability of extensive data or a tight set of constraints, while more recent approaches leverage large language models (LLMs) to verify task steps and replan accordingly. However, these methods often operate offline, necessitating scene resets and incurring in high costs. This paper introduces Recover, a neuro-symbolic framework for online failure iden"
+    },
+    {
+      "title": "Design and Control of a Recovery System for Legged Robots",
+      "url": "http://arxiv.org/abs/2111.14972v1",
+      "arxiv_id": "2111.14972v1",
+      "summary": "This paper describes the design and control of a support and recovery system for use with planar legged robots. The system operates in three modes. First, it can be operated in a fully transparent mode where no forces are applied to the robot. In this mode, the system follows the robot closely to be able to quickly catch the robot if needed. Second, it can provide a vertical supportive force to assist a robot during operation. Third, it can catch the robot and pull it away from the ground after"
+    },
+    {
+      "title": "Motion Priority Optimization Framework towards Automated and Teleoperated Robot Cooperation in Industrial Recovery Scenarios",
+      "url": "http://arxiv.org/abs/2308.15044v2",
+      "arxiv_id": "2308.15044v2",
+      "summary": "In this study, we introduce an optimization framework aimed at enhancing the efficiency of motion priority design in scenarios involving automated and teleoperated robots within an industrial recovery context. The escalating utilization of industrial robots at manufacturing sites has been instrumental in mitigating human workload. Nevertheless, the challenge persists in achieving effective human-robot collaboration/cooperation where human workers and robots share a workspace for collaborative ta"
+    },
+    {
+      "title": "Expectations, Explanations, and Embodiment: Attempts at Robot Failure Recovery",
+      "url": "http://arxiv.org/abs/2504.07266v1",
+      "arxiv_id": "2504.07266v1",
+      "summary": "Expectations critically shape how people form judgments about robots, influencing whether they view failures as minor technical glitches or deal-breaking flaws. This work explores how high and low expectations, induced through brief video priming, affect user perceptions of robot failures and the utility of explanations in HRI. We conducted two online studies ($N=600$ total participants); each replicated two robots with different embodiments, Furhat and Pepper. In our first study, grounded in ex"
+    },
+    {
+      "title": "Explainable AI for System Failures: Generating Explanations that Improve Human Assistance in Fault Recovery",
+      "url": "http://arxiv.org/abs/2011.09407v2",
+      "arxiv_id": "2011.09407v2",
+      "summary": "With the growing capabilities of intelligent systems, the integration of artificial intelligence (AI) and robots in everyday life is increasing. However, when interacting in such complex human environments, the failure of intelligent systems, such as robots, can be inevitable, requiring recovery assistance from users. In this work, we develop automated, natural language explanations for failures encountered during an AI agents' plan execution. These explanations are developed with a focus of hel"
+    },
+    {
+      "title": "Human-in-the-Loop Failure Recovery with Adaptive Task Allocation",
+      "url": "http://arxiv.org/abs/2602.03603v1",
+      "arxiv_id": "2602.03603v1",
+      "summary": "Since the recent Covid-19 pandemic, mobile manipulators and humanoid assistive robots with higher levels of autonomy have increasingly been adopted for patient care and living assistance. Despite advancements in autonomy, these robots often struggle to perform reliably in dynamic and unstructured environments and require human intervention to recover from failures. Effective human-robot collaboration is essential to enable robots to receive assistance from the most competent operator, in order t"
+    },
+    {
+      "title": "FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2510.01642v2",
+      "arxiv_id": "2510.01642v2",
+      "summary": "Recent advances in robotic manipulation have integrated low-level robotic control into Vision-Language Models (VLMs), extending them into Vision-Language-Action (VLA) models. Although state-of-the-art VLAs achieve strong performance in downstream robotic applications, supported by large-scale crowd-sourced robot training data, they still inevitably encounter failures during execution. Enabling robots to reason and recover from unpredictable and abrupt failures remains a critical challenge. Exist"
+    },
+    {
+      "title": "Rapid Recovery from Robot Failures in Multi-Robot Visibility-Based Pursuit-Evasion",
+      "url": "http://arxiv.org/abs/2104.04109v1",
+      "arxiv_id": "2104.04109v1",
+      "summary": "This paper addresses the visibility-based pursuit-evasion problem where a team of pursuer robots operating in a two-dimensional polygonal space seek to establish visibility of an arbitrarily fast evader. This is a computationally challenging task for which the best known complete algorithm takes time doubly exponential in the number of robots. However, recent advances that utilize sampling-based methods have shown progress in generating feasible solutions. An aspect of this problem that has yet"
+    }
+  ],
+  "bimanual assembly": [
+    {
+      "title": "Building Gradient by Gradient: Decentralised Energy Functions for Bimanual Robot Assembly",
+      "url": "http://arxiv.org/abs/2510.04696v2",
+      "arxiv_id": "2510.04696v2",
+      "summary": "There are many challenges in bimanual assembly, including high-level sequencing, multi-robot coordination, and low-level, contact-rich operations such as component mating. Task and motion planning (TAMP) methods, while effective in this domain, may be prohibitively slow to converge when adapting to disturbances that require new task sequencing and optimisation. These events are common during tight-tolerance assembly, where difficult-to-model dynamics such as friction or deformation require rapid"
+    },
+    {
+      "title": "VT-Refine: Learning Bimanual Assembly with Visuo-Tactile Feedback via Simulation Fine-Tuning",
+      "url": "http://arxiv.org/abs/2510.14930v2",
+      "arxiv_id": "2510.14930v2",
+      "summary": "Humans excel at bimanual assembly tasks by adapting to rich tactile feedback -- a capability that remains difficult to replicate in robots through behavioral cloning alone, due to the suboptimality and limited diversity of human demonstrations. In this work, we present VT-Refine, a visuo-tactile policy learning framework that combines real-world demonstrations, high-fidelity tactile simulation, and reinforcement learning to tackle precise, contact-rich bimanual assembly. We begin by training a d"
+    },
+    {
+      "title": "BiAssemble: Learning Collaborative Affordance for Bimanual Geometric Assembly",
+      "url": "http://arxiv.org/abs/2506.06221v2",
+      "arxiv_id": "2506.06221v2",
+      "summary": "Shape assembly, the process of combining parts into a complete whole, is a crucial robotic skill with broad real-world applications. Among various assembly tasks, geometric assembly--where broken parts are reassembled into their original form (e.g., reconstructing a shattered bowl)--is particularly challenging. This requires the robot to recognize geometric cues for grasping, assembly, and subsequent bimanual collaborative manipulation on varied fragments. In this paper, we exploit the geometric"
+    },
+    {
+      "title": "Prompt-to-Product: Generative Assembly via Bimanual Manipulation",
+      "url": "http://arxiv.org/abs/2508.21063v1",
+      "arxiv_id": "2508.21063v1",
+      "summary": "Creating assembly products demands significant manual effort and expert knowledge in 1) designing the assembly and 2) constructing the product. This paper introduces Prompt-to-Product, an automated pipeline that generates real-world assembly products from natural language prompts. Specifically, we leverage LEGO bricks as the assembly platform and automate the process of creating brick assembly structures. Given the user design requirements, Prompt-to-Product generates physically buildable brick"
+    },
+    {
+      "title": "Bimanual XR Specification of Relative and Absolute Assembly Hierarchies for Teleoperation",
+      "url": "http://arxiv.org/abs/2603.01495v1",
+      "arxiv_id": "2603.01495v1",
+      "summary": "We present a bimanual XR interaction approach for specifying remote assembly tasks as hierarchies of relative and absolute object constraints that specify high-level teleoperation goals for robots. Grabbing one object in each hand creates a constraint group (visualized as a hull) and groups can be nested into hierarchies. Each group can be relative (with a robot-specifiable 6DoF pose) or absolute (with an author-specified fixed 6DoF pose) in relation to its parent. A relative group specifies a s"
+    },
+    {
+      "title": "Blocks Assemble! Learning to Assemble with Large-Scale Structured Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2203.13733v2",
+      "arxiv_id": "2203.13733v2",
+      "summary": "Assembly of multi-part physical structures is both a valuable end product for autonomous robotics, as well as a valuable diagnostic task for open-ended training of embodied intelligent agents. We introduce a naturalistic physics-based environment with a set of connectable magnet blocks inspired by children's toy kits. The objective is to assemble blocks into a succession of target blueprints. Despite the simplicity of this objective, the compositional nature of building diverse blueprints from a"
+    },
+    {
+      "title": "A Framework for Fine Robotic Assembly",
+      "url": "http://arxiv.org/abs/1509.04806v1",
+      "arxiv_id": "1509.04806v1",
+      "summary": "Fine robotic assembly, in which the parts to be assembled are small and fragile and lie in an unstructured environment, is still out of reach of today's industrial robots. The main difficulties arise in the precise localization of the parts in an unstructured environment and the control of contact interactions. Our contribution in this paper is twofold. First, we propose a taxonomy of the manipulation primitives that are specifically involved in fine assembly. Such a taxonomy is crucial for desi"
+    },
+    {
+      "title": "SUBTA: A Framework for Supported User-Guided Bimanual Teleoperation in Structured Assembly",
+      "url": "http://arxiv.org/abs/2603.10459v1",
+      "arxiv_id": "2603.10459v1",
+      "summary": "In human-robot collaboration, shared autonomy enhances human performance through precise, intuitive support. Effective robotic assistance requires accurately inferring human intentions and understanding task structures to determine optimal support timing and methods. In this paper, we present SUBTA, a supported teleoperation system for bimanual assembly that couples learned intention estimation, scene-graph task planning, and context-dependent motion assists. We validate our approach through a u"
+    },
+    {
+      "title": "ALPHA-$α$ and Bi-ACT Are All You Need: Importance of Position and Force Information/Control for Imitation Learning of Unimanual and Bimanual Robotic Manipulation with Low-Cost System",
+      "url": "http://arxiv.org/abs/2411.09942v3",
+      "arxiv_id": "2411.09942v3",
+      "summary": "Autonomous manipulation in everyday tasks requires flexible action generation to handle complex, diverse real-world environments, such as objects with varying hardness and softness. Imitation Learning (IL) enables robots to learn complex tasks from expert demonstrations. However, a lot of existing methods rely on position/unilateral control, leaving challenges in tasks that require force information/control, like carefully grasping fragile or varying-hardness objects. As the need for diverse con"
+    },
+    {
+      "title": "A low-cost and lightweight 6 DoF bimanual arm for dynamic and contact-rich manipulation",
+      "url": "http://arxiv.org/abs/2502.16908v2",
+      "arxiv_id": "2502.16908v2",
+      "summary": "Dynamic and contact-rich object manipulation, such as striking, snatching, or hammering, remains challenging for robotic systems due to hardware limitations. Most existing robots are constrained by high-inertia design, limited compliance, and reliance on expensive torque sensors. To address this, we introduce ARMADA (Affordable Robot for Manipulation and Dynamic Actions), a 6 degrees-of-freedom bimanual robot designed for dynamic manipulation research. ARMADA combines low-inertia, back-drivable"
+    },
+    {
+      "title": "Collaborative Bimanual Manipulation Using Optimal Motion Adaptation and Interaction Control",
+      "url": "http://arxiv.org/abs/2206.00528v2",
+      "arxiv_id": "2206.00528v2",
+      "summary": "This work developed collaborative bimanual manipulation for reliable and safe human-robot collaboration, which allows remote and local human operators to work interactively for bimanual tasks. We proposed an optimal motion adaptation to retarget arbitrary commands from multiple human operators into feasible control references. The collaborative manipulation framework has three main modules: (1) contact force modulation for compliant physical interactions with objects via admittance control; (2)"
+    },
+    {
+      "title": "A Double Jaw Hand Designed for Multi-object Assembly",
+      "url": "http://arxiv.org/abs/1807.11345v1",
+      "arxiv_id": "1807.11345v1",
+      "summary": "This paper presents a double jaw hand for industrial assembly. The hand comprises two orthogonal parallel grippers with different mechanisms. The inner gripper is made of a crank-slider mechanism which is compact and able to firmly hold objects like shafts. The outer gripper is made of a parallelogram that has large stroke to hold big objects like pulleys. The two grippers are connected by a prismatic joint along the hand's approaching vector. The hand is able to hold two objects and perform in-"
+    },
+    {
+      "title": "DemoBot: Efficient Learning of Bimanual Manipulation with Dexterous Hands From Third-Person Human Videos",
+      "url": "http://arxiv.org/abs/2601.01651v1",
+      "arxiv_id": "2601.01651v1",
+      "summary": "This work presents DemoBot, a learning framework that enables a dual-arm, multi-finger robotic system to acquire complex manipulation skills from a single unannotated RGB-D video demonstration. The method extracts structured motion trajectories of both hands and objects from raw video data. These trajectories serve as motion priors for a novel reinforcement learning (RL) pipeline that learns to refine them through contact-rich interactions, thereby eliminating the need to learn from scratch. To"
+    },
+    {
+      "title": "RaC: Robot Learning for Long-Horizon Tasks by Scaling Recovery and Correction",
+      "url": "http://arxiv.org/abs/2509.07953v1",
+      "arxiv_id": "2509.07953v1",
+      "summary": "Modern paradigms for robot imitation train expressive policy architectures on large amounts of human demonstration data. Yet performance on contact-rich, deformable-object, and long-horizon tasks plateau far below perfect execution, even with thousands of expert demonstrations. This is due to the inefficiency of existing ``expert'' data collection procedures based on human teleoperation. To address this issue, we introduce RaC, a new phase of training on human-in-the-loop rollouts after imitatio"
+    },
+    {
+      "title": "YOR: Your Own Mobile Manipulator for Generalizable Robotics",
+      "url": "http://arxiv.org/abs/2602.11150v1",
+      "arxiv_id": "2602.11150v1",
+      "summary": "Recent advances in robot learning have generated significant interest in capable platforms that may eventually approach human-level competence. This interest, combined with the commoditization of actuators, has propelled growth in low-cost robotic platforms. However, the optimal form factor for mobile manipulation, especially on a budget, remains an open question. We introduce YOR, an open-source, low-cost mobile manipulator that integrates an omnidirectional base, a telescopic vertical lift, an"
+    },
+    {
+      "title": "Echo: An Open-Source, Low-Cost Teleoperation System with Force Feedback for Dataset Collection in Robot Learning",
+      "url": "http://arxiv.org/abs/2504.07939v1",
+      "arxiv_id": "2504.07939v1",
+      "summary": "In this article, we propose Echo, a novel joint-matching teleoperation system designed to enhance the collection of datasets for manual and bimanual tasks. Our system is specifically tailored for controlling the UR manipulator and features a custom controller with force feedback and adjustable sensitivity modes, enabling precise and intuitive operation. Additionally, Echo integrates a user-friendly dataset recording interface, simplifying the process of collecting high-quality training data for"
+    },
+    {
+      "title": "Graph-Fused Vision-Language-Action for Policy Reasoning in Multi-Arm Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2509.07957v1",
+      "arxiv_id": "2509.07957v1",
+      "summary": "Acquiring dexterous robotic skills from human video demonstrations remains a significant challenge, largely due to conventional reliance on low-level trajectory replication, which often fails to generalize across varying objects, spatial layouts, and manipulator configurations. To address this limitation, we introduce Graph-Fused Vision-Language-Action (GF-VLA), a unified framework that enables dual-arm robotic systems to perform task-level reasoning and execution directly from RGB-D human demon"
+    },
+    {
+      "title": "Information-Theoretic Graph Fusion with Vision-Language-Action Model for Policy Reasoning and Dual Robotic Control",
+      "url": "http://arxiv.org/abs/2508.05342v2",
+      "arxiv_id": "2508.05342v2",
+      "summary": "Teaching robots dexterous skills from human videos remains challenging due to the reliance on low-level trajectory imitation, which fails to generalize across object types, spatial layouts, and manipulator configurations. We propose Graph-Fused Vision-Language-Action (GF-VLA), a framework that enables dual-arm robotic systems to perform task-level reasoning and execution directly from RGB and Depth human demonstrations. GF-VLA first extracts Shannon-information-based cues to identify hands and o"
+    },
+    {
+      "title": "Understanding Spatio-Temporal Relations in Human-Object Interaction using Pyramid Graph Convolutional Network",
+      "url": "http://arxiv.org/abs/2410.07912v1",
+      "arxiv_id": "2410.07912v1",
+      "summary": "Human activities recognition is an important task for an intelligent robot, especially in the field of human-robot collaboration, it requires not only the label of sub-activities but also the temporal structure of the activity. In order to automatically recognize both the label and the temporal structure in sequence of human-object interaction, we propose a novel Pyramid Graph Convolutional Network (PGCN), which employs a pyramidal encoder-decoder architecture consisting of an attention based gr"
+    },
+    {
+      "title": "Haptic Feedback of Tool Vibrations Facilitates Telerobotic Construction",
+      "url": "http://arxiv.org/abs/2302.00741v1",
+      "arxiv_id": "2302.00741v1",
+      "summary": "Telerobotics has shown promise in helping workers safely manipulate building components on construction sites; however, its primary reliance on visual feedback limits efficiency in situations with stiff contact or poor visibility. Reliable and economical haptic feedback could fill this perception gap and facilitate construction activities. Thus, we designed an audio-based haptic feedback system that measures the vibrations experienced by the robot tools and enables the operator to feel them in r"
+    },
+    {
+      "title": "Benchmarking Affordance Generalization with BusyBox",
+      "url": "http://arxiv.org/abs/2602.05441v1",
+      "arxiv_id": "2602.05441v1",
+      "summary": "Vision-Language-Action (VLA) models have been attracting the attention of researchers and practitioners thanks to their promise of generalization. Although single-task policies still offer competitive performance, VLAs are increasingly able to handle commands and environments unseen in their training set. While generalization in vision and language space is undoubtedly important for robust versatile behaviors, a key meta-skill VLAs need to possess is affordance generalization -- the ability to m"
+    },
+    {
+      "title": "VLM-SFD: VLM-Assisted Siamese Flow Diffusion Framework for Dual-Arm Cooperative Manipulation",
+      "url": "http://arxiv.org/abs/2506.13428v2",
+      "arxiv_id": "2506.13428v2",
+      "summary": "Dual-arm cooperative manipulation holds great promise for tackling complex real-world tasks that demand seamless coordination and adaptive dynamics. Despite substantial progress in learning-based motion planning, most approaches struggle to generalize across diverse manipulation tasks and adapt to dynamic, unstructured environments, particularly in scenarios involving interactions between two objects such as assembly, tool use, and bimanual grasping. To address these challenges, we introduce a n"
+    }
+  ],
+  "partial observability robot": [
+    {
+      "title": "Belief-Grounded Networks for Accelerated Robot Learning under Partial Observability",
+      "url": "http://arxiv.org/abs/2010.09170v5",
+      "arxiv_id": "2010.09170v5",
+      "summary": "Many important robotics problems are partially observable in the sense that a single visual or force-feedback measurement is insufficient to reconstruct the state. Standard approaches involve learning a policy over beliefs or observation-action histories. However, both of these have drawbacks; it is expensive to track the belief online, and it is hard to learn policies directly over histories. We propose a method for policy learning under partial observability called the Belief-Grounded Network"
+    },
+    {
+      "title": "Leveraging Fully Observable Policies for Learning under Partial Observability",
+      "url": "http://arxiv.org/abs/2211.01991v2",
+      "arxiv_id": "2211.01991v2",
+      "summary": "Reinforcement learning in partially observable domains is challenging due to the lack of observable state information. Thankfully, learning offline in a simulator with such state information is often possible. In particular, we propose a method for partially observable reinforcement learning that uses a fully observable policy (which we call a state expert) during offline training to improve online performance. Based on Soft Actor-Critic (SAC), our agent balances performing actions similar to th"
+    },
+    {
+      "title": "Reasoning with Scene Graphs for Robot Planning under Partial Observability",
+      "url": "http://arxiv.org/abs/2202.10432v1",
+      "arxiv_id": "2202.10432v1",
+      "summary": "Robot planning in partially observable domains is difficult, because a robot needs to estimate the current state and plan actions at the same time. When the domain includes many objects, reasoning about the objects and their relationships makes robot planning even more difficult. In this paper, we develop an algorithm called scene analysis for robot planning (SARP) that enables robots to reason with visual contextual information toward achieving long-term goals under uncertainty. SARP constructs"
+    },
+    {
+      "title": "Equivariant Reinforcement Learning under Partial Observability",
+      "url": "http://arxiv.org/abs/2408.14336v1",
+      "arxiv_id": "2408.14336v1",
+      "summary": "Incorporating inductive biases is a promising approach for tackling challenging robot learning domains with sample-efficient solutions. This paper identifies partially observable domains where symmetries can be a useful inductive bias for efficient learning. Specifically, by encoding the equivariance regarding specific group symmetries into the neural networks, our actor-critic reinforcement learning agents can reuse solutions in the past for related scenarios. Consequently, our equivariant agen"
+    },
+    {
+      "title": "Game-Theoretic Modeling of Human Adaptation in Human-Robot Collaboration",
+      "url": "http://arxiv.org/abs/1701.07790v2",
+      "arxiv_id": "1701.07790v2",
+      "summary": "In human-robot teams, humans often start with an inaccurate model of the robot capabilities. As they interact with the robot, they infer the robot's capabilities and partially adapt to the robot, i.e., they might change their actions based on the observed outcomes and the robot's actions, without replicating the robot's policy. We present a game-theoretic model of human partial adaptation to the robot, where the human responds to the robot's actions by maximizing a reward function that changes s"
+    },
+    {
+      "title": "Partially Observable Markov Decision Processes (POMDPs) and Robotics",
+      "url": "http://arxiv.org/abs/2107.07599v1",
+      "arxiv_id": "2107.07599v1",
+      "summary": "Planning under uncertainty is critical to robotics. The Partially Observable Markov Decision Process (POMDP) is a mathematical framework for such planning problems. It is powerful due to its careful quantification of the non-deterministic effects of actions and partial observability of the states. But precisely because of this, POMDP is notorious for its high computational complexity and deemed impractical for robotics. However, since early 2000, POMDPs solving capabilities have advanced tremend"
+    },
+    {
+      "title": "Stochastic Motion Planning under Partial Observability for Mobile Robots with Continuous Range Measurements",
+      "url": "http://arxiv.org/abs/2011.11836v2",
+      "arxiv_id": "2011.11836v2",
+      "summary": "In this paper, we address the problem of stochastic motion planning under partial observability, more specifically, how to navigate a mobile robot equipped with continuous range sensors such as LIDAR. In contrast to many existing robotic motion planning methods, we explicitly consider the uncertainty of the robot state by modeling the system as a POMDP. Recent work on general purpose POMDP solvers is typically limited to discrete observation spaces, and does not readily apply to the proposed pro"
+    },
+    {
+      "title": "Language-guided Semantic Mapping and Mobile Manipulation in Partially Observable Environments",
+      "url": "http://arxiv.org/abs/1910.10034v1",
+      "arxiv_id": "1910.10034v1",
+      "summary": "Recent advances in data-driven models for grounded language understanding have enabled robots to interpret increasingly complex instructions. Two fundamental limitations of these methods are that most require a full model of the environment to be known a priori, and they attempt to reason over a world representation that is flat and unnecessarily detailed, which limits scalability. Recent semantic mapping methods address partial observability by exploiting language as a sensor to infer a distrib"
+    },
+    {
+      "title": "Shared-Control Teleoperation Paradigms on a Soft Growing Robot Manipulator",
+      "url": "http://arxiv.org/abs/2108.00677v2",
+      "arxiv_id": "2108.00677v2",
+      "summary": "Semi-autonomous telerobotic systems allow both humans and robots to exploit their strengths, while enabling personalized execution of a task. However, for new soft robots with degrees of freedom dissimilar to those of human operators, it is unknown how the control of a task should be divided between the human and robot. This work presents a set of interaction paradigms between a human and a soft growing robot manipulator, and demonstrates them in both real and simulated scenarios. The robot can"
+    },
+    {
+      "title": "Optimal sensor deception in stochastic environments with partial observability to mislead a robot to a decoy goal",
+      "url": "http://arxiv.org/abs/2503.05972v1",
+      "arxiv_id": "2503.05972v1",
+      "summary": "Deception is a common strategy adapted by autonomous systems in adversarial settings. Existing deception methods primarily focus on increasing opacity or misdirecting agents away from their goal or itinerary. In this work, we propose a deception problem aiming to mislead the robot towards a decoy goal through altering sensor events under a constrained budget of alteration. The environment along with the robot's interaction with it is modeled as a Partially Observable Markov Decision Process (POM"
+    },
+    {
+      "title": "Human-Robot Mutual Adaptation in Shared Autonomy",
+      "url": "http://arxiv.org/abs/1701.07851v1",
+      "arxiv_id": "1701.07851v1",
+      "summary": "Shared autonomy integrates user input with robot autonomy in order to control a robot and help the user to complete a task. Our work aims to improve the performance of such a human-robot team: the robot tries to guide the human towards an effective strategy, sometimes against the human's own preference, while still retaining his trust. We achieve this through a principled human-robot mutual adaptation formalism. We integrate a bounded-memory adaptation model of the human into a partially observa"
+    },
+    {
+      "title": "Offline Risk-sensitive RL with Partial Observability to Enhance Performance in Human-Robot Teaming",
+      "url": "http://arxiv.org/abs/2402.05703v1",
+      "arxiv_id": "2402.05703v1",
+      "summary": "The integration of physiological computing into mixed-initiative human-robot interaction systems offers valuable advantages in autonomous task allocation by incorporating real-time features as human state observations into the decision-making system. This approach may alleviate the cognitive load on human operators by intelligently allocating mission tasks between agents. Nevertheless, accommodating a diverse pool of human participants with varying physiological and behavioral measurements prese"
+    },
+    {
+      "title": "Trust-Aware Decision Making for Human-Robot Collaboration: Model Learning and Planning",
+      "url": "http://arxiv.org/abs/1801.04099v3",
+      "arxiv_id": "1801.04099v3",
+      "summary": "Trust in autonomy is essential for effective human-robot collaboration and user adoption of autonomous systems such as robot assistants. This paper introduces a computational model which integrates trust into robot decision-making. Specifically, we learn from data a partially observable Markov decision process (POMDP) with human trust as a latent variable. The trust-POMDP model provides a principled approach for the robot to (i) infer the trust of a human teammate through interaction, (ii) reaso"
+    },
+    {
+      "title": "Bandit Submodular Maximization for Multi-Robot Coordination in Unpredictable and Partially Observable Environments",
+      "url": "http://arxiv.org/abs/2305.12795v2",
+      "arxiv_id": "2305.12795v2",
+      "summary": "We study the problem of multi-agent coordination in unpredictable and partially observable environments, that is, environments whose future evolution is unknown a priori and that can only be partially observed. We are motivated by the future of autonomy that involves multiple robots coordinating actions in dynamic, unstructured, and partially observable environments to complete complex tasks such as target tracking, environmental mapping, and area monitoring. Such tasks are often modeled as subm"
+    },
+    {
+      "title": "Robust Robotic Exploration and Mapping Using Generative Occupancy Map Synthesis",
+      "url": "http://arxiv.org/abs/2506.20049v2",
+      "arxiv_id": "2506.20049v2",
+      "summary": "We present a novel approach for enhancing robotic exploration by using generative occupancy mapping. We implement SceneSense, a diffusion model designed and trained for predicting 3D occupancy maps given partial observations. Our proposed approach probabilistically fuses these predictions into a running occupancy map in real-time, resulting in significant improvements in map quality and traversability. We deploy SceneSense on a quadruped robot and validate its performance with real-world experim"
+    },
+    {
+      "title": "Occlusion-Robust Multi-Sensory Posture Estimation in Physical Human-Robot Interaction",
+      "url": "http://arxiv.org/abs/2208.06494v1",
+      "arxiv_id": "2208.06494v1",
+      "summary": "3D posture estimation is important in analyzing and improving ergonomics in physical human-robot interaction and reducing the risk of musculoskeletal disorders. Vision-based posture estimation approaches are prone to sensor and model errors, as well as occlusion, while posture estimation solely from the interacting robot's trajectory suffers from ambiguous solutions. To benefit from the advantages of both approaches and improve upon their drawbacks, we introduce a low-cost, non-intrusive, and oc"
+    },
+    {
+      "title": "Robot Person Following Under Partial Occlusion",
+      "url": "http://arxiv.org/abs/2302.02121v2",
+      "arxiv_id": "2302.02121v2",
+      "summary": "Robot person following (RPF) is a capability that supports many useful human-robot-interaction (HRI) applications. However, existing solutions to person following often assume full observation of the tracked person. As a consequence, they cannot track the person reliably under partial occlusion where the assumption of full observation is not satisfied. In this paper, we focus on the problem of robot person following under partial occlusion caused by a limited field of view of a monocular camera."
+    },
+    {
+      "title": "Partially Observable Markov Decision Processes in Robotics: A Survey",
+      "url": "http://arxiv.org/abs/2209.10342v1",
+      "arxiv_id": "2209.10342v1",
+      "summary": "Noisy sensing, imperfect control, and environment changes are defining characteristics of many real-world robot tasks. The partially observable Markov decision process (POMDP) provides a principled mathematical framework for modeling and solving robot decision and control tasks under uncertainty. Over the last decade, it has seen many successful applications, spanning localization and navigation, search and tracking, autonomous driving, multi-robot systems, manipulation, and human-robot interact"
+    },
+    {
+      "title": "Efficient Model Learning for Human-Robot Collaborative Tasks",
+      "url": "http://arxiv.org/abs/1405.6341v1",
+      "arxiv_id": "1405.6341v1",
+      "summary": "We present a framework for learning human user models from joint-action demonstrations that enables the robot to compute a robust policy for a collaborative task with a human. The learning takes place completely automatically, without any human intervention. First, we describe the clustering of demonstrated action sequences into different human types using an unsupervised learning algorithm. These demonstrated sequences are also used by the robot to learn a reward function that is representative"
+    },
+    {
+      "title": "CableRobotGraphSim: A Graph Neural Network for Modeling Partially Observable Cable-Driven Robot Dynamics",
+      "url": "http://arxiv.org/abs/2602.21331v1",
+      "arxiv_id": "2602.21331v1",
+      "summary": "General-purpose simulators have accelerated the development of robots. Traditional simulators based on first-principles, however, typically require full-state observability or depend on parameter search for system identification. This work presents \\texttt{CableRobotGraphSim}, a novel Graph Neural Network (GNN) model for cable-driven robots that aims to address shortcomings of prior simulation solutions. By representing cable-driven robots as graphs, with the rigid-bodies as nodes and the cables"
+    },
+    {
+      "title": "Policies over Poses: Reinforcement Learning based Distributed Pose-Graph Optimization for Multi-Robot SLAM",
+      "url": "http://arxiv.org/abs/2510.22740v1",
+      "arxiv_id": "2510.22740v1",
+      "summary": "We consider the distributed pose-graph optimization (PGO) problem, which is fundamental in accurate trajectory estimation in multi-robot simultaneous localization and mapping (SLAM). Conventional iterative approaches linearize a highly non-convex optimization objective, requiring repeated solving of normal equations, which often converge to local minima and thus produce suboptimal estimates. We propose a scalable, outlier-robust distributed planar PGO framework using Multi-Agent Reinforcement Le"
+    },
+    {
+      "title": "Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response",
+      "url": "http://arxiv.org/abs/2312.11460v3",
+      "arxiv_id": "2312.11460v3",
+      "summary": "Robust locomotion control depends on accurate state estimations. However, the sensors of most legged robots can only provide partial and noisy observations, making the estimation particularly challenging, especially for external states like terrain frictions and elevation maps. Inspired by the classical Internal Model Control principle, we consider these external states as disturbances and introduce Hybrid Internal Model (HIM) to estimate them according to the response of the robot. The response"
+    },
+    {
+      "title": "Symmetry-aware Reinforcement Learning for Robotic Assembly under Partial Observability with a Soft Wrist",
+      "url": "http://arxiv.org/abs/2402.18002v2",
+      "arxiv_id": "2402.18002v2",
+      "summary": "This study tackles the representative yet challenging contact-rich peg-in-hole task of robotic assembly, using a soft wrist that can operate more safely and tolerate lower-frequency control signals than a rigid one. Previous studies often use a fully observable formulation, requiring external setups or estimators for the peg-to-hole pose. In contrast, we use a partially observable formulation and deep reinforcement learning from demonstrations to learn a memory-based agent that acts purely on ha"
+    },
+    {
+      "title": "Deep Visual Navigation under Partial Observability",
+      "url": "http://arxiv.org/abs/2109.07752v3",
+      "arxiv_id": "2109.07752v3",
+      "summary": "How can a robot navigate successfully in rich and diverse environments, indoors or outdoors, along office corridors or trails on the grassland, on the flat ground or the staircase? To this end, this work aims to address three challenges: (i) complex visual observations, (ii) partial observability of local visual sensing, and (iii) multimodal robot behaviors conditioned on both the local environment and the global navigation objective. We propose to train a neural network (NN) controller for loca"
+    },
+    {
+      "title": "Multiagent Rollout and Policy Iteration for POMDP with Application to Multi-Robot Repair Problems",
+      "url": "http://arxiv.org/abs/2011.04222v1",
+      "arxiv_id": "2011.04222v1",
+      "summary": "In this paper we consider infinite horizon discounted dynamic programming problems with finite state and control spaces, partial state observations, and a multiagent structure. We discuss and compare algorithms that simultaneously or sequentially optimize the agents' controls by using multistep lookahead, truncated rollout with a known base policy, and a terminal cost function approximation. Our methods specifically address the computational challenges of partially observable multiagent problems"
+    }
+  ]
+}

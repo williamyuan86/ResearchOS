@@ -1,0 +1,392 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_arxiv_2605_30834",
+    "paper_arxiv_2605_28726",
+    "paper_arxiv_2603_02115",
+    "paper_arxiv_2605_30484",
+    "paper_arxiv_2603_21669",
+    "paper_arxiv_2605_00159",
+    "paper_arxiv_2605_30671"
+  ],
+  "completed_paper_ids": [
+    "paper_arxiv_2605_30834",
+    "paper_arxiv_2605_28726",
+    "paper_arxiv_2603_02115",
+    "paper_arxiv_2605_30484",
+    "paper_arxiv_2603_21669",
+    "paper_arxiv_2605_00159",
+    "paper_arxiv_2605_30671"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 7,
+  "deep_read_count": 5,
+  "skim_only_count": 2,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 7,
+    "reason": "AI Studio historically inaccessible for this project; used local_llm/session-default route to avoid blocking cron."
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_arxiv_2605_30834",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "one_line_reason": "Directly targets localized VLA runtime failure signals, which maps almost exactly to Schema-grounded Ego Critic failure detection and critique generation.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1,
+        "total": 4
+      },
+      "method_snapshot": {
+        "core_problem": "VLA execution failures are often trajectory-local rather than episode-global, but existing monitors smear failure labels over all timesteps or require expensive action resampling/external models.",
+        "problem_solved": "Discover localized failure signals inside trajectories for runtime monitoring of VLA models.",
+        "importance": "Self-Coached VLA needs a critic that turns ego execution traces into step-level failure_mode, reward, and critique. This paper is one of the closest matches to the critic/monitoring part of the project.",
+        "method_overview": "The paper appears to formulate VLA runtime monitoring as discovering hidden/localized failure evidence inside action-observation trajectories, rather than treating a whole failed episode as uniformly negative. This is directly reusable for separating failed step evidence from successful substeps in critique-conditioned replay.",
+        "key_components": [
+          {
+            "name": "localized failure-signal discovery",
+            "function": "identifies failure-relevant segments/timesteps",
+            "coordination": "feeds runtime monitor and replay filtering"
+          },
+          {
+            "name": "VLA runtime monitor",
+            "function": "predicts impending/current execution failure",
+            "coordination": "can become Ego Critic failure detector"
+          },
+          {
+            "name": "trajectory-level to timestep-level attribution",
+            "function": "avoids smearing failure labels over all timesteps",
+            "coordination": "supports clean hindsight replay labels"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Likely trains a failure monitor/attributor from weak trajectory labels; PDF deep read needed for exact objective."
+        },
+        "innovations": {
+          "method": "Localizes hidden failure signals in VLA trajectories.",
+          "theory": "No theory claim visible from metadata.",
+          "system": "Runtime monitoring module for VLA deployment.",
+          "experiment": "Likely evaluates on VLA manipulation failures; needs deep read."
+        },
+        "core_difference_vs_sota": "Moves beyond episode-level failure labels or external-model checks toward localized failure attribution inside VLA trajectories.",
+        "experiment_takeaway": "Metadata suggests strong practical relevance; verify benchmarks and false-positive behavior in deep read.",
+        "limitations_and_future_work": "May detect failures without producing natural-language corrective critique; needs mapping to closed failure taxonomy and reward calibration.",
+        "one_line_summary": "A strong critic-side paper for extracting localized VLA failure evidence from execution trajectories."
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2605_28726",
+      "title": "How VLAs Fail Differently: Black-Box Action Monitoring Reveals Architecture-Specific Failure Signatures",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "one_line_reason": "Architecture-specific motor-command failure signatures are highly valuable for designing closed failure taxonomies and runtime diagnostics for Self-Coached VLA.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1,
+        "total": 4
+      },
+      "method_snapshot": {
+        "core_problem": "Current VLA safety/failure checks often assume generic metrics, but different action-model architectures can fail in systematically different motor-command patterns.",
+        "problem_solved": "Identifies black-box action-level signatures that predict failures across VQ-BeT, Diffusion Policy, and ACT.",
+        "importance": "Our Ego Critic should not only output semantic failure modes; it also needs low-level action/state evidence such as jerk, reversal, and unstable control. This paper provides concrete candidates for the failure taxonomy and reward evidence fields.",
+        "method_overview": "The method monitors action trajectories under identical evaluation protocols and measures architecture-dependent indicators such as direction reversal, jerk, and velocity violations. Reported direction-reversal AUROC is high across architectures, while jerk is architecture-specific.",
+        "key_components": [
+          {
+            "name": "black-box action monitor",
+            "function": "computes motor-command signatures without model internals",
+            "coordination": "runs alongside VLA policy"
+          },
+          {
+            "name": "failure-signature taxonomy",
+            "function": "maps action statistics to likely failures",
+            "coordination": "can augment Schema-grounded Ego Critic evidence"
+          },
+          {
+            "name": "architecture comparison",
+            "function": "separates universal vs model-specific failure predictors",
+            "coordination": "helps choose diagnostics for OpenVLA/ACT/Diffusion Policy baselines"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            "direction reversal rate",
+            "jerk monitoring",
+            "velocity violation metrics"
+          ],
+          "optimization_target": "Not primarily an optimization paper; evaluates predictive diagnostics for failures."
+        },
+        "innovations": {
+          "method": "Black-box action-monitoring signatures for VLA failure.",
+          "theory": "Empirical architecture-specific failure characterization.",
+          "system": "Deployable monitor independent of model internals.",
+          "experiment": "450 episodes across PushT and ALOHA 14-DOF bimanual manipulation per stored abstract."
+        },
+        "core_difference_vs_sota": "Instead of relying on common velocity checks, it shows which action-level indicators actually predict failures for different VLA families.",
+        "experiment_takeaway": "Direction reversal appears to be a strong universal predictor; velocity checks may be misleading.",
+        "limitations_and_future_work": "May not connect action-level signatures to semantic object/step-level critique; needs integration with schema alignment.",
+        "one_line_summary": "A high-priority failure-diagnostics paper for grounding Ego Critic outputs in measurable action signals."
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_02115",
+      "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "one_line_reason": "Trajectory-comparison reward modeling is central to the reward-construction side of Self-Coached VLA, though it may be less critique/language-specific.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 3
+      },
+      "method_snapshot": {
+        "core_problem": "Dense absolute task-progress labels are expensive/ambiguous at scale, especially when large robot datasets contain many failed or suboptimal trajectories.",
+        "problem_solved": "Combines intra-trajectory progress supervision with inter-trajectory preference supervision for scalable robot reward modeling.",
+        "importance": "This directly informs the reward-score part of Schema-grounded Ego Critic and gives an alternative to manually annotated step progress.",
+        "method_overview": "Robometer trains a general-purpose reward model using both within-trajectory progress labels and trajectory-comparison preferences. The key transferable idea is to use relative comparisons among successful, failed, and suboptimal trajectories instead of requiring dense human progress annotations everywhere.",
+        "key_components": [
+          {
+            "name": "intra-trajectory progress objective",
+            "function": "learns local progress signal",
+            "coordination": "provides frame/step reward"
+          },
+          {
+            "name": "inter-trajectory preference objective",
+            "function": "ranks/subselects better trajectories",
+            "coordination": "handles failures/suboptimal data"
+          },
+          {
+            "name": "general-purpose reward model",
+            "function": "scores robot behavior beyond one task",
+            "coordination": "candidate reward model for replay weighting"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Dual objective over progress prediction and trajectory preference ranking."
+        },
+        "innovations": {
+          "method": "Dual progress+preference supervision for robotic reward models.",
+          "theory": "No theory claim visible from metadata.",
+          "system": "Scalable reward-model training pipeline.",
+          "experiment": "Needs PDF verification for datasets and manipulation transfer."
+        },
+        "core_difference_vs_sota": "Moves from absolute dense progress labels to mixed progress/preference supervision, which is more compatible with messy robot datasets.",
+        "experiment_takeaway": "Promising but baseline fairness/details need deep read.",
+        "limitations_and_future_work": "Likely reward-only; may not output language critique or closed failure modes.",
+        "one_line_summary": "A strong reward-modeling reference for turning heterogeneous robot trajectories into usable reward signals."
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2605_30484",
+      "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "one_line_reason": "Future robot keypoint tracks and embodiment-centric 4D supervision are useful for executable schema evidence and ego verification, but not directly language-HER.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 3
+      },
+      "method_snapshot": {
+        "core_problem": "Many VLA policies regress current actions reactively without explicitly modeling future dynamics, making them brittle under OOD perturbations.",
+        "problem_solved": "Adds embodiment-centric 4D/future keypoint supervision to VLA policies via plug-and-play adaptation.",
+        "importance": "Executable Skill Schema needs physically grounded ego evidence, e.g., wrist/keypoint trajectories and object-state transitions. ELAN4D offers a candidate representation for the required_ego_verification side.",
+        "method_overview": "The method derives 3D displacement/future robot keypoint tracks from proprioceptive/kinematic information and uses them as spatio-temporal supervision for VLA adaptation. This could help schema grounding by making future action dynamics explicit.",
+        "key_components": [
+          {
+            "name": "future keypoint track supervision",
+            "function": "predicts embodiment-centric dynamics",
+            "coordination": "augments VLA policy training"
+          },
+          {
+            "name": "4D-aware representation",
+            "function": "adds temporal/spatial structure",
+            "coordination": "supports physical evidence extraction"
+          },
+          {
+            "name": "plug-and-play adaptation",
+            "function": "integrates into existing VLA policies",
+            "coordination": "potentially usable with OpenVLA/Octo baselines"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Action prediction plus future keypoint / 4D supervision; exact loss requires PDF deep read."
+        },
+        "innovations": {
+          "method": "Embodiment-centric 4D supervision for VLA.",
+          "theory": "No theory claim visible.",
+          "system": "Plug-and-play VLA adaptation module.",
+          "experiment": "Needs verification."
+        },
+        "core_difference_vs_sota": "Explicitly supervises future embodied dynamics instead of purely reactive visual-action mapping.",
+        "experiment_takeaway": "Useful if it improves robustness under perturbations; verify tasks/baselines in deep read.",
+        "limitations_and_future_work": "Not ego-exo transfer by itself and not a critic/replay method.",
+        "one_line_summary": "A useful representation/training reference for making Skill Schema ego-verification physically grounded."
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_21669",
+      "title": "PRM-as-a-Judge: A Dense Evaluation Paradigm for Fine-Grained Robotic Auditing",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "one_line_reason": "Dense process-style robotic auditing closely matches the project's step-level progress/failure judge, though the exact VLA/action-training linkage needs verification.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 3
+      },
+      "method_snapshot": {
+        "core_problem": "Robot evaluation is often sparse and final-outcome based, missing fine-grained process errors that matter for correction and replay.",
+        "problem_solved": "Uses a process/reward-model-as-judge style dense evaluation paradigm for fine-grained robotic auditing.",
+        "importance": "This is conceptually very close to Schema-grounded Ego Critic: judge intermediate steps, produce dense evaluation, and expose actionable error points.",
+        "method_overview": "From the title/metadata, the method likely adapts process reward model judging to robotics, producing dense judgments over execution traces rather than a single success/fail label. It should be deep-read for taxonomy, calibration, and whether it produces language explanations.",
+        "key_components": [
+          {
+            "name": "dense robotic judge",
+            "function": "evaluates intermediate process states",
+            "coordination": "can become critic/evaluator"
+          },
+          {
+            "name": "fine-grained auditing",
+            "function": "localizes where execution diverges",
+            "coordination": "supports failure-mode labels"
+          },
+          {
+            "name": "PRM-style scoring",
+            "function": "uses process reward modeling logic",
+            "coordination": "ties reward and critique"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Likely process-level scoring/judging objective; exact formulation unknown."
+        },
+        "innovations": {
+          "method": "Process-style dense judging for robot execution.",
+          "theory": "Not visible from metadata.",
+          "system": "Auditing/evaluation module.",
+          "experiment": "Needs deep read."
+        },
+        "core_difference_vs_sota": "Dense process auditing instead of terminal success-only evaluation.",
+        "experiment_takeaway": "Potentially important for Stage 0 diagnostic validation.",
+        "limitations_and_future_work": "Could remain evaluation-only without correcting actions; needs integration with replay/training.",
+        "one_line_summary": "A likely high-value reference for converting robot execution into dense critic judgments."
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2605_00159",
+      "title": "E2 DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "one_line_reason": "Experience-aware sampling is relevant to replay weighting, but it appears generic Decision Transformer work rather than language/critique-conditioned HER.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 2
+      },
+      "method_snapshot": {
+        "core_problem": "Decision Transformers can be inefficient or sample poorly from robot experience buffers.",
+        "problem_solved": "Improves robotic manipulation DT training with experience-aware sampling.",
+        "importance": "It may inform replay prioritization in Language-HER, but the match is indirect because it does not appear to generate language critique or corrected actions.",
+        "method_overview": "The transferable abstraction is experience-aware replay/sample selection for sequence-model policies. It could inspire weighting failed/successful fragments after Ego Critic labeling, but not the core self-coaching contribution.",
+        "key_components": [
+          {
+            "name": "experience-aware sampling",
+            "function": "prioritizes useful trajectories/transitions",
+            "coordination": "feeds DT training"
+          },
+          {
+            "name": "Decision Transformer policy",
+            "function": "sequence-model control",
+            "coordination": "alternative policy backbone"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "DT behavior modeling with improved sampling; exact objective unknown."
+        },
+        "innovations": {
+          "method": "Sampling strategy for DT robot manipulation.",
+          "theory": "Not visible.",
+          "system": "Policy training pipeline.",
+          "experiment": "Needs only skim unless DT backbone becomes relevant."
+        },
+        "core_difference_vs_sota": "Focuses on sampling efficiency rather than new reward/critique generation.",
+        "experiment_takeaway": "Could provide replay-weighting baseline but not core.",
+        "limitations_and_future_work": "No apparent ego-exo, schema, VLM reward, or language critique component.",
+        "one_line_summary": "Useful replay-policy background, not a core Self-Coached VLA paper."
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2605_30671",
+      "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "one_line_reason": "Ego-camera orientation and wrist-camera coupling are useful evidence features for egocentric manipulation analysis, but the paper is more perception/tooling than self-coached VLA.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      },
+      "method_snapshot": {
+        "core_problem": "Egocentric manipulation videos confound hand motion and camera motion; recovering camera orientation is hard when hands occlude scene geometry.",
+        "problem_solved": "Uses wrist-motion/camera kinematic coupling as a learnable visual concept for ego-camera orientation.",
+        "importance": "Skill Schema ego verification may need orientation-normalized wrist/object evidence. This is useful support tech, especially for first-person execution video processing.",
+        "method_overview": "The method exploits the physical coupling between wrist motion and ego camera motion, especially when scene geometry is occluded, to estimate ego-camera orientation. This can help produce cleaner visual evidence for failure detection.",
+        "key_components": [
+          {
+            "name": "kinematic coupling concept",
+            "function": "links wrist/camera motion",
+            "coordination": "improves ego orientation estimation"
+          },
+          {
+            "name": "ego-camera orientation estimator",
+            "function": "separates camera from hand/object motion",
+            "coordination": "preprocesses ego video evidence"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Orientation prediction/visual concept learning; exact loss unknown."
+        },
+        "innovations": {
+          "method": "Uses wrist-camera coupling rather than scene geometry.",
+          "theory": "Embodied visual concept based on physical kinematics.",
+          "system": "Ego-video perception module.",
+          "experiment": "Stored abstract mentions TACO benchmark."
+        },
+        "core_difference_vs_sota": "Challenges scene-geometry-only orientation recovery under hand occlusion.",
+        "experiment_takeaway": "Potentially valuable for preprocessing ego execution video, but not central enough for immediate deep read.",
+        "limitations_and_future_work": "Does not provide reward, critique, VLA improvement, or ego-exo schema extraction.",
+        "one_line_summary": "Useful ego-video perception support for later, not a core paper now."
+      }
+    }
+  ]
+}

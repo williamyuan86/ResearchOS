@@ -1,0 +1,593 @@
+{
+  "project_id": "proj_language-induced-structural-intervention-policy",
+  "project_name": "language-induced-structural-intervention-policy",
+  "schema_version": "2.0.0",
+  "orchestrator_version": "2.1.0",
+  "language": "zh",
+  "auto_mode": true,
+  "debug_mode": false,
+  "cache_policy": "reuse_if_same_input",
+  "retention_mode": "debug",
+  "current_phase": "DAILY_DISCOVERY",
+  "current_state": "idle",
+  "runtime_state": null,
+  "created_at": "2026-05-07T23:28:00+08:00",
+  "updated_at": "2026-05-20T06:08:00+08:00",
+  "active_graph_backend": "sqlite+neo4j",
+  "decision_log": [
+    {
+      "step": "init",
+      "action": "project_created",
+      "timestamp": "2026-05-07T23:28:00+08:00",
+      "result": "New project initialized for Language-Induced Structural Intervention Policy research"
+    },
+    {
+      "step": "daily_discovery_run_2026-05-08",
+      "action": "papers_discovered_and_triaged",
+      "timestamp": "2026-05-08T06:10:00+08:00",
+      "result": "Found 8 candidate papers (2 DEEP_READ, 6 SKIM_ONLY). Key finding: 2507.22380 is method-level competitor on same ACT backbone. CIVIL (2504.17959) confirmed as Level 1 competitor."
+    },
+    {
+      "step": "daily_discovery_run_2026-05-09",
+      "action": "papers_discovered_and_triaged",
+      "timestamp": "2026-05-09T06:10:00+08:00",
+      "result": "Found 3 new candidate papers (0 DEEP_READ, 3 SKIM_ONLY): GABRIL (2507.19647), Confounded Causal IL with IV (2507.17309), Unifying Framework for CIL with Hidden Confounders (2502.07656). All are causal IL works but without language-as-structural-variable approach. Cumulative: 2 DEEP_READ, 9 SKIM_ONLY."
+    },
+    {
+      "step": "daily_discovery_run_2026-05-10",
+      "action": "papers_discovered_and_triaged_level1_completed",
+      "timestamp": "2026-05-10T06:12:00+08:00",
+      "result": "Completed Level 1 competitor catalog: AutoFocus-IL (2511.18617), CAGE (2410.14974), OREO (2110.14118). Added 5 new paper nodes. All Level 1 competitors now have confirmed details. FAST (2501.09747) and ECoT (RSS 2025) added as SKIM_ONLY. Cumulative: 2 DEEP_READ, 14 SKIM_ONLY."
+    },
+    {
+      "step": "daily_discovery_run_2026-05-11",
+      "action": "papers_discovered_and_triaged",
+      "timestamp": "2026-05-11T06:21:00+08:00",
+      "result": "Found 5 genuinely new papers (0 DEEP_READ, 3 SKIM_ONLY, 2 REJECT). Notable: BeTTER (2604.18000) provides diagnostic benchmark exposing VLA architectural failures \u2014 directly relevant as motivation/stress test for LSIP. RADAR (2603.11811) uses VLM+GNN for causal data generation. Astra (2408.01147, EMNLP 2025) is VLA efficiency work. Cumulative: 2 DEEP_READ, 17 SKIM_ONLY, 2 REJECT."
+    },
+    {
+      "step": "daily_discovery_run_2026-05-15",
+      "action": "papers_discovered_and_triaged",
+      "timestamp": "2026-05-15T06:10:00+08:00",
+      "result": "Found 27 new candidate papers (0 DEEP_READ, 25 SKIM_ONLY, 2 REJECT). No paper uses language as internal structural variable for attention topology intervention - all are either language-conditioned (not structural) or VLA mechanistic/architectural work. Key notable: \u03c0_0.7 (2604.15483) is steerable generalist RF from Physical Intelligence. Cumulative: 3 DEEP_READ, 42 SKIM_ONLY, 4 REJECT."
+    },
+    {
+      "step": "daily_discovery_run_2026-05-17",
+      "action": "papers_discovered_and_triaged_network_unavailable",
+      "timestamp": "2026-05-17T06:09:00+08:00",
+      "result": "Network unavailable. Analyzed existing graph. Identified GuidedVLA (RSS 2026) as new Level 1 competitor on same attention head specialization target (vs LSIP language-as-structural-variable). CIVIL remains most dangerous for reviewer association."
+    }
+  ],
+  "artifact_refs": {
+    "papers_registered": 46,
+    "llm_traces": 0,
+    "cache_hits": 0,
+    "graph_updates": 0,
+    "failures_logged": 0
+  },
+  "parsed_input": {
+    "topic": "Language-Induced Structural Intervention Policy (LSIP)",
+    "scope": {
+      "years": "2019-2026",
+      "venues": [
+        "CoRL",
+        "ICRA",
+        "IROS",
+        "NeurIPS",
+        "ICML",
+        "ICLR",
+        "RSS",
+        "RA-L",
+        "T-RO",
+        "CVPR",
+        "ECCV"
+      ],
+      "keywords": [
+        "language-induced structural intervention",
+        "causal confusion imitation learning",
+        "object-aware deconfounding",
+        "language as structural variable",
+        "causal graph robot manipulation",
+        "structural intervention policy",
+        "language causal graph",
+        "language conditioning imitation learning",
+        "object-level attention manipulation",
+        "edge-level communication mask",
+        "step-level mechanism switching",
+        "causal attention robot",
+        "vision-language-action model causal",
+        "semantic object attention",
+        "structural variable robot control"
+      ],
+      "research_questions": [
+        "\u5982\u4f55\u8ba9\u8bed\u8a00\u5728 policy \u5185\u90e8\u5145\u5f53\u7ed3\u6784\u63a7\u5236\u53d8\u91cf\uff1f",
+        "LanguageCausalGraph \u5982\u4f55\u751f\u6210\u5e76\u6267\u884c\u8fb9\u7ea7\u5e72\u9884\uff1f",
+        "step-level \u8bed\u8a00\u5982\u4f55\u91cd\u5199 object-token attention \u62d3\u6251\uff1f",
+        "\u5982\u4f55\u5b9e\u73b0\u53ef\u5ba1\u8ba1\u7684 edge-level communication mask\uff1f",
+        "\u8bed\u8a00\u8bf1\u5bfc\u7684\u7ed3\u6784\u5e72\u9884 vs \u8bed\u8a00\u4f5c\u4e3a saliency supervision \u7684\u672c\u8d28\u533a\u522b\u662f\u4ec0\u4e48\uff1f"
+      ],
+      "key_workshops": [
+        "Causal Confusion in Imitation Learning (2019)",
+        "OREO: Object-level Representations for OOD generalization",
+        "CIVIL: Causal Intervention for Visual Imitation Learning",
+        "AutoFocus-IL: VLM-based Saliency for Imitation Learning",
+        "CAGE: Causal Attention for Manipulation Generalization"
+      ]
+    },
+    "target_venue": "CoRL/ICRA/RSS",
+    "core_innovation": "\u8bed\u8a00\u4f5c\u4e3a\u7b2c\u4e00\u7c7b\u7ed3\u6784\u53d8\u91cf\uff0c\u5728 policy \u5185\u90e8\u751f\u6210\u5e76\u6267\u884c LanguageCausalGraph\uff0c\u5bf9\u6ce8\u610f\u529b\u62d3\u6251\u548c\u901a\u4fe1\u63a9\u7801\u8fdb\u884c\u53ef\u5ba1\u8ba1\u7684\u7ed3\u6784\u5e72\u9884",
+    "competitive_analysis": {
+      "level1_competitors": [
+        "OREO",
+        "CIVIL",
+        "AutoFocus-IL",
+        "CAGE"
+      ],
+      "level2_competitors": [
+        "RT-2",
+        "OpenVLA",
+        "Octo",
+        "VIMA"
+      ],
+      "backbone_baselines": [
+        "ACT",
+        "Diffusion Policy",
+        "ARP/CCT"
+      ],
+      "most_dangerous": "CIVIL \u2014 \u8bed\u8a00\u2192mask\uff0c\u4e0d\u2192\u7ed3\u6784\u53d8\u91cf"
+    }
+  },
+  "papers": {
+    "2605.12369_GuidedVLA": {
+      "title": "GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
+      "triage": "DEEP_READ",
+      "must_compare": true
+    },
+    "2507.22380": {
+      "title": "Improving Generalization Ability of Robotic Imitation Learning by Resolving Causal Confusion in Observations",
+      "triage": "DEEP_READ",
+      "must_compare": true
+    },
+    "NeurIPS2019_deHaan": {
+      "title": "Causal Confusion in Imitation Learning",
+      "triage": "DEEP_READ",
+      "must_compare": true
+    },
+    "2504.17959_CIVIL": {
+      "title": "CIVIL: Causal and Intuitive Visual Imitation Learning",
+      "triage": "SKIM_ONLY",
+      "must_compare": true
+    },
+    "2601.21998": {
+      "title": "Causal World Modeling for Robot Control (LingBot-VA)",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2509.23155": {
+      "title": "LAGEA: Language Guided Embodied Agents for Robotic Manipulation",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2509.07957": {
+      "title": "Graph-Fused Vision-Language-Action for Policy Reasoning in Multi-Arm Robotic Manipulation (GF-VLA)",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2403.14488": {
+      "title": "COBRA-PPM: A Causal Bayesian Reasoning Architecture Using Probabilistic Programming for Robot Manipulation Under Uncertainty",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2303.01310": {
+      "title": "Learning Language-Conditioned Deformable Object Manipulation with Graph Dynamics",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2507.19647_GABRIL": {
+      "title": "GABRIL: Gaze-Based Regularization for Mitigating Causal Confusion in Imitation Learning",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2507.17309": {
+      "title": "Confounded Causal Imitation Learning with Instrumental Variables",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2502.07656": {
+      "title": "A Unifying Framework for Causal Imitation Learning with Hidden Confounders",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2511.18617_AutoFocus_IL": {
+      "title": "AutoFocus-IL: VLM-based Saliency Maps for Data-Efficient Visual Imitation Learning",
+      "triage": "SKIM_ONLY",
+      "must_compare": true
+    },
+    "2410.14974_CAGE": {
+      "title": "CAGE: Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+      "triage": "SKIM_ONLY",
+      "must_compare": true
+    },
+    "2110.14118_OREO": {
+      "title": "OREO: Object-aware Regularization for Addressing Causal Confusion in Imitation Learning",
+      "triage": "SKIM_ONLY",
+      "must_compare": true
+    },
+    "2501.09747_FAST": {
+      "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "RSS2025_ECoT": {
+      "title": "Robotic Control via Embodied Chain-of-Thought Reasoning",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.18000_BeTTER": {
+      "title": "Unmasking the Illusion of Embodied Reasoning in Vision-Language-Action Models",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.11811_RADAR": {
+      "title": "RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2408.01147_ASTRA": {
+      "title": "Astra: Efficient Transformer Architecture and Contrastive Dynamics Learning for Embodied Instruction Following",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2409.13607_RECON": {
+      "title": "RECON: Reducing Causal Confusion with Human-Placed Markers",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.29090_HCLSM": {
+      "title": "HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.02812_StructuredVLA": {
+      "title": "Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.10677_LIDEA": {
+      "title": "LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2605.05812": {
+      "title": "Long-Horizon Q-Learning: Accurate Value Learning via n-Step Inequalities",
+      "authors": "Armaan A. Abraham, Lucy Xiaoyang Shi, Chelsea Finn",
+      "year": 2026,
+      "arxiv_id": "2605.05812",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.01985": {
+      "title": "World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry",
+      "authors": "Yuejiang Liu et al.",
+      "year": 2026,
+      "arxiv_id": "2604.01985",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.15483": {
+      "title": "$\u03c0_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+      "authors": "Physical Intelligence et al.",
+      "year": 2026,
+      "arxiv_id": "2604.15483",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.28052": {
+      "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+      "authors": "Yoonho Lee et al.",
+      "year": 2026,
+      "arxiv_id": "2603.28052",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.04639": {
+      "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+      "authors": "Yinpei Dai et al.",
+      "year": 2026,
+      "arxiv_id": "2603.04639",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2605.07847": {
+      "title": "Measuring and Mitigating the Distributional Gap Between Real and Simulated User Behaviors",
+      "authors": "Shuhaib Mehri et al.",
+      "year": 2026,
+      "arxiv_id": "2605.07847",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2605.03065": {
+      "title": "OGPO: Sample Efficient Full-Finetuning of Generative Control Policies",
+      "authors": "Sarvesh Patil et al.",
+      "year": 2026,
+      "arxiv_id": "2605.03065",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.23073": {
+      "title": "RL Token: Bootstrapping Online RL with Vision-Language-Action Models",
+      "authors": "Charles Xu et al.",
+      "year": 2026,
+      "arxiv_id": "2604.23073",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.03596": {
+      "title": "MEM: Multi-Scale Embodied Memory for Vision Language Action Models",
+      "authors": "Marcel Torne et al.",
+      "year": 2026,
+      "arxiv_id": "2603.03596",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2602.13476": {
+      "title": "AsyncVLA: An Asynchronous VLA for Fast and Robust Navigation on the Edge",
+      "authors": "Noriaki Hirose et al.",
+      "year": 2026,
+      "arxiv_id": "2602.13476",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2602.13193": {
+      "title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
+      "authors": "William Chen et al.",
+      "year": 2026,
+      "arxiv_id": "2602.13193",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.13645": {
+      "title": "A Mechanistic Analysis of Sim-and-Real Co-Training in Generative Robot Policies",
+      "authors": "Yu Lei et al.",
+      "year": 2026,
+      "arxiv_id": "2604.13645",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.19233": {
+      "title": "Not All Features Are Created Equal: A Mechanistic Study of VLA Models",
+      "authors": "Bryce Grant, Xijia Zhao, Peng Wang",
+      "year": 2026,
+      "arxiv_id": "2603.19233",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.19183": {
+      "title": "Sparse Autoencoders Reveal Interpretable and Steerable Features in VLA Models",
+      "authors": "Aiden Swann et al.",
+      "year": 2026,
+      "arxiv_id": "2603.19183",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.18495": {
+      "title": "Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning",
+      "authors": "Jooyoung Kim et al.",
+      "year": 2026,
+      "arxiv_id": "2603.18495",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2605.06481": {
+      "title": "OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation",
+      "authors": "Yushan Liu et al.",
+      "year": 2026,
+      "arxiv_id": "2605.06481",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2605.06222": {
+      "title": "When to Trust Imagination: Adaptive Action Execution for World Action Models",
+      "authors": "Rui Wang et al.",
+      "year": 2026,
+      "arxiv_id": "2605.06222",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2601.04052": {
+      "title": "Stable Language Guidance for Vision-Language-Action Models",
+      "authors": "Zhihao Zhan et al.",
+      "year": 2026,
+      "arxiv_id": "2601.04052",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2512.15692": {
+      "title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
+      "authors": "Jonas Pai et al.",
+      "year": 2025,
+      "arxiv_id": "2512.15692",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2504.06538": {
+      "title": "OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning",
+      "authors": "Daniel Tcheurekdjian et al.",
+      "year": 2025,
+      "arxiv_id": "2504.06538",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2512.05107": {
+      "title": "STARE-VLA: Progressive Stage-Aware Reinforcement for Fine-Tuning VLAs",
+      "authors": "Feng Xu et al.",
+      "year": 2025,
+      "arxiv_id": "2512.05107",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2505.08361": {
+      "title": "WM3C: Modeling Unseen Environments with Language-guided Composable Causal Components in RL",
+      "authors": "Xinyue Wang, Biwei Huang",
+      "year": 2025,
+      "arxiv_id": "2505.08361",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.17880": {
+      "title": "ST-$\u03c0$: Structured SpatioTemporal VLA for Robotic Manipulation",
+      "authors": "Chuanhao Ma et al.",
+      "year": 2026,
+      "arxiv_id": "2604.17880",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2603.16086": {
+      "title": "HEAR Framework: Towards Vision-Sound-Language-Action Paradigm",
+      "authors": "Chang Nie et al.",
+      "year": 2026,
+      "arxiv_id": "2603.16086",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2503.20384": {
+      "title": "MoLe-VLA: Dynamic Layer-skipping VLA via Mixture-of-Layers",
+      "authors": "Rongyu Zhang et al.",
+      "year": 2025,
+      "arxiv_id": "2503.20384",
+      "triage": "SKIM_ONLY",
+      "must_compare": false
+    },
+    "2604.16886": {
+      "title": "Chain Of Interaction Benchmark (COIN): When Reasoning meets Embodied Interaction",
+      "authors": "Xianhao Wang et al.",
+      "year": 2026,
+      "arxiv_id": "2604.16886",
+      "triage": "REJECT",
+      "must_compare": false
+    },
+    "2604.24833": {
+      "title": "MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model",
+      "authors": "Tingwu Wang et al.",
+      "year": 2026,
+      "arxiv_id": "2604.24833",
+      "triage": "REJECT",
+      "must_compare": false
+    }
+  },
+  "stages": {},
+  "last_updated": "2026-05-28T22:12:00+0800",
+  "last_daily_run": "2026-05-29",
+  "daily_runs": [
+    {
+      "date": "2026-05-29",
+      "timestamp": "2026-05-28T22:12:00+0800",
+      "action": "papers_discovered_and_triaged",
+      "result": "Found 1 new paper (OmniVLA 2509.19480) as SKIM_ONLY. Sergey Levine group work on omni-modal VLA for navigation with multi-modal goal specifications. No language-as-structural-variable found. Confirmed existing papers all use language as instruction input or saliency supervision, not internal structural control variable. Cumulative: 3 DEEP_READ, 38 SKIM_ONLY, 3 REJECT.",
+      "new_papers": 1,
+      "deep_read_new": 0,
+      "skim_only_new": 1,
+      "reject_new": 0,
+      "cumulative_total": 44,
+      "network_status": "available",
+      "key_finding": "LSIP core innovation space remains uncontested: no paper uses language as internal structural variable for attention topology intervention"
+    },
+    {
+      "date": "2026-05-17",
+      "timestamp": "2026-05-17T06:09:00+08:00",
+      "action": "papers_discovered_and_triaged_network_unavailable",
+      "result": "0 new papers. Network unavailable: Brave API (no key), SearXNG (no response), Google/DuckDuckGo/Baidu/Bing (DNS failure), arXiv API (no response). Analyzed existing 46 registered papers. Key finding: GuidedVLA (2605.12369, RSS 2026) is direct Level 1 competitor targeting same attention head specialization goal via manually-defined auxiliary signals (not language-as-structural-variable). GuidedVLA uses manually-defined auxiliary signals; LSIP uses language as structural control variable. This is the most direct competitor on same problem space. Cumulative: 3 DEEP_READ, 42 SKIM_ONLY, 4 REJECT.",
+      "new_papers": 0,
+      "deep_read_new": 0,
+      "skim_only_new": 0,
+      "reject_new": 0,
+      "cumulative_total": 46,
+      "network_status": "unavailable",
+      "key_finding": "GuidedVLA (RSS 2026) is direct Level 1 competitor"
+    },
+    {
+      "date": "2026-05-16",
+      "timestamp": "2026-05-16T06:09:00+08:00",
+      "action": "papers_discovered_and_triaged",
+      "result": "0 new papers. Multi-route arXiv API search executed (causal confusion IL, structural intervention robot, language-attention-robot, language-causal-graph queries). All candidate IDs already registered in prior runs. Network constraints: Brave API unavailable, SearXNG blocked, arXiv accessible via HTTP proxy only. Level 1 competitors (CIVIL/AutoFocus-IL/OREO/CAGE/GuidedVLA) fully catalogued with distinction analysis. Cumulative: 3 DEEP_READ, 42 SKIM_ONLY, 4 REJECT.",
+      "new_papers": 0,
+      "deep_read_new": 0,
+      "skim_only_new": 0,
+      "reject_new": 0,
+      "cumulative_total": 46
+    },
+    {
+      "date": "2026-05-14",
+      "timestamp": "2026-05-14T08:21:00+08:00",
+      "action": "papers_discovered_and_triaged",
+      "result": "Found 3 new papers (0 DEEP_READ, 3 SKIM_ONLY): HCLSM (2603.29090) - hierarchical causal world modeling with slot attention + GNN causal structure, object-centric decomposition; Structured VLA (2604.02812) - VLM synthesizes Behavior Tree policies via neuro-symbolic approach, language for task spec but not structural variable; LIDEA (2604.10677) - human-to-robot IL via implicit feature distillation + explicit geometry alignment, addresses embodiment gap not causal confusion. All three are in SKIM_ONLY tier as they do not use language as internal structural variable for attention topology intervention. Cumulative: 3 DEEP_READ, 21 SKIM_ONLY.",
+      "new_papers": 3,
+      "deep_read_new": 0,
+      "skim_only_new": 3,
+      "reject_new": 0,
+      "cumulative_total": 24
+    },
+    {
+      "date": "2026-05-14",
+      "timestamp": "2026-05-14T06:10:00+08:00",
+      "action": "papers_discovered_and_triaged",
+      "result": "0 new papers. Searched 30+ recent arXiv cs.RO/cs.CV papers across multiple search queries. All candidates either already registered or not relevant to LSIP core (language as structural variable, edge-level causal intervention, LanguageCausalGraph). Excluded: OA-WAM, FFDC, PRTS, RSS, ST-pi, AR-VLA, CodeDiffuser, CCoL, SOMA. Cumulative: 2 DEEP_READ, 17 SKIM_ONLY, 0 REJECT.",
+      "new_papers": 0,
+      "deep_read_new": 0,
+      "skim_only_new": 0,
+      "reject_new": 0,
+      "cumulative_total": 21
+    },
+    {
+      "date": "2026-05-13",
+      "timestamp": "2026-05-13T06:07:00+08:00",
+      "action": "papers_discovered_and_triaged",
+      "result": "Found 1 new paper (RECON 2409.13607). Human-placed beacons approach for causal confusion; same problem domain as LSIP but marker-based vs language-as-structural-variable. All other candidates already registered or not relevant.",
+      "new_papers": 1,
+      "deep_read_new": 0,
+      "skim_only_new": 1,
+      "reject_new": 0,
+      "cumulative_total": 20
+    },
+    {
+      "date": "2026-05-12",
+      "timestamp": "2026-05-12T06:30:00+08:00",
+      "action": "papers_discovered_and_triaged",
+      "result": "0 new papers. Searched arXiv cs.RO/cs.LG 2025-2026 + Chelsea Finn/Sergey Levine author pages (116 reviewed). All candidates either already registered or not relevant to LSIP.",
+      "new_papers": 0,
+      "deep_read_new": 0,
+      "skim_only_new": 0,
+      "reject_new": 0,
+      "cumulative_total": 19
+    },
+    {
+      "date": "2026-05-15",
+      "timestamp": "2026-05-15T06:10:00+08:00",
+      "action": "papers_discovered_and_triaged",
+      "result": "Found 27 new papers (0 DEEP_READ, 25 SKIM_ONLY, 2 REJECT). No language-as-structural-variable found. Notable: \u03c0_0.7 steerable RF, Steerable VLA (2602.13193), OA-WAM object-addressable WAM, Stable Language Guidance (2601.04052). Cumulative: 3 DEEP_READ, 42 SKIM_ONLY, 4 REJECT.",
+      "new_papers": 27,
+      "deep_read_new": 0,
+      "skim_only_new": 25,
+      "reject_new": 2,
+      "cumulative_total": 46
+    },
+    {
+      "date": "2026-05-20",
+      "new_papers": 4,
+      "deep_read": 0,
+      "skim_only": 4,
+      "reject": 0,
+      "sources": [
+        "arxiv_rss",
+        "google_scholar",
+        "arxiv_search"
+      ]
+    }
+  ],
+  "cumulative_papers_discovered": 44,
+  "paper_count_by_triage": {
+    "DEEP_READ": 3,
+    "SKIM_ONLY": 38,
+    "REJECT": 3
+  }
+}

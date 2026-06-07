@@ -1,0 +1,66 @@
+{
+  "run_id": "run_20260604_daily",
+  "project": "bimanual-microassembly-phd",
+  "created": "2026-06-04T06:00:00+08:00",
+  "steps_completed": [
+    "paper-discovery",
+    "paper-triage",
+    "knowledge-graph-builder",
+    "filter_known_papers.py"
+  ],
+  "search_log": "/home/wyuan/.openclaw/workspace/.research-memory/searches/2026-06-04/search_20260604_bimanual_daily.csv",
+  "project_search_log": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/searches/search_20260604_bimanual_daily.csv",
+  "filter_input": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/daily/2026-06-04/filter-input.json",
+  "filter_result": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/daily/2026-06-04/filter-result.json",
+  "kg_json": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/outputs/knowledge-graph/global-graph.json",
+  "kg_export": "/home/wyuan/.openclaw/workspace/.research-memory/graphs/exports/bimanual-microassembly-phd-graph-20260604.json",
+  "triage_summary": {
+    "total_candidates": 8,
+    "deep_read": 3,
+    "skim_only": 5,
+    "reject": 0,
+    "triage": {
+      "D01": "DEEP_READ",
+      "D02": "DEEP_READ",
+      "D03": "DEEP_READ",
+      "D04": "SKIM_ONLY",
+      "D05": "SKIM_ONLY",
+      "D06": "SKIM_ONLY",
+      "D07": "SKIM_ONLY",
+      "D08": "SKIM_ONLY"
+    }
+  },
+  "dedup_summary": {
+    "total": 8,
+    "genuinely_new": 8,
+    "already_known": 0
+  },
+  "new_assets": [
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2510_14930.json",
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2511_00091.json",
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2506_14754.json",
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2606_02775.json",
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2510_00695.json",
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2506_07490.json"
+  ],
+  "graph_added": {
+    "nodes": 14,
+    "edges": 15
+  },
+  "browser_resource_report": {
+    "tabs_before": 2,
+    "tabs_after": 0,
+    "ai_studio_tabs": 0,
+    "search_tabs_kept": 0,
+    "new_tabs_opened": 1,
+    "tabs_closed": 3,
+    "cleanup_status": "completed",
+    "cleanup_notes": [
+      "Closed 2 stale task-created tabs from prior run (PaperBench search + cookie iframe)",
+      "Reused 1 single browser tab for all queries (search-page, OpenReview, arXiv) — never opened a new tab per query",
+      "Final cleanup: all task-created tabs closed"
+    ],
+    "reused_existing_tabs": true,
+    "leaked_tabs_detected": false
+  }
+}

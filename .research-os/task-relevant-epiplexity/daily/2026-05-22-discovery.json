@@ -1,0 +1,122 @@
+{
+  "date": "2026-05-22",
+  "project": "task-relevant-epiplexity",
+  "searches_executed": 20,
+  "total_candidates": 142,
+  "known_ids": ["2603.07875","2605.07381","2605.07794","2605.11554","2605.12084","2605.12369","2605.13757","2605.15536","2605.15836","2605.16154","2605.17077"],
+  "deep_read": [
+    {
+      "arxiv_id": "2502.08623",
+      "title": "Robot Data Curation with Mutual Information Estimators",
+      "year": 2025,
+      "relevance": "Highly aligned with TRE. Proposes estimating MI between states and actions to assess demonstration quality in robot imitation learning. Uses kNN-based MI estimation on VAE embeddings. Shows 5-10% improvement on RoboMimic by filtering data by estimated quality.",
+      "triage": "DEEP_READ"
+    },
+    {
+      "arxiv_id": "2509.24797",
+      "title": "Fidelity-Aware Data Composition for Robust Robot Generalization (CIFT)",
+      "year": 2025,
+      "relevance": "Proposes Information Fidelity proxy based on feature-space geometry to guide data composition. Identifies Decoherence Point phase transition where training stability degrades. Improves OOD success rates by 54% on π0 and Diffusion Policy.",
+      "triage": "DEEP_READ"
+    },
+    {
+      "arxiv_id": "2602.15543",
+      "title": "Selective Perception for Robot: Task-Aware Attention in Multimodal VLA",
+      "year": 2026,
+      "relevance": "Task-aware dynamic information fusion framework. Predicts task-relevance of camera views and conditionally attenuates computation. Computation proportional to task relevance - concept related to TRE's task-relevant information filtering.",
+      "triage": "DEEP_READ"
+    }
+  ],
+  "skim_only": [
+    {
+      "arxiv_id": "2605.13548",
+      "title": "AttenA+: Rectifying Action Inequality in Robotic Foundation Models",
+      "year": 2026,
+      "relevance": "Velocity-driven action attention weighting for VLA/WAM training. Related to data/action quality but via velocity profile rather than information-theoretic measure."
+    },
+    {
+      "arxiv_id": "2603.16673",
+      "title": "When Should a Robot Think? Resource-Aware Reasoning via RL",
+      "year": 2026,
+      "relevance": "Resource-aware reasoning budget allocation for embodied agents. Compute-budget management angle."
+    },
+    {
+      "arxiv_id": "2512.11769",
+      "title": "BLURR: Boosted Low-Resource Inference for VLA Models",
+      "year": 2025,
+      "relevance": "Lightweight inference for VLA on commodity GPUs. Compute efficiency focus."
+    },
+    {
+      "arxiv_id": "2509.22093",
+      "title": "Action-aware Dynamic Pruning for Efficient VLA (ADP)",
+      "year": 2025,
+      "relevance": "Action-trajectory-aware token pruning for VLA efficiency. Related to data efficiency from compute perspective."
+    },
+    {
+      "arxiv_id": "2509.18644",
+      "title": "Do You Need Proprioceptive States in Visuomotor Policies? (State-free Policy)",
+      "year": 2025,
+      "relevance": "Questions information necessity in robot policies. Data efficiency via minimal input space."
+    },
+    {
+      "arxiv_id": "2509.18282",
+      "title": "PEEK: Minimal Image Representations for Zero-Shot Generalization",
+      "year": 2025,
+      "relevance": "Uses VLM to extract minimal task-relevant keypoints. Related concept of information reduction for generalization."
+    },
+    {
+      "arxiv_id": "2511.16166",
+      "title": "EvoVLA: Self-Evolving VLA",
+      "year": 2025,
+      "relevance": "Self-supervised VLA with sample efficiency improvements."
+    },
+    {
+      "arxiv_id": "2506.07530",
+      "title": "BitVLA: 1-bit VLA Models",
+      "year": 2025,
+      "relevance": "Extreme quantization for VLA. Edge deployment efficiency."
+    },
+    {
+      "arxiv_id": "2602.13710",
+      "title": "HBVLA: 1-bit Post-Training Quantization for VLA",
+      "year": 2026,
+      "relevance": "Ultra-low-bit VLA quantization for resource-constrained robots."
+    },
+    {
+      "arxiv_id": "2604.10170",
+      "title": "Device-Conditioned NAS for Efficient Robotic Manipulation (DC-QFA)",
+      "year": 2026,
+      "relevance": "Hardware-aware architecture search and quantization for robot policies."
+    },
+    {
+      "arxiv_id": "2502.19645",
+      "title": "Fine-Tuning VLA Models: Optimizing Speed and Success (OpenVLA-OFT)",
+      "year": 2025,
+      "relevance": "VLA fine-tuning recipe optimizing inference efficiency. Already tracked."
+    },
+    {
+      "arxiv_id": "2509.09674",
+      "title": "SimpleVLA-RL: Scaling VLA Training via RL",
+      "year": 2025,
+      "relevance": "RL-based VLA training improving sample efficiency and generalization."
+    },
+    {
+      "arxiv_id": "2502.12371",
+      "title": "IMLE Policy: Fast and Sample Efficient Visuomotor Policy",
+      "year": 2025,
+      "relevance": "Sample efficient BC via IMLE, 38% less data needed."
+    },
+    {
+      "arxiv_id": "2512.13093",
+      "title": "PvP: Data-Efficient Humanoid Robot Learning",
+      "year": 2025,
+      "relevance": "Proprioceptive-privileged contrastive representations for data efficiency."
+    },
+    {
+      "arxiv_id": "2511.06202",
+      "title": "ExpReS-VLA: Specializing VLA via Experience Replay and Retrieval",
+      "year": 2025,
+      "relevance": "Data efficiency through retrieval-augmented adaptation."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage": "1.2_triage",
+  "run_id": "run_1.2_20260525a",
+  "pipeline_snapshot_url": ".research-os/ego-exo-self-coached-vla/pipeline-state.json",
+  "timestamp": "2026-05-25T06:28:00+08:00",
+  "trigger": "daily_cron",
+  "claimed_status": "completed",
+  "papers_processed": 7,
+  "total_papers_in_queue": 69,
+  "papers_triaged_before": 8,
+  "papers_triaged_after": 15,
+  "papers_remaining": 54,
+  "deep_read_count": 4,
+  "skim_only_count": 3,
+  "reject_count": 0,
+  "papers_processed_ids": [
+    "paper_arxiv_2602_13865",
+    "paper_arxiv_2604_00055",
+    "paper_arxiv_2605_09948",
+    "paper_arxiv_2604_13733",
+    "paper_arxiv_2605_05172",
+    "paper_arxiv_2605_17144",
+    "paper_arxiv_2605_16241"
+  ],
+  "execution_path": "local_llm",
+  "execution_summary": {
+    "ai_studio_path": "skipped (known persistent login/proxy issue)",
+    "local_llm_path": "succeeded (7/7 papers processed)",
+    "notes": "Focused batch on VLA self-improvement, reward/critique learning, and hindsight replay papers — the most directly relevant papers for the project's core contributions."
+  },
+  "deliverables": [
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_arxiv_2602_13865.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_arxiv_2604_00055.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_arxiv_2605_09948.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_arxiv_2604_13733.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_arxiv_2605_05172.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_arxiv_2605_17144.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_arxiv_2605_16241.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/triage-batch-20260525.json"
+  ]
+}

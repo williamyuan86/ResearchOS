@@ -1,0 +1,57 @@
+{
+  "paper_id": "paper_exo2ego",
+  "title": "Exocentric Knowledge Guided MLLM for Egocentric Video Understanding",
+  "arxiv_id": "2503.09143",
+  "verdict": "DEEP_READ",
+  "item_status": "terminal",
+  "triage_score": 3,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-23T06:40:00+08:00",
+  "method_snapshot": {
+    "core_problem": "Multimodal LLMs primarily focus on exocentric (third-person) vision and perform poorly on egocentric (first-person) video understanding, partly due to limited egocentric training data.",
+    "problem_solved": "Exo2Ego transfers exocentric knowledge embedded in pretrained MLLMs to egocentric tasks by learning cross-view mapping via a progressive 3-stage pipeline, without requiring paired data at inference time.",
+    "importance": "Cross-view knowledge transfer is a core component of our Exo-to-Schema pipeline — if we can map exocentric understanding to egocentric reasoning, we can leverage abundant exo data for ego skill assessment.",
+    "method_overview": "Exo2Ego proposes an exocentric-to-egocentric migration strategy grounded in cross-view behavior invariance. It builds Ego-ExoClip (1.1M synchronized ego-exo clip-text pairs from Ego-Exo4D) and a 3-stage progressive mapping pipeline: Stage 1 (Demonstrator Self-Preparation) — pretrain the 'demonstrator' (exo branch) on exocentric data; Stage 2 (Demonstrator-Learner Guidance) — align ego and exo representations via contrastive learning on paired clips; Stage 3 (Learner Self-Practice) — instruction-tune the 'learner' (ego branch) on EgoIT for downstream tasks. The key insight is behavior invariance: the same action looks different in ego vs. exo views but has invariant semantic content, which can be learned from synchronized pairs.",
+    "key_components": [
+      {
+        "name": "Ego-ExoClip Dataset",
+        "function": "1.1M synchronized ego-exo clip-text pairs derived from Ego-Exo4D, used for cross-view alignment training.",
+        "coordination": "Provides paired supervision for Stages 1-2 of the mapping pipeline."
+      },
+      {
+        "name": "EgoIT Instruction-tuning Dataset",
+        "function": "Multi-source egocentric instruction-tuning dataset for improving instruction-following in Stage 3.",
+        "coordination": "Finetunes the learner (ego branch) for downstream task generalization."
+      },
+      {
+        "name": "Three-stage Progressive Mapping Pipeline",
+        "function": "Demonstrator Self-Preparation (exo pretraining) → Demonstrator-Learner Guidance (cross-view contrastive alignment) → Learner Self-Practice (ego instruction tuning).",
+        "coordination": "Progressively transfers exo knowledge to ego representations; each stage builds on the previous."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "L_align = -log(exp(sim(ego_i, exo_i)/τ) / Σ_j exp(sim(ego_i, exo_j)/τ))", "meaning": "Contrastive loss aligns ego and exo clip representations in a shared embedding space."}
+      ],
+      "optimization_target": "Stage 1: exocentric VLM pretraining; Stage 2: contrastive ego-exo alignment + VLM loss; Stage 3: instruction-following on EgoIT."
+    },
+    "innovations": {
+      "method": "Novel 3-stage progressive mapping concept inspired by cognitive science (child learning by observing others). Cross-view behavior invariance as a learning principle is well-motivated.",
+      "theory": "Behavior invariance — same action semantics preserved across views despite visual differences — is the theoretical grounding for cross-view transfer.",
+      "system": "Complete pipeline from data construction (Ego-ExoClip) to trained model; public code and datasets.",
+      "experiment": "Tested on 5 egocentric tasks (action recognition, anticipation, VQA, etc.); significantly outperforms prior MLLMs."
+    },
+    "core_difference_vs_sota": "Unlike prior methods that retrieve exocentric videos at inference time (adding latency and instability), Exo2Ego learns a static cross-view mapping that requires no retrieval at inference. Also unlike Exo2EgoDVC which focuses on video-only translation, Exo2Ego targets general egocentric understanding in MLLMs.",
+    "experiment_takeaway": "Existing MLLMs (LLaVA, Video-LLaMA) perform poorly on egocentric tasks; Exo2Ego consistently outperforms across all benchmarks by 5-15%. Ego-ExoClip's paired data is critical for alignment.",
+    "limitations_and_future_work": "Dependent on Ego-Exo4D data which has specific activity distribution; cross-view mapping may not generalize to unseen environments with different camera setups; does not yet incorporate temporal hierarchy (subtask-level alignment).",
+    "one_line_summary": "Exo2Ego teaches ego-view MLLMs by first learning from exo-view videos through synchronized pairs, like a student watching a teacher before practicing alone."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 0
+  },
+  "relevance_to_project": "HIGH — Core to Exo-to-Schema component. Cross-view knowledge transfer via behavior invariance is directly applicable to our exo-to-ego skill mapping. The 3-stage progressive pipeline could inform how we train our schema grounding module. AAAl 2026 venue validates quality."
+}

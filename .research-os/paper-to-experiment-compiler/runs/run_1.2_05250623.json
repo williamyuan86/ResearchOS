@@ -1,0 +1,13 @@
+{
+  "run_id": "run_1.2_05250623",
+  "stage": "1.2-triage",
+  "project": "paper-to-experiment-compiler",
+  "timestamp": "2026-05-25T06:23:00+08:00",
+  "claimed_status": "completed",
+  "total_papers": 6,
+  "deep_read": 6,
+  "skim_only": 0,
+  "reject": 0,
+  "source": "local_llm",
+  "manifest_file": ".research-os/paper-to-experiment-compiler/outputs/1.2-triage/triage-batch-05250623.json"
+}

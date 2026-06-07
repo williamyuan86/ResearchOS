@@ -1,0 +1,53 @@
+{
+  "paper_id": "paper_arxiv_2603_10609",
+  "title": "Learning Bimanual Cloth Manipulation with Vision-based Tactile Sensing via Single Robotic Arm",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "最新(2026.03)触觉感知布操作论文。核心洞察：单臂+视觉触觉夹持器可模拟双臂效果。引入PC-Net布分类+PE-Net边缘姿态估计+D-Net合成数据生成。对柔性体感知和触觉传感在微操作中的应用有直接参考价值。",
+  "key_memory_point": "触觉视觉融合 + 单臂实现双臂效果 + 合成数据生成，柔性体微操作感知方案",
+  "method_snapshot": {
+    "core_problem": "双臂系统虽然能缓解遮挡问题，但增加了硬件和控制复杂度；纯视觉感知在布料操作中受限",
+    "problem_solved": "用单机械臂实现双臂级别的布操作效果",
+    "importance": "降低了双臂布操作的硬件门槛，同时提供了触觉感知方案",
+    "method_overview": "Touch G.O.G.提出一种紧凑的视觉触觉夹持器和感知/控制框架。核心组件：(1) 夹持器内布料滑动机构和控制策略；(2) Vision Foundation Model backbone的PC-Net（布部件分类）和PE-Net（边缘姿态估计）；(3) SD-Net encoder-decoder合成数据生成器减少人工标注。实现96%部件分类准确率，亚毫米边缘定位精度，4.5度方向误差。",
+    "key_components": [
+      {
+        "name": "视觉触觉夹持器设计",
+        "function": "在夹持器内部感知布料状态",
+        "coordination": "解决视觉遮挡问题"
+      },
+      {
+        "name": "PC-Net布部件分类",
+        "function": "区分边缘、角落、内部区域、抓取失败",
+        "coordination": "为操作决策提供语义感知"
+      },
+      {
+        "name": "PE-Net边缘姿态估计",
+        "function": "亚毫米精度边缘定位",
+        "coordination": "支持精确抓取和展开"
+      },
+      {
+        "name": "SD-Net合成数据生成",
+        "function": "生成高质量触觉图像，减少标注成本",
+        "coordination": "支撑视觉模型训练"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "触觉图像合成 + 分类/定位准确率"
+    },
+    "innovations": {
+      "method": "单臂实现双臂级布操作 + 触觉-视觉联合感知",
+      "theory": "VFM backbone在触觉图像上的迁移",
+      "system": "紧凑型触觉感知+控制集成",
+      "experiment": "褶皱布料展开实验验证"
+    },
+    "core_difference_vs_sota": "与G.O.G.(2024)相比，增加了视觉触觉感知；在保持单臂简单性的同时提升了感知能力",
+    "experiment_takeaway": "单臂+触觉可实现双臂级效果，对微操作硬件设计有启发",
+    "limitations_and_future_work": "目前仅验证于布操作；向其他柔性体（电缆）的迁移需要额外感知设计",
+    "one_line_summary": "用触觉视觉融合夹持器让单机械臂达到双臂布操作水平"
+  }
+}

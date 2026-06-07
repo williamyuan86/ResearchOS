@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_00664",
+  "title": "SKIP: Sparse Keyframe Interpolation Paradigm for Efficient Embodied World Models",
+  "authors": "Ziheng He, Yixiang Chen, Ning Yang, Zhanqian Wu, Qisen Ma, Yuan Xu, Jiabing Yang, Peiyan Li, Xiangnan Wu et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.00664",
+  "abstract": "Identifies sparse task-relevant keyframes, generates only them, then reconstructs intervals; 4.16x faster than dense rollout generation and preserves policy-training utility with small success drops vs real data.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Directly names sparse task-relevant events and compute-efficient generation; this is near-perfect evidence for TRE-style event density over raw frame count.",
+  "added_date": "2026-06-03"
+}

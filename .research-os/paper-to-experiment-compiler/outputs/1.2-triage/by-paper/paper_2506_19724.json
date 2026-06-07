@@ -1,0 +1,48 @@
+{
+  "paper_id": "2506.19724",
+  "title": "From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking",
+  "arxiv_id": "2506.19724",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "method_snapshot": {
+    "core_problem": "No existing benchmark evaluates whether AI agents can implement scientific ideas when given varying amounts of starting code, interpolating between reproduction (running existing code) and from-scratch replication (full re-implementation).",
+    "problem_solved": "Introduces AutoExperiment benchmark with progressive code masking to evaluate AI agents' ability to implement and run ML experiments from paper descriptions.",
+    "importance": "Directly measures how well agents can bridge the gap between running provided code and fully implementing a paper from scratch, which is the core challenge of our project.",
+    "method_overview": "AutoExperiment provides research papers, codebases with key functions masked out (varying n missing functions), and commands to run experiments. Agents must generate missing code, execute in sandboxed environment, and reproduce results. Difficulty scales with number of masked functions.",
+    "key_components": [
+      {
+        "name": "Progressive Code Masking",
+        "function": "Masks varying numbers of key functions (n) from codebase to interpolate between partial reproduction and full replication",
+        "coordination": "Defines task difficulty level; increases task complexity as n grows"
+      },
+      {
+        "name": "Sandboxed Execution Environment",
+        "function": "Provides isolated environment for agents to run experiments and capture results",
+        "coordination": "Receives generated code from agent; produces execution feedback for debugging"
+      },
+      {
+        "name": "Multi-Trial Evaluation",
+        "function": "Evaluates Pass@1 vs Pass@5 to measure dynamic debugging vs single-shot ability",
+        "coordination": "Measures agent's ability to iterate on errors during execution"
+      }
+    ],
+    "math_summary": {
+      "optimization_target": "Pass@K success rate in reproducing paper results across code masking levels"
+    },
+    "innovations": {
+      "method": "Progressive code masking to systematically vary reproduction difficulty",
+      "experiment": "Pass@1 vs Pass@5 gap analysis revealing value of multi-trial interaction"
+    },
+    "core_difference_vs_sota": "Unlike PaperBench and CORE-Bench which have fixed task definitions, AutoExperiment varies the amount of starting code to measure ability at different reproduction difficulty levels.",
+    "experiment_takeaway": "Performance degrades rapidly as n (masked functions) increases; multi-trial agents significantly outperform single-shot; large Pass@1 vs Pass@5 gap motivates verifier approaches.",
+    "limitations_and_future_work": "Benchmark only; no reproduction framework component. Open-sourced at github.com/j1mk1m/AutoExperiment.",
+    "one_line_summary": "AutoExperiment measures how well AI agents can implement ML experiments when given varying amounts of starting code, from partial reproduction to full replication."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "paper_id": "paper_arxiv_2503_05817",
+  "title": "GraphGarment: Learning Garment Dynamics for Bimanual Cloth Manipulation Tasks",
+  "authors": "Wei Chen, Kelin Li, Dongmyoung Lee, Xiaoshuai Chen, Rui Zong, Petar Kormushev",
+  "venue": "arXiv:2503.05817",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2503.05817",
+  "abstract": "Physical manipulation of garments is often crucial for fabric-related tasks. GraphGarment learns garment dynamics using graph neural networks for bimanual cloth manipulation tasks. Proposes learning dynamics model that captures cloth topology and dynamics for manipulation planning.",
+  "relevance_score": 75,
+  "source": "online",
+  "citation_count": 0,
+  "open_source_code": {
+    "available": false,
+    "reproducibility_status": "not_found"
+  }
+}

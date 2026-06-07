@@ -1,0 +1,257 @@
+{
+  "schema_version": "2.7.0",
+  "project_id": "proj_language-induced-structural-intervention-policy",
+  "stage_run_id": "run_1.2_20260518",
+  "timestamp": "2026-05-18T06:14:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "2511.08214_PGS", "2505.16394_Raw2Drive", "2508.11537_MultiPark",
+    "2512.13636_MindDrive", "2307.15980_InitialStateInterventions",
+    "2310.20650_StateAwareIL_AD", "2502.13144_RAD",
+    "2504.06584_CAFE_AD", "2010.14876_CopycatAgents"
+  ],
+  "completed_paper_ids": [
+    "2511.08214_PGS", "2505.16394_Raw2Drive", "2508.11537_MultiPark",
+    "2512.13636_MindDrive", "2307.15980_InitialStateInterventions",
+    "2310.20650_StateAwareIL_AD", "2502.13144_RAD",
+    "2504.06584_CAFE_AD", "2010.14876_CopycatAgents"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 9,
+  "deep_read_count": 0,
+  "skim_only_count": 7,
+  "reject_count": 2,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 9
+  },
+  "verdicts": [
+    {
+      "paper_id": "2511.08214_PGS",
+      "title": "Prioritizing Perception-Guided Self-Supervision: A New Paradigm for Causal Modeling in End-to-End Autonomous Driving",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "End-to-end AD systems trained via imitation learning suffer causal confusion due to noise in expert trajectories",
+        "problem_solved": "Mitigates causal confusion by using perception outputs as primary supervisory signals, explicitly modeling causal relationships",
+        "importance": "Addresses fundamental imitation learning limitation in autonomous driving; accepted at NeurIPS 2025",
+        "method_overview": "PGS uses perception outputs (lane centerlines, agent motion predictions) as supervisory signals. It aligns both inputs and outputs of the decision-making module with perception results via positive/negative self-supervision on ego trajectory. Built on standard end-to-end architecture, achieves DS 78.08 and success rate 48.64% on Bench2Drive.",
+        "key_components": [
+          {"name": "Perception-guided supervision", "function": "Primary supervisory signal from perception outputs", "coordination": "Aligns decision module with lane/agent perception"},
+          {"name": "Positive/negative self-supervision", "function": "Trajectory-level regularization", "coordination": "Mitigates noise in expert trajectories"},
+          {"name": "Perception-decision alignment", "function": "Causal relationship modeling", "coordination": "Explicitly models why decisions are made"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "Perception output → supervisory signal", "meaning": "Perception results as primary training signal"}
+          ],
+          "optimization_target": "Align decision-making with perception results via self-supervision"
+        },
+        "innovations": {
+          "method": "Perception outputs as causal supervision instead of raw expert actions",
+          "theory": "Causal confusion explicitly modeled via perception-guided alignment",
+          "experiment": "Bench2Drive closed-loop benchmark, significantly outperforms state-of-the-art"
+        },
+        "core_difference_vs_sota": "Uses perception guidance instead of language as structural variable - different abstraction level from LSIP",
+        "experiment_takeaway": "Achieves DS 78.08 and 48.64% success rate on challenging Bench2Drive benchmark, surpassing more complex network architectures",
+        "limitations_and_future_work": "Perception system quality is a prerequisite; if perception fails the whole system fails; could be extended with language-guided perception",
+        "one_line_summary": "NeurIPS 2025 AD paper using perception outputs to guide causal modeling and mitigate imitation learning causal confusion."
+      }
+    },
+    {
+      "paper_id": "2505.16394_Raw2Drive",
+      "title": "Raw2Drive: Reinforcement Learning with Aligned World Models for End-to-End Autonomous Driving in CARLA v2",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "End-to-end AD via imitation learning suffers from causal confusion and closed-loop degradation",
+        "problem_solved": "Mitigates imitation learning limitations via RL with aligned world models",
+        "importance": "Accepted at NeurIPS 2025; addresses closed-loop degradation in AD",
+        "method_overview": "Raw2Drive uses RL combined with aligned world models to address causal confusion in end-to-end AD. The world model provides correction signals that mitigate the distribution shift problem.",
+        "key_components": [
+          {"name": "Aligned world models", "function": "Correct imitation learning errors", "coordination": "Provides correction signals during RL training"},
+          {"name": "RL training", "function": "Address distribution shift", "coordination": "Complements imitation learning with world model alignment"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "RL policy optimization with world model alignment correction"
+        },
+        "innovations": {"method": "World model alignment for causal confusion mitigation", "theory": "RL addresses imitation distribution shift", "experiment": "CARLA v2 benchmark validation"},
+        "core_difference_vs_sota": "World model correction vs language structural intervention - different mechanism",
+        "experiment_takeaway": "NeurIPS 2025 accepted; demonstrates RL world model approach for AD causal confusion",
+        "limitations_and_future_work": "World model complexity; could explore language-guided world models",
+        "one_line_summary": "NeurIPS 2025 AD paper using RL + aligned world models to address imitation learning causal confusion."
+      }
+    },
+    {
+      "paper_id": "2508.11537_MultiPark",
+      "title": "MultiPark: Multimodal Parking Transformer with Next-Segment Prediction",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 1,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Complex parking maneuvers requiring frequent gear shifts and steering saturation",
+        "problem_solved": "Imitation learning for parking tasks",
+        "importance": "Parking-specific; not focused on causal confusion or structural intervention",
+        "method_overview": "MultiPark uses multimodal transformer for parking; next-segment prediction for complex maneuvers.",
+        "key_components": [],
+        "innovations": {},
+        "core_difference_vs_sota": "Not relevant to LSIP research direction",
+        "one_line_summary": "Parking transformer paper; not causal confusion focused; no language structural intervention."
+      }
+    },
+    {
+      "paper_id": "2512.13636_MindDrive",
+      "title": "MindDrive: A Vision-Language-Action Model for Autonomous Driving via Online Reinforcement Learning",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA paradigms rely on imitation learning and suffer from causal confusion in autonomous driving",
+        "problem_solved": "Introduces online RL to address causal confusion in VLA-based AD",
+        "importance": "Recent work (Dec 2025 v1, Feb 2026 v2); Xiaomi MLab; 16 pages",
+        "method_overview": "MindDrive is a VLA paradigm that relies on imitation learning; introduces online RL to mitigate causal confusion. Language is used as instruction input (not as structural control variable for attention topology).",
+        "key_components": [
+          {"name": "VLA architecture", "function": "Vision-language-action integration", "coordination": "Language as instruction input"},
+          {"name": "Online RL", "function": "Address imitation causal confusion", "coordination": "Mitigates distribution shift"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "VLA policy with online RL for AD"
+        },
+        "innovations": {"method": "Online RL for VLA causal confusion", "theory": "RL addresses imitation limitations", "experiment": "CARLA benchmark"},
+        "core_difference_vs_sota": "Language as instruction input vs language as structural control variable - different abstraction level from LSIP",
+        "experiment_takeaway": "Xiaomi MLab work; language used as instruction, not structural variable",
+        "limitations_and_future_work": "Language only as instruction; could explore language as structural variable",
+        "one_line_summary": "VLA+RL AD paper (Xiaomi MLab); language as instruction input not structural variable."
+      }
+    },
+    {
+      "paper_id": "2307.15980_InitialStateInterventions",
+      "title": "Initial State Interventions for Deconfounded Imitation Learning",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Imitation learning causal confusion due to confounding in initial states",
+        "problem_solved": "Uses initial state interventions to achieve deconfounded imitation learning",
+        "importance": "CDC 2023; theoretical framework for causal confusion",
+        "method_overview": "Initial state interventions for deconfounded imitation learning. Theoretical approach to causal confusion via intervening on initial state distribution.",
+        "key_components": [
+          {"name": "Initial state intervention", "function": "Deconfounding causal relationships", "coordination": "Address confounding in imitation learning"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Causal deconfounding via initial state intervention"
+        },
+        "innovations": {"method": "Initial state intervention framework", "theory": "Causal deconfounding for IL", "experiment": "Theoretical framework"},
+        "core_difference_vs_sota": "Theoretical framework without language; useful reference for LSIP causal intervention concept",
+        "experiment_takeaway": "CDC 2023 theoretical work; useful for causal confusion taxonomy",
+        "limitations_and_future_work": "Theoretical, no language component; can inform LSIP structural intervention theory",
+        "one_line_summary": "CDC 2023 paper using initial state interventions for deconfounded imitation learning."
+      }
+    },
+    {
+      "paper_id": "2310.20650_StateAwareIL_AD",
+      "title": "Addressing Limitations of State-Aware Imitation Learning for Autonomous Driving",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 1,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Conditional imitation learning limitations in AD",
+        "problem_solved": "State-aware imitation learning improvements for AD",
+        "importance": "IEEE Trans. Intell. Vehicles; not causal confusion focused",
+        "method_overview": "Conditional imitation learning for AD; addresses state-awareness limitations.",
+        "key_components": [],
+        "innovations": {},
+        "core_difference_vs_sota": "Not focused on causal confusion or language structural intervention",
+        "one_line_summary": "IEEE Trans IV paper on state-aware IL for AD; not relevant to LSIP."
+      }
+    },
+    {
+      "paper_id": "2502.13144_RAD",
+      "title": "RAD: Training an End-to-End Driving Policy via Large-Scale 3DGS-based Reinforcement Learning",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "End-to-end AD via imitation learning has limitations; RL provides alternative",
+        "problem_solved": "3DGS-based RL for end-to-end driving policy training",
+        "importance": "NeurIPS 2025; HUST; code available",
+        "method_overview": "RAD uses 3DGS (3D Gaussian Splatting) + RL for end-to-end driving policy. Different from imitation learning path. Code at github.com/hustvl/RAD.",
+        "key_components": [
+          {"name": "3DGS world model", "function": "Visual representation for RL", "coordination": "Enables large-scale RL training"},
+          {"name": "RL training", "function": "Address imitation limitations", "coordination": "End-to-end policy optimization"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "RL policy optimization with 3DGS world model"
+        },
+        "innovations": {"method": "3DGS for AD RL", "experiment": "NeurIPS 2025, CARLA benchmark, official code"},
+        "core_difference_vs_sota": "RL + 3DGS path vs language structural intervention - different approach",
+        "experiment_takeaway": "HUST work; NeurIPS 2025; RL-based instead of imitation",
+        "limitations_and_future_work": "3DGS complexity; no language component",
+        "one_line_summary": "NeurIPS 2025 AD paper using 3DGS + RL; no language structural intervention."
+      }
+    },
+    {
+      "paper_id": "2504.06584_CAFE_AD",
+      "title": "CAFE-AD: Cross-Scenario Adaptive Feature Enhancement for Trajectory Planning in Autonomous Driving",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 1,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Feature enhancement for trajectory planning in AD",
+        "problem_solved": "Cross-scenario adaptive feature enhancement",
+        "importance": "ICRA 2025; not causal confusion focused",
+        "method_overview": "CAFE-AD focuses on feature enhancement for AD trajectory planning; not focused on causal confusion or language structural intervention.",
+        "key_components": [],
+        "innovations": {},
+        "core_difference_vs_sota": "Feature enhancement, not causal confusion or language structural",
+        "one_line_summary": "ICRA 2025 AD paper on feature enhancement; not relevant to LSIP."
+      }
+    },
+    {
+      "paper_id": "2010.14876_CopycatAgents",
+      "title": "Fighting Copycat Agents in Behavioral Cloning from Observation Histories",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Copycat problem in behavioral cloning from observation histories - agents learn spurious correlations",
+        "problem_solved": "Regularization and auxiliary tasks to prevent copycat overfitting",
+        "importance": "NeurIPS 2020; foundational work on imitation learning overfitting",
+        "method_overview": "Fighting copycat agents via regularization and auxiliary tasks in behavioral cloning. Early work (2020) on the overfitting problem in imitation learning from observations.",
+        "key_components": [
+          {"name": "Regularization", "function": "Prevent copycat overfitting", "coordination": "Reduce spurious correlation reliance"},
+          {"name": "Auxiliary tasks", "function": "Encourage robust representation", "coordination": "Complement primary cloning objective"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Behavioral cloning with regularization for copycat prevention"
+        },
+        "innovations": {"method": "Regularization framework for copycat prevention", "theory": "Foundational overfitting in IL", "experiment": "Atari and robotics tasks"},
+        "core_difference_vs_sota": "Historical reference (2020) for causal confusion problem taxonomy; no language component",
+        "experiment_takeaway": "NeurIPS 2020 foundational work; informs LSIP problem framing",
+        "limitations_and_future_work": "Early work; no language or structural intervention",
+        "one_line_summary": "NeurIPS 2020 paper fighting copycat agents in behavioral cloning; foundational reference for IL overfitting."
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+search_run_id,date,query,source,engine,venue_filter,raw_count,after_dedup_count,new_papers_count,reused_from_library_count
+search_20260528_7a3f2b1c0,2026-05-28,epiplexity robot learning,arXiv search via web_fetch,web_fetch,N/A,4,4,4,0
+search_20260528_b2c4d5e1,2026-05-28,learnable information robot,arXiv search via web_fetch,web_fetch,N/A,6,6,6,0
+search_20260528_c3d5e6f2,2026-05-28,sample efficient robot low compute,arXiv search via web_fetch,web_fetch,N/A,8,8,8,0
+search_20260528_d4e6f7g3,2026-05-28,compute budget robot policy learning,arXiv search via web_fetch,web_fetch,N/A,9,9,9,0
+search_20260528_e5f7g8h4,2026-05-28,OOD generalization robot training data,arXiv search via web_fetch,web_fetch,N/A,8,8,8,0
+search_20260528_f6g7h8i5,2026-05-28,curriculum learning robot manipulation data selection,arXiv search via web_fetch,web_fetch,N/A,3,3,3,0
+search_20260528_g8h9i0j6,2026-05-28,arXiv cs.RO recent (60 entries scanned),arXiv recent list via web_fetch,web_fetch,arXiv cs.RO,60,60,9,0
+search_20260528_openreview_blocked,2026-05-28,OpenReview search blocked (missing term error),OpenReview via browser,chrome,N/A,0,0,0,0
+search_20260528_google_blocked,2026-05-28,Google search API rate limited (429),Google search API,google,N/A,0,0,0,0

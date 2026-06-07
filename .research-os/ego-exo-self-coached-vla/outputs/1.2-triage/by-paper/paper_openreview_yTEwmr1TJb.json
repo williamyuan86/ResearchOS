@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_yTEwmr1TJb",
+  "title": "Robots Pre-train Robots: Manipulation-Centric Robotic Representation from Large-Scale Robot Datasets",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "Novel contrastive loss aligning visual obs with robot dynamics is non-trivial; DROID pre-train + sim-to-real + strong baselines justify deep read",
+  "method_snapshot": {
+    "core_problem": "Pre-train visual encoder on DROID dataset with proprioceptive state-action dynamics. Novel contrasti",
+    "problem_solved": "Robots Pre-train Robots: Manipulation-Centric Robotic Representation from Large-Scale Robot Datasets",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "Novel contrastive loss aligning visual obs with robot dynamics is non-trivial; DROID pre-train + sim-to-real + strong baselines justify deep read",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "Novel contrastive loss aligning visual obs with robot dynamics is non-trivial; DROID pre-train + sim-to-real + strong baselines justify deep read",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "Novel contrastive loss aligning visual obs with robot dynamics is non-trivial; DROID pre-train + sim-to-real + strong baselines justify deep read"
+  }
+}

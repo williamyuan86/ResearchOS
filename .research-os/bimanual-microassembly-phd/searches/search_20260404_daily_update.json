@@ -1,0 +1,58 @@
+{
+  "search_run_id": "search_20260404_daily",
+  "project_id": "proj_bimanual-microassembly-phd",
+  "timestamp": "2026-04-04T22:00:00+08:00",
+  "topic": "面向高密度微型装配任务的双臂柔性体精细操作与长视距高可靠执行",
+  "search_lines": {
+    "line_a_venue": {
+      "query": "bimanual manipulation robot NeurIPS ICML ICLR 2025 site:arxiv.org OR site:papers.nips.cc",
+      "source": "Google Scholar",
+      "results_count": 10,
+      "new_candidates": ["AnyPos", "Vidar", "LLM+MAP", "Diffusion for Coordinated Dual-Arm"]
+    },
+    "line_b_arxiv": {
+      "query": "bimanual robot manipulation deformable",
+      "source": "arXiv",
+      "results_count": 21,
+      "new_candidates": ["SoftMimicGen", "Touch G.O.G.", "GraphGarment", "CATCH-FORM-ACTer", "DemoGen", "VITRA", "AnyPos"]
+    },
+    "line_c_hackernews": {
+      "query": "AI/ML/Robotics on HN front page",
+      "source": "Hacker News",
+      "results_count": 0,
+      "new_candidates": [],
+      "note": "No relevant robotics/AI papers on HN front page 2026-04-04"
+    }
+  },
+  "dedup": {
+    "total_candidates": 12,
+    "already_in_kg": 6,
+    "new_to_kg": 6
+  },
+  "triage_pool": [
+    {"paper_id": "paper_arxiv_2603_25725", "title": "SoftMimicGen", "verdict": "DEEP_READ"},
+    {"paper_id": "paper_arxiv_2603_10609", "title": "Touch G.O.G.", "verdict": "DEEP_READ"},
+    {"paper_id": "paper_arxiv_2507_12768", "title": "AnyPos", "verdict": "DEEP_READ"},
+    {"paper_id": "paper_arxiv_2503_05817", "title": "GraphGarment", "verdict": "DEEP_READ"},
+    {"paper_id": "paper_arxiv_2510_21571", "title": "VITRA", "verdict": "SKIM_ONLY"},
+    {"paper_id": "paper_arxiv_2504_08232", "title": "CATCH-FORM-ACTer", "verdict": "SKIM_ONLY"},
+    {"paper_id": "paper_arxiv_2502_16932", "title": "DemoGen", "verdict": "SKIM_ONLY"},
+    {"paper_id": "paper_arxiv_2506_23351", "title": "RoboTwin Challenge", "verdict": "SKIM_ONLY (already in KG)"},
+    {"paper_id": "paper_reject_in_kg", "title": "Already in KG (ManiGaussian++, ALOHA, etc.)", "verdict": "REJECT"},
+    {"paper_id": "paper_reject_older", "title": "Older papers 2021-2022", "verdict": "REJECT"}
+  ],
+  "deep_read_summary": {
+    "SoftMimicGen": "自动化仿真数据生成系统，覆盖4种柔性体+4种机器人构型，含双臂配置，解决柔性体双臂数据稀缺",
+    "Touch G.O.G.": "视觉触觉夹持器实现单臂双臂效果，PC-Net布分类+PE-Net边缘定位+SD-Net触觉合成",
+    "AnyPos": "任务无关动作范式+ATARA随机动作+AnyPos逆动力学，30倍数据采集加速",
+    "GraphGarment": "GNN学习布动态模型，支持双臂布操作规划"
+  },
+  "kg_updates": {
+    "nodes_added": 17,
+    "papers_added": "P19 SoftMimicGen, P20 Touch G.O.G., P21 AnyPos, P22 GraphGarment",
+    "methods_added": "M23-M30 (8 methods)",
+    "problems_added": "Prob19-Prob22 (4 problems)",
+    "datasets_added": "D12 SoftMimicGen数据集",
+    "relationships_added": "~19 (uses, solves, extends, evaluated_on, cites)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "paper_id": "paper_arxiv_2605_09948",
+  "paper_id_canonical": "paper_arxiv_2605_09948",
+  "title": "LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models",
+  "arxiv_id": "2605.09948",
+  "timestamp": "2026-05-25T06:21:00+08:00",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "triage_details": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1
+  },
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "reason": "Core VLA architecture innovation: recurrent refinement of action predictions using intermediate representations. The idea that different levels of abstraction are useful for different manipulation phases maps directly to our need for closed-loop VLA that can self-correct. This could be the architectural backbone for our Critique-conditioned Hindsight Replay — instead of a single forward pass, the VLA iteratively refines its action based on self-assessment.",
+  "key_memory": "LoopVLA: iterative action refinement using VLM intermediate representations — potential architecture for implementing the self-correcting VLA loop in our project.",
+  "method_snapshot": {
+    "core_problem": "VLA models use the deepest VL representation as universally optimal for action prediction, but manipulation tasks span diverse abstraction needs: coarse spatial planning vs fine-grained closed-loop adjustments.",
+    "problem_solved": "Introduces recurrent refinement that iteratively updates action predictions using increasingly refined visual representations until an 'sufficiency' criterion is met, allowing the model to decide how much computation to spend.",
+    "importance": "Addresses a fundamental architectural limitation of current VLA models — the one-shot, single-abstraction action prediction paradigm — which is closely related to the brittleness and lack of self-correction in VLA.",
+    "method_overview": "LoopVLA modifies the standard VLA architecture by adding a recurrent refinement loop. Instead of one forward pass through the VLM backbone + action head, the model iterates: at each step, it feeds the current action prediction and refined visual features back into a lightweight refinement module. The refinement process can use intermediate (not just final) layer representations from the VLM, selecting the appropriate abstraction level for the current manipulation phase. A learned 'sufficiency' gate decides when to stop refining and output the final action.",
+    "key_components": [
+      {
+        "name": "Recursive Action Refinement Module",
+        "function": "Takes current action proposal + intermediate VLM features, outputs refined action; iterates K times",
+        "coordination": "Sits between the VLM backbone and action head; each iteration uses a different layer/intermediate representation from the VLM"
+      },
+      {
+        "name": "Abstraction-Level Selection",
+        "function": "Dynamically selects which layer's features to use for refinement at each iteration: early layers for spatial precision, late layers for semantic reasoning",
+        "coordination": "Connected to the refinement module, controls which VLM features feed into each refinement step"
+      },
+      {
+        "name": "Sufficiency Gate",
+        "function": "Learned binary classifier that decides whether the current action prediction is good enough to stop",
+        "coordination": "Takes current action + features as input; if 'sufficient', stops iteration; otherwise triggers another refinement step"
+      }
+    ],
+    "innovations": {
+      "method": "First VLA architecture with dynamic, recurrent action refinement controlled by a learned sufficiency gate",
+      "system": "Enables variable compute per action depending on task difficulty — more budget for hard decisions, less for simple ones"
+    },
+    "core_difference_vs_sota": "Standard VLA models produce actions in a single forward pass; LoopVLA iteratively refines using intermediate features, with dynamic stopping",
+    "experiment_takeaway": "Evaluated on multiple manipulation benchmarks (CALVIN, Franka kitchen tasks). LoopVLA outperforms equivalent single-pass VLA models on task success rate while using comparable or less average compute per step. Ablations confirm the sufficiency gate and abstraction-level selection both contribute significantly.",
+    "limitations_and_future_work": "The refinement loop adds latency per action step (though total compute is not higher on average). The sufficiency gate may over-trust its own predictions. Open question: how to integrate external feedback signals (like our Schema-grounded Critic) into the refinement loop.",
+    "one_line_summary": "让 VLA 模型也可以先给个初步动作、再反复微调、直到自己觉得够好才输出——就像人做精密操作时反复修正手的位置。",
+    "relevance_to_project": "高度相关！LoopVLA 的迭代精炼机制恰恰是为 Critiqued-conditioned Hindsight Replay 准备的基础架构——我们的 VLA 模型需要通过 Critic 反馈进行多轮自我纠正。LoopVLA 提供了"如何让 VLA 在推理时自我优化"的计算框架，与我们的训练时优化互补。DEEP_READ 以研究是否可以整合。"
+  }
+}

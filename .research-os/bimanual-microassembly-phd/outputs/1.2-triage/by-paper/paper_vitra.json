@@ -1,0 +1,18 @@
+{
+  "paper_id": "paper_arxiv_2510_21571",
+  "title": "Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos",
+  "authors": "Qixiu Li, Yu Deng, Yaobo Liang et al. (Microsoft)",
+  "venue": "arXiv:2510.21571",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2510.21571",
+  "abstract": "Pretraining robotic VLA models using large corpus of unscripted real-life video recordings of human hand activities. Treats human hand as dexterous robot end-effector. Develops fully-automated holistic human activity analysis approach that generates atomic-level hand activity segments with language descriptions, framewise 3D hand and camera motion. Creates 1M episodes, 26M frames dataset. Strong zero-shot capabilities, fine-tuning improves success rates.",
+  "relevance_score": 58,
+  "source": "online",
+  "citation_count": 0,
+  "open_source_code": {
+    "available": true,
+    "repo_url": "https://microsoft.github.io/VITRA/",
+    "official": true,
+    "reproducibility_status": "official"
+  }
+}

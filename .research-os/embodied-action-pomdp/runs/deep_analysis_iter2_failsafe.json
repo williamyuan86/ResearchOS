@@ -1,0 +1,46 @@
+{
+  "paper_id": "2510.01642",
+  "title": "FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models",
+  "authors": ["Zijun Lin", "Jiafei Duan", "Haoquan Fang", "Dieter Fox", "Ranjay Krishna", "Cheston Tan", "Bihan Wen"],
+  "venue": "arXiv",
+  "year": 2025,
+  "arxiv_id": "2510.01642",
+  "core_contribution": "提出FailSafe失败生成与恢复系统，自动生成多样化失败案例配对可执行恢复动作，微调LLaVa-OneVision-7B构建FailSafe-VLM，提升pi0-FAST、OpenVLA等VLA模型22.6%性能",
+  "relevance_score": 10,
+  "method_analysis": {
+    "core_methods": [
+      "FailSafe失败生成与恢复系统",
+      "多样化失败案例自动生成",
+      "可执行恢复动作生成",
+      "LLaVa-OneVision-7B微调",
+      "失败检测与恢复"
+    ],
+    "action_dependent_pomdp_connection": [
+      "失败推理是反事实推理的工程实现: 如果采取其他动作会怎样",
+      "恢复策略对应POMDP中的策略重规划",
+      "失败检测对应POMDP中的信念状态评估"
+    ],
+    "migration_to_welding": [
+      "焊接中的失败检测与恢复对长任务至关重要",
+      "反事实推理可用于预测焊接失误后果",
+      "失败恢复策略可用于焊接中的自适应调整"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["Maniskill多种任务"],
+    "baselines": ["pi0-FAST", "OpenVLA", "OpenVLA-OFT"],
+    "evaluation_metrics": ["成功率提升", "跨空间配置/视角/物体/机械臂泛化"]
+  },
+  "implications": {
+    "借鉴点": [
+      "失败推理+恢复策略是反事实策略的工程实现",
+      "失败案例生成提供了系统化数据增强思路",
+      "VLA微调范式可用于特定任务适配"
+    ],
+    "three_paper_framework_mapping": {
+      "paper3_counterfactual_recovery": "核心支撑论文 - 直接对应反事实恢复策略"
+    }
+  },
+  "open_source": "https://jimntu.github.io/FailSafe",
+  "timestamp": "2026-03-22T13:45:00Z"
+}

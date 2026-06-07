@@ -1,0 +1,58 @@
+{
+  "paper_id": "paper_arxiv_2605_19294",
+  "arxiv_id": "2605.19294",
+  "title": "DEFLECT: Delay-Robust Execution via Flow-matching Likelihood-Estimated Counterfactual Tuning for VLA Policies",
+  "verdict": "DEEP_READ",
+  "item_status": "terminal",
+  "triage_score": 3,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-24T06:30:00+08:00",
+  "method_snapshot": {
+    "core_problem": "Asynchronous VLA policy deployment creates prediction-execution misalignment: the action chunk being executed was conditioned on an observation taken several control steps ago, and the physical state has drifted. Naive async rollover collapses from 89% to <1% success rate.",
+    "problem_solved": "DEFLECT converts the latency between observation and execution into a label-free preference signal, then uses flow-matching likelihood estimation to offline-tune the VLA policy to prefer 'fresh' actions over 'stale' ones.",
+    "importance": "Async VLA deployment is the practical reality for real-time robot control — models are too slow for synchronous frame-by-frame inference. A method that makes policies inherently robust to their own inference delay is critical for any real-world VLA deployment.",
+    "method_overview": "DEFLECT constructs counterfactual pairs from a frozen reference policy: for the same target state, generate a 'fresh' action (conditioned on a recent observation) and a 'stale' action (conditioned on an older observation from N steps ago). The stale action has higher likelihood under flow-matching's implicit density model for the wrong input conditioning, while the fresh action has lower likelihood. Using these as preference pairs (fresh > stale), DEFLECT applies offline preference optimization to tune the policy to produce more delay-robust action chunk predictions. No human labels, reward models, or online rollouts are needed.",
+    "key_components": [
+      {
+        "name": "Counterfactual Fresh/Stale Action Pair Construction",
+        "function": "Using a frozen reference policy, generate paired action outputs: one conditioned on the current observation (fresh), one on an observation from N control steps ago (stale).",
+        "coordination": "Produces the preference pairs used for offline training; the staleness is precisely controlled by N (number of delayed control steps)."
+      },
+      {
+        "name": "Flow-Matching Likelihood-Ratio Surrogate",
+        "function": "Uses the implicit density model of the flow-matching action decoder to score how likely each action is under the correct time-conditioning. Actions from stale conditioning have lower likelihood scores.",
+        "coordination": "Converts the unlabeled fresh/stale pairs into a preference ranking without any human annotation or external reward model."
+      },
+      {
+        "name": "Offline Preference Optimization",
+        "function": "Standard preference optimization (similar to DPO) applied to the paired fresh/stale action trajectories, updating the VLA policy to prefer timely-conditioned actions.",
+        "coordination": "The optimization objective is the only training signal; no RL environment interaction required."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "score(o_old, a) = p_flow(a | condition(o_old))", "meaning": "Likelihood score of action a conditioned on stale observation o_old; a stale-conditioned action should have lower likelihood under the correct flow-matching model."},
+        {"formula": "L_pref = -E[log σ(β * (score(o_fresh, a_fresh) - score(o_stale, a_stale)))]", "meaning": "Preference optimization loss: maximize log-probability that the VLA prefers fresh over stale action given their likelihood scores."}
+      ],
+      "optimization_target": "Preference optimization over counterfactual action pairs, implicitly optimizing for actions that are robust to the conditioning delay in the deployment-time async pipeline."
+    },
+    "innovations": {
+      "method": "First approach to address async VLA delay-misalignment via offline preference tuning, converting a deployment artifact (latency) into a training signal.",
+      "theory": "Identifies that async delay creates a systematic distribution mismatch that can be corrected via preference feedback constructed from the reference policy itself, without any external annotation.",
+      "system": "Near drop-in upgrade for existing async VLA pipelines: only requires running the frozen reference policy with different input delays to construct counterfactual pairs, then one offline training run.",
+      "experiment": "Evaluated on Kinetix simulation, real-scale VLA transfer, and two real-robot tasks (bimanual conveyor pick-and-place, reactive whack-a-mole)."
+    },
+    "core_difference_vs_sota": "Existing async VLA methods handle delay via temporal ensembling (averaging multiple predictions) or architecture modification. DEFLECT is the first to frame delay robustness as a preference learning problem solvable entirely offline, without changing the architecture or requiring online rollouts during training.",
+    "experiment_takeaway": "+6.4 success-rate gain in high-latency (5-7 control steps) regime on Kinetix; +4.6 when transferred to a real-scale VLA at longest delay. Consistent improvements on two real-robot tasks. Key insight: the counterfactual preference signal is effective even though it uses the same frozen reference policy — no better policy is needed to generate the training signal.",
+    "limitations_and_future_work": "Applicable only to flow-matching based VLA architectures (which have an implicit likelihood model); does not apply directly to diffusion-based action generation. The counterfactual construction assumes the frozen reference policy is reasonable — a poor policy would generate low-quality preference pairs. Evaluated on action chunk lengths up to 7 control steps; scalability to larger delays unclear.",
+    "one_line_summary": "DEFLECT turns VLA inference delay into a training signal — fresh conditioned actions are preferred over stale ones — making asynchronous deployment robust without any reward model or online interaction."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 0
+  },
+  "relevance_notes": "Medium relevance. The core problem (async delay compensation) is different from our self-coached learning goal. However, the methodological innovation — converting a deployment artifact into a label-free preference signal through implicit likelihood scoring — is a powerful technique that could be adapted for our Critique-conditioned Hindsight Replay (using critic scores instead of likelihood ratios). The offline preference optimization paradigm is also relevant."
+}

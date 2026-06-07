@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "paper_id": "paper_arxiv_2401_00789",
+  "title": "Retrieval-Augmented Egocentric Video Captioning",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "one_line_reason": "Uses large-scale third-person video knowledge to improve egocentric video captioning, making it a strong reference for exo-to-ego semantic transfer.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 1,
+    "total": 3
+  },
+  "method_snapshot": {
+    "core_problem": "Egocentric video understanding is difficult because first-person data is limited and visually idiosyncratic.",
+    "problem_solved": "Improves egocentric video captioning by retrieving and using relevant third-person video knowledge.",
+    "importance": "This is conceptually aligned with Exo-to-Schema: use exocentric/internet-scale video priors to interpret first-person execution.",
+    "method_overview": "The paper develops retrieval-augmented egocentric video captioning, likely retrieving third-person examples or text-video knowledge and injecting them into an egocentric captioning model. For Self-Coached VLA, the key transferable idea is retrieval as an alignment bridge: when ego execution evidence is sparse/ambiguous, retrieve exo examples to stabilize step semantics and critique language. A deep read should extract the retrieval target, fusion mechanism, and failure cases.",
+    "key_components": [
+      {
+        "name": "third-person retrieval corpus",
+        "function": "supplies external action knowledge",
+        "coordination": "compensates for limited ego data"
+      },
+      {
+        "name": "retrieval-augmented captioning model",
+        "function": "generates egocentric action descriptions",
+        "coordination": "fuses retrieved semantics with ego visual features"
+      },
+      {
+        "name": "ego-video evaluation",
+        "function": "tests improvement on first-person captioning",
+        "coordination": "measures cross-view semantic transfer"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Likely captioning likelihood with retrieval-conditioned context; exact formulation requires PDF."
+    },
+    "innovations": {
+      "method": "Retrieval augmentation for ego captioning via third-person video knowledge.",
+      "theory": "No strong theory visible.",
+      "system": "Potential exo-to-ego semantic grounding system.",
+      "experiment": "Need check datasets and whether step-level/action-level captions are strong."
+    },
+    "core_difference_vs_sota": "Does not rely solely on egocentric representation learning; explicitly imports third-person knowledge.",
+    "experiment_takeaway": "Likely valuable for schema/critique language generation if retrieved examples are step-aligned.",
+    "limitations_and_future_work": "Captioning may be too descriptive and not executable; needs conversion into object-state and failure evidence.",
+    "one_line_summary": "A retrieval bridge from third-person video priors to egocentric semantic descriptions."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

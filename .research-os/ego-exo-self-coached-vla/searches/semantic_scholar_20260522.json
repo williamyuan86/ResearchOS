@@ -1,0 +1,136 @@
+{
+  "source": "semantic_scholar",
+  "query_time": "2026-05-22 06:33:58",
+  "total": 8,
+  "new": 8,
+  "queries": 8,
+  "papers": [
+    {
+      "id": "2503.01543",
+      "title": "Exo-ViHa: A Cross-Platform Exoskeleton System with Visual and Haptic Feedback for Efficient Dexterous Skill Learning",
+      "year": 2025,
+      "publicationDate": "2025-03-03",
+      "authors": [
+        "Xintao Chao",
+        "Shilong Mu",
+        "Yushan Liu",
+        "Shoujie Li"
+      ],
+      "abstract_snippet": "Imitation learning has emerged as a powerful paradigm for robot skills learning. However, traditional data collection systems for dexterous manipulation face challenges, including a lack of balance between acquisition efficiency, consistency, and acc",
+      "citationCount": 3,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    },
+    {
+      "id": "2601.05336",
+      "title": "Intent at a Glance: Gaze-Guided Robotic Manipulation via Foundation Models",
+      "year": 2026,
+      "publicationDate": "2026-01-08",
+      "authors": [
+        "Tracey Yee Hsin Tay",
+        "Xu Yan",
+        "Jonathan Ouyang",
+        "Daniel Wu"
+      ],
+      "abstract_snippet": "Designing intuitive interfaces for robotic control remains a central challenge in enabling effective human-robot interaction, particularly in assistive care settings. Eye gaze offers a fast, non-intrusive, and intent-rich input modality, making it an",
+      "citationCount": 2,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    },
+    {
+      "id": "2503.23877",
+      "title": "ZeroMimic: Distilling Robotic Manipulation Skills from Web Videos",
+      "year": 2025,
+      "publicationDate": "2025-03-31",
+      "authors": [
+        "Junyao Shi",
+        "Zhuolun Zhao",
+        "Tianyou Wang",
+        "Ian Pedroza"
+      ],
+      "abstract_snippet": "Many recent advances in robotic manipulation have come through imitation learning, yet these rely largely on mimicking a particularly hard-to-acquire form of demonstrations: those collected on the same robot in the same room with the same objects as ",
+      "citationCount": 25,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    },
+    {
+      "id": "2506.03605",
+      "title": "Generating 6DoF Object Manipulation Trajectories from Action Description in Egocentric Vision",
+      "year": 2025,
+      "publicationDate": "2025-06-04",
+      "authors": [
+        "Tomoya Yoshida",
+        "Shuhei Kurita",
+        "Taichi Nishimura",
+        "Shinsuke Mori"
+      ],
+      "abstract_snippet": "Learning to use tools or objects in common scenes, particularly handling them in various ways as instructed, is a key challenge for developing interactive robots. Training models to generate such manipulation trajectories requires a large and diverse",
+      "citationCount": 4,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    },
+    {
+      "id": "2105.05484",
+      "title": "Learning a Skill-sequence-dependent Policy for Long-horizon Manipulation Tasks",
+      "year": 2021,
+      "publicationDate": "2021-05-12",
+      "authors": [
+        "Zhihao Li",
+        "Zhenglong Sun",
+        "Jionglong Su",
+        "Jiaming Zhang"
+      ],
+      "abstract_snippet": "In recent years, the robotics community has made substantial progress in robotic manipulation using deep reinforcement learning (RL). Effectively learning of long-horizon tasks remains a challenging topic. Typical RL-based methods approximate long-ho",
+      "citationCount": 6,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    },
+    {
+      "id": "1909.13874",
+      "title": "Efficient Bimanual Manipulation Using Learned Task Schemas",
+      "year": 2019,
+      "publicationDate": "2019-09-30",
+      "authors": [
+        "Rohan Chitnis",
+        "Shubham Tulsiani",
+        "Saurabh Gupta",
+        "A. Gupta"
+      ],
+      "abstract_snippet": "We address the problem of effectively composing skills to solve sparse-reward tasks in the real world. Given a set of parameterized skills (such as exerting a force or doing a top grasp at a location), our goal is to learn policies that invoke these ",
+      "citationCount": 88,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    },
+    {
+      "id": "2502.10550",
+      "title": "Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning",
+      "year": 2025,
+      "publicationDate": "2025-02-14",
+      "authors": [
+        "Egor Cherepanov",
+        "Nikita Kachaev",
+        "A. Kovalev",
+        "Aleksandr I. Panov"
+      ],
+      "abstract_snippet": "Memory is crucial for enabling agents to tackle complex tasks with temporal and spatial dependencies. While many reinforcement learning (RL) algorithms incorporate memory, the field lacks a universal benchmark to assess an agent's memory capabilities",
+      "citationCount": 17,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    },
+    {
+      "id": "2011.06985",
+      "title": "Robotic self-representation improves manipulation skills and transfer learning",
+      "year": 2020,
+      "publicationDate": "2020-11-13",
+      "authors": [
+        "Phuong D. H. Nguyen",
+        "Manfred Eppe",
+        "Stefan Wermter"
+      ],
+      "abstract_snippet": "Cognitive science suggests that the self-representation is critical for learning and problem-solving. However, there is a lack of computational methods that relate this claim to cognitively plausible robots and reinforcement learning. In this paper, ",
+      "citationCount": 1,
+      "is_new": true,
+      "search_query": "ego exo robot manipulation skill schema"
+    }
+  ]
+}

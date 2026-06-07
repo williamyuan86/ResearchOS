@@ -1,0 +1,112 @@
+{
+  "total": 9,
+  "already_known_count": 0,
+  "genuinely_new_count": 9,
+  "assets_indexed": {
+    "arxiv": 179,
+    "doi": 0,
+    "title": 179
+  },
+  "already_known": [],
+  "genuinely_new": [
+    {
+      "id": "C01",
+      "title": "Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28812",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C02",
+      "title": "Imitation Learning for Robot Assistance in Open Surgery: A Multi-Policy Evaluation on Suture Following",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28736",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C03",
+      "title": "Integrated Exploration-Aware UAV Route Optimization and Path Planning",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28654",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C04",
+      "title": "Vision-Language-Action Model for Bimanual Magnetically Actuated Microrobot Manipulation",
+      "year": 2026,
+      "venue": "arXiv cs.RO / MARSS 2026",
+      "arxiv_id": "2605.28486",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C05",
+      "title": "Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty",
+      "year": 2026,
+      "venue": "arXiv cs.RO / IROS 2026",
+      "arxiv_id": "2605.28330",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C06",
+      "title": "How Should We Teach Robots? A Comparison of Kinesthetic, Joystick, and Gesture-Based Teaching",
+      "year": 2026,
+      "venue": "arXiv cs.RO / CAL 2026",
+      "arxiv_id": "2605.28033",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C07",
+      "title": "Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28442",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C08",
+      "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance",
+      "year": 2026,
+      "venue": "arXiv cs.LG",
+      "arxiv_id": "2605.11554",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "C09",
+      "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.12084",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "skill": "research-gap-finder",
+  "version": "1.0.0",
+  "timestamp": "2026-03-16T16:55:00+08:00",
+  "language": "zh",
+  "project": "robotic-welding-phd",
+  "phase": "2.2",
+  "output": {
+    "research_gaps": {
+      "gaps": [
+        {
+          "id": "GAP-001",
+          "description": "焊接场景下的多模态隐空间融合 + 任务驱动表示的端到端学习框架",
+          "evidence": [
+            {
+              "paper": "PAPER002",
+              "signal": "论文2提供了概率多模态融合的不确定性输出，但未与任务驱动表示结合"
+            },
+            {
+              "paper": "PAPER003",
+              "signal": "论文3的任务驱动表示只在单视觉模态下验证，缺少多模态扩展"
+            }
+          ],
+          "gap_type": "combination_unexplored",
+          "strategy": "idea_combination",
+          "novelty": 9,
+          "feasibility": 8,
+          "impact": 9,
+          "gap_quality_score": 6.48,
+          "competition_level": "blue_ocean",
+          "recommended_direction": "构建一个双层架构：底层用M002的概率融合提取多模态特征，顶层用M003的任务驱动学习在融合后的隐空间中进行质量相关特征提取。当任一模态不确定性升高时，自适应调整融合权重以增强鲁棒性。"
+        },
+        {
+          "id": "GAP-002",
+          "description": "焊接过程的质量约束 + 风险感知联合优化控制器",
+          "evidence": [
+            {
+              "paper": "PAPER004",
+              "signal": "论文4将质量指标纳入控制优化，但未考虑不确定性带来的风险"
+            },
+            {
+              "paper": "PAPER006",
+              "signal": "论文6的风险感知规划针对运动安全，未扩展到工艺质量维度"
+            }
+          ],
+          "gap_type": "combination_unexplored",
+          "strategy": "idea_combination",
+          "novelty": 8,
+          "feasibility": 7,
+          "impact": 9,
+          "gap_quality_score": 5.04,
+          "competition_level": "moderate",
+          "recommended_direction": "将质量指标（MT003）与风险值（MT004）联合建模为一个带风险约束的质量优化目标。当质量风险超过阈值时，系统自动降速或触发人类介入。"
+        },
+        {
+          "id": "GAP-003",
+          "description": "基于不确定性触发的焊接场景共享自治状态机",
+          "evidence": [
+            {
+              "paper": "PAPER002",
+              "signal": "论文2输出的协方差矩阵可作为状态机触发条件"
+            },
+            {
+              "paper": "PAPER006",
+              "signal": "论文6定义了风险阈值触发机制"
+            }
+          ],
+          "gap_type": "method_missing",
+          "strategy": "gap_detection",
+          "novelty": 9,
+          "feasibility": 6,
+          "impact": 10,
+          "gap_quality_score": 5.4,
+          "competition_level": "blue_ocean",
+          "recommended_direction": "设计一个三层共享自治状态机：自主模式（不确定性<阈值）→ 警告模式（不确定性处于中间）→ 人类接管模式（不确定性>阈值）。关键是如何定义合理的不确定性阈值以及切换的平滑过渡策略。"
+        },
+        {
+          "id": "GAP-004",
+          "description": "主动视角规划在受限空间焊接环境下的可行性扩展",
+          "evidence": [
+            {
+              "paper": "PAPER001",
+              "signal": "论文1假设存在'好视角'，但未考虑受限空间约束"
+            }
+          ],
+          "gap_type": "assumption_unrealistic",
+          "strategy": "assumption_relaxation",
+          "novelty": 7,
+          "feasibility": 8,
+          "impact": 7,
+          "gap_quality_score": 3.92,
+          "competition_level": "moderate",
+          "recommended_direction": "在论文1的NBV优化目标中加入严格的可达空间约束和防碰撞惩罚项。当找不到可行解时，系统主动请求人类操作指导。"
+        },
+        {
+          "id": "GAP-005",
+          "description": "数据-物理混合建模在焊接过程中的实时推理框架",
+          "evidence": [
+            {
+              "paper": "PAPER005",
+              "signal": "论文5提出混合建模架构，但未针对焊接实时性进行优化"
+            }
+          ],
+          "gap_type": "setting_untested",
+          "strategy": "gap_detection",
+          "novelty": 7,
+          "feasibility": 7,
+          "impact": 7,
+          "gap_quality_score": 3.43,
+          "competition_level": "moderate",
+          "recommended_direction": "构建一个两阶段框架：离线阶段训练神经网络近似器，在线阶段用物理模型提供约束，神经网络提供快速预测。两者的权重根据实时性能动态调整。"
+        },
+        {
+          "id": "GAP-006",
+          "description": "从确定性假设到偶然/认知不确定性分解的理论框架",
+          "evidence": [
+            {
+              "paper": "PAPER002",
+              "signal": "论文2统一建模所有不确定性，未分解为偶然vs认知"
+            }
+          ],
+          "gap_type": "theory_gap",
+          "strategy": "assumption_relaxation",
+          "novelty": 8,
+          "feasibility": 5,
+          "impact": 9,
+          "gap_quality_score": 3.6,
+          "competition_level": "blue_ocean",
+          "recommended_direction": "将不确定性分解：偶然不确定性（弧光、飞溅固有噪声）→ 系统自动调整；认知不确定性（未见过的新工况）→ 触发人类介入。这是一个高风险高回报的理论创新方向。"
+        },
+        {
+          "id": "GAP-007",
+          "description": "任务驱动局部表示在焊接熔池特征提取中的应用",
+          "evidence": [
+            {
+              "paper": "PAPER003",
+              "signal": "论文3在机器人操作中验证了任务驱动表示，但未针对焊接熔池"
+            }
+          ],
+          "gap_type": "method_missing",
+          "strategy": "gap_detection",
+          "novelty": 8,
+          "feasibility": 9,
+          "impact": 8,
+          "gap_quality_score": 5.76,
+          "competition_level": "blue_ocean",
+          "recommended_direction": "直接应用论文3的对比学习框架，将标签从'操作成功/失败'改为'焊接质量合格/缺陷'。学习一个只关注熔池几何形貌的紧凑隐向量，用于实时预测熔深等质量指标。"
+        }
+      ],
+      "summary": {
+        "total_gaps_found": 7,
+        "high_quality_gaps": 3,
+        "top_gap": "GAP-001",
+        "field_maturity": "growing",
+        "reasoning": "该领域处于快速成长期，6篇核心论文中有5个方法家族呈上升趋势。关键空白集中在'感知-决策-执行'的跨层组合上，这为博士课题提供了独特的整合创新机会。"
+      },
+      "loop_control": {
+        "action": "proceed_to_topic_assessor",
+        "reason": "已识别出3个高质量gap（评分>5），其中GAP-001和GAP-007评分最高，具有明确的创新性和可行性",
+        "refined_search_terms": []
+      }
+    },
+    "top_recommendations": {
+      "immediate": [
+        {
+          "rank": 1,
+          "gap_id": "GAP-001",
+          "title": "多模态隐空间融合 + 任务驱动表示",
+          "score": 6.48,
+          "timeline": "6-12个月",
+          "target_venue": "ICRA/IROS"
+        },
+        {
+          "rank": 2,
+          "gap_id": "GAP-007",
+          "title": "任务驱动局部表示用于焊接熔池",
+          "score": 5.76,
+          "timeline": "3-6个月",
+          "target_venue": "RA-L"
+        },
+        {
+          "rank": 3,
+          "gap_id": "GAP-003",
+          "title": "不确定性触发共享自治状态机",
+          "score": 5.4,
+          "timeline": "12-18个月",
+          "target_venue": "T-RO/IJRR"
+        }
+      ],
+      "phd_thesis_alignment": {
+        "primary_direction": "整合GAP-001（感知层）+ GAP-002（决策层）+ GAP-003（执行层）构建博士课题的完整技术栈",
+        "core_innovation": "一个能够在全流程中量化、管理、利用不确定性的智能焊接系统，在不确定性超过阈值时无缝触发多模态共享自治",
+        "estimated_duration": "3年",
+        "chapters": [
+          "第1章：多模态隐空间融合（感知）",
+          "第2章：任务驱动局部表示学习（感知→决策）",
+          "第3章：质量-风险联合优化控制（决策）",
+          "第4章：不确定性触发共享自治（执行）"
+        ]
+      }
+    }
+  },
+  "context_block": {
+    "strategies_applied": [
+      "gap_detection: 识别了3个方法缺失和方法-数据组合空白",
+      "assumption_relaxation: 识别了2个假设松弛机会",
+      "idea_combination: 识别了2个跨家族组合机会"
+    ],
+    "key_insight": "该领域的研究机会集中在'跨层整合'——将感知层的不确定性量化（M002）、决策层的质量约束（M004）、执行层的共享自治（M010）整合为一个端到端系统",
+    "next_suggested_skill": "topic-assessor"
+  }
+}

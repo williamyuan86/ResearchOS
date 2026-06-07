@@ -1,0 +1,60 @@
+{
+  "date": "2026-05-29",
+  "task": "tre-daily-discovery",
+  "source_coverage": "arXiv cs.RO 2026-05-28 listing (60 papers) + arXiv cs.LG 2026-05-28 (100 papers scanned for cross-domain), OpenReview blocked (ERR_CONNECTION_CLOSED), Brave Search unavailable (no API key), browser search blocked",
+  "search_routes": [
+    "arXiv cs.RO 2026-05-28 (60 papers, full scan)",
+    "arXiv cs.LG 2026-05-28 (100 papers, scanned for task-relevant information / data selection)",
+    "Browser OpenReview: ERR_CONNECTION_CLOSED (network blocked)",
+    "Brave Search: no API key",
+    "Google Search: blocked by network"
+  ],
+  "browser_status": "started (Google/OpenReview blocked), 1 tab opened then closed",
+  "candidates_found": 60,
+  "total_new_vs_previous_triage": 40,
+  "truly_new_from_today": "see filtered.json (9 papers from 2026-05-28 cron run already cover most recent cs.RO, today covers additional papers from same day not in 2026-05-28 triage)",
+  "deep_read": 0,
+  "skim_only": 4,
+  "reject": 36,
+  "deep_read_papers": [],
+  "skim_only_papers": [
+    {
+      "arxiv_id": "2605.28634",
+      "title": "Learning Reusable Motion Primitives for Efficient and Generalizable Robotic Manipulation (PrimitiveVLA)",
+      "authors": "Yutai Li et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "reason": "Primitive-centric disassemble-and-assemble for VLA: disambiguates demonstrations into reusable motion primitives. Conceptually close to TRE: measures what is reusable in trajectories under a fixed model budget. But focuses on policy-level decomposition, not data structure measurement.",
+      "one_line": "Disassembles demonstrations into reusable primitives to improve VLA data efficiency — conceptually resonates with TRE's 'extractable structure under budget' framing."
+    },
+    {
+      "arxiv_id": "2605.28527",
+      "title": "What Frozen VLAs Already Know About Success: A Probing Study of Value-Like Structure in Foundation Robot Policies",
+      "authors": "mixed authors",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "reason": "Linear probes on frozen VLA representations recover Monte Carlo outcome targets. Probes on OpenVLA/Pi0.5/DINOv2/CLIP features predict success substantially better than baselines. Test-time selector boosts Pi0.5 success from 26.7% to 44.3%. Related to TRE: probes extract task-relevant structure (success-predictive information) from fixed trajectories without retraining.",
+      "one_line": "Frozen VLA representations carry task-outcome information readable via linear probes — shows value-like structure exists in fixed trajectories, directly relevant to TRE information extraction."
+    },
+    {
+      "arxiv_id": "2605.28726",
+      "title": "How VLAs Fail Differently: Black-Box Action Monitoring Reveals Architecture-Specific Failure Signatures",
+      "authors": "Krishnam Gupta et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO / ICRA 2026 Workshop",
+      "reason": "Direction reversal rate is universal failure predictor (AUROC 0.79-0.93); jerk monitoring only works for discrete-token VLAs. Architecture-matched failure monitoring is essential. Shows discrete vs continuous VLA families produce qualitatively different failure modes. Relevant to TRE: measuring what information is learnable vs not learnable about failure.",
+      "one_line": "VLA failure modes are architecture-dependent; direction reversal is universal predictor — informs TRE about which trajectory features are reliably learnable across architectures."
+    },
+    {
+      "arxiv_id": "2605.28462",
+      "title": "Learning a Kinodynamic Trajectory Manifold for Impact-Aware Compliant Catching of Fast-Moving Objects",
+      "authors": "Peng Zhou et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "reason": "Learns a low-dimensional kinodynamic trajectory manifold from RL-simulated successful catching trajectories. Maps object initial state to reference trajectory without online optimization. Trajectory manifold encodes reusable motion structure under a fixed compute budget. Resonates with TRE motion primitive reuse concept.",
+      "one_line": "Low-dimensional trajectory manifold compresses successful motion structure for zero-shot catch execution — motion primitive reuse under fixed compute, resonance with TRE."
+    }
+  ],
+  "reject_summary": "Most papers are hardware/sensing (robotic skins, tactile sensors, humanoid locomotion), control theory (impedance, STL, MPC), navigation (UAV, digital twins, IMU), and general robot learning without data complexity focus.",
+  "epiplexity_followup": "No new epiplexity papers found today. 2605.11554 (Counterexample to Proxy-Based OOD Explanations) remains the key epiplexity-adjacent paper. 2605.28527 (probing VLA representations for success) conceptually parallels the probe-based proxy evaluation methodology in 2605.11554."
+}

@@ -1,0 +1,211 @@
+{
+  "project_id": "proj_task-relevant-epiplexity",
+  "stage_run_id": "run_1.2_20260509",
+  "timestamp": "2026-05-09T06:15:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "browser_direct"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": ["arxiv_2601_03220","arxiv_2410_11820","arxiv_2603_02218","arxiv_2406_09246","arxiv_2604_03613","arxiv_2408_14037"],
+  "completed_paper_ids": ["arxiv_2601_03220","arxiv_2410_11820","arxiv_2603_02218","arxiv_2406_09246","arxiv_2604_03613","arxiv_2408_14037"],
+  "missing_paper_ids": [],
+  "total_papers": 6,
+  "deep_read_count": 3,
+  "skim_only_count": 3,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 6
+  },
+  "verdicts": [
+    {
+      "paper_id": "arxiv_2601_03220",
+      "title": "From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Shannon信息和Kolmogorov复杂度假设计算能力无限，无法量化计算受限智能体从数据中能学到的有用信息",
+        "problem_solved": "提出epiplexity——在有限计算资源下观察者能从数据中提取的结构化信息度量",
+        "importance": "为数据选择提供理论基础，区别于传统的模型选择原则",
+        "method_overview": "通过分析三个信息论悖论（确定性变换不增加信息/信息与数据顺序无关/似然建模仅为分布匹配），引入时间受限熵排除随机不可预测内容。提供估计epiplexity的实践方法，证明其能捕获数据源差异、追踪下游性能、改进OOD泛化",
+        "key_components": [
+          {"name": "Time-bounded entropy", "function": "排除在有限计算预算内无法内化的随机内容", "coordination": "与epiplexity互补定义可学习信息边界"},
+          {"name": "Epiplexity estimator", "function": "实践中的epiplexity近似计算方法", "coordination": "通过Pareto前沿模型+数据规模扫描获取"},
+          {"name": "Dataset intervention analysis", "function": "识别哪些数据变换能真正改善OOD泛化", "coordination": "验证epiplexity作为数据选择的理论基础"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "E(S|T) = MDL(computable model | data with time budget T)", "meaning": "Epiplexity是计算受限MDL最小化器的模型描述长度"},
+            {"formula": "S_T = H(data) - H_time_bounded(data, T)", "meaning": "时间受限熵：从总熵中减去在时间T内无法提取的结构"}
+          ],
+          "optimization_target": "最小化模型描述长度同时满足计算约束"
+        },
+        "innovations": {
+          "method": "引入epiplexity作为信息度量新维度，区分可学习结构与随机噪声",
+          "theory": "证明信息可以在计算过程中被创造，且依赖于数据顺序",
+          "system": "提供估计epiplexity的实践工具和数据集分析框架",
+          "experiment": "在多个数据源上验证epiplexity与下游性能的相关性"
+        },
+        "core_difference_vs_sota": "不同于 Shannon 熵（假设无限计算）和 Kolmogorov 复杂度（不可计算），epiplexity 量化有限计算资源下的实际可学习信息",
+        "experiment_takeaway": "Epiplexity 能够区分不同数据源的价值，追踪训练过程中的学习进度，并识别改进 OOD 泛化的数据干预",
+        "limitations_and_future_work": "依赖观察者/模型类/时间预算的选择；是理论框架而非精确算法；机器人领域的验证仍需进一步探索",
+        "one_line_summary": "在计算受限智能中，数据的价值不取决于其原始熵，而取决于在给定计算预算下能提取多少可复用的结构化信息"
+      }
+    },
+    {
+      "paper_id": "arxiv_2410_11820",
+      "title": "Adaptive Data Optimization: Dynamic Sample Selection with Scaling Laws",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "预训练数据组成是基础模型性能的关键决定因素，但在有限计算预算下如何在不同数据源间分配计算资源缺乏标准指南",
+        "problem_solved": "提出ADO算法，在线优化数据分布，随模型训练同步调整，无需外部知识或proxy模型",
+        "importance": "为数据选择提供可扩展的实践方案，补充了epiplexity的理论框架",
+        "method_overview": "ADO使用per-domain scaling laws估计每个领域在学习过程中的学习潜力，动态调整数据混合比例。与需要小模型搜索或proxy模型的方法不同，ADO在训练过程中在线运行，保持计算效率",
+        "key_components": [
+          {"name": "Per-domain scaling laws", "function": "估计每个领域随训练进行仍能贡献学习信息的比例", "coordination": "动态调整数据混合权重"},
+          {"name": "Online data mixture adjustment", "function": "在训练过程中实时调整不同领域数据的采样比例", "coordination": "与模型训练并行，无需额外proxy模型"},
+          {"name": "Compute budget allocation", "function": "在有限计算资源下最大化整体数据价值", "coordination": "通过领域级别的学习潜力估计指导分配"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "L_n(F, D) ∝ N_n^(-α_n)", "meaning": "领域n的scaling law：损失随该领域数据量幂律下降，指数α_n因领域而异"}
+          ],
+          "optimization_target": "最大化所有领域的综合学习效果，同时保持总计算预算不变"
+        },
+        "innovations": {
+          "method": "在线数据优化算法，无需停止训练或引入外部模型",
+          "theory": "通过scaling laws量化每个数据领域的\"学习潜力\"",
+          "system": "可集成到现有训练流程的实用工具",
+          "experiment": "在多种计算规模下验证ADO与先前方法的竞争力"
+        },
+        "core_difference_vs_sota": "ADO无需proxy模型或小模型搜索，在训练过程中实时调整数据混合，比需要离线实验的方法更高效",
+        "experiment_takeaway": "ADO在多个计算规模上实现与先前方法相当或更好的性能，同时保持计算效率",
+        "limitations_and_future_work": "依赖于领域级别的scaling law建模；需要足够数据量才能可靠估计α_n",
+        "one_line_summary": "用领域级scaling laws在线估计学习潜力，动态调整数据混合以最大化有限计算预算下的学习效果"
+      }
+    },
+    {
+      "paper_id": "arxiv_2603_02218",
+      "title": "Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "LLM自演化循环容易陷入自我合成数据增加但学习收益停滞的困境，核心失败模式是合成数据不增加下一轮迭代的可学习信息",
+        "problem_solved": "揭示可持续自演化需要自合成数据管道中学习信息随迭代增加，并提出三种系统设计确保这一点",
+        "importance": "为自演化系统提供可测量的信息增益路径，是TRE在自主学习系统中的关键验证",
+        "method_overview": "通过自博弈编程任务实验，发现自演化需要三层角色：Proposer生成任务，Solver尝试解决方案，Verifier提供训练信号。三个系统设计协同：非对称共演化关闭强弱循环，容量增长匹配学习信息上升，主动信息寻求引入外部上下文防止饱和",
+        "key_components": [
+          {"name": "Proposer/Solver/Verifier triad", "function": "自演化系统的三种核心角色，形成训练信号闭环", "coordination": "Proposer生成→Solver解决→Verifier评分→Proposer接收反馈改进"},
+          {"name": "Asymmetric co-evolution", "function": "关闭弱到强再到弱的循环，防止一方过度主导", "coordination": "平衡三方能力，防止能力差距导致信息增益停滞"},
+          {"name": "Capacity growth", "function": "扩展参数和推理时预算以匹配增长的学习信息", "coordination": "随信息增益增加，模型规模需相应扩展"},
+          {"name": "Proactive information seeking", "function": "引入外部上下文和新任务源防止饱和", "coordination": "避免自合成数据空间的信息饱和"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "I_{t+1} > I_t for sustainable evolution", "meaning": "可持续自演化的必要条件：下一轮迭代的学习信息必须超过本轮"}
+          ],
+          "optimization_target": "确保自合成数据管道在学习信息维度上持续增长"
+        },
+        "innovations": {
+          "method": "提出学习信息增益作为自演化系统的核心度量",
+          "theory": "揭示自博弈失败的根本原因是信息饱和而非数据不足",
+          "system": "三个设计模块协同实现可持续自演化",
+          "experiment": "在自博弈编程任务中验证不同设计的效果"
+        },
+        "core_difference_vs_sota": "传统自博弈方法关注数据量增加，本文强调可学习信息的增加，提供可测量的系统级路径",
+        "experiment_takeaway": "可持续自演化需要三种设计协同，单一方法无法解决信息饱和问题",
+        "limitations_and_future_work": "当前验证在编程任务，需要扩展到更广泛领域；不同任务类型可能有不同的最优设计组合",
+        "one_line_summary": "自演化必须确保每轮合成数据带来的学习信息超过上一轮，否则只是数据量增加而非智能增长"
+      }
+    },
+    {
+      "paper_id": "arxiv_2406_09246",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 3,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "现有VLA大多封闭且难以针对新任务高效微调，限制了在机器人领域的广泛采用",
+        "problem_solved": "提出OpenVLA：7B参数开源VLA，训练于97万真实机器人演示，可通过LoRA在消费者GPU上高效微调",
+        "importance": "开源VLA的重要里程碑，为TRE提供了低算力机器人策略学习的潜在测试平台",
+        "method_overview": "OpenVLA基于Llama 2语言模型，融合DINOv2和SigLIP视觉编码器。在29个任务上超越RT-2-X（55B）16.5%绝对成功率，仅用7x更少参数。支持LoRA微调和量化推理，可在消费者GPU上运行",
+        "key_components": [
+          {"name": "Llama 2 + DINOv2 + SigLIP", "function": "视觉编码器融合预训练视觉特征，语言模型提供推理能力", "coordination": "VLA架构的核心组成"},
+          {"name": "LoRA fine-tuning", "function": "参数高效微调，可在消费者GPU上运行", "coordination": "支持新任务快速适应"},
+          {"name": "Quantization", "function": "模型量化加速推理而不显著损失性能", "coordination": "与LoRA结合实现高效部署"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "通用机器人操纵策略的性能与泛化能力"
+        },
+        "innovations": {
+          "method": "大规模开源VLA，复现RT-2-X级别性能",
+          "experiment": "跨29任务多机器人本体的全面评估"
+        },
+        "core_difference_vs_sota": "唯一开源的7B级VLA，在保持性能的同时大幅降低计算需求",
+        "one_line_summary": "开源7B VLA通过LoRA和量化实现消费者GPU上的高效微调与部署"
+      }
+    },
+    {
+      "paper_id": "arxiv_2604_03613",
+      "title": "Human-Robot Copilot for Data-Efficient Imitation Learning",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 3,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "模仿学习数据效率低下，人类示范与机器人控制之间的映射缺乏通用性",
+        "problem_solved": "提出人机协作copilot方法，结合关节空间镜像的直观性与学习策略的泛化性，通过闭环控制提升数据效率",
+        "importance": "人机协作的模仿学习直接靶向数据效率，是TRE的潜在下游应用",
+        "method_overview": "设计人机协作控制系统，直接针对当前策略的失败模式学习，结合直觉控制与学习泛化。闭环设计使控制与学习相互增强，实现数据高效的人机闭环模仿学习",
+        "key_components": [
+          {"name": "Joint-space mirroring", "function": "直觉级关节空间控制，便于人类操作", "coordination": "提供实时反馈信号"},
+          {"name": "Learning-based policy", "function": "从人类示范中学习通用策略", "coordination": "泛化到未见场景"},
+          {"name": "Closed-loop control", "function": "控制与学习相互增强", "coordination": "直接针对失败模式学习"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "数据高效的人机闭环模仿学习"
+        },
+        "innovations": {
+          "method": "人机协作的闭环模仿学习架构"
+        },
+        "one_line_summary": "人机协作copilot通过闭环控制直接靶向失败模式，实现数据高效的模仿学习"
+      }
+    },
+    {
+      "paper_id": "arxiv_2408_14037",
+      "title": "Optimizing Data Mixtures for Large Scale Imitation Learning",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 3,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "大规模模仿学习中数据混合的优化缺乏系统方法",
+        "problem_solved": "研究如何优化大规模模仿学习中的数据混合，是ADO在机器人任务上的下游验证",
+        "importance": "数据混合优化是TRE数据选择的具体应用场景之一",
+        "method_overview": "研究互联网规模数据集（如CLIP）和机器人操作数据的混合策略对模仿学习性能的影响，识别数据curation和Quality对大规模IL的重要性",
+        "key_components": [
+          {"name": "Data curation", "function": "选择高质量相关数据子集", "coordination": "影响模型性能"},
+          {"name": "Data quality", "function": "区分不同数据源的质量差异", "coordination": "指导数据权重分配"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "大规模模仿学习中数据混合的优化"
+        },
+        "one_line_summary": "数据混合优化是大规模模仿学习的关键，数据curation和质量比单纯数量更重要"
+      }
+    }
+  ],
+  "schema_version": "2.7.0"
+}

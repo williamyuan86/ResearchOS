@@ -1,0 +1,2426 @@
+[
+  {
+    "arxiv_id": "2606.00053",
+    "title": "VLAMotor: Test-Guided Enhancement of Vision-Language-Action Models via Agent-BasedData Synthesis",
+    "authors": "Liao, Z, Ren, P, Gao, Z, Gong, H, Hu, L",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00054",
+    "title": "From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data",
+    "authors": "Feng, Z, Li, Q, Liang, H, Yang, R, Shen, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00059",
+    "title": "Reinforcement Learning for Optimal Experiment Design in Parameter Identification of Mechatronic Systems",
+    "authors": "Langschwert, J, Schaefer, G, Rehrl, J, Huber, S, Hirlaender, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00063",
+    "title": "Linear Motility Maps in Nonlinear Viscous Fluids",
+    "authors": "Zhou, Y, Revzen, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00069",
+    "title": "Invascal: Inverse-Vacuity Self-Calibration for Uncertainty-Aware LiDAR Range-View Semantic Segmentation",
+    "authors": "Turacan, K, Reichert, H, Bolandut, A, Doll, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00085",
+    "title": "Balancing Accuracy and Efficiency: Adaptive Dynamics Orchestration for Model Predictive Control",
+    "authors": "Cancelliere, F, Datar, A, Muscato, G, Xiao, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00086",
+    "title": "Whole-Body Inverse Kinematics with Graph Diffusion",
+    "authors": "Huang, H, Tan, K, Wen, F, Huang, G, Quan, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00089",
+    "title": "Can Predicted Dynamics Exist in the Physical World?",
+    "authors": "Or, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00090",
+    "title": "Silent Failures in Physical AI: A Literature Review of Runtime Action Authorization for Autonomous Systems",
+    "authors": "Or, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00097",
+    "title": "RocketSmith: An Agentic System for High-Powered Rocket Design and Manufacturing",
+    "authors": "Pak, P, Barkley, J, Loghmani, R, Baich, D, Pamal, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00104",
+    "title": "PEACE: A Planner-Executor Agent with Constraint Enforcement for UAVs",
+    "authors": "Uysal, E, Kehrer, T, Panichella, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00113",
+    "title": "World Models for Robotic Manipulation: A Survey",
+    "authors": "Wang, F, Wang, Z, Pei, G, Zhang, M, Liang, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00117",
+    "title": "Ontology-Guided Reasoning for Affordance-Based Explanations of Robot Navigation",
+    "authors": "Halilovic, A, Hasic, V, Krivic, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00119",
+    "title": "V2I Work Zone Geometry Reconstruction with Pose-Conditioned UWB Range Denoising",
+    "authors": "Liu, J, Li, H, Cheng, Y, Gana, R, You, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00145",
+    "title": "Completion at the Boundary (CaB): Deployable Switching with Completion-Aware Control under Limited Calibration",
+    "authors": "Sano, Y, Itoga, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00162",
+    "title": "Modeling Robotics Dataset Construction as an Artifact-Based Build Process",
+    "authors": "Pohl, L, Beer, L, Sebastian, G, Maehlisch, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00191",
+    "title": "Safe2Drive: Evaluating Safe Driving Behaviors of E2E Autonomous Driving Models",
+    "authors": "Sahu, N, Panda, K, Yu, C, Qian, C, Sural, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00197",
+    "title": "Cuttlebot: a platform demonstration for complex, autonomous, bio-inspired swimmers",
+    "authors": "White, A N, Li, A L, Yin, A, Roseman, D, Saro-Cortes, V",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00201",
+    "title": "Series-Parallel Integrated Nonlinear Elastic Actuator applied to the lean motion of a bicycle simulator",
+    "authors": "Kohler, C, Plooij, M, Pe%C3%B1a-Perez, N, Schwab, A L, Vallery, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00229",
+    "title": "Continuous Reasoning for Vision-Language-Action",
+    "authors": "Wu, Y, Matsushima, T, Ota, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00252",
+    "title": "HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads",
+    "authors": "Liu, S, Yao, S, Huang, D, Li, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00253",
+    "title": "Per-Group Error, Not Total MSE: Fine-Tuning Vision-Language-Action Models for 11-DoF Mobile Manipulation",
+    "authors": "Bofi, P M, Blasco, M G, Pulli, T, Vincze, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00307",
+    "title": "ScaRF-SLAM: Scale-Consistent Reconstruction with Feed-Forward Models and Classical Visual SLAM",
+    "authors": "Zhang, Y, Tao, Y, Dellaert, F, Fallon, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00313",
+    "title": "DRL-Based Pose Control for Double-Ackermann Robots Under Actuation Uncertainties",
+    "authors": "Zaim, O, Daniel, M, Magassouba, A, Aranda, M, Ly, O",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00318",
+    "title": "Belief Consistency Between Foundation-Model Evidence and Geometric Perception in Persistent Robotic Maps",
+    "authors": "Heckman, C, Biggie, H, Crowe, B, Roy, N",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00355",
+    "title": "FAIR^2 Drones: An AI-Ready Standard for Cross-Domain Wildlife Drone Datasets",
+    "authors": "Kline, J, Meier, K, Shukla, V, Rolland, E G A, Iannino, E",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00374",
+    "title": "Constrained Whole-Body Tracking for Humanoid Robots",
+    "authors": "Morton, D, Mohnot, P, Pavone, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00383",
+    "title": "Behavior Cloning of MPC for 3-DOF Robotic Manipulators",
+    "authors": "Guegan, T, Teo, D W J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00397",
+    "title": "SoFiE: Soft Finger Exoskeleton for Intelligent Grasping",
+    "authors": "Nielsen, M M S, Gr%C3%B8nvall, N N, Xiong, X, Babu, S P M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00418",
+    "title": "Literary Emotions in Motion: A Soft Robotics Installation for Tactile Storytelling",
+    "authors": "Silva-Plata, C, Villavicencio-Carmona, A, Plata, M S, Escaida, S, Fernandez, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00449",
+    "title": "ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement",
+    "authors": "An, Z, Augustus, Yang, R, Cai, B, Eto, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00459",
+    "title": "Adaptive PD Gains for Energy-Conscious Control in Physical Human-Robot Interaction",
+    "authors": "Saqib, D, Chavez, F A, Charbonneau, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00470",
+    "title": "A passive universal grasping mechanism based on an everting shell",
+    "authors": "Balakuntala, M V S, Palathingal, S, Ananthasuresh, G K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00515",
+    "title": "PaCo-VLA: Passivity-Shielded Compliance Prior for Contact-Rich Vision-Language-Action Manipulation",
+    "authors": "Cao, H, Li, Z, You, Z, Guo, L, Li, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00519",
+    "title": "DriveAnchor: Progressive Anchor-based Flow Learning for Autonomous Driving Planning",
+    "authors": "Yan, L, Tang, H, Qiu, Y, Liu, H, Xu, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00537",
+    "title": "PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking",
+    "authors": "Nie, J, Li, J, Zhang, J, Lao, J, Liu, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00576",
+    "title": "Dynamic Resilient Spatio-Semantic Memory with Hybrid Localization for Mobile Manipulation",
+    "authors": "Yan, Z, Li, S, Zhang, Z, Liu, X, Zheng, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00637",
+    "title": "Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion",
+    "authors": "Fu, S, Zhang, Y, Cao, Z, Yan, L, Chen, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00664",
+    "title": "SKIP: Sparse Keyframe Interpolation Paradigm for Efficient Embodied World Models",
+    "authors": "He, Z, Chen, Y, Yang, N, Wu, Z, Ma, Q",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00702",
+    "title": "Shape Your Body: Value Gradients for Multi-Embodiment Robot Design",
+    "authors": "Bohlinger, N, Peters, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00709",
+    "title": "BEVIO: Efficient Bird&#39;s-Eye-View based Sparse-Update Visual-Inertial Odometry for Lunar Day-Night Navigation",
+    "authors": "Singh, M, Khattak, S, Goel, A, Paton, M, Alexis, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00730",
+    "title": "Infeasible optimization problems and the hierarchical augmented Lagrangian method in imitation learning",
+    "authors": "Andrews, R, Carpentier, J, Sathya, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00737",
+    "title": "Beyond Pure Sampling: Hybrid Optimization Mechanisms for Non-Convex Model Predictive Control",
+    "authors": "Aoyama, Y, Jung, M, Ratheesh, A, Theodorou, E A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00762",
+    "title": "STEM: Semantic Target Search and Exploration using MAVs in Cluttered Environments",
+    "authors": "Sethi, N, Lodel, M, Ferranti, L, Babu%C5%A1ka, R, Alonso-Mora, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00773",
+    "title": "SafeVLA-Bench: A Benchmark for the Success-Safety Gap in Vision-Language-Action Models",
+    "authors": "Fan, J, Xu, W, Sokolsky, O, Lee, I, Kong, F",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00837",
+    "title": "Coarse-to-Fine Compositional Diffusion for Long-Horizon Planning",
+    "authors": "Park, B, Mishra, U A, Choi, J, Lee, J, Chen, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00857",
+    "title": "From Cues to Horizons: Dynamic Risk Horizon Profiling for Trajectory Prediction",
+    "authors": "Ning, X, Bian, Z, Zuo, D, Ergan, S, Ozbay, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00933",
+    "title": "Generative Multi-Robot Motion Planning via Diffusion Modeling with Multi-Agent Reinforcement Learning Guidance",
+    "authors": "Lee, S K, Mutta, V S D, Ko, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00966",
+    "title": "Threading Optimization for Vision-Language-Action Model Inference in Low-Cost Smart Agricultural Manipulation",
+    "authors": "Truongcao, K, Nhu, C, An, Z, Nguyen, P, Cai, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00985",
+    "title": "Make Your VLA More Robust Without More Data By Interleaving Motion Planning",
+    "authors": "Choe, D B, Sangeetha, S V, Coogan, S, Kousik, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00990",
+    "title": "OSCAR: Obstacle Survival Curves for Adaptive Robot Navigation",
+    "authors": "Sahak, H, Jiao, A, Rhinehart, N, Barfoot, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00998",
+    "title": "GraspGen-X: Cross-Embodiment 6-DOF Diffusion-based Grasping",
+    "authors": "Han, B, Chao, Y, Coumans, E, Eppner, C, Sundaralingam, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01015",
+    "title": "AI-IoT-Robotics Integration: Survey of Frameworks, Emerging Trends, and the Path Toward Connected Robotics",
+    "authors": "Bezerra, R, Tadokoro, S, Ohno, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01027",
+    "title": "$τ_0$-WM: A Unified Video-Action World Model for Robotic Manipulation",
+    "authors": "Zhou, P, Chen, S, Chen, D, Wang, J, Jin, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01036",
+    "title": "Position: Good Embodied Reward Models Need Bad Behavior Data",
+    "authors": "Tian, R, Wu, Y, Bajcsy, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01038",
+    "title": "Robust Integrated Planning and Control for Quadrotors in Dynamic Environments via NMPC with CBF Penalties",
+    "authors": "Shayan, Z, Izadi, M, Faieghi, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01047",
+    "title": "Learning Multi-Modal Trajectory Policies for Data-Efficient Robotic Manipulation",
+    "authors": "Chen, Z, Hou, Y, Jiang, X, Li, Y, Li, W",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01072",
+    "title": "Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs",
+    "authors": "Qian, J, Peng, Q, Panov, E, Fermoselle, L, Jayaraman, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01095",
+    "title": "Beyond Task Success: Behavioral and Representational Diagnostics for WAM and VLA",
+    "authors": "Mai, H, Zhu, B, Do, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01098",
+    "title": "Implicit Drifting Policy: One-Step Action Generation via Conditional Expert Geometry",
+    "authors": "Yang, Z, He, Y, Zhong, Y, Zhang, Y, Zhu, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01112",
+    "title": "Tether-Aware Dynamic Collision Avoidance for USV-HROV Systems",
+    "authors": "Gu, Y, Hong, Z, Chen, X, Wei, H, Wang, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01205",
+    "title": "ImagineUAV: Aerial Vision-Language Navigation via World-Action Modeling and Kinodynamic Planning",
+    "authors": "Liu, X, Huang, J, Xia, S, Liu, B, Cui, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01238",
+    "title": "Training-Free Imitation Learning with Closed-Form Diffusion Policies",
+    "authors": "Mishra, R, Manchester, I R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01241",
+    "title": "OneVLA: A Unified Framework for Embodied Tasks",
+    "authors": "Zhang, L, Hao, X, Tang, Y, Zhou, L, Zhang, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01277",
+    "title": "DeepIPCv3: Event-Aware Multi-Modal Sensor Fusion for Sudden Pedestrian Crossing Avoidance",
+    "authors": "Natan, O, Dharmawan, A, Frisky, A Z K, Istiyanto, J E, Miura, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01313",
+    "title": "PSG-Nav: Probabilistic Scene Graph Navigation via Multiverse Decision Making",
+    "authors": "Chen, R, Chang, Y, Tang, X, Chen, H, Xie, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01332",
+    "title": "S2M-Trek: From Single to Multi-Sphere Transport via Per-Frame Deep Sets on a Wheel-Legged Robot",
+    "authors": "Chen, Z, Li, X, Xiao, J, Li, S, Liu, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01367",
+    "title": "ActMVS: Active Scene Reconstruction with Monocular Multi-View Stereo",
+    "authors": "Pu, G, Han, Y, Lian, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01397",
+    "title": "Autopilot-Preserving Residual Q-Learning with HJB-Inspired Finite-Action Risk Filtering for Fixed-Wing UAV Command Supervision",
+    "authors": "Iscan, M, Temiz, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01398",
+    "title": "A Sonar-Visual Dataset for Cross-Modal Underwater Robot Perception",
+    "authors": "Chen, W, Tinn, P, Auran, P G, Ludvigsen, M, Haro, P H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01458",
+    "title": "LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World",
+    "authors": "Kim, H, Chen, T, Sun, J, Osterberg, L W, Chen, Q",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01478",
+    "title": "Crazyflow: An Accurate, GPU-Accelerated, Differentiable Drone Simulator in JAX",
+    "authors": "Schuck, M, Rath, M P, Hua, Y, Goudar, A, Zhou, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01526",
+    "title": "Spatio-Temporal Reconnection for Multi-Robot Networks using Adaptive Prescribed-Time CBFs",
+    "authors": "Liu, H, Yang, Y, Zhang, Y, Luo, W",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01545",
+    "title": "Hierarchical Object Representation for Spatial Robot Perception: Points, Meshes, and Superquadrics",
+    "authors": "Zhang, C, Su, W, Samshad, M, Chirikjian, G S, Talak, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01565",
+    "title": "Hierarchical Semantic-Augmented Navigation: Optimal Transport and Graph-Driven Reasoning for Vision-Language Navigation",
+    "authors": "Fang, X, Fang, W, Wang, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01597",
+    "title": "Physics-Informed Modeling and Control of Emergent Behaviors in Robot Swarms",
+    "authors": "Jin, Z, Zhang, W, Quan, S, Dong, Z, Ye, F",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01605",
+    "title": "Embedding Semantic Risk into Distance Fields and CBFs for Online Monocular Safe Control",
+    "authors": "Zhang, D, Chen, N, Liu, S, Tron, R, Fan, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01713",
+    "title": "FlipItRight: Stable Pose-Targeted Throw-Flip Across Diverse Objects",
+    "authors": "Dawne, A, Park, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01777",
+    "title": "Trans2Occ: Voxel Occupancy Estimation and Grasp for Transparent Objects from Simulation to Reality",
+    "authors": "Yang, Y, Zhang, S, Li, R, Yin, Z, Ma, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01824",
+    "title": "DisFlow: Scene Flow from Distance Field for Object Pose, Velocity Tracking, and Dynamic Object Reconstruction",
+    "authors": "Wu, L, Sutjipto, S, Wakulicz, J, Vidal-Calleja, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01847",
+    "title": "The Lie We Tell: Correcting the Euclidean Fallacy in Vision Language Action Policies via Score Matching on Tangent Space",
+    "authors": "Chuang, B, Chu, I, Lin, B, Yang, Y, Sun, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01851",
+    "title": "PHASOR: Phase-Anchored Universal Action Representations for Humanoid Embodiments",
+    "authors": "Kim, K, Kim, C, Shin, J, Kwon, T, Kim, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01865",
+    "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+    "authors": "Li, Z, Chen, G, Alonso-Mora, J, Della Santina, C, Kober, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01946",
+    "title": "Closed-Form Pose Estimation of Endoluminal Medical Devices via Gradiometer-Based Electromagnetic Localization System",
+    "authors": "Wu, Z, Luo, J, Pu, Y, Wei, S, Chen, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01950",
+    "title": "Learning Action-Conditional and Object-Centric Gaussian Splatting World Models for Rigid Objects",
+    "authors": "Kreber, J U, Mack, L, Stueckler, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01951",
+    "title": "Co-training with Ego-centric Video and Demonstration for Robot Navigation Task",
+    "authors": "Kuno, S, Ouchi, Y, Suzuki, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01955",
+    "title": "WALL-WM: Carving World Action Modeling at the Event Joints",
+    "authors": "Li, S, Yao, V, Yang, C, Qu, T, Cheng, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01970",
+    "title": "Market-Based Replanning for Safety-Critical UAV Swarms in Search and Rescue Missions",
+    "authors": "Giacomossi, L, Haglund, A, Namatovu, C, Zainali, E, M%C3%A5lqvist, E",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02027",
+    "title": "World-Task Factorization for Robot Learning",
+    "authors": "Sebasti%C3%A1n, E, Pfisterer, A, Mengers, V, Brock, O, Prorok, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02107",
+    "title": "Network Distributed Multi-Agent Reinforcement Learning for Consensus Control of Quadcopters",
+    "authors": "Mahran, Y, Gamal, Z, Ahmad, A, El-Badawy, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02251",
+    "title": "FW-NKF: Frequency-Weighted Neural Kalman Filters",
+    "authors": "Dogan, A H, Demirel, B U, Holz, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02274",
+    "title": "Dexterity-BEV: Aligning 3D World and Actions for Generalizable Robot Policies Learning",
+    "authors": "Zhou, H, Gao, W, Lu, D, Liu, R, Zhang, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02277",
+    "title": "RoboSemanticBench: Diagnosing Semantic Grounding in Action Prediction for VLA Models",
+    "authors": "Yu, B, Zhang, Y, Liu, H, Lian, S, Wei, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02280",
+    "title": "Dynamics Are Learned, Not Told: Semi-Supervised Discovery of Latent Dynamics Geometries For Zero-Shot Policy Adaptation",
+    "authors": "Xu, Z, Zhou, W, Pan, X, Deng, N, Liu, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02296",
+    "title": "A Kinetic Theory of Encounter-Based Information Propagation in Multi-Robot Systems",
+    "authors": "K., A, Dames, P",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02307",
+    "title": "FATE-VLA:Failue-aware test generation for vision-language-action models",
+    "authors": "Kanwal, A, Valle, P, Ali, S, Arrieta, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02313",
+    "title": "Towards Precise Intent-Aligned VLA Aerial Navigation via Expert-Guided GRPO",
+    "authors": "Chen, T, Li, W, zhou, X, Wu, Y, Gao, F",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02370",
+    "title": "A Simulation Platform for Flapping-Wing Vehicles",
+    "authors": "Li, H, Westerlund, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02432",
+    "title": "NDPP-Grasp: Non-Differentiable Physical Plausibility Constraint-Guided Task-Oriented Dexterous Grasp Generation",
+    "authors": "Xiang, Q, Qu, H, Rahmani, H, Liu, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02486",
+    "title": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation",
+    "authors": "Syed, S N, Jakobsson, A, Hao, H, Ichnowski, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02519",
+    "title": "IMAC-AgriVLN: Can Agricultural Vision-and-Language Navigation Agents be Aware of Instruction Mistakes?",
+    "authors": "Zhao, X, Lyu, X, Chen, X, Li, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02551",
+    "title": "AFUN: Towards an Affordance Foundation Model for Functionality Understanding",
+    "authors": "Wang, Z, Zhong, Y, Fu, J, Christensen, H I, Gao, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02562",
+    "title": "Permissive Safety Through Trusted Inference: Verifiable Belief-Space Neural Safety Filters for Assured Interactive Robotics",
+    "authors": "Hu, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02577",
+    "title": "RoboDream: Compositional World Models for Scalable Robot Data Synthesis",
+    "authors": "Ye, J, Xue, R, Van Hoorick, B, Li, R, Rajaprakash, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02636",
+    "title": "Too Much of a Good Thing: When sim2real Efforts Impede Policy Learning (And What to Do About It)",
+    "authors": "Morgenstein, K, Masetty, B, Welch, S, Sentis, L",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02641",
+    "title": "CARVE: Certified Affordable Repair of Vetoed Maneuvers via Envelopes for Interactive Driving",
+    "authors": "Wang, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02658",
+    "title": "Fixed-Time Dynamic Landing of Quadrotors using Adaptive Unscented Kalman Filtering and Nonlinear Model Predictive Control",
+    "authors": "Izadi, M, Shayan, Z, Waslander, S, Faieghi, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02677",
+    "title": "Motion Planning in Dynamic Environments: A Survey from Classical to Modern Methods",
+    "authors": "Shen, Z, Ou, Y, Gupta, S, Zhao, S, Zhou, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02735",
+    "title": "See Less, Specify More: Visual Evidence Budgets for Generalizable VLAs",
+    "authors": "Wu, Y, Matsushima, T, Ota, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02745",
+    "title": "SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos",
+    "authors": "Son, J, Kim, J, Kam, K, Coholich, J, Kim, S J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02767",
+    "title": "Hybrid Adaptive Kalman Filtering for Data-Efficient Joint Tracking and Classification",
+    "authors": "Lee, J, Ahmed, N R, Russell, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02796",
+    "title": "A Measurement-Driven Digital Twin Architecture for Plant-Level Biomass Estimation and Growth Forecasting in Hydroponic Systems",
+    "authors": "Mayborne, M, Silwal, A, Kantor, G",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02879",
+    "title": "Direct Informed Sampling on Riemannian Manifolds via Loewner Order Lower Bounds",
+    "authors": "Kyaw, P T, Kelly, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02888",
+    "title": "Impact of a Soft Wearable Back-Support Device on Postural Stability during Trip-Like Perturbations",
+    "authors": "Chen, Y, Khatavkar, R, Nayak, S, Sun, J, Lee, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02928",
+    "title": "Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations",
+    "authors": "Khatavkar, R, Sun, J, Lee, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02951",
+    "title": "SCOPE: Real-Time Natural Language Camera Agent at the Edge",
+    "authors": "Hindsbo, N, Ehsani, S, Mishra, P",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02969",
+    "title": "Hybrid Dynamics Modeling for a Flexible 2-DoF Robotic Arm",
+    "authors": "Popik, M, Yang, D, Bisheban, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02996",
+    "title": "MARIO: Motion-Augmented Real-Time Multi-Sensor Inertial Odometry",
+    "authors": "Li, Y, Yeon, T, Gao, C, Xu, V, Liu, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03047",
+    "title": "ModuLoop : Low-Level Code Generation using Modular Synthesizer and Closed-Loop Debugger for Robotic Control",
+    "authors": "Yoon, G, Lee, S, Sim, J Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03127",
+    "title": "TTT-VLA: Test-Time Latent Prompt Optimization for Vision-Language-Action Models",
+    "authors": "Zhang, W, Li, J, Yang, S, Chen, S, Liu, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03134",
+    "title": "How Visible Are Silent Manipulation Failures? An Observability Study of False-Success Detection in Simulated Robot Episodes",
+    "authors": "Bedi, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03177",
+    "title": "ConTrack: Constrained Hand Motion Tracking with Adaptive Trade-off Control",
+    "authors": "Liang, Y, Peng, Q, Qiu, R, Wang, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03188",
+    "title": "GeoSem-WAM: Geometry- and Semantic-Aware World Action Models",
+    "authors": "Ma, F, Peng, D, Yue, W, Cao, J, Wang, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03204",
+    "title": "Toward Gripper-Integrated Active Electrosense for Pre-Contact Sensing in Underwater Soft Grippers",
+    "authors": "Tanveer, A, Hamza, M, Afridi, W H, Wang, C, Xie, G",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03223",
+    "title": "BotDirector: Robot Storytelling Across the Symmetrical Reality with Multi-modal Interactions",
+    "authors": "Sun, Z, Wang, M, Wang, L, Wang, Y, Li, W",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03240",
+    "title": "GeoAlign: Beyond Semantics with State-Guided Spatial Alignment in VLA Models",
+    "authors": "Chen, Y, Cao, Z, Peng, X, Zheng, Y, Si, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03252",
+    "title": "AirDreamer: Generalist Drone Navigation with World Models",
+    "authors": "Liu, Z, Yang, A, Yang, C, An, R, Gao, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03265",
+    "title": "Wheel-Mounted/GNSS Fusion with AI-Aided Position Updates",
+    "authors": "Versano, G, Klein, I",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03268",
+    "title": "EaDex: A Cross-Embodiment Dexterous Manipulation Framework from Low-Cost Demonstrations",
+    "authors": "Zhao, Q, Tong, X, Wu, C, Yang, Y, Li, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03296",
+    "title": "Bridging Predictive Uncertainty and Safe Action: Sample-Conditioned Differentiable Planning for Autonomous Driving",
+    "authors": "Meng, C, Liu, P, Huang, Z, Lv, C, Ma, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03297",
+    "title": "SplitAdapter: Load-Aware Humanoid Loco-Manipulation via Factorized Adaptation",
+    "authors": "Kang, J, Cho, H, Kang, S, Koo, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03312",
+    "title": "RobotValues: Evaluating Household Robots When Human Values Conflict",
+    "authors": "Han, J, Kim, H, Jo, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03335",
+    "title": "GPU-Parallel Multi-Task Reinforcement Learning with Demonstration Guided Policy Optimization",
+    "authors": "Zhang, R, Wu, Q, Zhang, Z, Li, T, Guo, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03340",
+    "title": "Autonomous Navigation System for Library Service Robot Based on Unitree Go2 Edu",
+    "authors": "Li, A, Lv, H, Ou, B, Li, J, Li, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03374",
+    "title": "eMEM: A Hybrid Spatio-Temporal Memory System For Embodied Agents",
+    "authors": "Rasheed, A H, Kabtoul, M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03385",
+    "title": "Grasp-Then-Plan with Failure Attribution: A Closed Two-Stage Framework for Precise and Generalizable Robotic Manipulation",
+    "authors": "Xu, J, Wang, P, Zhang, H, Yu, Z, Fu, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03390",
+    "title": "Extreme Motion Generation via Hybrid Null-Space Control for Straight-Line Path Following",
+    "authors": "Yuan, X, Wan, W, Harada, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03392",
+    "title": "OpenEAI-Platform: An Open-source Embodied Artificial Intelligence Hardware-Software Unified Platform",
+    "authors": "Zhang, J, Fan, L, Wang, L, Wang, Y, Zhu, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03421",
+    "title": "Reliability-Guided Depth Fusion for Glare-Resilient Navigation Costmaps",
+    "authors": "Tsai, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03441",
+    "title": "PerchRL: Vision-Based Agile Perching on Inclined Platforms under Rapid and Irregular Motion",
+    "authors": "Lu, Z, Liu, Z, Li, H, Cui, J, Mei, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03476",
+    "title": "Human2Humanoid: Physics-Aware Cross-Morphology Motion Retargeting for Humanoid Robots",
+    "authors": "Huang, T, Yuan, F, Gu, J, Fang, S, Zhang, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03512",
+    "title": "SPADE: Sketch-guided Path Planning Augmented with Diffusion Experts",
+    "authors": "Hana, C A, Ghantous, T, Khalil, M, Rizk, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03536",
+    "title": "Bionic Human-Motion Style Transfer for Physically Executable Whole-Body Control of Humanoid Robots",
+    "authors": "Huang, T, Zhao, M, Gao, Y, Yuan, F, Gu, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03545",
+    "title": "Static and Dynamic Representations for Tactile Contact-Angle Estimation with Event-Based Sensors",
+    "authors": "Lu, Y, Psomopoulou, E, Ward-Cherrier, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03551",
+    "title": "NVIDIA Isaac Sim: Enabling Scalable, GPU-Accelerated Simulation for Robotics",
+    "authors": "Gao, S, Pagnucco, M, Bednarz, T, Song, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03556",
+    "title": "Partially Observable Adversarial Patch Attacks on Vision-Language-Action Models in Robotics",
+    "authors": "Wang, X, Han, M, Hao, T, Yang, Y, Zhao, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03590",
+    "title": "CANMOT: Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving",
+    "authors": "Osterburg, T, Sch%C3%BCtte, S, Bertram, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03598",
+    "title": "PHASER: Phase-Aware and Semantic Experience Replay for Vision-Language-Action Models",
+    "authors": "Chen, Z, Wang, S, Guo, W, Cai, Q, Zhang, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03609",
+    "title": "A 3D Isovist World Model -- Revealing a City&#39;s Unseen Geometry and Its Emergent Cross-City Signature",
+    "authors": "Lin, X, Law, S, Chen, N, Li, K, Yang, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03682",
+    "title": "GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation",
+    "authors": "Li, X, Zhang, X, Huang, Y, Dong, J, Wang, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03694",
+    "title": "Face versus Body Tracking for Human-Robot Interaction: An Egocentric Dataset",
+    "authors": "Wenninger, J, Skantze, G",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03756",
+    "title": "Neural Navigation Functions for Zero-Shot Generalizable Motion Planning",
+    "authors": "Shaffer, B D, Hsieh, P, Kinch, B, Trask, N, Hsieh, M A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03784",
+    "title": "Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation",
+    "authors": "Sun, N, Zhang, Y, Yang, Y, Zhao, W, Li, P",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03787",
+    "title": "Worth Remembering: Surprise-Gated Robot Episodic Memory",
+    "authors": "Gorlo, N, Wise, D K, Speranzon, A, Carlone, L",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03798",
+    "title": "Optimal Design and Analytical Modeling of a Soft Fin-Ray Effect Gripper Finger Using the Finite Rigid Elements Method",
+    "authors": "Adeli, S, Sayyaadi, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03834",
+    "title": "Let the Dynamics Flow: Stable Flow Matching Dynamical Systems",
+    "authors": "P%C3%A9rez-Dattari, R, Leiva, F, Testa, A, Rozo, L, del Solar, J R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03847",
+    "title": "Denoising Tells When to Replan: Denoising-Variance Adaptive Chunking for Flow-Based Robot Policies",
+    "authors": "Feng, X, Cheng, Y, Shi, C, Han, B, Yan, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03905",
+    "title": "Semantic-weighted ICP for LiDAR Odometry: Class-Aware Residual Reweighting for Robust Scan Registration",
+    "authors": "Carvalho, V, Barros, T, Nunes, U J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03931",
+    "title": "Multi-Robot Bearing-only Pose Estimation via Angle Rigidity",
+    "authors": "Presenza, J F, Colombo, L J, Mas, I, Giribet, J I",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03943",
+    "title": "PointAction: 3D Points as Universal Action Representations for Robot Control",
+    "authors": "Tong, M, Jiang, H, Feng, Q, Liu, L, Gu, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03949",
+    "title": "Preference-Calibrated Human-in-the-Loop Reinforcement Learning for Robotic Manipulation",
+    "authors": "Liu, Z, Liu, G, Qu, Y, Xue, Y, Jia, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03963",
+    "title": "AgenticRL: Self-Refining Agentic Reinforcement Learning for Vision-Conditioned UAV Navigation",
+    "authors": "Khan, R A, Yaqoot, Y, Mustafa, M A, Tsetserukou, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03985",
+    "title": "Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking",
+    "authors": "Qi, Z, Chen, X, Liu, D, Lin, C, Lian, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04072",
+    "title": "CADET: A Modular Platform for Evaluating Distributed Cooperative Autonomy in Connected Autonomous Vehicles",
+    "authors": "Sharma, P, Wang, B, Mani",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04111",
+    "title": "AgenticDiffusion: Agentic Diffusion-based Path Planning for Vision-Based UAV Navigation",
+    "authors": "Batool, F, Mustafa, M A, Mehboob, F, Serpiva, V, Tsetserukou, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04130",
+    "title": "CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization",
+    "authors": "Ayalew, T, Jeung, M, Wheeler, S, Zhang, X, de la Cruz Arce, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04149",
+    "title": "CoPark: Learning Reactive Parking via Self-Play",
+    "authors": "Wei, J, Chen, Y, Song, S, Wu, Y, Rehr, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04157",
+    "title": "Selecting haptic guidance models in teleoperation: guidelines from a comparative user study",
+    "authors": "Boulay, A, Vulliez, M, Daney, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04158",
+    "title": "Multi-Agent Next-Best-View Optimization for Risk-Averse Planning",
+    "authors": "Khass, A M, Pandey, V, Liu, G, Cosse, A, Bayrak, E",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04172",
+    "title": "Affordance2Action: Task-Conditioned Scene-level Affordance Grounding for Real-Time Manipulation",
+    "authors": "Liu, L, Han, Y, Yi, P, Yu, W, Wang, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04185",
+    "title": "Distribution-Free Risk-Aware Planning and Control Under Uncertainty Using Conformal Spectral Risk Control",
+    "authors": "Eom, J, Ersal, T",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04206",
+    "title": "DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics",
+    "authors": "Cao, J, Wang, Y, Xiong, Z, Lin, C, Chen, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04222",
+    "title": "Towards Estimating Normal and Shear Interface Pressures in Prosthetic Sockets via Least Squares and Mechanics Modeling",
+    "authors": "Cornejo, A G, Yu, T, Lee, C H, Bol%C3%ADvar-Nieto, E",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04226",
+    "title": "PerceptTwin: Semantic Scene Reconstruction for Iterative LLM Planning and Verification",
+    "authors": "Gauthier, C, Morin, S, Paull, L",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04233",
+    "title": "What Are We Actually Benchmarking in Robot Manipulation?",
+    "authors": "Jiang, T, Tan, X, Wheeler, S, Sun, L, Ayalew, T W",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04248",
+    "title": "RSC: Decentralized Rigid Formation Flocking for Large-Scale Swarms via Hybrid Predictive Control and Online Reconfiguration",
+    "authors": "Zou, G, Wang, L, Dai, C, Chen, S, Lu, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04269",
+    "title": "Instant-Fold: In-Context Imitation Learning for Deformable Object Manipulation",
+    "authors": "Wang, Y, Qian, C, Johns, E",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04355",
+    "title": "Think Fast and Far: Long-Horizon Online POMDP Planning via Rapid State Sampling",
+    "authors": "Liang, Y, Kim, E, Knoll, J A, Thomason, W, Kingston, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04463",
+    "title": "OSCAR: Omni-Embodiment Action-Conditioned World Model for Robotics",
+    "authors": "Wu, Z, Gao, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04477",
+    "title": "TransTac: Visuo-Tactile Modality Transition via Ultraviolet-Encoded Transparent Elastomers",
+    "authors": "Yang, L, Fang, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04518",
+    "title": "Cooperative Circumnavigation for Multiple Unmanned Surface Vehicles Without External Localization",
+    "authors": "Liu, X, Li, L, Zhou, X, Hu, T, Zhang, Q",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04534",
+    "title": "MAD: Mapping-Aware World Models for Agile Quadrotor Flight",
+    "authors": "Zhang, X, Wang, R, Ren, Y, Yu, D, Zhou, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04569",
+    "title": "MineXplore: An Open-Source Reinforcement Learning Exploration Benchmark for GNSS-Denied Underground Environment",
+    "authors": "S, A, Praharaj, B, MV, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04618",
+    "title": "BPDA-GMM: Bayesian Probabilistic Data Association via Gaussian Mixture Models for Semantic SLAM",
+    "authors": "Canh, T N, Zhang, H, HoangVan, X, Sgorbissa, A, Chong, N Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04708",
+    "title": "VISTA: Vision-Grounded and Physics-Validated Adaptation of UMI data for VLA Training",
+    "authors": "Yang, S, Guo, L, Lu, O, Zhaxizhuoma, Zhang, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04718",
+    "title": "CoRe-MoE: Contrastive Reweighted Mixture of Experts for Multi-Terrain Humanoid Locomotion with Gait Adaptation",
+    "authors": "Huang, K, Xie, Z, Xie, Y, Liao, P, Zhang, F",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04746",
+    "title": "CADENCE: Predicting Realized MAPF Execution Time Beyond Sum of Costs",
+    "authors": "S, A, Praharaj, B, MV, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04749",
+    "title": "COP-Q: Safety-First Reinforcement Learning for Robot Control via Cholesky-Ordered Projection",
+    "authors": "Li, G, Zanger, M A, Spaan, M T J, Kooij, J F P",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04776",
+    "title": "SoftPINCH: EMG-Driven Soft Exoskeleton Assistance for Finger Flexion and Grasping",
+    "authors": "Gr%C3%B8nvall, N N, Nielsen, M M S, Xiong, X, Babu, S P M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04818",
+    "title": "Real-World Deployment of a 5G-Connected Edge-Controlled Aerial Robot in Industrial Subterranean Mines",
+    "authors": "Seisa, A S, Pagliari, E, Damigos, G, Small, E, Nikolakopoulos, G",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04825",
+    "title": "HapTile: A Haptic-Informed Vision-Tactile-Language-Action Dataset for Contact-Rich Imitation Learning",
+    "authors": "Alian, A, Zhao, Y, Gu, S, Zhang, X, Chen, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04829",
+    "title": "M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking",
+    "authors": "Lu, Z, Zheng, Z, Lyu, Y, Liu, J, Zhang, F",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04853",
+    "title": "Teaching Robots to Say &#39;I Don&#39;t Know&#39; : SENTINEL for Uncertainty-Aware SLAM",
+    "authors": "S, A, Praharaj, B, MV, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04884",
+    "title": "D$^3$-MoE:Dual Disentangled Diffusion Mixture-of-Experts for Style-Controllable End-to-End Autonomous Driving",
+    "authors": "Feng, R, Wang, R, Xi, N, Yu, J, Lu, L",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04907",
+    "title": "WAM-Nav: Asymmetric Latent World-Action Modeling for Unified Visual Navigation",
+    "authors": "Yang, N, Huang, Y, Peng, K, He, Z, Wang, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04968",
+    "title": "Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement",
+    "authors": "Mei, Y, He, J, Cao, H, Wang, C, Zhu, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05015",
+    "title": "Generalization of World Models under Environmental Variability for Vision-based Quadrotor Navigation",
+    "authors": "Zanatta, L, Malczyk, G, Alexis, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05143",
+    "title": "HORIZON: Recoverability-Governed Curriculum for Physical-Domain Scaling",
+    "authors": "Bai, C, Lu, L, Wang, K, Chen, H, Shi, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05159",
+    "title": "X4Val: Learning Neural Surrogates for Variance-Reduced Policy Evaluation",
+    "authors": "Luo, R, Watson, M, Sharma, A, Yang, H, Qi, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05160",
+    "title": "GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors",
+    "authors": "Xie, T, Zhang, H, Park, J, Wang, Z, Wen, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05234",
+    "title": "OLIVE: Online Low-Rank Incremental Learning for Efficient Adaptive Exoskeletons",
+    "authors": "Liu, D, Yu, Y, Lengerich, B, Geng, T, Wu, Y N",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05236",
+    "title": "A New Quaternion-Joint Cable-Driven Redundant Manipulator Configuration and its Control Through FABRIK and Residual Reinforcement Learning",
+    "authors": "Pornthisan, T, Kemthong, T, Kangsathien, T, Aranchaiya, P, Garcia, P",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05248",
+    "title": "Inverse Manipulation through Symbolic Planning and Residual Operator Learning",
+    "authors": "Yildirim, Y, Rauso, G, Caccavale, R, Finzi, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05372",
+    "title": "Efficient Computation of Distance Functions for Navigation Vector Fields in Lie Groups",
+    "authors": "Gon%C3%A7alves, V M, Bai%C3%A3o, J, Bartelt, F, Macharet, D G, Freitas, G M",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05395",
+    "title": "VASO: Formally Verifiable Self-Evolving Skills for Physical AI Agents",
+    "authors": "Yang, Y, Bhatt, N P, Wang, K, Tetteh, S, Wang, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05407",
+    "title": "MoDex: A Diffusion Policy for Sequential Multi-Object Dexterous Grasping",
+    "authors": "Lu, H, Liu, H, Dong, Y, Pokorny, F T, Lundell, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05422",
+    "title": "Learning from Demonstrations over Riemannian Manifolds using Neural ODEs: An Extended Abstract",
+    "authors": "Espinosa, D C, Anand, M, Schoellig, A P",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05437",
+    "title": "Uncertainty-Aware Adaptive Sensor Fusion for Autonomous Navigation",
+    "authors": "Alaba, S Y, Motai, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05468",
+    "title": "FlowPRO: Reward-Free Reinforced Fine-Tuning of Flow-Matching VLAs via Proximalized Preference Optimization",
+    "authors": "Wu, Y, Zhang, H, Tan, J, Wang, X, Zhang, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05501",
+    "title": "Learning Contact Representation for Leg Odometry",
+    "authors": "Girgin, E, Kilic, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05588",
+    "title": "Auditing Demonstration Curation Metrics: Action-Only Scorers Fail on the Structural Defects That Degrade Imitation Policies",
+    "authors": "Bedi, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05645",
+    "title": "Discrete-WAM: Unified Discrete Vision-Action Token Editing for World-Policy Learning",
+    "authors": "Yao, Z, Liu, H, Jiang, Y, Zhu, Z, Guo, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05660",
+    "title": "Safe Embodied AI for Long-horizon Tasks: A Cross-layer Analysis of Robotic Manipulation",
+    "authors": "Kim, D, Park, D, Lee, S, Kim, J, Oh, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05663",
+    "title": "Preserving Full 6-DOF Actuation Under Abrupt Total Rotor Failures: Passive Fault-Tolerant Flight Control Using a Biaxial-Tilt Hexacopter",
+    "authors": "Yang, Y, Tang, Y, Zhang, H, Jiang, J, He, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05669",
+    "title": "Dynamic Multi-Agent Pickup and Delivery in Robotic Cellular Warehousing Systems",
+    "authors": "Ren, C, Li, M, Guan, X, Huang, G Q",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05687",
+    "title": "Accelerating and Scaling MPC-Guided Reinforcement Learning for Humanoid Locomotion and Manipulation",
+    "authors": "Li, J, Wu, L, Esteban, S A, Yang, L, Drgo%C5%88a, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05699",
+    "title": "DexFuture: Hierarchical Future-State Visuomotor Targeting for Bimanual Dexterous Tool Use",
+    "authors": "Li, R B, Tu, K, Raicevic, N, Bhatt, D, Liu, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05773",
+    "title": "PiL-World: A Chunk-Wise World Model for VLA Policy-in-the-Loop Evaluation",
+    "authors": "Ma, C, Su, T, Zhu, J, Zhang, J, Huang, Z",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05848",
+    "title": "Visuotactile and Explicitly Force-Controlled Robotic Ultrasound for Abdominal Volumetric Reconstruction",
+    "authors": "Piedra, A, Jeffrey, R B, Khatib, O",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05873",
+    "title": "LadderMan: Learning Humanoid Perceptive Ladder Climbing",
+    "authors": "Zhao, S, Zhang, Y, Lu, Z, Abbeel, P, Duan, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05880",
+    "title": "TAGA: Terrain-aware Active Gaze Learning for Generalizable Agile Humanoid Locomotion",
+    "authors": "Li, P, Li, H, Fan, M, Xu, F, Liao, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05903",
+    "title": "A Novel Method with Encoder-Decoder for Cross-Sensor Adaptation in Surface Shape Sensing with Sparse Strain Sensors",
+    "authors": "Wang, S, Luo, H, Jin, D, Tao, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05952",
+    "title": "Learning of Robot Safety Policies via Adversarial Synthetic Scenarios",
+    "authors": "Dorofeev, N, Odinokov, A, Yavorskiy, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05960",
+    "title": "Towards a Data Flywheel for Embodied Intelligence in Logistics",
+    "authors": "Yu, A, Chen, Z, Hong, Z, Zhang, D",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05979",
+    "title": "World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis",
+    "authors": "Yang, Y, Liu, Z, Kou, S, Chen, Y, Hu, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06011",
+    "title": "Merging model-based control with multi-agent reinforcement learning for multi-agent cooperative teaming strategies",
+    "authors": "Llanes, C, Jensen, S W, Coogan, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06033",
+    "title": "RealDexUMI: A Wearable Universal Manipulation Interface for Dexterous Robot Learning",
+    "authors": "Xu, C, Jiang, Y, Huan, J, Fu, Y, Zhou, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06040",
+    "title": "Gotta Grow Fast: Design and Benchmarking of a Tip Mount for High-Speed Vine Robots",
+    "authors": "Valdivia, A A, Reeve, R, Dhawan, A, McFarland, C, Council, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06041",
+    "title": "Sample-efficient Low-level Motion Planning for Robotic Manipulation Tasks via Zero-shot Transfer Learning",
+    "authors": "He, Y, Romero-Cano, V, Pati%C3%B1o, J J, Hern%C3%A1ndez, J D, Sawtell, W",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06049",
+    "title": "L-SDPPO: Policy Optimization of Spiking Diffusion Policy for Intra-vehicular Robotic Manipulation",
+    "authors": "Zhang, L, Zhou, D, Sun, G, Zheng, Y, Hu, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06061",
+    "title": "A Conversational Framework for Human-Robot Collaborative Manipulation with Distributed Generative AI models",
+    "authors": "Kakroudi, A G, Pieters, R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06077",
+    "title": "3D Underwater Path Planning via Generative Flow Field Surrogates",
+    "authors": "Cooper-Baldock, Z, Santos, P E, Brinkworth, R S, Sammut, K",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06130",
+    "title": "Towards Realistic 3D Sonar Simulation",
+    "authors": "Attia, Y, Costa, D, Wanderlingh, F, Campagnaro, F, Simetti, E",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06139",
+    "title": "MotionDisco: Motion Discovery for Extreme Humanoid Loco-Manipulation",
+    "authors": "Taouil, I, Ciebelski, M, Omar, S, Zhao, H, Dai, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06155",
+    "title": "AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding",
+    "authors": "Yu, Q, You, J, Wang, Y, Liang, J, Ping, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06194",
+    "title": "ActiveMimic: Egocentric Video Pretraining with Active Perception",
+    "authors": "Lin, X, Zhong, G, Lu, T, Ye, Z, Zhu, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06218",
+    "title": "TAM: Torque Adaptation Module for Robust Motion Transfer in Manipulation",
+    "authors": "Son, D, Shkurti, F, Lee, J, Shah, N, Kim, B",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06219",
+    "title": "CLEAR: Cognition and Latent Evaluation for Adaptive Routing in End-to-End Autonomous Driving",
+    "authors": "Xing, Y, Ke, Z, Liu, Z, Jiang, Y, Yu, W",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06245",
+    "title": "MPCoT: Reward-Guided Multi-Path Latent Reasoning for Test-Time Scalable Vision-Language-Action",
+    "authors": "Zhang, B, Shan, L",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06250",
+    "title": "Breaking Time: A Fully Gaussian Framework for Distributed and Continuous-Time SLAM",
+    "authors": "Ceriola, D, Ferrari, S, Di Giammarino, L, Brizi, L, Grisetti, G",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06255",
+    "title": "RadiusFPS: Efficient Farthest Point Sampling on CPUs and GPUs via Spherical Voxel Pruning",
+    "authors": "Yu, Z, Li, X, Chang, Q, Miyazaki, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06281",
+    "title": "Multi-Resolution Tactile Imitation Learning for Contact-Rich Robotic Manipulation",
+    "authors": "Krohn, R, Helmut, E, Funk, N, Peters, J, Prasad, V",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06308",
+    "title": "Attitude-Aided Linear Calibration of Triaxial Accelerometers",
+    "authors": "Yu, Y, Huang, T, Yang, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06312",
+    "title": "Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments",
+    "authors": "Peterson, M, Li, Q, Jia, Y, Cladera, F, Nieto-Granda, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06323",
+    "title": "VOLT: Vision and Language Trajectory Segmentation for Faster-than-Demonstration Policies",
+    "authors": "Sanchez, R R, Evans, D J, Losey, D P, Jain, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06366",
+    "title": "Waypoints Matter: A Systematic Study for Sampling-Based Trajectory Planning",
+    "authors": "Barbera, J M, Artu%C3%B1edo, A, Villagra, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06370",
+    "title": "Ensuring Interaction Safety in Multitask Exoskeleton Control: A Simulation-Trained Variable Impedance Framework",
+    "authors": "Ma, M, Li, H, Zhai, H, Han, L, Meng, X",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06423",
+    "title": "RiskFlow: Fast and Faithful Safety-Critical Traffic Scenario Generation",
+    "authors": "Lan, Q, Tang, Y, Shen, Y, Zhou, Y, Wei, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06461",
+    "title": "Flow-based Policy Adaptation without Policy Updates",
+    "authors": "Sun, L, Ji, J, Chen, H, Zhou, J, Walter, M R",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06491",
+    "title": "TempoVLA: Learning Speed-Controllable Vision-Language-Action Policies",
+    "authors": "Jing, D, Nie, J, Zhang, T, Liu, J, Yao, H",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06493",
+    "title": "HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers",
+    "authors": "Yang, L, Li, J, Poddar, N, Hou, Y, Huh, G",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00083",
+    "title": "From Demonstrations to Rewards: Test-Time Prompt Optimization for VLM Reward Models",
+    "authors": "Gumbsch, C, Barcellona, L, Sch%C3%BCnemann, L, Karageorgis, P, Zadaianchuk, A",
+    "subjects": "Machine Learning (cs.LG)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00095",
+    "title": "Bridging the 2D-3D Gap: A Hierarchical Semantic-Geometric Map for Vision Language Navigation",
+    "authors": "Li, K, Qian, T, Yang, L, Fu, Y, Gong, J",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00110",
+    "title": "General Covariant Action Modeling: Constructing Generalized Manifolds via Spatio-Temporal Decoupling",
+    "authors": "Lyu, H, Chen, C, Cao, M, Ji, Y, Xu, C",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00267",
+    "title": "StressDream: Steering Video World Models for Robust Policy Evaluation and Improvement",
+    "authors": "Seo, J, Veer, S, Tian, R, Ding, W, Sharma, A",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00297",
+    "title": "Predicted-Flow Control Barrier Functions for Real-Time Safe Optimal Control",
+    "authors": "Safari, A, Hoagg, J B",
+    "subjects": "Systems and Control (eess.SY)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00550",
+    "title": "A Four-Tier Communication Architecture and Sim-to-Real Validation of a Graphical Open-Source Platform for Robotic Engineering Education",
+    "authors": "Tran, T, Duong, K, Tran, M, Kua, J, Hoang, T",
+    "subjects": "Human-Computer Interaction (cs.HC)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00552",
+    "title": "Edge-Based QoS-Aware Adaptive Task Placement: A Closed-Loop Control in Multi-Robot Systems",
+    "authors": "Tran, T, Kua, J, Hoang, T, Tran, M, Lyu, H",
+    "subjects": "Operating Systems (cs.OS)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00886",
+    "title": "GABI: Geometry-Aware Boundary Integration for Spacecraft Segmentation",
+    "authors": "Velentzas, I G, Ahuja, D, Tsiotras, P",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.00922",
+    "title": "A Machine-to-Machine Knowledge-Guided LLM Agent for Generalizable Radiotherapy Treatment Planning",
+    "authors": "Abrar, M M, Jia, X, Chi, Y",
+    "subjects": "Medical Physics (physics.med-ph)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01169",
+    "title": "Time-Optimal Collision Avoidance Via a Greedy Polynomial Backward Sweep",
+    "authors": "Pavanello, Z, De Veld, F, Armellin, R",
+    "subjects": "Optimization and Control (math.OC)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01170",
+    "title": "Coordinating Task Switching in a Robotics Multi-Agent System Using Behavior Trees",
+    "authors": "Haug, L, Brand%C3%A3o, A A F, Casals, A",
+    "subjects": "Multiagent Systems (cs.MA)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01487",
+    "title": "Global Convergence of a Line-Search Filter Differential Dynamic Programming Method",
+    "authors": "Xu, M, Shames, I",
+    "subjects": "Optimization and Control (math.OC)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01600",
+    "title": "RoboTrustBench: Benchmarking the Trustworthiness of Video World Models for Robotic Manipulation",
+    "authors": "Li, H, Wang, J, Mei, Z, Majumdar, A, Chen, J",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01621",
+    "title": "Goal2Pixel: Grounding Goals to Pixels for Vision-Language Navigation",
+    "authors": "Bao, M, Cai, Y, Xu, H, Li, Z, He, J",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.01734",
+    "title": "FlatVPR: Plug-and-play Geo-linear Residual Adapter for Geometric Rectification of Foundation Model Feature Manifolds",
+    "authors": "Hisada, R, Tanaka, K",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02058",
+    "title": "TIDES: Time-Derivative Event Simulation via Deformable Reconstruction",
+    "authors": "Thirgood, C, Ghosh, D K, Hadfield, S",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02510",
+    "title": "Not All Points Are Equal: Uncertainty-Aware 4D LiDAR Scene Synthesis",
+    "authors": "Xu, X, Liang, A, Liu, Y, Sun, X, Li, L",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02775",
+    "title": "AURA: Action-Gated Memory for Robot Policies at Constant VRAM",
+    "authors": "Chen, J",
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02800",
+    "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+    "authors": "Aditi, Agarwal, N, Ali, A, Allen, J, Antolini, M",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02872",
+    "title": "Terminal Time and Angle-Constrained Nonlinear Intercept Guidance",
+    "authors": "Bajpai, S, Sinha, A",
+    "subjects": "Systems and Control (eess.SY)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02956",
+    "title": "The Road Ahead in Autonomous Driving: The KITScenes Multimodal Dataset",
+    "authors": "Schwarzkopf, R, Immel, F, Blumberg, A, Merkert, J, Rack, N",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.02979",
+    "title": "Towards Compact Autonomous Driving Perception with Balanced Learning and Multi-sensor Fusion",
+    "authors": "Natan, O, Miura, J",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03003",
+    "title": "Exact equivariance, kept through training, buys zero-shot generalisation across the symmetry group",
+    "authors": "Wang, H",
+    "subjects": "Machine Learning (cs.LG)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03017",
+    "title": "ConTraIRL: Factorized Contrastive Abstractions for Transferable IRL",
+    "authors": "Gui, Y, Banerjee, B, Doshi, P",
+    "subjects": "Machine Learning (cs.LG)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03159",
+    "title": "NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation",
+    "authors": "NVIDIA, Basant, A, Kar, A, Paschalidou, D, Wei, F",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03175",
+    "title": "Ask When It Pays: Cost-Aware Open-Ended Interaction for Instance Goal Navigation",
+    "authors": "Zhao, X, Lin, S, Zhou, G, Li, Z, Li, S",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03568",
+    "title": "Learned Non-Maximum Suppression for 3D Object Detection",
+    "authors": "Osterburg, T, Sch%C3%BCtte, S, Bertram, T",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03581",
+    "title": "UnsOcc: 3D Semantic Occupancy Prediction in Unstructured Scene via Rendering Fusion",
+    "authors": "Wu, Y, Song, R, Ding, B, Zeng, N, Cheng, J",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03593",
+    "title": "Making Embodied AI Reliable: A Community Agenda from Testing to Formal Verification",
+    "authors": "Zheng, X, Weerakoon, D, Huo, Y, Yeo, T, Van Den Broeck, G",
+    "subjects": "Software Engineering (cs.SE)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03735",
+    "title": "On dynamic multi-agent pathfinding methods: review, simulations and modifications",
+    "authors": "Fejziaj, G, Hassona, S, Marszalek, W",
+    "subjects": "Chaotic Dynamics (nlin.CD)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03874",
+    "title": "DyaPlex: Full-Duplex Speech-Motion Model for Dyadic Interaction",
+    "authors": "Nagano, K, Liu, H, Park, S, Li, T, Mazumdar, A",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03940",
+    "title": "SEAOTTER: Sensor Embedded Autoencoding with One-Time Transcode for Efficient Reconstruction",
+    "authors": "Jacobellis, D, Yadwadkar, N J",
+    "subjects": "Image and Video Processing (eess.IV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03954",
+    "title": "VLESA: Vision-Language Embodied Safety Agent for Human Activity Monitoring",
+    "authors": "Hu, H, Pan, Y, Li, J, Luo, X, Robey, A",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03992",
+    "title": "Exploring Easy Boosts for Lidar Semantic Scene Completion",
+    "authors": "Martyniuk, T, Seele, J, Boulch, A, Puy, G, Marlet, R",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.03994",
+    "title": "SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image",
+    "authors": "Lee, I, Baik, S, Kim, S, Kim, H, Cha, H",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04046",
+    "title": "Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation",
+    "authors": "Xiao, B, Chen, B, Li, Y, Feng, J, Ding, Y",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04123",
+    "title": "Semantic Constraint Synthesis for Adaptive Trajectory Optimization via Large Language Models",
+    "authors": "Brosius, E, Takubo, Y, Gammelli, D, D, Pavone, M",
+    "subjects": "Optimization and Control (math.OC)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04188",
+    "title": "Dual Advantage Fields",
+    "authors": "Zemtsov, A, Bobrin, M, Nikulin, A, Dylov, D V, Karray, F",
+    "subjects": "Machine Learning (cs.LG)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04361",
+    "title": "When Freshness Is Not Enough: Distribution-Aware Age of Information for Networked LQR Control",
+    "authors": "Etcibasi, A Y, Koksal, C E, Ekici, E",
+    "subjects": "Systems and Control (eess.SY)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04436",
+    "title": "3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training",
+    "authors": "Shi, J, Zhang, X, Zhu, F, Li, Z, Zhu, S",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04788",
+    "title": "Z-FLoc: Zero-Shot Floorplan Localization via Geometric Primitives",
+    "authors": "Umemura, A, Kuwahara, T, Pollefeys, M, Barath, D",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.04989",
+    "title": "What Can Eye Gaze Teach Us About Real-World Cycling? Insights From the Oxford RobotCycle Project",
+    "authors": "Hardin, B, Panagiotaki, E, De Martini, D, Kunze, L",
+    "subjects": "Human-Computer Interaction (cs.HC)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05011",
+    "title": "CIPER: A Unified Framework for Cross-view Image-retrieval and Pose-estimation",
+    "authors": "Jeon, Y, Seo, D, Seo, S",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05254",
+    "title": "Flash-WAM: Modality-Aware Distillation for World Action Models",
+    "authors": "Akbari, A, Zhang, C, Akbari, A, Zhao, L, Chen, Y",
+    "subjects": "Machine Learning (cs.LG)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05491",
+    "title": "Unpaired RGB-Thermal Gaussian-Splatting Using Visual Geometric Transformers",
+    "authors": "Cordonnier, J, Xu, C, Fink, O, Mielle, M",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05533",
+    "title": "What Objects Enable, Not What They Are: Functional Latent Spaces for Affordance Reasoning",
+    "authors": "Siva, R, Bhatt, N P, Yang, Y, Lee, S, Gadde, N",
+    "subjects": "Machine Learning (cs.LG)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05572",
+    "title": "Wave Focusing in Metamaterials: Tactile Displays Beyond the Diffraction Limit",
+    "authors": "Reardon, G, Linnander, M, Goetz, D, Tummala, N, Visell, Y",
+    "subjects": "Emerging Technologies (cs.ET)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05737",
+    "title": "Let It Be Simple: One-Step Action Generation for Vision-Language-Action Models",
+    "authors": "Chen, Y, Zhang, S, Gong, J, Qiu, X",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05840",
+    "title": "Amortized Nonlinear Model Predictive Control",
+    "authors": "Pillitteri, F, Bemporad, A",
+    "subjects": "Systems and Control (eess.SY)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.05975",
+    "title": "T-FunS3D: Task-Driven Hierarchical Open-Vocabulary 3D Functionality Segmentation",
+    "authors": "Feng, J, Sabzevari, R",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06014",
+    "title": "PLAN-S: Bridging Planning with Latent Style Dynamics for Autonomous Driving World Models",
+    "authors": "Qiu, X, He, J, Chen, Y, Huang, Y, Wang, H",
+    "subjects": "Artificial Intelligence (cs.AI)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  },
+  {
+    "arxiv_id": "2606.06292",
+    "title": "Synthetic Data Generation and Vision-based Wrinkle and Keypoint Detection for Bimanual Cloth Manipulation",
+    "authors": "Herrera, A, Kang, X, Kumar, A A",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026
+  }
+]

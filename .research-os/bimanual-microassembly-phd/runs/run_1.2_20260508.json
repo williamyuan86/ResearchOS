@@ -1,0 +1,22 @@
+{
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260508",
+  "timestamp": "2026-05-08T06:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": ["paper_arxiv_2410_13126", "paper_arxiv_2304_13705", "paper_arxiv_2602_05513", "paper_arxiv_2603_05312", "paper_arxiv_2604_05831", "paper_arxiv_2604_15483", "paper_arxiv_2601_04629"],
+  "completed_paper_ids": ["paper_arxiv_2410_13126", "paper_arxiv_2304_13705", "paper_arxiv_2602_05513", "paper_arxiv_2603_05312", "paper_arxiv_2604_05831", "paper_arxiv_2604_15483", "paper_arxiv_2601_04629"],
+  "missing_paper_ids": [],
+  "total_papers": 12,
+  "deep_read_count": 6,
+  "skim_only_count": 5,
+  "reject_count": 1,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 12
+  }
+}

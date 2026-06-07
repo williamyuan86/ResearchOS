@@ -1,0 +1,167 @@
+{
+  "date": "2026-05-12",
+  "run_id": "tre-daily-discovery-2026-05-12",
+  "project": "task-relevant-epiplexity",
+  "search_rounds": 8,
+  "search_queries": [
+    "epiplexity robot learning compute-bounded",
+    "task-relevant information robot data efficiency",
+    "MDL minimum description length robot policy learning",
+    "sample efficient robot learning low compute data selection",
+    "small model robot learning efficient VLA low data",
+    "curriculum learning robot manipulation data filtering imitation",
+    "information gain robot policy data efficiency learnable",
+    "SmolVLA LightDP OpenVLA OFT robot efficiency training"
+  ],
+  "known_foundational_papers": [
+    "2601.03220 (Epiplexity, 2026-01)",
+    "2410.11820 (ADO, 2024-10)",
+    "2603.02218 (Self-Play Learnable Info Gain, 2026-03)"
+  ],
+  "candidate_papers_discovered": [
+    {
+      "arxiv_id": "2605.07794",
+      "title": "NoiseGate: Learning Per-Latent Timestep Schedules as Information Gating in World Action Models",
+      "authors": "Wen Huang, Haoran Sun, Yongjian Guo, Yunxuan Ma, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "World Action Models use joint video-action modeling where actions and future observations are co-generated along denoising/flow trajectories. Existing WAMs collapse per-latent timestep degree of freedom onto a single shared scalar, imposing prior that every predicted latent is equally reliable. NoiseGate instead treats per-latent schedule as learnable information-gating policy — by changing latent frame's noise level, the policy modulates K/V reliability for action tokens. Combines: independent per-latent timestep sampling, lightweight Gating Policy Network emitting per-latent time increments, and task-reward optimization. Delivers consistent gains on RoboTwin random-scene manipulation tasks.",
+      "relevance_to_tre": "high",
+      "key_signal": "将 per-latent timestep schedule 表征为可学习的信息门控策略，通过调节噪声水平调制 token 可靠性 — 直接对应 TRE 中 '模型在固定算力下从轨迹中提取任务相关结构' 的核心机制"
+    },
+    {
+      "arxiv_id": "2605.07381",
+      "title": "Escaping the Diversity Trap in Robotic Manipulation via Anchor-Centric Adaptation",
+      "authors": "Yanzhe Chen, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO (ICRA submitted)",
+      "summary": "Identifies critical 'diversity trap': maximizing coverage by collecting diverse single-shot demonstrations is self-defeating due to non-vanishing estimation noise. Formalizes Coverage–Density Trade-off by decomposing policy error into estimation (density) and extrapolation (coverage) terms, characterizing interior optimal allocation of unique conditions for fixed budget. Proposes Anchor-Centric Adaptation (ACA): two-stage — first stabilizes policy skeleton via repeated demos at core anchors, then selectively expands coverage to high-risk boundaries via teacher-forced error mining and constrained residual updates. Real-robot experiments validate trade-off framework and show ACA significantly outperforms standard diverse sampling strategies under same budget.",
+      "relevance_to_tre": "high",
+      "key_signal": "Diversity Trap 的发现直接挑战 '数据量 = 样本效率' 的假设，Coverage-Density Trade-off 形式化与 TRE 的核心主张（数据中任务相关结构密度而非原始字节数决定效率）高度共鸣"
+    },
+    {
+      "arxiv_id": "2605.07560",
+      "title": "How to utilize failure demo data? Effective data selection for imitation learning using distribution differences in attention mechanism",
+      "authors": "Kana Miyamoto, Kanata Suzuki, Tetsuya Ogata",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Imitation learning typically trains only on successful demonstrations. This work proposes method that learns latent success-failure discrepancy representations and incorporates them into attention mechanism. During inference, selects appropriate latent mode from initial observation to improve action stability. Also introduces post-training metric quantifying attention discrepancy between each failure sample and successful demonstrations to select failure data. Simulation results show improved task success rates when trained with failure data, and metric identifies beneficial failure samples.",
+      "relevance_to_tre": "medium-high",
+      "key_signal": "将 failure data 的利用问题转化为注意力机制中的分布差异度量 — 与 TRE 数据选择/过滤的核心思路有方法论共鸣"
+    },
+    {
+      "arxiv_id": "2605.07308",
+      "title": "AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models",
+      "authors": "Xiaoqi Li, Muhe Cai, Jiadong Xu, Juan Zhu, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "VLA models face challenges in contact-rich manipulation. AT-VLA introduces Adaptive Tactile Injection mechanism that dynamically determines timing and locations for tactile injection — incorporating only when it significantly contributes to action generation, minimizing interference with pretrained representations. Also proposes Tactile Reaction Dual-Stream: slow visual-language stream for low-frequency perceptual reasoning, fast tactile control stream for high-frequency physical interaction, achieving real-time closed-loop responses within 0.04s. Real-world experiments validate in contact-rich manipulation tasks.",
+      "relevance_to_tre": "medium",
+      "key_signal": "VLA 推理效率优化（选择性注入 + 双流解耦）— 与 TRE 的计算受限场景有共鸣，但核心在架构而非数据"
+    },
+    {
+      "arxiv_id": "2605.06175",
+      "title": "VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts",
+      "authors": "Yuhua Jiang, Junjie Lu, Xinyao Qin, Xiaoyu Chen, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO (accepted)",
+      "summary": "Full fine-tuning (FFT) is prone to overfitting on robotic data and catastrophic forgetting of pretrained VLM capabilities. PEFT better preserves knowledge but struggles to adapt to robot control. VLA-GSE initializes via spectral decomposition of frozen backbone — leading singular components to generalized experts (shared), disjoint residual components to specialized experts (routed). Under comparable parameter budget, updates only 2.51% of full parameters, consistently outperforms FFT and PEFT baselines. Achieves 81.2% average zero-shot on LIBERO-Plus, preserves VLM capability comparably to LoRA, improves real-world manipulation under multiple distribution shifts.",
+      "relevance_to_tre": "medium",
+      "key_signal": "参数高效微调方法，更新 2.51% 参数 — 与 TRE 算力受限主题有一定共鸣，但方法论在 PEFT 而非数据选择"
+    },
+    {
+      "arxiv_id": "2605.07306",
+      "title": "BioProVLA-Agent: An Affordable, Protocol-Driven, Vision-Enhanced VLA-Enabled Embodied Multi-Agent System with Closed-Loop-Capable Reasoning for Biological Laboratory Manipulation",
+      "authors": "Zhaohui Du, Zhe Wang, Hongmei Fei, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Biological lab automation system using VLA models. Integrates protocol parsing, visual state verification, embodied execution in closed-loop workflow. Develops AugSmolVLA — online augmentation strategy targeting transparent labware, reflections, illumination shifts, overexposure. AugSmolVLA improves execution stability over ACT, X-VLA, and original SmolVLA, especially for precise placement, transparent-object manipulation, composite workflows, visually degraded scenes. VLA efficiency under visual perturbations is core contribution.",
+      "relevance_to_tre": "medium",
+      "key_signal": "AugSmolVLA 策略证明：SmolVLA 在视觉退化场景下通过数据增强可显著提升鲁棒性 — 指向 VLA 数据质量/增强策略对效率的影响"
+    },
+    {
+      "arxiv_id": "2605.06247",
+      "title": "CKT-WAM: Parameter-Efficient Context Knowledge Transfer Between World Action Models",
+      "authors": "Yuhua Jiang, Yijun Guo, Hongbing Yang, Guojun Lei, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "World Action Models provide generative framework for embodied control, but transferring knowledge across heterogeneous WAMs is challenging. CKT-WAM transfers teacher WAM's knowledge into student via compact context in text embedding space — extracts intermediate teacher hidden states, reduces tokens via learnable-query cross attention, transforms through generalized adapter + lightweight router + specialized adapters. Context appended to student conditioning embeddings. Achieves 86.1% total success on LIBERO-Plus with only 1.17% trainable parameters; 83.3% on real-world long-horizon manipulation.",
+      "relevance_to_tre": "medium",
+      "key_signal": "WAM 间的知识迁移 — 与 TRE 同样关心固定算力约束下的效率最大化，但方法在跨模型蒸馏而非单模型数据选择"
+    },
+    {
+      "arxiv_id": "2605.07687",
+      "title": "PhySPRING: Structure-Preserving Reduction of Physics-Informed Twins via GNN",
+      "authors": "Yixiong Jing, Xingyuan Chen, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO (conference paper)",
+      "summary": "Physics-based digital twins (spring-mass systems) inherit visual reconstruction resolution rather than physical complexity required to reproduce task-relevant dynamics. PhySPRING learns hierarchy of coarsened graph topologies and mechanical parameters — merges nodes with similar learned dynamic responses at each reduction level while maintaining explicit spring-mass system at each layer. On PhysTwin benchmark, improves dense reconstruction and prediction accuracy; reduced models retain physical/visual fidelity with up to 2.30x speed-up. Zero-shot substituted into ACT and π0 evaluations, maintaining comparable manipulation success rates while improving action-sampling effectiveness.",
+      "relevance_to_tre": "medium",
+      "key_signal": "结构保留的模型简化 — 证明保留任务相关物理结构（而非原始拓扑）可在大幅降速的同时维持策略执行效果，与 TRE 核心主张共鸣"
+    },
+    {
+      "arxiv_id": "2605.07943",
+      "title": "TAVIS: A Benchmark for Egocentric Active Vision and Anticipatory Gaze in Imitation Learning",
+      "authors": "Giacomo Spigler",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Active vision — where policy controls own gaze during manipulation — has emerged as key capability in imitation learning, but no shared benchmark exists. TAVIS provides evaluation infrastructure for active-vision imitation learning with two complementary task suites (TAVIS-Head, TAVIS-Hands) on two humanoid embodiments (GR1T2, Reachy2). Three evaluation primitives: paired headcam-vs-fixedcam protocol, GALT (Gaze-Action Lead Time) novel metric quantifying anticipatory gaze, and procedural ID/OOD splits. Baseline experiments with Diffusion Policy and π0 reveal: (i) active-vision generally helps but benefits are task-conditional; (ii) multi-task policies degrade sharply under distribution shifts; (iii) imitation alone yields anticipatory gaze comparable to human teleoperator.",
+      "relevance_to_tre": "medium",
+      "key_signal": "Active vision 作为 imitation learning 中信息选择机制 — policy 控制 gaze 等效于选择性聚焦任务相关信息，与 TRE 的信息选择性主题共鸣"
+    },
+    {
+      "arxiv_id": "2605.04470",
+      "title": "CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies",
+      "authors": "Keyu Chen, Nanfei Ye, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.LG cs.RO (ICML 2026)",
+      "summary": "Open-loop imitation learning vulnerable to policy-induced distribution shift in closed-loop deployment. Post-training paradigms trade off: closed-loop RL provides grounded feedback but sparse informative events; counterfactual fine-tuning provides dense supervision but inherits bias from imperfect future estimates. CRAFT formulates closed-loop post-training as proxy-residual optimization: group-normalized counterfactual advantages as dense proxy, aligned with closed-loop world through grounded residual correction from interaction-critical events. Achieves strongest closed-loop gains on Bench2Drive across hierarchical planning, VLA, and vocabulary-scoring architectures.",
+      "relevance_to_tre": "medium",
+      "key_signal": "Counterfactual + on-policy RL 的组合方法 — 证明密集监督信号（counterfactual）配合交互事件校正可突破稀疏奖励瓶颈，与 TRE 数据效率优化方向共鸣"
+    },
+    {
+      "arxiv_id": "2605.05126",
+      "title": "ConsisVLA-4D: Advancing Spatiotemporal Consistency in 3D Perception and 4D Reasoning for Robotic Manipulation",
+      "authors": "Wei Li, Jizhihui Liu, Li Yixing, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO (CVPR 2026)",
+      "summary": "Current VLA models focus on 2D observation-to-action mapping but have limited spatiotemporal perception/reasoning. Proposes CV-Aligner for cross-view object semantic consistency, CO-Fuser for cross-object spatial geometric consistency, CS-Thinker for cross-scene spatiotemporal consistency as actions unfold. Achieves 21.6% and 41.5% improvement, 2.3x and 2.4x inference speedup vs OpenVLA on LIBERO benchmark and real-world platforms.",
+      "relevance_to_tre": "medium",
+      "key_signal": "时空一致性设计提升 VLA 效率 — 与 TRE 关心 '提取任务相关结构' 的视角有弱共鸣，但方法在架构而非数据层面"
+    },
+    {
+      "arxiv_id": "2605.02757",
+      "title": "Seeing Realism from Simulation: Efficient Video Transfer for Vision-Language-Action Data Augmentation",
+      "authors": "Nanfang Xiansheng, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.CV cs.RO (ICML 2026)",
+      "summary": "Simulated data suffers from visual domain gap and limited environmental diversity for VLA training. Presents efficient video augmentation framework converting simulated VLA videos into realistic training videos while preserving task semantics and action trajectories. Pipeline: extract structured conditions via semantic segmentation + captioning, rewrite captions to diversify environments, use conditional video transfer model to synthesize. Introduces diffusion feature-reuse mechanism for acceleration and coreset sampling strategy. Improves RDT-1B by 8% on Robotwin 2.0, boosts π0 by 5.1% on LIBERO-Plus.",
+      "relevance_to_tre": "medium",
+      "key_signal": "数据增强策略提升 sim-to-real 迁移效率 — 与 TRE 数据效率主题共鸣，但核心在视觉迁移而非任务相关结构度量"
+    },
+    {
+      "arxiv_id": "2605.02037",
+      "title": "VILAS: A VLA-Integrated Low-cost Architecture with Soft Grasping for Robotic Manipulation",
+      "authors": "Zijian An, Hadi Khezam, Bill Cai, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Fully low-cost, modular robotic manipulation platform supporting end-to-end VLA policy learning and deployment on accessible hardware (Fairino FR5 arm, Jodell RG52-50 gripper, dual-camera). Kirigami-based soft compliant gripper for fragile object manipulation without explicit force sensing. Deploys and evaluates π0, π0.5, GR00T N1.6 on grape grasping task — confirms capable manipulation policies can be trained/deployed on low-cost modular hardware.",
+      "relevance_to_tre": "low-medium",
+      "key_signal": "低成本硬件上的 VLA 部署验证 — 与 TRE 低算力场景有微弱共鸣，但核心在硬件系统而非数据效率"
+    },
+    {
+      "arxiv_id": "2605.01948",
+      "title": "Phone2Act: A Low-Cost, Hardware-Agnostic Teleoperation System for Scalable VLA Data Collection",
+      "authors": "et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO cs.AI cs.HC",
+      "summary": "Low-cost teleoperation using commodity smartphone as 6-DoF robot controller via Google ARCore. Modular ROS 2 architecture decouples control logic from hardware specifics. Universal Recorder synchronizes multi-camera RGB streams with robot state feedback, exports in LeRobot dataset format for immediate VLA fine-tuning. Fine-tuned GR00T-N1.5 on 130 episodes, achieving 90% success rate on real-world multi-stage pick-and-place.",
+      "relevance_to_tre": "low-medium",
+      "key_signal": "低成本数据采集系统 — 与 TRE 关心样本效率有弱共鸣，但核心在遥操作硬件而非数据选择"
+    }
+  ],
+  "de_dup_note": "已知基础论文（2601.03220, 2410.11820, 2603.02218）已排除。与2026-05-11结果无重复。实际全新候选：14篇（含2篇DEEP_READ, 12篇SKIM_ONLY）。",
+  "epiplexity_followup_status": "仍未发现 epiplexity × robot learning 的直接 follow-up 工作。NoiseGate (2605.07794) 的信息门控机制是今日最接近 TRE 核心思想的工作，但并非显式基于 Epiplexity 框架。",
+  "search_coverage": "arXiv cs.RO/cs.AI/cs.LG 2026-05 扫描，覆盖 8 路查询。今日新增 14 篇候选。",
+  "summary": "今日发现 14 篇全新候选，含 2 篇 DEEP_READ（NoiseGate、ACA）和 12 篇 SKIM_ONLY。最大亮点：NoiseGate 将信息门控本身作为可学习策略，与 TRE 核心机制高度共鸣；ACA 的 Diversity Trap 发现直接挑战'数据量=效率'假设。VLA 效率方法（AT-VLA、VLA-GSE、BioProVLA-AugSmolVLA）持续丰富，形成与 TRE 的互补视角。Epiplexity 仍无机器人直接 follow-up。"
+}

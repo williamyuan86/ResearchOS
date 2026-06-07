@@ -1,0 +1,47 @@
+{
+  "paper_id": "2601.08325",
+  "title": "ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation",
+  "authors": ["Zhenyang Liu", "Yongchong Gu", "Yikai Wang", "Xiangyang Xue", "Yanwei Fu"],
+  "venue": "arXiv",
+  "year": 2026,
+  "arxiv_id": "2601.08325",
+  "core_contribution": "将主动感知注入VLA模型，提出粗到细范式：关键区域定位+主动视图选择+3D zoom-in，最大化amodal相关性并最小化遮挡，实现高精度细粒度操作",
+  "relevance_score": 10,
+  "method_analysis": {
+    "core_methods": [
+      "粗到细(cross-to-fine)范式",
+      "关键区域定位(Critical Region Localization)",
+      "多视图2D投影",
+      "主动视图选择策略",
+      "3D zoom-in提高关键区域分辨率",
+      "动态空间感知"
+    ],
+    "action_dependent_pomdp_connection": [
+      "主动视图选择可建模为干预策略，选择最大化信息增益的视角",
+      "动态调整观测方式类似于POMDP中的信念状态依赖动作",
+      "amodal相关性最大化直接对应部分可观测环境下的信息获取"
+    ],
+    "migration_to_welding": [
+      "焊接中焊枪位置/角度调整可类比为主动视图选择",
+      "关键区域定位可用于识别焊接中的关键观测点(如熔池、焊缝)",
+      "3D zoom-in可用于局部细节观测"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["三个模拟基准", "真实机器人实验"],
+    "baselines": ["现有VLA方法"],
+    "evaluation_metrics": ["3D操作精度", "细粒度操作成功率"]
+  },
+  "implications": {
+    "借鉴点": [
+      "主动感知是解决动作依赖遮挡的核心思路",
+      "VLA+主动感知是当前VLA发展的重要方向",
+      "粗到细范式提供了高效计算框架"
+    ],
+    "three_paper_framework_mapping": {
+      "paper1_ate_visibility": "核心支撑论文 - 主动感知直接对应visibility优化"
+    }
+  },
+  "open_source": null,
+  "timestamp": "2026-03-22T13:45:00Z"
+}

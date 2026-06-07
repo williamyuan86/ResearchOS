@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "skill": "paper-triage",
+  "project": "bimanual-microassembly-phd",
+  "run_date": "2026-06-02",
+  "candidate_id": "D02",
+  "paper_id": "paper_arxiv_2503_02881",
+  "title": "Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",
+  "verdict": "DEEP_READ",
+  "confidence": 0.88,
+  "reason": "高引 RSS 2025 接触丰富操作论文；慢-快视觉触觉层级正好对应微装配中动作分块策略缺乏快速接触反馈的问题。",
+  "arxiv_id": "2503.02881",
+  "venue": "RSS 2025",
+  "citation_count": 129
+}

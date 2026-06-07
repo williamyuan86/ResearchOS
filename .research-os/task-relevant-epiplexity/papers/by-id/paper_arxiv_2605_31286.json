@@ -1,0 +1,38 @@
+{
+  "id": "D11",
+  "paper_id": "paper_arxiv_2605_31286",
+  "arxiv_id": "2605.31286",
+  "title": "DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation",
+  "authors": [
+    "Taiyi Su",
+    "Jian Zhu",
+    "Tianjian Wang",
+    "Youzhang He",
+    "Zitai Huang",
+    "Jianjun Zhang",
+    "Chong Ma",
+    "Hanyang Wang",
+    "Tianjiao Zhang",
+    "Munan Yin",
+    "Weihao Ding",
+    "Yi Xu"
+  ],
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "url": "https://arxiv.org/abs/2605.31286",
+  "abstract": "Real-world household robots require Vision-Language-Action (VLA) foundation models that can acquire reusable manipulation skills across diverse objects, task conditions, and household environments. Deformable-object folding is a representative challenge, requiring robots to handle clothing items from random initial states across varying categories, geometries, materials, and scenes. However, existing VLA systems commonly train separate policies for different object categories, while naively mixed multi-task training often suffers from task interference and degraded performance. To move beyond category-specific folding policies, we introduce DeMaVLA, a VLA foundation model for generalizable Deformable Manipulation. DeMaVLA adopts a VLM backbone with an action expert and formulates continuous action generation using flow matching. To improve efficiency, the action expert is constructed by pruning every other transformer layer while preserving layer-wise alignment with the VLM backbone, reducing training and inference cost. DeMaVLA is first pre-trained on approximately 5,000 hours of selected real-world dual-arm demonstrations to acquire general manipulation priors. It is then post-trained on mixed folding data that aggregates self-collected demonstrations and corrective trajectories from real-robot failures across multiple folding tasks through a human-in-the-loop Data Aggregation~(DAgger) pipeline. Experiments show that DeMaVLA achieves competitive performance on RoboTwin and strong real-world results on our household folding benchmark. These results highlight the value of scalable real-world data, efficient action generation, and corrective learning for general-purpose VLA policies in deformable-object manipulation.",
+  "verdict": "SKIM_ONLY",
+  "recommendation_reason": "Efficient pruned action expert plus selected demonstrations and corrective DAgger trajectories. Relevant efficiency baseline, not TRE proxy.",
+  "tags": [
+    "efficient VLA",
+    "corrective data"
+  ],
+  "dedup_status": "genuinely_new",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

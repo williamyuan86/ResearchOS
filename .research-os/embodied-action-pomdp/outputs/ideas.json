@@ -1,0 +1,140 @@
+{
+  "project": "Action-dependent POMDP for Embodied AI",
+  "generated_at": "2026-03-22",
+  "ideas": [
+    {
+      "id": "idea-1",
+      "paper": "Paper 1: Action-aware Active Perception",
+      "title": "动作引导的可见性预测网络 (Visibility Predictor Network)",
+      "gap_addressed": ["Gap-1", "Gap-4", "Gap-6"],
+      "core_innovation": "显式建模动作-遮挡-观测的因果关系，构建 V(a,s) = P(target_visible | do(a), s) 预测器",
+      "technical_approach": {
+        "visibility_predictor": "V(a,s) = P(o_visible | do(a), s) - 使用神经网络预测给定动作和状态下的目标可见概率",
+        "visibility_graph": "构建遮挡关系图 (occlusion graph)：节点=工件/夹具，边=遮挡关系",
+        "visibility_aware_policy": "π*(a|s) = argmax_a [R(s,a) + λ · V(a,s)] - 将可见性纳入策略优化目标"
+      },
+      "novelty": "首次将动作对遮挡区域的影响形式化为可学习的因果预测函数，而非传统的事后观测",
+      "feasibility": "高 - 可利用仿真环境生成遮挡标注数据，采用对比学习或因果发现方法训练",
+      "impact_score": 8.0
+    },
+    {
+      "id": "idea-2",
+      "paper": "Paper 1: Action-aware Active Perception",
+      "title": "多步可见性规划器 (Multi-horizon Visibility Planner)",
+      "gap_addressed": ["Gap-1", "Gap-3", "Gap-4"],
+      "core_innovation": "考虑动作的长期可见性效果，进行多步视野规划",
+      "technical_approach": {
+        "horizon_visibility": "V_H(a_{t:t+H}, s_t) = Σ_{k=1}^{H} γ^k · P(target_visible at t+k | do(a_{t:t+k}), s_t)",
+        "planning_algorithm": "使用蒙特卡洛树搜索 (MCTS) 或模型预测控制 (MPC) 优化多步动作序列",
+        "visibility_memory": "维护遮挡区域的时空演变模型，预测遮挡何时消退"
+      },
+      "novelty": "将可见性控制从单步决策扩展到多步规划，解决当前动作导致短期可见但长期遮挡的问题",
+      "feasibility": "中 - 需要准确的可见性预测模型作为规划器的前向模型",
+      "impact_score": 7.5
+    },
+    {
+      "id": "idea-3",
+      "paper": "Paper 2: Causal State Estimation",
+      "title": "干预不变状态表示学习 (Intervention-Invariant State Representation)",
+      "gap_addressed": ["Gap-2", "Gap-6"],
+      "core_innovation": "学习在动作干预下保持不变的状态表示，确保反事实一致性",
+      "technical_approach": {
+        "causal_state_encoder": "z_t = Encoder(o_t, a_t) - 编码观测和动作的交互效应",
+        "invariance_constraint": "最小化不同动作干预下真实状态表示的差异：||z_t(a=a1) - z_t(a=a2)|| < ε",
+        "counterfactual_consistency": "P(o_t | z_t, do(a)) ≈ P(o_t | z_t, a) - 确保反事实预测与实际观测一致"
+      },
+      "novelty": "首次将因果推断的不变性和反事实一致性引入POMDP状态估计，解决动作干扰下的状态可识别性问题",
+      "feasibility": "高 - 可使用变分自编码器 (VAE) 框架，结合因果发现正则化项",
+      "impact_score": 7.7
+    },
+    {
+      "id": "idea-4",
+      "paper": "Paper 2: Causal State Estimation",
+      "title": "动作条件潜变量模型 (Action-Conditional Latent Dynamics Model)",
+      "gap_addressed": ["Gap-2", "Gap-6"],
+      "core_innovation": "显式建模动作对潜状态转移的因果影响：P(z_{t+1} | z_t, a_t)",
+      "technical_approach": {
+        "latent_dynamics": "z_{t+1} = f(z_t, a_t, ε_t) - 神经网络预测潜状态转移，考虑动作的因果效应",
+        "observation_model": "o_t ~ p(o_t | z_t, a_t) - 动作条件观测生成模型，解释为何相同状态不同动作产生不同观测",
+        "state_estimator": "使用递归状态估计器 (RSEE) 结合动作信息更新潜状态后验"
+      },
+      "novelty": "将动作作为潜状态转移的因果变量引入，而非仅作为观测生成的混淆因素",
+      "feasibility": "高 - 可基于已有潜变量模型 (如 RSSM, PlaNet) 扩展",
+      "impact_score": 7.5
+    },
+    {
+      "id": "idea-5",
+      "paper": "Paper 3: Causal Decision & Recovery",
+      "title": "因果图驱动的故障诊断与恢复 (Causal Graph-based Failure Diagnosis & Recovery)",
+      "gap_addressed": ["Gap-3", "Gap-5"],
+      "core_innovation": "构建焊接任务的因果图模型，支持故障根因分析和恢复动作生成",
+      "technical_approach": {
+        "causal_graph": "构建焊接任务因果图：节点={焊缝状态, 夹具位置, 焊枪姿态, 电流电压}，边=因果关系",
+        "failure_diagnosis": "P(cause | observed_failure, s, a) - 基于贝叶斯推理推断故障根因",
+        "recovery_policy": "π_recovery(cause) = argmax_a R(s, a, goal) - 根据根因生成恢复动作"
+      },
+      "novelty": "将因果推理与错误恢复结合，实现可解释的故障处理，而非仅靠强化学习试错",
+      "feasibility": "中 - 需要领域专家知识构建初始因果图，可通过数据学习边权重",
+      "impact_score": 8.0
+    },
+    {
+      "id": "idea-6",
+      "paper": "Paper 3: Causal Decision & Recovery",
+      "title": "因果反事实错误恢复 (Counterfactual Error Recovery)",
+      "gap_addressed": ["Gap-3", "Gap-2"],
+      "core_innovation": "利用反事实推理预测错误恢复的最佳动作序列",
+      "technical_approach": {
+        "counterfactual_predictor": "给定当前失败状态 s_fail，预测如果执行动作 a 会发生什么：o' = CF(s_fail, a)",
+        "recovery_search": "在反事实预测空间中进行前向搜索，找到使观测恢复到目标状态的最小动作序列",
+        "causal_consistency_check": "验证恢复动作序列的因果一致性：执行后是否真的能消除根因"
+      },
+      "novelty": "利用反事实推理进行错误恢复，避免试错式学习，提高恢复效率",
+      "feasibility": "中 - 需要准确的反事实预测模型，可先在仿真环境验证",
+      "impact_score": 7.8
+    },
+    {
+      "id": "idea-7",
+      "paper": "Integrated Approach",
+      "title": "统一动作-因果-POMDP框架 (Unified Action-Causal-POMDP Framework)",
+      "gap_addressed": ["Gap-1", "Gap-2", "Gap-3", "Gap-6"],
+      "core_innovation": "将动作-可见性预测、因果状态估计、因果错误恢复整合为统一框架",
+      "technical_approach": {
+        "unified_state": "s_t = (z_t, v_t, c_t) - 组合潜状态 z_t、可见性状态 v_t、因果图状态 c_t",
+        "unified_policy": "π(a|s) = argmax_a [R(s,a) + λ_v·V(a,s) + λ_c·R_recovery(s,a)]",
+        "joint_optimization": "端到端联合优化可见性预测器、状态估计器、因果推理模块和策略网络"
+      },
+      "novelty": "首次将三个研究主线整合为统一框架，实现动作选择时同时考虑可见性和因果一致性",
+      "feasibility": "中 - 架构复杂度较高，需要分阶段训练和课程学习",
+      "impact_score": 8.5
+    },
+    {
+      "id": "idea-8",
+      "paper": "Integrated Approach",
+      "title": "焊接极端条件适配器 (Welding Extreme Condition Adapter)",
+      "gap_addressed": ["Gap-5", "Gap-4"],
+      "core_innovation": "针对焊接场景的极端条件（强光、烟尘、飞溅）开发专用适配模块",
+      "technical_approach": {
+        "condition_detector": "检测当前环境条件：光照等级、烟雾浓度、飞溅程度",
+        "adaptive_observation_model": "根据条件调整观测模型的不确定性：P(o|z, condition)",
+        "robust_policy": "π_robust(a|s) = argmax_a E_{condition}[R(s,a,condition)]"
+      },
+      "novelty": "针对焊接特殊场景的极端条件进行专门建模，提高系统的实际部署能力",
+      "feasibility": "高 - 可利用传感器数据直接估计环境条件",
+      "impact_score": 7.0
+    }
+  ],
+  "summary": {
+    "total_ideas": 8,
+    "by_paper": {
+      "paper_1": 2,
+      "paper_2": 2,
+      "paper_3": 2,
+      "integrated": 2
+    },
+    "top_impact_ideas": [
+      "idea-7: 统一动作-因果-POMDP框架 (8.5)",
+      "idea-1: 动作引导的可见性预测网络 (8.0)",
+      "idea-5: 因果图驱动的故障诊断与恢复 (8.0)"
+    ]
+  }
+}

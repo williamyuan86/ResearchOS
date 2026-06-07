@@ -1,0 +1,150 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "timestamp": "2026-03-19T16:39:00+08:00",
+  "total_papers": 15,
+  "deep_read_count": 15,
+  "skim_only_count": 0,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 15,
+    "local_llm_count": 0
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_arxiv_2603_06987",
+      "title": "Foundational World Models Accurately Detect Bimanual Manipulator Failures",
+      "authors": "Isaac R. Ward, et al.",
+      "venue": "ICRA 2026",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2503_23271",
+      "title": "Learning Coordinated Bimanual Manipulation Policies",
+      "authors": "Haonan Chen, et al.",
+      "venue": "ICRA 2025",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2510_19268",
+      "title": "Hierarchical DLO Routing with RL and In-Context Vision-language Models",
+      "authors": "Mingen Li, et al.",
+      "venue": "arXiv 2025",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2506_16685",
+      "title": "Compliant Residual DAgger",
+      "authors": "Xiaomeng Xu, et al.",
+      "venue": "arXiv 2025",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2410_13126",
+      "title": "ALOHA Unleashed",
+      "authors": "Tony Z. Zhao, et al.",
+      "venue": "arXiv 2024",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2307_08927",
+      "title": "Multi-Stage Cable Routing",
+      "authors": "Jianlan Luo, et al.",
+      "venue": "T-RO 2024",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2303_08975",
+      "title": "HANDLOOM",
+      "authors": "Vainavi Viswanath, et al.",
+      "venue": "arXiv 2023",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2304_13705",
+      "title": "Learning Fine-Grained Bimanual Manipulation",
+      "authors": "Tony Z. Zhao, et al.",
+      "venue": "arXiv 2023",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2509_13731",
+      "title": "RL for Robotic Insertion of Flexible Cables",
+      "authors": "Jeongwoo Park, et al.",
+      "venue": "arXiv 2025",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_arxiv_2508_14542",
+      "title": "VR Teleoperation (WBCD)",
+      "authors": "Weize Li, et al.",
+      "venue": "ICRA 2025",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_11",
+      "title": "Ag2x2: Agent-Agnostic Visual Representations",
+      "authors": "Ziyin Xiong, et al.",
+      "venue": "IROS 2025 Oral",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_12",
+      "title": "RoboTwin CVPR 2025 Challenge",
+      "authors": "Tianxing Chen, et al.",
+      "venue": "CVPR 2025",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_13",
+      "title": "ManiGaussian++",
+      "authors": "Tengbo Yu, et al.",
+      "venue": "arXiv 2025",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_14",
+      "title": "DexGarmentLab",
+      "authors": "Yuran Wang, et al.",
+      "venue": "NeurIPS 2025 Spotlight",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    },
+    {
+      "paper_id": "paper_15",
+      "title": "Bimanual Deformable Bag Manipulation",
+      "authors": "Peng Zhou, et al.",
+      "venue": "arXiv 2024",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "ai_studio"
+    }
+  ],
+  "schema_version": "2.4.0"
+}

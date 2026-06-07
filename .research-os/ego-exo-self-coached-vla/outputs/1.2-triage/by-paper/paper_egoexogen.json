@@ -1,0 +1,57 @@
+{
+  "paper_id": "paper_egoexogen",
+  "title": "Ego-centric Video Prediction by Watching Exo-centric Videos",
+  "arxiv_id": "2504.11732",
+  "verdict": "SKIM_ONLY",
+  "item_status": "terminal",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-23T06:42:00+08:00",
+  "method_snapshot": {
+    "core_problem": "Predicting future egocentric video frames from exocentric observations requires bridging a significant perspective gap, and prior methods rely on 3D reconstruction or manual annotations.",
+    "problem_solved": "EgoExo-Gen generates future ego-centric frames given an exo-centric video, first ego frame, and text instruction, by explicitly modeling hand-object interaction dynamics via predicted HOI masks.",
+    "importance": "Cross-view video prediction is relevant but not central to our project — we need structured skill assessment, not pixel-level video generation.",
+    "method_overview": "Two-stage approach: (1) A cross-view HOI mask prediction model anticipates HOI masks in future ego-frames by modeling spatio-temporal ego-exo correspondence via an ego-exo memory attention module. (2) A video diffusion model generates future ego-frames conditioned on first ego-frame, text, and predicted HOI masks as structural guidance. HOI mask annotation is automated using vision foundation models (no manual labels needed).",
+    "key_components": [
+      {
+        "name": "Cross-view HOI Mask Predictor",
+        "function": "Takes exo video + first ego frame, predicts HOI masks for unseen future ego frames using ego-exo memory attention.",
+        "coordination": "Provides structural guidance to the diffusion model stage."
+      },
+      {
+        "name": "HOI-aware Video Diffusion Model",
+        "function": "Generates future ego frames conditioned on first ego frame, text, and HOI masks as structural priors.",
+        "coordination": "Consumes predicted HOI masks to improve hand/object generation quality."
+      },
+      {
+        "name": "Auto HOI Mask Annotation Pipeline",
+        "function": "Automated pipeline using vision foundation models to generate pseudo HOI masks for both ego and exo videos.",
+        "coordination": "Eliminates manual annotation bottleneck for scalable training."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "p(𝒱_ego | 𝒱_exo, g_1, 𝒯, HOI_masks)", "meaning": "Ego video generation conditioned on exo video, first ego frame, text, and HOI masks as structural guidance."}
+      ],
+      "optimization_target": "Diffusion model trained with standard video diffusion loss + HOI mask prediction loss (cross-entropy for mask segmentation)."
+    },
+    "innovations": {
+      "method": "Novel two-stage design separating HOI prediction from video generation; ego-exo memory attention module for cross-view correspondence.",
+      "theory": "HOI masks as an intermediate structural representation bridging exo-to-ego prediction — a reasonable design choice.",
+      "system": "Fully automated annotation pipeline eliminates manual labeling; strong zero-shot transfer demonstrated.",
+      "experiment": "Tested on Ego-Exo4D and H2O datasets; outperforms prior video prediction models; ablation confirms HOI masks contribute significantly."
+    },
+    "core_difference_vs_sota": "Unlike prior cross-view video prediction methods that require 3D scene reconstruction or precise human pose annotations, EgoExo-Gen uses only predicted HOI masks as intermediate representation, making it more scalable. Published at ICLR 2025.",
+    "experiment_takeaway": "HOI masks significantly improve hand and object generation quality in ego-centric video prediction. Zero-shot transfer to unseen actions and environments is strong.',
+    "limitations_and_future_work": "Only predicts future ego video frames; does not produce structured task assessment or action semantics; pixel-level prediction is expensive and may not be needed for skill assessment. Video generation quality still limited at long horizons.",
+    "one_line_summary": "EgoExo-Gen predicts what a first-person camera will see next by watching third-person videos and inferring hand-object interactions."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 0
+  },
+  "relevance_to_project": "MODERATE — Cross-view HOI modeling and ego-exo correspondence are useful for our Exo-to-Schema module's video understanding component, but the pixel-level generation direction is not our focus. The HOI mask as intermediate representation concept could inform how we design schema-level abstractions."
+}

@@ -1,0 +1,17 @@
+{
+  "paper_id": "paper_arxiv_2603_14388",
+  "title": "Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation",
+  "year": 2026,
+  "venue": "arXiv",
+  "arxiv_id": "2603.14388",
+  "citation_count": 0,
+  "source": "arxiv_keyword",
+  "discovered_date": "2026-05-11",
+  "verdict": "SKIM_ONLY",
+  "triage_source": "local_llm",
+  "relevance_score": 66,
+  "open_source_code": {
+    "available": false
+  },
+  "notes": "Micromanipulation context; magnetic drive; adaptive shared control; related to microassembly but low-level control focus"
+}

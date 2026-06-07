@@ -1,0 +1,854 @@
+{
+  "date": "2026-06-02",
+  "project": "task-relevant-epiplexity",
+  "search_run_id": "search_20260602_tre_venuefirst",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only + human-authored triage rules"
+  },
+  "source_policy": "OpenReview / official proceedings first; arXiv cs.RO/new supplement only",
+  "queries_executed": [
+    {
+      "line": "line_1_epiplexity_robot",
+      "category": "openreview",
+      "query": "site:openreview.net \"task-relevant information\" robot data efficiency",
+      "status": "executed",
+      "highlights": [
+        "Task-Oriented Hierarchical Object Decomposition",
+        "The Value of Sensory Information to a Robot",
+        "Early Fusion Helps Vision Language Action Models",
+        "SpinVLA"
+      ]
+    },
+    {
+      "line": "line_1_epiplexity_robot",
+      "category": "openreview",
+      "query": "site:openreview.net \"learnable information\" robot manipulation",
+      "status": "executed",
+      "highlights": [
+        "Self-Improvement of Large Language Models (learnable-information follow-up; non-robot)"
+      ]
+    },
+    {
+      "line": "line_1_epiplexity_robot",
+      "category": "official_proceedings",
+      "query": "site:proceedings.mlr.press \"MDL\" robot policy learning",
+      "status": "executed",
+      "highlights": [
+        "Robust Policies via Mid-Level Visual Representations",
+        "Causal Curiosity",
+        "Curiosity-Bottleneck"
+      ]
+    },
+    {
+      "line": "line_1_epiplexity_robot",
+      "category": "official_proceedings",
+      "query": "site:roboticsconference.org \"data complexity\" robot imitation learning",
+      "status": "executed_no_match",
+      "highlights": []
+    },
+    {
+      "line": "line_2_sample_efficiency_curriculum",
+      "category": "openreview_forum",
+      "query": "site:openreview.net/forum?id= \"data filtering\" imitation learning robot",
+      "status": "executed",
+      "highlights": [
+        "Selecting Data for Robot Imitation Learning with Datamodels (DataMIL)",
+        "ALOHA Unleashed",
+        "SARM",
+        "Learning to Discern",
+        "X-Diffusion"
+      ]
+    },
+    {
+      "line": "line_2_sample_efficiency_curriculum",
+      "category": "openreview",
+      "query": "site:openreview.net \"OOD generalization\" robot training data",
+      "status": "executed",
+      "highlights": [
+        "Fidelity-Aware Data Composition for Robust Robot Learning (CIFT)",
+        "Interventional Data Generation for Robust and Data-Efficient Robot Imitation Learning"
+      ]
+    },
+    {
+      "line": "line_2_sample_efficiency_curriculum",
+      "category": "official_proceedings",
+      "query": "site:corl.org curriculum learning robot manipulation data selection",
+      "status": "executed_no_match",
+      "highlights": []
+    },
+    {
+      "line": "line_2_sample_efficiency_curriculum",
+      "category": "official_proceedings",
+      "query": "site:proceedings.mlr.press \"sample efficient\" robot learning low compute",
+      "status": "executed",
+      "highlights": [
+        "DayDreamer",
+        "HYDRA",
+        "UniFolding"
+      ]
+    },
+    {
+      "line": "line_3_small_model_efficiency",
+      "category": "openreview",
+      "query": "site:openreview.net \"small model\" robot learning efficient",
+      "status": "executed",
+      "highlights": [
+        "BAKU",
+        "Robo-DM"
+      ]
+    },
+    {
+      "line": "line_3_small_model_efficiency",
+      "category": "openreview_forum",
+      "query": "site:openreview.net/forum?id= \"SmolVLA\" OR \"LightDP\" robot efficiency",
+      "status": "executed",
+      "highlights": [
+        "Fast Visuomotor Policy for Robotic Manipulation",
+        "VITA-E",
+        "NanoVLA",
+        "LeRobot"
+      ]
+    },
+    {
+      "line": "line_3_small_model_efficiency",
+      "category": "official_proceedings",
+      "query": "site:proceedings.mlr.press robot foundation model efficiency training data",
+      "status": "executed",
+      "highlights": [
+        "PLEX",
+        "Theia",
+        "ARM4R",
+        "VIMA"
+      ]
+    },
+    {
+      "line": "line_4_team_tracking",
+      "category": "openreview",
+      "query": "site:openreview.net NVIDIA robot learning efficiency data",
+      "status": "executed",
+      "highlights": [
+        "Cosmos Policy",
+        "Robo-DM",
+        "Using Temperature Sampling to Effectively Train Robot Imitation Learning Policies",
+        "Self-Improving Vision-Language-Action Models with Data"
+      ]
+    },
+    {
+      "line": "line_4_team_tracking",
+      "category": "official_proceedings",
+      "query": "site:proceedings.mlr.press Stanford Berkeley robot policy efficiency data",
+      "status": "executed",
+      "highlights": [
+        "The Effectiveness of Fine-Tuning in Robotic Reinforcement Learning",
+        "Decentralized Sharing and Valuation of Fleet Robotic Data"
+      ]
+    },
+    {
+      "line": "supplement_latest",
+      "category": "arxiv_supplement",
+      "query": "https://arxiv.org/list/cs.RO/new",
+      "status": "executed",
+      "highlights": [
+        "91 cs.RO entries parsed; latest-preprint supplement only"
+      ]
+    }
+  ],
+  "raw_arxiv_new_count": 91,
+  "candidate_count": 14,
+  "after_dedup_count": 14,
+  "reused_from_library_count": 0,
+  "new_papers_count": 14,
+  "dedup_script": "../bimanual-microassembly-phd/code/filter_known_papers.py",
+  "dedup_summary": {
+    "total": 14,
+    "already_known_count": 0,
+    "genuinely_new_count": 14,
+    "assets_indexed": {
+      "arxiv": 196,
+      "doi": 0,
+      "title": 206
+    },
+    "already_known": [],
+    "genuinely_new": [
+      {
+        "id": "D01",
+        "title": "Structured interactions improve distributed coordination beyond model scaling in a real-world multi-robot system",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30383",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D02",
+        "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30484",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D03",
+        "title": "Primitive Subspaces Mediate Few-Shot Transfer in VLAs",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30695",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D04",
+        "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30671",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D05",
+        "title": "Feat2Go: Visual Feature-Grounded Value Estimation for Embodied Reinforcement Learning",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30795",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D06",
+        "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30834",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D07",
+        "title": "RDGen: Demonstration Generation for High-Quality Robot Learning via Reinforcement Learning",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30957",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D08",
+        "title": "Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.31067",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D09",
+        "title": "Building Generalization Into Behavior Generation Via Adaptive Compositions of Regularities",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.31110",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D10",
+        "title": "HARP-VLA: Human-Robot Aligned Representation Learning for Vision-Language-Action Model",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.31234",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D11",
+        "title": "DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.31286",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D12",
+        "title": "On-Device Robotic Planning: Eliminating Inference Redundancy for Efficient Decision-Making",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.31460",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D13",
+        "title": "Batched Differentiable Rigid Body Dynamics in PyTorch for GPU-Accelerated Robot Learning",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.31481",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      },
+      {
+        "id": "D14",
+        "title": "UniLab: A Heterogeneous Architecture for Robot RL Beyond GPU-Dominant Paradigms",
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.30313",
+        "doi": "",
+        "match_key": "",
+        "reason": "",
+        "asset_file": ""
+      }
+    ]
+  },
+  "triage_counts": {
+    "DEEP_READ": 8,
+    "SKIM_ONLY": 6,
+    "REJECT": 0
+  },
+  "candidates": [
+    {
+      "id": "D01",
+      "paper_id": "paper_arxiv_2605_30383",
+      "arxiv_id": "2605.30383",
+      "title": "Structured interactions improve distributed coordination beyond model scaling in a real-world multi-robot system",
+      "authors": [
+        "Junping Wang",
+        "Zhizhong Zhang",
+        "Yongqiang Tang",
+        "Geng Zheng",
+        "Jiaming Zhang",
+        "Shiji Song",
+        "Yanmei Li",
+        "Yushan Ma"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30383",
+      "abstract": "Scaling individual robot capabilities is common but costly. Here we investigate a system-level design question in real-world multi-robot coordination: given matched hardware budgets, does restructuring communication among robots yield larger gains than increasing onboard model size? Using a representative transport-and-mapping task with 10 physical robots (5 runs per condition, 60 runs total), we find that switching from fully connected to modular hierarchical interactions improves normalised performance by 47 points (0--100), whereas doubling neural network hidden size yields at most 9 points. Nested mixed-effects model comparisons show a substantially larger improvement in model fit for topology than for scale. The pattern is confirmed in independent SMAC replications; heterogeneous benchmark reanalyses provide secondary supporting consistency checks rather than primary evidence. Performance saturation beyond 1024 hidden units is observed in simulation-calibrated extrapolation, not directly on hardware. These results indicate that interaction structure can play a dominant role within the tested system and task setting, while broader quantitative generalisation remains to be established.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "Matches TRE framing unusually well: under matched hardware budgets, modular interaction structure improves physical multi-robot performance far more than doubling hidden size. Not a trajectory TRE proxy, but direct empirical evidence that reusable structure can dominate raw model scale.",
+      "tags": [
+        "task structure vs model scaling"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D02",
+      "paper_id": "paper_arxiv_2605_30484",
+      "arxiv_id": "2605.30484",
+      "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+      "authors": [
+        "Zeyuan He",
+        "Bowen Yang",
+        "Zhirui Fang",
+        "Keru Zhou",
+        "Lei Jiang",
+        "Jingjing Qian",
+        "Fan Mo",
+        "Junchi Yan",
+        "Philip Torr",
+        "Xiu Li",
+        "Li Jiang",
+        "Jialin Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30484",
+      "abstract": "Vision-Language-Action (VLA) models have shown promise for robotic manipulation, yet most existing policies operate reactively by directly regressing actions from current observations, without explicitly modeling future dynamics. This limits their ability to generalize under out-of-distribution perturbations. To address this issue, we propose ELAN4D, an embodiment-centric, 4D-aware training framework that enhances VLA policies with future robot keypoint tracks as predictive spatio-temporal supervision. Using only forward kinematics from proprioceptive states, we derive 3D displacement tracks of robot keypoints, such as joints and the end-effector, with negligible preprocess cost. These tracks provide metric and compact supervision without requiring external trackers or reconstruction. A plug-and-play auxiliary branch with a lightweight track decoder injects this 4D signal into the action expert while preserving the pretrained vision-language backbone through gradient isolation. The track decoder is discarded during inference, leaving the base policy interface unchanged. Extensive experiments on LIBERO, LIBERO-Plus, RoboTwin2.0 and real-world manipulation tasks demonstrate that ELAN4D consistently improves over strong VLA baselines, achieving the best overall performance and substantial gains under out-of-distribution perturbations, including camera, background, and layout shifts. These results highlight the effectiveness of embodiment-centric 4D supervision for building more robust and generalizable manipulation policies.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "Compact embodiment-centric 4D supervision derived at negligible preprocess cost improves VLA OOD robustness. Strong design analogue for a task-relevant, compute-cheap structural training signal.",
+      "tags": [
+        "compact task-relevant supervision",
+        "OOD"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D03",
+      "paper_id": "paper_arxiv_2605_30695",
+      "arxiv_id": "2605.30695",
+      "title": "Primitive Subspaces Mediate Few-Shot Transfer in VLAs",
+      "authors": [
+        "Anya Singh",
+        "Cabrel Happi",
+        "Jai Relan",
+        "Varun Nair",
+        "Vidyut Baradwaj"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30695",
+      "abstract": "Deploying vision-language-action (VLA) policies in industrial environments requires the ability to teach new tasks at low cost, a property current VLAs lack, since each new task requires fine-tuning. We investigate whether primitive-aware training produces a transferable artifact: a learned library of sub-skills that can be composed at inference time, conditioned on a small number of demonstrations, to perform tasks the policy was never trained on. We train two VLA architectures with different inductive biases, OpenVLA and $\\pi_{0.5}$, on the REASSEMBLE contact-rich assembly dataset under matched LoRA fine-tuning recipes and locked hyperparameters, varying training between flat trajectories and primitive-segmented episodes with primitive-specific language prompts. We hold out 6 object-task combinations from training and evaluate few-shot transfer: models receive $m \\in \\{0, 1, 3, 5, 10\\}$ demonstrations of a held-out task and attempt execution without weight updates. We replicate across three training seeds and validate on a second dataset (LIBERO-Long). Primitive-trained models reach 78% of fine-tuned upper-bound performance with only m=3 demonstrations, while flat-trained models require m=10 demonstrations to reach the same level -- a $3\\times$ sample efficiency gap that replicates across seeds, architectures, and datasets. To establish causation, we ablate the primitive-decodable subspace of hidden states and show few-shot transfer degrades by 32 percentage points while ablating a random subspace of equal dimensionality has no effect, indicating primitive representations are causally necessary rather than incidentally correlated with transfer. We identify and correct a methodological pitfall in evaluating chunked policies: family-wise inflation of single-step action-range gates produces order-of-magnitude higher false-failure rates against ground-truth human demonstrations.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "Primitive segmentation creates a causally necessary transferable hidden subspace and a 3x few-shot efficiency gap under matched training recipes. This is direct evidence that reusable task structure, not demonstration count alone, predicts transfer.",
+      "tags": [
+        "reusable primitives",
+        "few-shot",
+        "causal subspace"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D04",
+      "paper_id": "paper_arxiv_2605_30671",
+      "arxiv_id": "2605.30671",
+      "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+      "authors": [
+        "Varun Nair",
+        "Vidyut Baradwaj",
+        "Jiahang He",
+        "Anya Singh",
+        "Jai Relan",
+        "Cabrel Happi"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30671",
+      "abstract": "Recovering ego-camera orientation from manipulation video is a prerequisite for disentangling hand motion from camera motion, a key step in imitation learning from egocentric demonstrations. The obvious approach, inferring orientation from scene geometry, fails when hands occlude the frame: VGGT, a 1B-parameter scene reconstruction model, scores worse than a constant predictor on the TACO benchmark. We identify an alternative visual concept that is present precisely when scene geometry is absent: kinematic coupling dynamics, the structured physical relationship between wrist motion and camera orientation imposed by the arm-shoulder-head chain. We find that this concept is compact (4D inter-wrist features outperform 126D full hand keypoints), temporal (requiring a GRU over short windows rather than per-frame retrieval), and physically grounded (transferring zero-shot across datasets because it is rooted in anatomy rather than scene appearance). Trained only on tabletop manipulation, WristCompass transfers zero-shot to Epic Kitchens cooking video, achieving 14.3$^\\circ$ median geodesic error and approaching the performance of a 1B-parameter scene model at 200K GRU parameters.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "A compact 4D kinematic-coupling signal beats far larger scene representations and transfers zero-shot across datasets. Valuable example of an efficiently learnable, physically grounded TRE-like feature.",
+      "tags": [
+        "compact learnable physical structure"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D05",
+      "paper_id": "paper_arxiv_2605_30795",
+      "arxiv_id": "2605.30795",
+      "title": "Feat2Go: Visual Feature-Grounded Value Estimation for Embodied Reinforcement Learning",
+      "authors": [
+        "Junyang Shu",
+        "Zhiwei Lin",
+        "Bingqing Wei",
+        "Yongtao Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30795",
+      "abstract": "Reinforcement learning is a promising approach for improving the capabilities of vision-language-action (VLA) models while avoiding the heavy data requirements of imitation learning. However, its effectiveness for VLA models is often constrained by sparse supervision and the difficulty of designing informative reward signals for long-horizon manipulation. In this work, we present Feat2Go, a fine-grained value estimation framework for embodied reinforcement learning. Specifically, Feat2Go first derives a continuous progress target from a pretrained visual world model by measuring patch-level similarity to subgoal states and partitioning episodes into semantic stages with trend-based clustering. We then train an embodied value model to predict this structural progress from the current observation and task instruction, and use the predicted value to reshape terminal rewards during policy optimization. The proposed framework is compatible with existing VLA policy reinforcement learning pipelines, including PPO and GRPO, and does not rely on manual reward engineering. Extensive experiments on ManiSkill3 and RoboTwin 2.0 demonstrate that Feat2Go consistently improves the performance of existing VLA models under both single-arm and bimanual manipulation settings. More specifically, on ManiSkill3, Feat2Go improves OpenVLAOFT from 17.5% to 82.9% average out-of-distribution success while retaining 96.9% in-distribution performance. On RoboTwin 2.0, Feat2Go achieves an average success rate of 88.8% in domain-randomized task settings, outperforming prior reinforcement learning methods.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "Extracts semantic stages and continuous progress targets from visual features, then uses structural progress to improve OOD VLA RL. Close to task-relevant signal extraction and TRE-proxy construction.",
+      "tags": [
+        "progress structure",
+        "value proxy",
+        "OOD"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D06",
+      "paper_id": "paper_arxiv_2605_30834",
+      "arxiv_id": "2605.30834",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "authors": [
+        "Seongheon Park",
+        "Wendi Li",
+        "Changdae Oh",
+        "Samuel Yeh",
+        "Zsolt Kira",
+        "Michael Hagenow",
+        "Sharon Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30834",
+      "abstract": "Vision-Language-Action (VLA) models enable robots to follow natural language instructions and generalize across diverse tasks, but they remain vulnerable to execution failures that compromise reliability in real-world deployment. Detecting such failures during execution is therefore critical for the robust deployment of embodied systems. Existing failure detection methods either rely on expensive action resampling or external models, while alternatives propagate trajectory-level labels uniformly across every timestep, obscuring localized failure signals. In this paper, we propose \\textbf{Hide-and-Seek}, a framework that formulates VLA failure detection as a coarsely supervised learning problem. By combining inter-trajectory and intra-trajectory contrastive objectives, Hide-and-Seek localizes failure-indicative actions and induces temporally structured failure signals from trajectory-level supervision alone, without any step-level annotation. We evaluate Hide-and-Seek on LIBERO, VLABench, and a real-world robotic platform across three representative VLA policies: OpenVLA, $\\pi_0$, and $\\pi_{0.5}$.Our method achieves state-of-the-art multi-task failure detection performance with a practical accuracy--timeliness trade-off under conformal prediction, and generalizes well to both seen and unseen tasks.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "Derives temporally localized failure signals from trajectory-level labels without step annotation. Directly useful for designing trajectory-level TRE estimators and testing whether local structural signals explain failure.",
+      "tags": [
+        "trajectory structure",
+        "weak supervision",
+        "failure signals"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D07",
+      "paper_id": "paper_arxiv_2605_30957",
+      "arxiv_id": "2605.30957",
+      "title": "RDGen: Demonstration Generation for High-Quality Robot Learning via Reinforcement Learning",
+      "authors": [
+        "Zijian Zhu",
+        "Menglin Zou",
+        "Zhuang Li",
+        "Yaojie Tu",
+        "Xinhai Sun"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30957",
+      "abstract": "Vision-Language-Action (VLA) models have emerged as a promising paradigm for general-purpose robot control. However, their performance remains fundamentally constrained by the availability of high-quality robot trajectory data. In current robot learning practice, such data are primarily collected through human teleoperation, which is labor-intensive, costly, and difficult to scale. In this paper, we propose RDGen, a sim-to-real reinforcement learning framework for generating high-quality robot demonstrations. Rather than employing reinforcement learning solely as the final control policy, RDGen leverages trained RL policies as a structured trajectory generator. The system consists of a VLM-based task parser that identifies task-relevant objects, a Grounding DINO-based object localizer, and an RL policy transferred from simulation to the real robot. Successful rollouts are then harvested as clean, high-quality demonstrations for downstream VLA training, while the simulation stage further provides a scalable source of additional trajectories at little marginal cost. Experiments on a pick-and-place task demonstrate that the transferred RL policy achieves a high task success rate. Compared with human teleoperation, RDGen produces significantly smoother trajectories and yields superior downstream VLA performance. These results indicate that RL-generated demonstrations can serve as more reliable and consistent supervisory signals for robot policy learning.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "Compares RL-generated and human teleoperation demonstrations as supervisory signals; smoother RL rollouts yield better downstream VLA performance. A concrete test case for TRE: equal-ish data volume, different learnable structure quality.",
+      "tags": [
+        "demonstration quality",
+        "data selection"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D08",
+      "paper_id": "paper_arxiv_2605_31067",
+      "arxiv_id": "2605.31067",
+      "title": "Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks",
+      "authors": [
+        "Marcel Bartholomeus Prasetyo",
+        "Shrutika Vishal Thengane",
+        "A Manicka Praveen",
+        "Yi Loo",
+        "Malika Meghjani"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.31067",
+      "abstract": "Open-set task execution can significantly benefit from seamlessly switching between coarse and fine scene representations depending on the context and the evolving information as the robot explores the environment. For example, it is often sufficient to start with a coarse scene representation initially and only employ a finer, more granular scene representation when the robot encounters regions which are likely to contain the task relevant objects. Hence, in this work, we propose BiMoSG, a bimodal 3D scene graph generation approach for open-set tasks. BiMoSG employs a \"fast\" mode by default to efficiently generate a coarse 3D scene graph and can switch to a \"slow\" mode for generating a finer open vocabulary 3D scene graph of task relevant objects. We demonstrate that our proposed 3D scene graph generation approach is significantly faster than the open-source state-of-the-art approaches. This allows us to integrate the scene graph generation process with task execution for real-time deployment.",
+      "verdict": "SKIM_ONLY",
+      "recommendation_reason": "Switches between coarse and fine task-relevant scene graphs for runtime efficiency. Useful analogy for task-conditioned compute allocation, but not policy-learning data valuation.",
+      "tags": [
+        "adaptive compute"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D09",
+      "paper_id": "paper_arxiv_2605_31110",
+      "arxiv_id": "2605.31110",
+      "title": "Building Generalization Into Behavior Generation Via Adaptive Compositions of Regularities",
+      "authors": [
+        "Aravind Battaje",
+        "Malte Bernhard",
+        "Vito Mengers",
+        "Oliver Brock"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.31110",
+      "abstract": "Generalization in robotics requires prior knowledge about how the world is structured, yet this structure changes from one situation to the next. This paper investigates the proposition that generalization arises from adaptively composing regularities -- predictable relationships within the robot-environment system -- into situation-appropriate structures for behavior generation. We examine this proposition by analyzing the mechanism in AICON (Active InterCONnect), a framework representing regularities as interacting processes in a differentiable network, where sensory feedback realizes composition and gradient descent generates behavior. To isolate adaptive composition as the key mechanism, we study a simple simulated problem in which all relevant regularities can be identified. We expose the resulting model to a wide range of novel conditions not considered during design, and we find that it generates context-appropriate behavior in all but one case, where encoded regularities are provably insufficient. Ablations reveal that the network automatically modulates which regularities influence behavior based on their informativeness. These results suggest that adaptive composition of regularities constitutes a powerful inductive bias for building generalization into behavior generation.",
+      "verdict": "DEEP_READ",
+      "recommendation_reason": "Generalization emerges from adaptive composition of predictable regularities; ablations modulate which structures matter by informativeness. Conceptually close to the reusable-structure core of TRE, though demonstrated in simple simulation.",
+      "tags": [
+        "regularities",
+        "generalization"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D10",
+      "paper_id": "paper_arxiv_2605_31234",
+      "arxiv_id": "2605.31234",
+      "title": "HARP-VLA: Human-Robot Aligned Representation Learning for Vision-Language-Action Model",
+      "authors": [
+        "Xiang Zhu",
+        "Puzhen Yuan",
+        "Yichen Liu",
+        "Jianyu Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.31234",
+      "abstract": "Learning generalizable vision-language-action (VLA) models from large-scale human videos is promising but challenging due to cross-embodiment discrepancies in both visual observations and executable actions. While latent action models reduce the action execution gap by learning action abstractions, they still rely on visual features. Thus, misaligned human and robot visual representations can lead to inconsistencies in policy inputs and induce domain-dependent latent actions, hindering effective co-training with human videos. To address this, we propose HARP, a human-robot aligned representation learning framework for more effective VLA pretraining from human videos. Specifically, HARP uses limited paired human-robot demonstrations as cross-embodiment bridges and abundant unpaired human and robot videos as a scalable dynamics supervision data source. It trains a robot-adapted visual encoder and a latent action model with manipulation-centric auxiliary cues and a source-relative pair-discriminative alignment loss, which adapts robot representations toward human semantics while preserving pair-level discrimination. The learned aligned vision encoder and latent action model provide a unified vision and action representation for VLA-style policy learning, where human and robot videos provide vision-language-to-latent-action supervision and a lightweight robot action head grounds latent actions into executable commands. Experiments on feature visualization, simulation, and realworld manipulation show improved human-robot alignment and downstream policy performance, achieving 4.481 average length on CALVIN ABC$\\rightarrow$D and a 7.1\\% realworld success rate gain over the strongest baseline.",
+      "verdict": "SKIM_ONLY",
+      "recommendation_reason": "Aligns human and robot representations to use large-scale human video for VLA pretraining. Relevant to data utility and cross-embodiment transfer, but does not estimate task-relevant structural density.",
+      "tags": [
+        "cross-embodiment data"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D11",
+      "paper_id": "paper_arxiv_2605_31286",
+      "arxiv_id": "2605.31286",
+      "title": "DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation",
+      "authors": [
+        "Taiyi Su",
+        "Jian Zhu",
+        "Tianjian Wang",
+        "Youzhang He",
+        "Zitai Huang",
+        "Jianjun Zhang",
+        "Chong Ma",
+        "Hanyang Wang",
+        "Tianjiao Zhang",
+        "Munan Yin",
+        "Weihao Ding",
+        "Yi Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.31286",
+      "abstract": "Real-world household robots require Vision-Language-Action (VLA) foundation models that can acquire reusable manipulation skills across diverse objects, task conditions, and household environments. Deformable-object folding is a representative challenge, requiring robots to handle clothing items from random initial states across varying categories, geometries, materials, and scenes. However, existing VLA systems commonly train separate policies for different object categories, while naively mixed multi-task training often suffers from task interference and degraded performance. To move beyond category-specific folding policies, we introduce DeMaVLA, a VLA foundation model for generalizable Deformable Manipulation. DeMaVLA adopts a VLM backbone with an action expert and formulates continuous action generation using flow matching. To improve efficiency, the action expert is constructed by pruning every other transformer layer while preserving layer-wise alignment with the VLM backbone, reducing training and inference cost. DeMaVLA is first pre-trained on approximately 5,000 hours of selected real-world dual-arm demonstrations to acquire general manipulation priors. It is then post-trained on mixed folding data that aggregates self-collected demonstrations and corrective trajectories from real-robot failures across multiple folding tasks through a human-in-the-loop Data Aggregation~(DAgger) pipeline. Experiments show that DeMaVLA achieves competitive performance on RoboTwin and strong real-world results on our household folding benchmark. These results highlight the value of scalable real-world data, efficient action generation, and corrective learning for general-purpose VLA policies in deformable-object manipulation.",
+      "verdict": "SKIM_ONLY",
+      "recommendation_reason": "Efficient pruned action expert plus selected demonstrations and corrective DAgger trajectories. Relevant efficiency baseline, not TRE proxy.",
+      "tags": [
+        "efficient VLA",
+        "corrective data"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D12",
+      "paper_id": "paper_arxiv_2605_31460",
+      "arxiv_id": "2605.31460",
+      "title": "On-Device Robotic Planning: Eliminating Inference Redundancy for Efficient Decision-Making",
+      "authors": [
+        "Joonhee Lee",
+        "Hyunseung Shin",
+        "Hyunmi Kim",
+        "Pei Zhang",
+        "Jeonggil Ko"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.31460",
+      "abstract": "Reasoning-based robotic policies using large language and vision-language models achieve strong semantic planning capabilities but mostly suffer from a high inference latency that limits practical real-time deployment. In this work, we observe that robotic reasoning workloads contain substantial temporal redundancy, where consecutive observations frequently produce identical actions and subgoals. Based on this insight, we present REIS, a human cognition inspired robotic decision-making framework that minimizes unnecessary reasoning while preserving semantic adaptability. REIS combines lightweight scene gating, KV-steered affordance routing, and deliberative reasoning to accelerate robotic control under embodied constraints. Experiments on ALFRED, and real-world robotic tasks demonstrate that REIS significantly suppresses reasoning overhead while maintaining competitive task performance.",
+      "verdict": "SKIM_ONLY",
+      "recommendation_reason": "Removes temporal inference redundancy for on-device planning. Strong low-compute systems baseline but outside training-data structure valuation.",
+      "tags": [
+        "on-device efficiency"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D13",
+      "paper_id": "paper_arxiv_2605_31481",
+      "arxiv_id": "2605.31481",
+      "title": "Batched Differentiable Rigid Body Dynamics in PyTorch for GPU-Accelerated Robot Learning",
+      "authors": [
+        "Yue Wang",
+        "Yanran Xu",
+        "Wenbo Wu",
+        "Chuanhang Qiu",
+        "Zhaoxing Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.31481",
+      "abstract": "As robot control shifts toward large-scale reinforcement learning with in-loop dynamics computation, the community's reliance on CPU-bound libraries such as Pinocchio creates a throughput bottleneck in GPU-based training pipelines. We present BARD (Batched Articulated Rigid-body Dynamics), a self-contained PyTorch implementation of Featherstone's rigid-body dynamics algorithms, optimized for batched GPU evaluation and automatic differentiation. Three design choices make this efficient: a tiered lazy-evaluation cache that avoids redundant tree traversals, matmul-free joint transforms via pre-computed Rodrigues constants, and level-parallel propagation that reduces sequential operations to tree-depth batched steps. On five robot models (7-23 DOFs), BARD matches Pinocchio numerically while reaching up to 64x higher throughput for Forward Kinematics and 63x for Jacobians at batch size 4096 on an NVIDIA H200. We validate differentiability through gradient-based system identification on a 7-DOF manipulator, recovering link masses to 1.24% mean error under 5% torque noise, and integrate BARD into an Isaac Lab AMP training pipeline for an 11-DOF spined quadruped with 4096 parallel environments, where it is 8.5x faster than Pinocchio and 2.0x faster than ADAM for in-loop dynamics. BARD is open-sourced at: this https URL .",
+      "verdict": "SKIM_ONLY",
+      "recommendation_reason": "GPU-accelerated differentiable rigid-body dynamics improves RL throughput. Compute-efficiency infrastructure, not a TRE proxy.",
+      "tags": [
+        "training systems efficiency"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    },
+    {
+      "id": "D14",
+      "paper_id": "paper_arxiv_2605_30313",
+      "arxiv_id": "2605.30313",
+      "title": "UniLab: A Heterogeneous Architecture for Robot RL Beyond GPU-Dominant Paradigms",
+      "authors": [
+        "Yufei Jia",
+        "Zhanxiang Cao",
+        "Mingrui Yu",
+        "Heng Zhang",
+        "Shenyu Chen",
+        "Dixuan Jiang",
+        "Meng Li",
+        "Xiaofan Li",
+        "Yiyang Liu",
+        "Junzhe Wu",
+        "Zheng Li",
+        "XiLin Fang",
+        "Tingyu Cui",
+        "Shengcheng Fu",
+        "Haoyang Li",
+        "Anqi Wang",
+        "Zifan Wang",
+        "Dongjie Zhu",
+        "Chenyu Cao",
+        "Zhenbiao Huang",
+        "Ziang Zheng",
+        "Jie Lu",
+        "Xin Ma",
+        "Zhengyang Wei",
+        "Xiang Zhao",
+        "Tianyue Zhan",
+        "Ye He",
+        "Yuxiang Chen",
+        "Yizhou Jiang",
+        "Yue Li",
+        "Haizhou Ge",
+        "Yuhang Dong",
+        "Fan Jia",
+        "Ziheng Zhang",
+        "Meng Zhang",
+        "Xiwa Deng",
+        "Zhixing Chen",
+        "Hanyang Shao",
+        "Chenxin Dong",
+        "Yixuan Li",
+        "Yizhi Chen",
+        "Bokui Chen",
+        "Kaifeng Zhang",
+        "Hanqing Cui",
+        "Yusen Qin",
+        "Ruqi Huang",
+        "Lei Han",
+        "Tiancai Wang",
+        "Xiang Li",
+        "Yue Gao",
+        "Guyue Zhou"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "url": "https://arxiv.org/abs/2605.30313",
+      "abstract": "Simulation-based RL for contemporary robot control is increasingly organized around GPU-resident simulation: physics, rollout collection, and learning are placed on a single GPU-centric execution path. This paradigm has greatly improved training speed, but it has also encouraged a default assumption that efficient training requires physics to reside on the GPU. We revisit this assumption. Our view is that, in simulation-dominated robot control, the essential question is not which processor runs physics, but whether simulation throughput, policy learning, and runtime synchronization form an efficient end-to-end loop. We present UniLab, a heterogeneous CPU-simulation / GPU-learning architecture that decouples CPU-parallel simulation from GPU policy updates through a unified runtime for data movement, buffering, and synchronization. UniLab is implemented as a complete and extensible training system using MuJoCoUni and MotrixSim CPU-batched physics backends, supporting PPO, FastSAC, FlashSAC, and APPO. On representative simulation-based robot control tasks, UniLab improves end-to-end training efficiency by 3--10$\\times$ under the same hardware configuration, while reducing dependence on the NVIDIA CUDA-based software stack and supporting cross-platform execution on the Apple macOS platform and the AMD ROCm and Intel XPU accelerator backends. These results show that GPU simulation is an effective path to efficient training, but not a necessary one, broadening the practical system choices available for robot RL training. Project page: this https URL .",
+      "verdict": "SKIM_ONLY",
+      "recommendation_reason": "Shows architecture-level end-to-end training-loop efficiency under fixed hardware. Useful compute-budget baseline, but not data structure valuation.",
+      "tags": [
+        "training systems efficiency"
+      ],
+      "dedup_status": "genuinely_new",
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": "unknown",
+        "reproducibility_status": "missing",
+        "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+      }
+    }
+  ],
+  "browser_resource_report": {
+    "cleanup_status": "completed",
+    "tabs_closed": "1 TRE-created/reused OpenClaw task page closed; web-pilot cleanup/close also executed",
+    "tabs_after": "0 TRE task tabs; unrelated concurrent Google search page ownership not attributable to TRE and therefore not forcibly closed",
+    "reused_existing_tabs": true,
+    "leaked_tabs_detected": false,
+    "notes": [
+      "TRE reused one pre-existing blank OpenClaw tab for all queries, then closed it.",
+      "Executed required web-pilot cleanup and close commands."
+    ]
+  },
+  "graph_update": {
+    "graph_path": "graph-store.json",
+    "deep_read_papers_added": 8,
+    "paper_nodes_total": 9,
+    "method_nodes_total": 17,
+    "problem_nodes_total": 16,
+    "edges_total": 36
+  },
+  "notes": [
+    "Foundational follow-up tracking retained: Epiplexity 2601.03220, Self-Play Learnable Information Gain 2603.02218, and ADO 2410.11820. No new direct epiplexity follow-up was found in venue-first query results.",
+    "Venue classification: all 14 new candidates are recent arXiv cs.RO preprints unless later deep read verifies a formal venue. Do not overclaim publication venue."
+  ]
+}

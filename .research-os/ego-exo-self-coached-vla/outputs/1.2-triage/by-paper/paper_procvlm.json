@@ -1,0 +1,64 @@
+{
+  "paper_id": "paper_procvlm",
+  "title": "ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation",
+  "arxiv_id": "2605.08774",
+  "verdict": "DEEP_READ",
+  "item_status": "terminal",
+  "triage_score": 4,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-23T06:35:00+08:00",
+  "method_snapshot": {
+    "core_problem": "Long-horizon robotic manipulation lacks dense, procedure-grounded reward signals — existing rewards rely on trajectory-level success labels or time-based interpolation which conflate elapsed time with true task progress.",
+    "problem_solved": "ProcVLM predicts dense, frame-level progress rewards grounded in procedural subtask structure and intra-stage visual change, using a reasoning-before-estimation paradigm.",
+    "importance": "This directly addresses a bottleneck for VLA post-training: without dense rewards, self-improvement (RL/offline RL) cannot distinguish productive vs. stagnating behavior within a single trajectory.",
+    "method_overview": "ProcVLM constructs procedural supervision at scale by using a VLM annotator to decompose raw robot trajectories into subtask-structured annotations (frame-level state, completion, remaining actions). These annotations form ProcCorpus-60M (60M frames from 30 datasets), which is converted into ProcVQA — a VLM pretraining corpus centered on progress estimation, action segmentation, and future planning. ProcVLM is trained in two stages: procedure-aware pretraining on ProcVQA, then curated refinement. During inference, ProcVLM first infers the current execution stage and remaining atomic actions (reasoning), then predicts a continuous progress score conditioned on that reasoning (estimation).",
+    "key_components": [
+      {
+        "name": "Procedural Supervision Synthesis Pipeline",
+        "function": "Converts raw robot trajectories into frame-level subtask annotations (state, completion, remaining actions) using a hierarchical global-to-local VLM annotation process.",
+        "coordination": "Produces the training data (ProcCorpus-60M) that ProcVLM learns from; pipeline processes up to 4M keyframes/day on 8 H100 GPUs."
+      },
+      {
+        "name": "ProcVQA Training Corpus",
+        "function": "20B-token VLM pretraining corpus with three task families: progress estimation (central), action segmentation, and future planning.",
+        "coordination": "Used in Stage 1 procedure-aware pretraining to learn general procedural representations; Stage 2 curated refinement sharpens subtask alignment."
+      },
+      {
+        "name": "Reasoning-before-Estimation Paradigm",
+        "function": "ProcVLM first infers current execution stage and remaining atomic actions, then predicts continuous progress score conditioned on explicit procedural reasoning.",
+        "coordination": "This coupling makes reward prediction sensitive to stage transitions, unfinished steps, stagnation, and failure — unlike time-based or outcome-based baselines."
+      },
+      {
+        "name": "Progress Budget Allocation",
+        "function": "Assigns progress budgets per subtask structure (e.g., longer/complex subtasks get larger budgets), then distributes intra-subtask budget based on visual change within the subtask.",
+        "coordination": "Provides dense supervision linking visual change to progress without requiring manual per-frame annotation."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "progress(frame_t) = f(reasoning(frame_t)) where reasoning(·) infers stage, completed_steps, remaining_actions", "meaning": "Progress is a function of explicit procedural reasoning, not a linear function of timestep."},
+        {"formula": "Budget(subtask_i) ∝ expected_duration(subtask_i); intra_subtask_progress = g(visual_change(t, t-1))", "meaning": "Progress budgets are allocated per subtask based on complexity, and intra-subtask progress is distributed by visual change magnitude."}
+      ],
+      "optimization_target": "VLM pretraining on ProcVQA with progress estimation as central task, + action segmentation + future planning as auxiliary tasks; then refinement on curated subset."
+    },
+    "innovations": {
+      "method": "First procedure-grounded dense reward model that explicitly grounds progress estimation in subtask structure rather than time or success outcomes; reasoning-before-estimation paradigm is novel.",
+      "theory": "Formalizes that 'time is not progress' in long-horizon manipulation — progress must be grounded in procedural structure and intra-stage visual change.",
+      "system": "Scalable procedural supervision pipeline processing 60M frames from 30 datasets; full pipeline from raw trajectory → annotated corpus → pretrained VLM → reward model, all in one system.",
+      "experiment": "Evaluated across 4 dimensions: procedural understanding (ProcVQA), reward modeling discriminativeness, cross-task adaptation (RoboFAC one-shot), and downstream policy optimization."
+    },
+    "core_difference_vs_sota": "While TOPReward/Robometer use trajectory-level interpolation or VLM likelihood probing for progress, ProcVLM explicitly reasons about procedural structure (subtask boundaries, remaining actions) before predicting progress. This makes it sensitive to stagnation and state failure within a subtask, which time-based methods cannot detect.",
+    "experiment_takeaway": "ProcVLM outperforms representative baselines (including TOPReward, Robometer) on trajectory-internal progress discrimination; supports one-shot adaptation on RoboFAC; and stabilizes VLA policy optimization on noisy real-robot demonstrations, yielding higher early-stage success rates than SFT.",
+    "limitations_and_future_work": "Relies on VLM annotator quality for procedural annotation; ProcCorpus covers 30 datasets but may not transfer seamlessly to out-of-distribution tasks; reasoning-before-estimation adds inference latency; could be extended to incorporate multi-view or proprioceptive signals for even denser feedback.",
+    "one_line_summary": "ProcVLM teaches a VLM to read robot execution video like a coach — inferring what step you're on, what's left, and how well you're doing — then predicts a progress score to reward better behavior."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1,
+    "total": 4
+  },
+  "relevance_to_project": "HIGH — Directly supports Schema-grounded Ego Critic component. ProcVLM's procedure-grounded progress estimation is exactly the style of reward signal our project needs for the critique/reward generation. The reasoning-before-estimation and progress-budget-per-subtask ideas are directly applicable to our Schema-based progress assessment. ProcCorpus pipeline could inform how we build our own procedural supervision for Skill Schema."
+}

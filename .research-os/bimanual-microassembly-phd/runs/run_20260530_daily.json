@@ -1,0 +1,133 @@
+{
+  "run_id": "run_20260530_daily",
+  "timestamp": "2026-05-30T06:00:00+08:00",
+  "project": "bimanual-microassembly-phd",
+  "cron_id": "878910b3-f928-45ad-a4d3-c6bc6cf968e6",
+  "stage": "1.1-discovery + 1.2-triage + 1.3-knowledge-graph + 1.4-dedup",
+  "claimed_status": "completed",
+  "search_line_coverage": {
+    "line1_top_cited": "site:openreview.net bimanual/dual-arm/dexterous + NeurIPS/ICML/ICLR/ICRA/IROS 2023-2026",
+    "line2_scientist_tracking": "site:openreview.net Sergey Levine/Chelsea Finn/Pieter Abbeel/Kenneth Shaw 2024-2026",
+    "line3_hackernews": "news.ycombinator.com AI/ML/Robotics daily hot posts"
+  },
+  "candidates_total": 9,
+  "deep_read_count": 3,
+  "skim_only_count": 0,
+  "reject_count": 0,
+  "skipped_count": 6,
+  "genuinely_new_count": 3,
+  "already_known_count": 5,
+  "de_duplicated_by": "filter_known_papers.py arXiv ID exact match",
+  "new_papers": [
+    {
+      "id": "N01",
+      "title": "BiDexHD: Learning Diverse Bimanual Dexterous Manipulation Skills from Human Demonstrations",
+      "year": 2024,
+      "venue": "ICLR 2026 (under review)",
+      "arxiv_id": "2410.02477",
+      "openreview_id": "8yEoTBceap",
+      "citations": 26,
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "asset_file": "paper_arxiv_2410_02477.json",
+      "triage_file": "outputs/1.2-triage/by-paper/paper_arxiv_2410_02477.json",
+      "one_line_summary": "Teacher-student distillation framework auto-constructing 141 tasks from TACO, achieving 51% zero-shot generalization"
+    },
+    {
+      "id": "N02",
+      "title": "DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation",
+      "year": 2025,
+      "venue": "ICLR 2026 (under review)",
+      "arxiv_id": "2505.24853",
+      "openreview_id": "3c6bnSJwDg",
+      "citations": 21,
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "asset_file": "paper_arxiv_2505_24853.json",
+      "triage_file": "outputs/1.2-triage/by-paper/paper_arxiv_2505_24853.json",
+      "one_line_summary": "Virtual object controller curriculum bridges human-to-robot embodiment gap for bimanual dex manipulation"
+    },
+    {
+      "id": "N03",
+      "title": "Bidex: Bimanual Dexterity for Complex Tasks",
+      "year": 2024,
+      "venue": "CoRL 2024",
+      "arxiv_id": "2411.13677",
+      "openreview_id": "55tYfHvanf",
+      "citations": 56,
+      "verdict": "DEEP_READ",
+      "triage_score": 5,
+      "asset_file": "paper_arxiv_2411_13677.json",
+      "triage_file": "outputs/1.2-triage/by-paper/paper_arxiv_2411_13677.json",
+      "one_line_summary": "Low-cost ($23k) mocap glove teleop system for 50+ DoF dex hands, outperforming Vision Pro/SteamVR"
+    }
+  ],
+  "already_known_papers": [
+    {
+      "id": "D01",
+      "title": "RDT-1B: A Diffusion Foundation Model for Bimanual Manipulation",
+      "arxiv_id": "2410.07864",
+      "venue": "ICLR 2025",
+      "asset_file": "paper_arxiv_2410_07864.json"
+    },
+    {
+      "id": "D02",
+      "title": "TwinVLA: Data-Efficient Bimanual Manipulation with Twin Single-Arm Vision-Language-Action Models",
+      "arxiv_id": "2511.05275",
+      "venue": "ICLR 2026",
+      "asset_file": "paper_arxiv_2511_05275.json"
+    },
+    {
+      "id": "D03",
+      "title": "DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos",
+      "arxiv_id": "2510.08475",
+      "venue": "ICLR 2026",
+      "asset_file": "paper_arxiv_2510_08475.json"
+    },
+    {
+      "id": "D04",
+      "title": "BiDemoSyn: One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation",
+      "arxiv_id": "2605.16257",
+      "venue": "ICLR 2026",
+      "asset_file": "paper_arxiv_2605_16257.json"
+    },
+    {
+      "id": "D05",
+      "title": "ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation",
+      "arxiv_id": "2605.09989",
+      "venue": "CoRL 2025 WS",
+      "asset_file": "paper_arxiv_2605_09989.json"
+    }
+  ],
+  "browser_resource_report": {
+    "cleanup_status": "completed",
+    "tabs_closed": 2,
+    "tabs_after": 0,
+    "reused_existing_tabs": false,
+    "leaked_tabs_detected": false,
+    "notes": [
+      "OpenReview used as primary source per mandate",
+      "arXiv used only for ID tracing of papers already found via OpenReview",
+      "Browser used for arXiv ID lookup when Semantic Scholar rate-limited"
+    ]
+  },
+  "artifacts_created": [
+    "searches/search_20260530_daily.csv",
+    "outputs/1.2-triage/by-paper/paper_arxiv_2410_02477.json",
+    "outputs/1.2-triage/by-paper/paper_arxiv_2505_24853.json",
+    "outputs/1.2-triage/by-paper/paper_arxiv_2411_13677.json",
+    "outputs/knowledge-graph/global-graph.json",
+    "reports/REPORT_2026-05-30.md",
+    "run_20260530_daily.json"
+  ],
+  "knowledge_graph_stats": {
+    "total_nodes": 14,
+    "total_edges": 15,
+    "papers_count": 3,
+    "methods_count": 3,
+    "datasets_count": 1,
+    "tasks_count": 3,
+    "authors_count": 4
+  },
+  "search_source_note": "All new papers found via OpenReview → arXiv tracing; no pure-arXiv search used as primary source"
+}

@@ -1,0 +1,109 @@
+{
+  "date": "2026-06-02",
+  "project": "task-relevant-epiplexity",
+  "triage_counts": {
+    "DEEP_READ": 8,
+    "SKIM_ONLY": 6,
+    "REJECT": 0
+  },
+  "candidates": [
+    {
+      "id": "D01",
+      "arxiv_id": "2605.30383",
+      "title": "Structured interactions improve distributed coordination beyond model scaling in a real-world multi-robot system",
+      "verdict": "DEEP_READ",
+      "reason": "Matches TRE framing unusually well: under matched hardware budgets, modular interaction structure improves physical multi-robot performance far more than doubling hidden size. Not a trajectory TRE proxy, but direct empirical evidence that reusable structure can dominate raw model scale."
+    },
+    {
+      "id": "D02",
+      "arxiv_id": "2605.30484",
+      "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+      "verdict": "DEEP_READ",
+      "reason": "Compact embodiment-centric 4D supervision derived at negligible preprocess cost improves VLA OOD robustness. Strong design analogue for a task-relevant, compute-cheap structural training signal."
+    },
+    {
+      "id": "D03",
+      "arxiv_id": "2605.30695",
+      "title": "Primitive Subspaces Mediate Few-Shot Transfer in VLAs",
+      "verdict": "DEEP_READ",
+      "reason": "Primitive segmentation creates a causally necessary transferable hidden subspace and a 3x few-shot efficiency gap under matched training recipes. This is direct evidence that reusable task structure, not demonstration count alone, predicts transfer."
+    },
+    {
+      "id": "D04",
+      "arxiv_id": "2605.30671",
+      "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+      "verdict": "DEEP_READ",
+      "reason": "A compact 4D kinematic-coupling signal beats far larger scene representations and transfers zero-shot across datasets. Valuable example of an efficiently learnable, physically grounded TRE-like feature."
+    },
+    {
+      "id": "D05",
+      "arxiv_id": "2605.30795",
+      "title": "Feat2Go: Visual Feature-Grounded Value Estimation for Embodied Reinforcement Learning",
+      "verdict": "DEEP_READ",
+      "reason": "Extracts semantic stages and continuous progress targets from visual features, then uses structural progress to improve OOD VLA RL. Close to task-relevant signal extraction and TRE-proxy construction."
+    },
+    {
+      "id": "D06",
+      "arxiv_id": "2605.30834",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "verdict": "DEEP_READ",
+      "reason": "Derives temporally localized failure signals from trajectory-level labels without step annotation. Directly useful for designing trajectory-level TRE estimators and testing whether local structural signals explain failure."
+    },
+    {
+      "id": "D07",
+      "arxiv_id": "2605.30957",
+      "title": "RDGen: Demonstration Generation for High-Quality Robot Learning via Reinforcement Learning",
+      "verdict": "DEEP_READ",
+      "reason": "Compares RL-generated and human teleoperation demonstrations as supervisory signals; smoother RL rollouts yield better downstream VLA performance. A concrete test case for TRE: equal-ish data volume, different learnable structure quality."
+    },
+    {
+      "id": "D08",
+      "arxiv_id": "2605.31067",
+      "title": "Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks",
+      "verdict": "SKIM_ONLY",
+      "reason": "Switches between coarse and fine task-relevant scene graphs for runtime efficiency. Useful analogy for task-conditioned compute allocation, but not policy-learning data valuation."
+    },
+    {
+      "id": "D09",
+      "arxiv_id": "2605.31110",
+      "title": "Building Generalization Into Behavior Generation Via Adaptive Compositions of Regularities",
+      "verdict": "DEEP_READ",
+      "reason": "Generalization emerges from adaptive composition of predictable regularities; ablations modulate which structures matter by informativeness. Conceptually close to the reusable-structure core of TRE, though demonstrated in simple simulation."
+    },
+    {
+      "id": "D10",
+      "arxiv_id": "2605.31234",
+      "title": "HARP-VLA: Human-Robot Aligned Representation Learning for Vision-Language-Action Model",
+      "verdict": "SKIM_ONLY",
+      "reason": "Aligns human and robot representations to use large-scale human video for VLA pretraining. Relevant to data utility and cross-embodiment transfer, but does not estimate task-relevant structural density."
+    },
+    {
+      "id": "D11",
+      "arxiv_id": "2605.31286",
+      "title": "DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation",
+      "verdict": "SKIM_ONLY",
+      "reason": "Efficient pruned action expert plus selected demonstrations and corrective DAgger trajectories. Relevant efficiency baseline, not TRE proxy."
+    },
+    {
+      "id": "D12",
+      "arxiv_id": "2605.31460",
+      "title": "On-Device Robotic Planning: Eliminating Inference Redundancy for Efficient Decision-Making",
+      "verdict": "SKIM_ONLY",
+      "reason": "Removes temporal inference redundancy for on-device planning. Strong low-compute systems baseline but outside training-data structure valuation."
+    },
+    {
+      "id": "D13",
+      "arxiv_id": "2605.31481",
+      "title": "Batched Differentiable Rigid Body Dynamics in PyTorch for GPU-Accelerated Robot Learning",
+      "verdict": "SKIM_ONLY",
+      "reason": "GPU-accelerated differentiable rigid-body dynamics improves RL throughput. Compute-efficiency infrastructure, not a TRE proxy."
+    },
+    {
+      "id": "D14",
+      "arxiv_id": "2605.30313",
+      "title": "UniLab: A Heterogeneous Architecture for Robot RL Beyond GPU-Dominant Paradigms",
+      "verdict": "SKIM_ONLY",
+      "reason": "Shows architecture-level end-to-end training-loop efficiency under fixed hardware. Useful compute-budget baseline, but not data structure valuation."
+    }
+  ]
+}

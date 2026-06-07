@@ -1,0 +1,95 @@
+{
+  "project_id": "proj_embodied-action-pomdp",
+  "project_name": "embodied-action-pomdp",
+  "schema_version": "2.0.0",
+  "orchestrator_version": "2.4.0",
+  "code_schema_version": "1.0.0",
+  "verification_policy": "strict",
+  "language": "zh",
+  "auto_mode": false,
+  "debug_mode": false,
+  "cache_policy": "reuse_if_same_input",
+  "retention_mode": "debug",
+  "current_phase": "1.1",
+  "current_state": "DISCOVERY",
+  "runtime_state": null,
+  "created_at": "2026-03-22T09:32:00+08:00",
+  "active_graph_backend": "sqlite+neo4j",
+  "loop_counters": {
+    "topic_selection": { "iteration": 1, "max": 3 },
+    "experiment": { "iteration": 0, "max": 2 }
+  },
+  "skill_outputs": {},
+  "decision_log": [],
+  "artifact_refs": {
+    "papers_registered": 0,
+    "code_assets": 0,
+    "llm_traces": 0,
+    "cache_hits": 0,
+    "graph_updates": 0,
+    "failures_logged": 0
+  },
+  "stage_verification": {
+    "last_stage_run_id": null,
+    "last_claimed_status": null,
+    "last_verified_status": null,
+    "last_completion_ratio": 0.0,
+    "blocking_items": []
+  },
+  "parsed_input": {
+    "topic": "Causal Active Perception + Counterfactual Policy for Embodied AI (升级版)",
+    "scope": {
+      "core_problem": "动作依赖的观测 P(o_t|s_t,a_t) 导致遮挡下系统失效",
+      "formulation": "o_t ~ P(o_t | s_t, a_t) vs 标准 POMDP: P(o_t | s_t)",
+      "core_hypothesis": "引入因果结构（Intervention + Counterfactual）可显著提升遮挡和分布偏移下的鲁棒性与泛化",
+      "application_scenario": "双臂焊接系统（夹线+焊接、自遮挡、柔性体形变、高密度焊点）",
+      "research_threads": [
+        "Paper 1: Causal Active Perception under Occlusion (ATE for visibility)",
+        "Paper 2: Causal World Model for Action-dependent Observation",
+        "Paper 3: Counterfactual Policy for Failure Recovery"
+      ],
+      "claims": [
+        "Claim 1: ATE建模可提升可观测性与任务成功率",
+        "Claim 2: 因果约束的latent world model可提升跨环境泛化",
+        "Claim 3: 反事实推理可提升失败恢复能力"
+      ],
+      "evaluation_dimensions": [
+        "泛化：unseen PCB / unseen cable",
+        "鲁棒性：occlusion / perturbation",
+        "长任务：50-100 steps, error propagation"
+      ],
+      "risks": [
+        "因果性不被认可（需 intervention experiment）",
+        "Sim2Real gap",
+        "系统复杂度过高（三篇割裂）",
+        "baseline 不够强"
+      ]
+    },
+    "target_venue": "博士开题答辩",
+    "language": "zh"
+  },
+  "proposal_summary": {
+    "problem_definition": {
+      "background": "具身智能在双臂精细操作、柔性体处理、微尺度装配、长视距任务场景存在瓶颈",
+      "core_question": "如何在 action-induced partial observability 条件下实现鲁棒决策",
+      "key_difference": "标准 POMDP: P(o_t | s_t) vs 本问题: P(o_t | s_t, a_t)"
+    },
+    "gaps": [
+      "Gap 1: 现有方法假设观测独立于动作 (a_t → occlusion → o_t 未建模)",
+      "Gap 2: 缺乏可干预稳定的状态表示 (无 invariance/counterfactual consistency)",
+      "Gap 3: 长任务缺乏因果错误恢复机制"
+    ],
+    "technical_roadmap": [
+      "Step 1: 系统基础（已有双臂、视觉、控制）",
+      "Step 2: 仿真环境（Isaac Sim）",
+      "Step 3: 数据构建（多视角、遮挡、action perturbation）",
+      "Step 4: 模型训练（perception → latent → policy）",
+      "Step 5: Sim2Real（domain randomization, calibration noise）"
+    ],
+    "expected_contributions": {
+      "theory": "提出 action-dependent POMDP / causal embodied decision framework",
+      "method": "causal representation, visibility-aware policy, causal recovery",
+      "system": "高精度双臂微操作系统，长任务稳定执行"
+    }
+  }
+}

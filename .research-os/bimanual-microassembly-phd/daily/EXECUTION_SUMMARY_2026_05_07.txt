@@ -1,0 +1,28 @@
+Daily Paper Update — 2026-05-07
+================================
+Time: 2026-05-07 06:00 CST
+Source: 2026-05-05 arXiv cs.RO batch + 3-path search
+
+STEP 1 - Discovery: 12 candidate papers from arXiv cs.RO recent submissions
+STEP 2 - Triage: 2 DEEP_READ, 7 SKIM_ONLY, 3 REJECT
+STEP 3 - KG Update: 2 DEEP_READ papers added to global graph store
+STEP 4 - Dedup: 12 candidates vs 37 indexed assets → 0 hits, all 12 are new
+STEP 5 - Feishu Report: Sent to ou_cdedda5ab29ef5a425e228126d8836d9
+
+DEEP_READ Papers:
+  D01: MSACT (2605.00475) - ALOHA bimanual platform, multistage spatial attention
+  D02: Force Sensing (2605.00307) - Inverse FEA, soft gripper visual force sensing
+
+New Assets Created:
+  paper_arxiv_2605_00475.json
+  paper_arxiv_2605_00307.json
+  paper_arxiv_2605_00663.json
+  paper_arxiv_2604_27175.json
+  paper_arxiv_2604_28156.json
+  paper_arxiv_2604_27367.json
+  paper_arxiv_2604_27792.json
+  paper_arxiv_2604_28192.json
+  paper_arxiv_2605_00159.json
+  paper_arxiv_2604_25459.json
+  paper_arxiv_2605_00416.json
+  paper_arxiv_2605_00623.json

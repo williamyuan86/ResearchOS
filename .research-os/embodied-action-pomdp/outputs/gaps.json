@@ -1,0 +1,202 @@
+{
+  "version": "1.0",
+  "project": "Action-dependent POMDP for Embodied AI",
+  "generated": "2026-03-22T09:48:00+08:00",
+  "language": "zh-CN",
+  "summary": {
+    "total_gaps": 6,
+    "by_category": {
+      "theory": 2,
+      "method": 3,
+      "system": 1
+    },
+    "average_scores": {
+      "novelty": 7.7,
+      "feasibility": 7.0,
+      "impact": 8.5
+    }
+  },
+  "gaps": [
+    {
+      "id": "gap-1",
+      "title": "动作-遮挡-观测因果链的显式建模",
+      "category": "theory",
+      "subcategory": "action_dependent_observation",
+      "description": "现有POMDP方法假设观测独立于动作 P(o_t|s_t)，但实际中动作会引起遮挡变化 a_t → occlusion → o_t。这一因果链在现有框架中未被显式建模。",
+      "literature_support": {
+        "supported_by": ["OmniVTA (部分触及)", "ManiDreams (未涉及)"],
+        "evidence": "知识图谱中 edge:29 表明 self_occlusion → action_dependent_observation，但现有方法缺乏因果建模"
+      },
+      "related_concepts": ["self_occlusion", "action_dependent_observation", "visibility"],
+      "assessment": {
+        "novelty": 8,
+        "feasibility": 7,
+        "impact": 9,
+        "overall": 8.0
+      },
+      "research_directions": [
+        "形式化 a_t → occlusion → o_t 的概率模型",
+        "开发遮挡感知的观测模型",
+        "设计visibility-aware的 belief update"
+      ],
+      "addressed_by_paper": 1,
+      "priority": "high"
+    },
+    {
+      "id": "gap-2",
+      "title": "可干预稳定的状态表示（Invariance/Counterfactual Consistency）",
+      "category": "theory",
+      "subcategory": "invariant_representation",
+      "description": "缺乏对干预不变状态表示的研究。当前方法缺少对因果干预后状态一致性的保证，无法支持反事实推理。",
+      "literature_support": {
+        "supported_by": [],
+        "evidence": "知识图谱中 causal_inference 与 POMDP 之间没有边，说明因果推断与POMDP框架未结合"
+      },
+      "related_concepts": ["causal_state_estimation", "causal_recovery", "invariant_representation"],
+      "assessment": {
+        "novelty": 9,
+        "feasibility": 6,
+        "impact": 8,
+        "overall": 7.7
+      },
+      "research_directions": [
+        "学习干预不变的状态嵌入",
+        "设计因果一致的信念更新",
+        "实现反事实状态预测"
+      ],
+      "addressed_by_paper": 2,
+      "priority": "high"
+    },
+    {
+      "id": "gap-3",
+      "title": "长视距任务的因果错误恢复机制",
+      "category": "method",
+      "subcategory": "causal_recovery",
+      "description": "长任务执行中累积的错误缺乏因果层面的恢复机制。当观测缺失或错误时，无法追溯错误根源并进行有效恢复。",
+      "literature_support": {
+        "supported_by": ["ManiDreams (caging约束部分触及)"],
+        "evidence": "ManiDreams的caging约束提供安全性保证，但缺乏因果层面的错误诊断和恢复"
+      },
+      "related_concepts": ["causal_recovery", "long_horizon", "uncertainty_robust"],
+      "assessment": {
+        "novelty": 7,
+        "feasibility": 8,
+        "impact": 9,
+        "overall": 8.0
+      },
+      "research_directions": [
+        "因果错误检测与诊断",
+        "基于因果干预的恢复策略",
+        "层次化恢复机制设计"
+      ],
+      "addressed_by_paper": 3,
+      "priority": "high"
+    },
+    {
+      "id": "gap-4",
+      "title": "双臂焊接场景的可见性感知策略",
+      "category": "method",
+      "subcategory": "visibility_aware_policy",
+      "description": "焊接任务中双臂自遮挡问题缺乏专门的可见性感知策略。现有的主动感知方法未针对焊接场景的遮挡模式优化。",
+      "literature_support": {
+        "supported_by": ["OmniVTA (主动感知部分相关)"],
+        "evidence": "知识图谱中 task:welding suffers_from self_occlusion，但无专门策略"
+      },
+      "related_concepts": ["visibility", "self_occlusion", "active_perception"],
+      "assessment": {
+        "novelty": 7,
+        "feasibility": 7,
+        "impact": 8,
+        "overall": 7.3
+      },
+      "research_directions": [
+        "焊接遮挡模式建模",
+        "可见性预测的动作规划",
+        "多视角传感器融合策略"
+      ],
+      "addressed_by_paper": 1,
+      "priority": "medium"
+    },
+    {
+      "id": "gap-5",
+      "title": "焊接环境的极端条件感知鲁棒性",
+      "category": "system",
+      "subcategory": "robust_perception",
+      "description": "焊接环境的高温、烟尘、强电磁干扰对感知系统提出特殊挑战，现有方法未考虑这些极端条件。",
+      "literature_support": {
+        "supported_by": [],
+        "evidence": "OmniVTA和ManiDreams均针对实验室环境，未考虑工业焊接场景"
+      },
+      "related_concepts": ["uncertainty_robust", "perception"],
+      "assessment": {
+        "novelty": 6,
+        "feasibility": 7,
+        "impact": 8,
+        "overall": 7.0
+      },
+      "research_directions": [
+        "传感器冗余设计",
+        "噪声建模与滤波",
+        "感知故障检测与应对"
+      ],
+      "addressed_by_paper": 3,
+      "priority": "medium"
+    },
+    {
+      "id": "gap-6",
+      "title": "因果推断与POMDP框架的形式化结合",
+      "category": "method",
+      "subcategory": "causal_pomdp",
+      "description": "因果推断方法（causal_inference）与POMDP框架之间缺乏形式化的结合。当前是两个独立模块，未形成统一的因果POMDP理论。",
+      "literature_support": {
+        "supported_by": [],
+        "evidence": "知识图谱中 causal_inference 与 POMDP 之间无直接边"
+      },
+      "related_concepts": ["causal_inference", "POMDP", "causal_state_estimation"],
+      "assessment": {
+        "novelty": 9,
+        "feasibility": 6,
+        "impact": 9,
+        "overall": 8.0
+      },
+      "research_directions": [
+        "因果POMDP的形式化定义",
+        "因果信念更新算法",
+        "因果干预算子的引入"
+      ],
+      "addressed_by_paper": 2,
+      "priority": "high"
+    }
+  ],
+  "framework_alignment": {
+    "proposal_gaps": [
+      {
+        "proposal_gap": "Gap 1: 现有方法假设观测独立于动作",
+        "validated": true,
+        "supporting_gaps": ["gap-1", "gap-4"]
+      },
+      {
+        "proposal_gap": "Gap 2: 缺乏可干预稳定的状态表示",
+        "validated": true,
+        "supporting_gaps": ["gap-2", "gap-6"]
+      },
+      {
+        "proposal_gap": "Gap 3: 长任务缺乏因果错误恢复机制",
+        "validated": true,
+        "supporting_gaps": ["gap-3"]
+      }
+    ],
+    "additional_gaps": [
+      "gap-5: 焊接环境的极端条件感知鲁棒性"
+    ]
+  },
+  "evaluation_notes": {
+    "methodology": "基于知识图谱的结构化分析，结合论文贡献与项目需求进行gap识别",
+    "confidence": "高 - 基于结构化图谱分析",
+    "limitations": [
+      "仅基于两篇已分析论文（OmniVTA, ManiDreams）",
+      "尚未覆盖更广泛的POMDP和因果学习文献",
+      "评分具有一定主观性"
+    ]
+  }
+}

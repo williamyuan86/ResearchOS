@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "paper_id": "paper_arxiv_2602_21198",
+  "title": "Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "one_line_reason": "Self-correction through reflective trial/error memory directly matches Self-Coached VLA; not a VLA training paper, but the critique-memory loop is strategically important.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 1,
+    "total": 3
+  },
+  "method_snapshot": {
+    "core_problem": "Embodied LLM agents repeat deployment mistakes because each trial is treated as isolated rather than converted into reusable corrective experience.",
+    "problem_solved": "The paper introduces reflective test-time planning: use failures as structured evidence for future plans.",
+    "importance": "This is close to our critique-conditioned replay thesis: failure descriptions should become training/planning signals instead of discarded negative traces.",
+    "method_overview": "The method appears to maintain a reflective memory over trials and errors, identify what went wrong, and condition future test-time plans on the accumulated reflection. For our project, the transferable abstraction is not the LLM planner itself but the loop: execution failure → structured diagnosis → future action conditioning. It can inform how Ego Critic outputs are converted into replay labels or curriculum constraints.",
+    "key_components": [
+      {
+        "name": "reflective trial memory",
+        "function": "stores mistakes and diagnostic interpretations",
+        "coordination": "feeds future planning prompts/policies"
+      },
+      {
+        "name": "failure diagnosis",
+        "function": "turns errors into actionable explanations",
+        "coordination": "bridges raw execution failure and next plan"
+      },
+      {
+        "name": "test-time replanning",
+        "function": "uses reflections during deployment",
+        "coordination": "implements self-coaching without new demonstrations"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Not enough formula detail in available metadata; conceptually optimizes task success through reflection-conditioned planning."
+    },
+    "innovations": {
+      "method": "Failure-to-reflection-to-plan loop for embodied agents.",
+      "theory": "No clear theoretical contribution visible from metadata.",
+      "system": "Potential memory/planning system for embodied LLM deployment.",
+      "experiment": "Unknown from available record; baseline fairness needs deep read."
+    },
+    "core_difference_vs_sota": "Unlike plain embodied LLM planning, it explicitly preserves failure information as reusable planning context.",
+    "experiment_takeaway": "Insufficient details from metadata; need PDF read before relying on results.",
+    "limitations_and_future_work": "May stay at high-level LLM planning and not address low-level VLA action correction; risk of prompt-based reflection without grounded reward calibration.",
+    "one_line_summary": "A self-reflection loop for embodied agents that may supply the missing memory layer for critique-conditioned VLA improvement."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

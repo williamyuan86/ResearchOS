@@ -1,0 +1,46 @@
+{
+  "paper_id": "2603.19201",
+  "title": "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+  "authors": ["Yuhang Zheng", "Songen Gu", "Weize Li", "Yupeng Zheng", "Yujie Zang", "Shuai Tian", "Xiang Li", "Ruihai Wu", "Ce Hao", "Chen Gao", "Si Liu", "Haoran Li", "Yilun Chen", "Shuicheng Yan", "Wenchao Ding"],
+  "venue": "arXiv",
+  "year": 2026,
+  "arxiv_id": "2603.19201",
+  "core_contribution": "提出大规模视觉触觉动作数据集OmniViTac (21,879轨迹，86任务，100+物体)和世界模型框架OmniVTA，整合触觉编码器、双流视觉触觉世界模型、接触感知融合策略和60Hz反射控制器",
+  "relevance_score": 9,
+  "method_analysis": {
+    "core_methods": [
+      "TactileVAE: 自监督触觉编码器",
+      "双流视觉触觉世界模型",
+      "Latent Tactile Differential (LTD) Encoder",
+      "60Hz反射控制器",
+      "扩散Transformer短期接触预测"
+    ],
+    "action_dependent_pomdp_connection": [
+      "触觉感知是P(o_t|s_t,a_t)的典型案例 - 动作影响接触力感知",
+      "世界模型学习条件观测模型P(o_{t+k}|s_t,a_{t:t+k})",
+      "反射控制器实现高频闭环反馈，类似于POMDP信念更新"
+    ],
+    "migration_to_welding": [
+      "焊接中的熔滴过渡可类比为触觉信号",
+      "双流世界模型可用于视觉-传感器融合的焊接状态预测",
+      "60Hz反射控制思想可用于焊接实时校正"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["OmniViTac: 21,879条轨迹，86任务，100+物体"],
+    "baselines": ["VLA-Touch", "Tactile-VLA", "TA-VLA", "3D-ViTac", "RDP"],
+    "evaluation_metrics": ["任务成功率", "泛化能力", "扰动鲁棒性"]
+  },
+  "implications": {
+    "借鉴点": [
+      "世界模型+反射控制双层架构",
+      "LTD Encoder显式建模预测与观测差异",
+      "触觉信号的空间局部性"
+    ],
+    "three_paper_framework_mapping": {
+      "paper2_causal_world_model": "核心支撑论文 - 世界模型学习动作-观测关系"
+    }
+  },
+  "open_source": "https://mrsecant.github.io/OmniVTA",
+  "timestamp": "2026-03-22T13:45:00Z"
+}

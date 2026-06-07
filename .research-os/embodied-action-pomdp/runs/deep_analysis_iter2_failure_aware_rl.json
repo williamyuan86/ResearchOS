@@ -1,0 +1,46 @@
+{
+  "paper_id": "2601.07821",
+  "title": "Failure-Aware RL: Reliable Offline-to-Online Reinforcement Learning with Self-Recovery for Real-World Manipulation",
+  "authors": ["Huanyu Li", "Kun Lei", "Sheng Zang", "Kaizhe Hu", "Yongyuan Liang", "Bo An", "Xiaoli Li", "Huazhe Xu"],
+  "venue": "arXiv",
+  "year": 2026,
+  "arxiv_id": "2601.07821",
+  "core_contribution": "提出Failure-Aware Offline-to-Online RL (FARL)框架，通过世界模型安全 Critic和离线训练恢复策略，最小化真实世界探索中的干预失败(IR Failures)，在真实机械臂上减少73.1%失败同时提升11.3%性能",
+  "relevance_score": 8,
+  "method_analysis": {
+    "core_methods": [
+      "世界模型安全Critic",
+      "离线恢复策略训练",
+      "Offline-to-Online RL",
+      "FailureBench基准",
+      "失败检测与自恢复"
+    ],
+    "action_dependent_pomdp_connection": [
+      "安全Critic对应POMDP中的风险评估",
+      "自恢复机制对应POMDP策略重规划",
+      "失败检测是信念状态评估的一部分"
+    ],
+    "migration_to_welding": [
+      "自恢复机制对于长程焊接任务非常有价值",
+      "世界模型安全Critic可用于焊接安全评估",
+      "离线到在线的范式对实际部署有意义"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["FailureBench基准", "真实世界机械臂操作"],
+    "baselines": ["标准Offline-to-Online RL方法"],
+    "evaluation_metrics": ["IR Failures减少", "性能提升", "泛化能力"]
+  },
+  "implications": {
+    "借鉴点": [
+      "Self-Recovery机制可作为反事实策略的工程参考",
+      "世界模型安全Critic提供安全保障思路",
+      "FailureBench提供系统化失败分类"
+    ],
+    "three_paper_framework_mapping": {
+      "paper3_counterfactual_recovery": "支撑论文 - 失败检测与恢复机制"
+    }
+  },
+  "open_source": "https://failure-aware-rl.github.io",
+  "timestamp": "2026-03-22T13:45:00Z"
+}

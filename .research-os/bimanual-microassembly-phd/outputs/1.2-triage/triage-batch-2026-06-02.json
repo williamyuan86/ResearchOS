@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0.0",
+  "project": "bimanual-microassembly-phd",
+  "run_date": "2026-06-02",
+  "counts": {
+    "DEEP_READ": 4,
+    "SKIM_ONLY": 4,
+    "REJECT": 2
+  },
+  "deep_read": [
+    {
+      "id": "D01",
+      "title": "BiNoMaP: Learning Category-Level Bimanual Non-Prehensile Manipulation Primitives",
+      "arxiv_id": "2509.21256",
+      "known_asset": "paper_arxiv_2509_21256.json"
+    },
+    {
+      "id": "D02",
+      "title": "Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",
+      "arxiv_id": "2503.02881",
+      "venue": "RSS 2025",
+      "citations": 129,
+      "reason": "高引 RSS 2025 接触丰富操作论文；慢-快视觉触觉层级正好对应微装配中动作分块策略缺乏快速接触反馈的问题。"
+    },
+    {
+      "id": "D03",
+      "title": "Physics-Driven Data Generation for Contact-Rich Manipulation via Trajectory Optimization",
+      "arxiv_id": "2502.20382",
+      "venue": "RSS 2025",
+      "citations": 25,
+      "reason": "官方 RSS 2025 接触丰富数据生成；显式覆盖 bimanual iiwa arms，对双臂微装配的数据稀缺、跨本体复用和接触物理一致性很有价值。"
+    },
+    {
+      "id": "D04",
+      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+      "arxiv_id": "2410.24164",
+      "venue": "RSS 2025",
+      "citations": 1976,
+      "reason": "Levine/Finn/Google DeepMind 高引 RSS 2025 VLA 基线；虽然不是微装配专用，但含 dual-arm 与 assembly，是后续所有 VLA 双臂策略比较绕不开的核心基线。"
+    }
+  ],
+  "skim_only": [
+    "D05 Self-Improving VLA via Residual RL",
+    "D06 Posterior Behavioral Cloning",
+    "D07 AdaManip",
+    "D08 ReinforceGen"
+  ],
+  "reject": [
+    "D09 HN CS336 agent guideline",
+    "D10 HN Atombite startup post"
+  ]
+}

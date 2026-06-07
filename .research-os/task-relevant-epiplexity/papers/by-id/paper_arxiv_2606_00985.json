@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_00985",
+  "title": "Make Your VLA More Robust Without More Data By Interleaving Motion Planning",
+  "authors": "Dan BW Choe et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.00985",
+  "abstract": "MPVI interleaves motion planning with VLA for long-horizon mobile manipulation; improves BEHAVIOR-1K task progress by 113% without more training data.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "SKIM_ONLY",
+  "triage_reason": "Strong no-more-data robustness baseline, but it solves execution/planning rather than estimating training data structure.",
+  "added_date": "2026-06-03"
+}

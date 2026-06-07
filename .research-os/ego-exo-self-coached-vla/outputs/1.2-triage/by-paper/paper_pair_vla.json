@@ -1,0 +1,64 @@
+{
+  "paper_id": "paper_arxiv_2605_13105",
+  "arxiv_id": "2605.13105",
+  "title": "What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models (PAIR-VLA)",
+  "verdict": "DEEP_READ",
+  "item_status": "terminal",
+  "triage_score": 4,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-24T06:30:00+08:00",
+  "method_snapshot": {
+    "core_problem": "Standard task rewards during RL fine-tuning of VLA policies cannot distinguish task-relevant from task-irrelevant visual changes, causing policies to overfit to spurious visual correlations.",
+    "problem_solved": "PAIR-VLA adds two auxiliary PPO objectives — action invariance for task-preserving visual variants and action sensitivity for task-altering variants — turning visual diversity into behavior-level supervision during RL fine-tuning.",
+    "importance": "VLA policies face severe sim-to-real and deployment visual shifts; existing RL fine-tuning methods provide no mechanism to teach the policy what aspects of visual change matter for action, leading to brittle policies.",
+    "method_overview": "PAIR-VLA augments standard PPO with two paired objectives computed over paired visual variants sampled at each training step. An invariance term minimizes action distribution divergence for task-preserving pairs (e.g., different distractors, textures), while a sensitivity term maximizes divergence for task-altering pairs (e.g., object pose change). These objectives are integrated as auxiliary losses on top of the standard PPO surrogate objective. The paired variants are generated procedurally in simulation during training.",
+    "key_components": [
+      {
+        "name": "Paired Visual Variant Generation",
+        "function": "Generates task-preserving and task-altering visual pairs by procedurally modifying scene parameters (distractors, textures, poses, lighting, viewpoint) during RL training.",
+        "coordination": "Supplies the paired observations used by both invariance and sensitivity objectives; generated on-the-fly per training step."
+      },
+      {
+        "name": "Action Invariance Regularization",
+        "function": "KL-divergence minimization between action distributions from a task-preserving pair, encouraging the policy to ignore irrelevant visual changes.",
+        "coordination": "Applied alongside PPO loss; provides gradient signal that selectively suppresses sensitivity to nuisance variations."
+      },
+      {
+        "name": "Action Sensitivity Regularization",
+        "function": "KL-divergence maximization between action distributions from a task-altering pair, encouraging the policy to react appropriately to behavior-relevant visual changes.",
+        "coordination": "Balances the invariance objective to prevent the policy from becoming overly invariant to important visual changes."
+      },
+      {
+        "name": "PPO Backbone Integration",
+        "function": "Standard PPO optimization with two additional auxiliary loss terms; no architectural modification to the VLA model required.",
+        "coordination": "The auxiliary objectives are simple additional loss terms that can be added to any PPO-based VLA fine-tuning pipeline."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "L_inv = KL(π(a|o_preserve_1) || π(a|o_preserve_2))", "meaning": "Invariance loss minimizes the discrepancy between action distributions under task-preserving visual variants."},
+        {"formula": "L_sens = -KL(π(a|o_alter_1) || π(a|o_alter_2))", "meaning": "Sensitivity loss maximizes the discrepancy between action distributions under task-altering visual variants."},
+        {"formula": "L_total = L_PPO + λ_inv * L_inv + λ_sens * L_sens", "meaning": "Overall objective combining standard PPO with balanced invariance and sensitivity regularization."}
+      ],
+      "optimization_target": "PPO + paired invariance/sensitivity auxiliary losses, optimized end-to-end via gradient descent on the VLA policy parameters."
+    },
+    "innovations": {
+      "method": "First framework to explicitly teach VLA policies what visual changes to ignore vs react to via paired auxiliary RL objectives.",
+      "theory": "Formalizes that standard task rewards provide insufficient guidance on visual attribution in manipulation; invariance/sensitivity decomposition is a principled solution.",
+      "system": "Minimal integration overhead — only requires a paired visual generation module and two additional loss terms on top of standard PPO.",
+      "experiment": "Comprehensive evaluation across 5 visual shift types, 2 VLA backbones, and robustness transfer ablations showing invariance learned from one shift type transfers to others."
+    },
+    "core_difference_vs_sota": "Existing VLA robustness methods use data augmentation (randomizing visuals in training data) or domain randomization, which treat all visual variation equally. PAIR-VLA is the first to explicitly differentiate between variants that should vs should not change behavior, providing targeted supervisory signal at the action distribution level rather than observation level.",
+    "experiment_takeaway": "16.62% avg improvement on π0.5 and 9.10% on OpenVLA across 5 OOD visual shifts. Key insight: invariance guidance from distractor/texture variants transfers to target-pose and lighting shifts, showing that learning 'what to ignore' generalizes beyond the trained visual perturbation type.",
+    "limitations_and_future_work": "Relies on simulated paired variants (requires access to scene parameter controls); real-world deployment would need on-robot paired variant generation. Invariance/sensitivity balance hyperparameters (λ_inv, λ_sens) may require per-task tuning. Only evaluated on ManiSkill3 simulation — real-robot validation needed.",
+    "one_line_summary": "PAIR-VLA teaches a VLA policy what aspects of visual change matter for action by adding invariance and sensitivity objectives on paired visual variants during PPO fine-tuning."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1
+  },
+  "relevance_notes": "Directly relevant to the Schema-grounded Ego Critic component: the invariance/sensitivity decomposition can inform how the critic should weight different visual changes (task-relevant progress vs irrelevant appearance variation). Also relevant to how Critique-conditioned Hindsight Replay handles visual distribution shifts between demonstration and execution."
+}

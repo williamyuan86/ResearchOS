@@ -1,0 +1,105 @@
+{
+  "batch": "C",
+  "papers": [
+    {
+      "paper_id": 7,
+      "arXiv": "2509.25358",
+      "title": "SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation",
+      "verdict": "DEEP_READ",
+      "scorecard": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "total": "4/4",
+      "source": "local_llm",
+      "model": "minimax-m2.7",
+      "one_line_rationale": "Stage-aware reward modeling with joint stage/progress prediction using NL annotations addresses a real long-horizon manipulation problem; non-trivial idea with clear extensibility to other deformable object tasks.",
+      "method_snapshot": {
+        "core_problem": "Long-horizon, contact-rich robot manipulation (especially deformable object handling) suffers from inconsistent demonstration quality, making policy learning difficult.",
+        "solved_problem": "Provides grounded progress signals via reward modeling when traditional reward functions fail for complex manipulation tasks.",
+        "overall_approach": "Stage-aware reward modeling framework that jointly predicts task stage and fine-grained progress using natural-language subtask annotations.",
+        "key_techniques": "Joint stage + progress prediction; natural-language subtask annotations; learned reward model for fine-grained progress signals.",
+        "core_innovation": "Stage-awareness in reward modeling; jointly modeling hierarchical task structure (stages) with continuous progress signals.",
+        "key_difference_from_existing": "Unlike generic reward models, explicitly models task stage progression and uses NL annotations to ground the reward signals.",
+        "summary": "SARM adds stage-awareness to reward modeling for long-horizon manipulation, jointly predicting where in the task the robot is and how much progress has been made, using NL-annotated subtasks as the semantic structure."
+      }
+    },
+    {
+      "paper_id": 8,
+      "arXiv": "2503.24278",
+      "title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+      "verdict": "DEEP_READ",
+      "scorecard": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "total": "3/4",
+      "source": "local_llm",
+      "model": "minimax-m2.7",
+      "one_line_rationale": "Systems contribution for autonomous policy evaluation using success classifiers + reset policies; idea is incremental but addresses a real bottleneck in robot learning research.",
+      "method_snapshot": {
+        "core_problem": "Scalable and reproducible real-world policy evaluation is costly in human time and difficult to obtain at statistically reliable scales.",
+        "solved_problem": "Enables around-the-clock autonomous evaluation of generalist robot policies with minimal human intervention.",
+        "overall_approach": "Uses robust success classifiers and reset policies fine-tuned from foundation models to achieve autonomous evaluation.",
+        "key_techniques": "Success classifiers (likely trained on task outcomes); reset policies fine-tuned from foundation models (e.g., VLA models).",
+        "core_innovation": "Application of foundation model fine-tuning to the evaluation and reset problem; systematic autonomous evaluation loop.",
+        "key_difference_from_existing": "Previous evaluation work typically requires human operators or limited自动化; this scales evaluation continuously with learned success detection and reset.",
+        "summary": "AutoEval builds a self-contained autonomous evaluation system for robot policies using learned success classifiers and reset policies, reducing human burden in benchmark data collection."
+      }
+    },
+    {
+      "paper_id": 9,
+      "arXiv": "1909.12271",
+      "title": "RLBench: The Robot Learning Benchmark & Learning Environment",
+      "verdict": "DEEP_READ",
+      "scorecard": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "total": "3/4",
+      "source": "local_llm",
+      "model": "minimax-m2.7",
+      "one_line_rationale": "Landmark benchmark with 100 hand-designed tasks; contribution is scale and task diversity, not novel algorithms — essential infrastructure for robot learning research.",
+      "method_snapshot": {
+        "core_problem": "Robot learning research needs large-scale, standardized benchmarks with diverse tasks to evaluate imitation learning, RL, and few-shot learning.",
+        "solved_problem": "Provides a comprehensive benchmark and learning environment with 100 unique tasks and efficient data collection.",
+        "overall_approach": "Hand-designed 100 unique tasks with varying difficulty; provides both proprioceptive and visual observations; uses motion planning for efficient data collection.",
+        "key_techniques": "Motion planning system for data collection; multi-modal observations (visual + proprioceptive); task difficulty hierarchy (simple reaching → multi-stage oven task).",
+        "core_innovation": "Scale (100 tasks) and systematic task design with motion-planning-based data collection enabling efficient benchmark generation.",
+        "key_difference_from_existing": "Unlike prior benchmarks with fewer tasks, RLBench provides task diversity, multi-stage tasks, and an integrated learning environment with standardized data collection.",
+        "summary": "RLBench is a large-scale robot learning benchmark and environment offering 100 hand-designed manipulation tasks with visual/proprioceptive observations and efficient data collection via motion planning."
+      }
+    },
+    {
+      "paper_id": 10,
+      "arXiv": "2310.08864",
+      "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+      "verdict": "DEEP_READ",
+      "scorecard": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "total": "3/4",
+      "source": "local_llm",
+      "model": "minimax-m2.7",
+      "one_line_rationale": "Major dataset + model contribution for cross-embodiment robot learning; non-algorithm but high-impact infrastructure work enabling new research directions.",
+      "method_snapshot": {
+        "core_problem": "Training generalist robot policies that can combine data from multiple robot embodiments and tasks requires datasets in standardized formats and models.",
+        "solved_problem": "Provides standardized datasets across multiple robot embodiments and demonstrates effective X-robot (cross-embodiment) policies.",
+        "overall_approach": "Releases datasets in standardized formats and trains/evaluates RT-X models that leverage cross-embodiment data.",
+        "key_techniques": "Standardized data format across embodiments; RT-X model architecture for multi-embodiment learning; large-scale dataset pooling.",
+        "core_innovation": "First large-scale standardized multi-embodiment robot dataset and demonstration that policies can benefit from cross-embodiment data.",
+        "key_difference_from_existing": "Prior robot datasets were single-embodiment and single-task; this unifies multiple datasets and shows positive transfer across embodiments.",
+        "summary": "Open X-Embodiment provides standardized datasets and RT-X models demonstrating that training on pooled data from diverse robot embodiments can produce effective generalist policies."
+      }
+    }
+  ]
+}

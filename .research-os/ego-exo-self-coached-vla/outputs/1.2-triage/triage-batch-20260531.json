@@ -1,0 +1,225 @@
+{
+  "project_id": "ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260531",
+  "timestamp": "2026-05-31T06:27:04.140988",
+  "total_papers": 10,
+  "deep_read_count": 4,
+  "skim_only_count": 6,
+  "reject_count": 0,
+  "execution_summary": {
+    "local_llm_count": 10
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_openreview_YbhHz0X2j5",
+      "title": "VidMan: Exploiting Implicit Dynamics from Video Diffusion Model for Effective Robot Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "Two-stage video prediction+ID is solid but the baseline comparison is thin (only GR-1); the dual-process framing is interesting but method feels incremental",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      }
+    },
+    {
+      "paper_id": "paper_openreview_c0dhw1du33",
+      "title": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "Fine-tuning VDM for action is a clear idea but not non-trivial; CALVIN baseline only, no Flow-Matching/ACT comparison",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      }
+    },
+    {
+      "paper_id": "paper_openreview_yTEwmr1TJb",
+      "title": "Robots Pre-train Robots: Manipulation-Centric Robotic Representation from Large-Scale Robot Datasets",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "Novel contrastive loss aligning visual obs with robot dynamics is non-trivial; DROID pre-train + sim-to-real + strong baselines justify deep read",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1,
+        "total": 4
+      }
+    },
+    {
+      "paper_id": "paper_openreview_vPKy3qQG3W",
+      "title": "From Human Hands to Robot Arms: Manipulation Skills Transfer via Trajectory Alignment",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "3D trajectory as embodiment bridge is reasonable but co-denoising is relatively straightforward; baseline only π0 (stronger recent VLA models not compared)",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      }
+    },
+    {
+      "paper_id": "paper_openreview_H1Jz8FFnve",
+      "title": "Vision-based Manipulation from Single Human Video with Open-World Object Graphs",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "Object-centric open-world imitation is well-motivated but method is a system integration; missing comparison to ASPN/GR-1 variants",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      }
+    },
+    {
+      "paper_id": "paper_openreview_2LLu3gavF1",
+      "title": "Robot See Robot Do: Imitating Articulated Object Manipulation with Monocular 4D Reconstruction",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "4D-DPM for monocular articulated object manipulation is novel; no fine-tuning requirement + YuMi bimanual real robot eval is strong; extension limited but technical depth is there",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 0,
+        "total": 3
+      }
+    },
+    {
+      "paper_id": "paper_openreview_vJwjWyt4Ed",
+      "title": "Learning View-invariant World Models for Visual Robotic Manipulation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "View-invariant world model (VIR) is genuinely non-trivial; multi-view training without view labels is an interesting problem; extensible to ego-exo self-supervision",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 3
+      }
+    },
+    {
+      "paper_id": "paper_openreview_Kb4fDvJBlj",
+      "title": "PartInstruct: Part-level Instruction Following for Fine-grained Robot Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "Primarily a benchmark/dataset paper; comprehensive test suite is valuable but method is standard imitation+part-level instructions; novelty is in the data not the approach",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 1,
+        "extensible": 0,
+        "total": 2
+      }
+    },
+    {
+      "paper_id": "paper_openreview_OeDwYtp8n1",
+      "title": "Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "Trajectory-conditioned video generation for manipulation is a reasonable approach but largely engineering integration of existing VDM+trajectory methods",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      }
+    },
+    {
+      "paper_id": "paper_openreview_URj5TQTAXM",
+      "title": "OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "one_line_reason": "Object-aware separation of body/hand pose for humanoid retargeting is genuinely non-trivial; teleoperation-free + real humanoid eval is strong; high extension potential for ego-exo VLA",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1,
+        "total": 4
+      }
+    }
+  ],
+  "schema_version": "2.7.0"
+}

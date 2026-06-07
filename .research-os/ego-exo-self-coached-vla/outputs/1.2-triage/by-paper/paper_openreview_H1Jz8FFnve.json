@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_H1Jz8FFnve",
+  "title": "Vision-based Manipulation from Single Human Video with Open-World Object Graphs",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "Object-centric open-world imitation is well-motivated but method is a system integration; missing comparison to ASPN/GR-1 variants",
+  "method_snapshot": {
+    "core_problem": "Object-centric approach for learning from single RGB-D human video in open-world (novel objects). Ex",
+    "problem_solved": "Vision-based Manipulation from Single Human Video with Open-World Object Graphs",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "Object-centric open-world imitation is well-motivated but method is a system integration; missing comparison to ASPN/GR-1 variants",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "Object-centric open-world imitation is well-motivated but method is a system integration; missing comparison to ASPN/GR-1 variants",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "Object-centric open-world imitation is well-motivated but method is a system integration; missing comparison to ASPN/GR-1 variants"
+  }
+}

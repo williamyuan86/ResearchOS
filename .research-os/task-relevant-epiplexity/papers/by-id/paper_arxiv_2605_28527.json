@@ -1,0 +1,20 @@
+{
+  "id": "paper_2605.28527",
+  "title": "What Frozen VLAs Already Know About Success: A Probing Study of Value-Like Structure in Foundation Robot Policies",
+  "authors": "Jiachen Zhang, Junnan Nie, Junyi Lao et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2605.28527",
+  "tre_verdict": "DEEP_READ",
+  "added_date": "2026-05-31",
+  "discovery_source": "arXiv cs.RO recent listings 2026-05-27 to 2026-05-29",
+  "abstract_summary": "Probes frozen VLA features (OpenVLA, Pi0.5, DINOv2, CLIP) with linear probes from mixed success/failed trajectories to recover Monte-Carlo outcome targets. Shows success is predictable from frozen features without retraining the policy. Test-time action prefix selector boosts Pi0.5 from 26.7% to 44.3% success rate. 'Frozen VLAs already encode information about success that their imitation objective never explicitly demands.'",
+  "tre_connection": "Core TRE relevance: investigates what structured outcome/success information is extractable from frozen VLA representations trained on demonstrations — directly validates the hypothesis that models encode task-relevant information from trajectories in ways that can serve as a TRE proxy.",
+  "key_findings": [
+    "Linear probes on frozen VLA features reliably predict Monte-Carlo outcome targets from mixed success/failed trajectories",
+    "Pi0.5 probes achieve ~92% pairwise ordering accuracy; label-shuffled controls stay at chance",
+    "Test-time selector turns offline probe finding into behavior: Pi0.5 success rises from 26.7% to 44.3% on push-plate",
+    "Result generalizes across OpenVLA, Pi0.5, DINOv2, and CLIP feature spaces",
+    "Frozen VLA representations encode task-relevant success signal that imitation objective never explicitly demands"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_URj5TQTAXM",
+  "title": "OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "Object-aware separation of body/hand pose for humanoid retargeting is genuinely non-trivial; teleoperation-free + real humanoid eval is strong; high extension potential for ego-exo VLA",
+  "method_snapshot": {
+    "core_problem": "Object-aware retargeting for humanoid robots from single RGB-D video. Separates body motion and hand",
+    "problem_solved": "OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "Object-aware separation of body/hand pose for humanoid retargeting is genuinely non-trivial; teleoperation-free + real humanoid eval is strong; high extension potential for ego-exo VLA",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "Object-aware separation of body/hand pose for humanoid retargeting is genuinely non-trivial; teleoperation-free + real humanoid eval is strong; high extension potential for ego-exo VLA",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "Object-aware separation of body/hand pose for humanoid retargeting is genuinely non-trivial; teleoperation-free + real humanoid eval is strong; high extension potential for ego-exo VLA"
+  }
+}

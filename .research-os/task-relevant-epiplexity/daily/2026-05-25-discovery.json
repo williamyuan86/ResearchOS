@@ -1,0 +1,182 @@
+{
+  "date": "2026-05-25",
+  "source": "Semantic Scholar citations (epiplexity paper) + arXiv topic search (data selection, sample efficiency, OOD generalization, mutual info curation) + cs.RO new batch cross-ref",
+  "total_new_candidates": 14,
+  "candidates": [
+    {
+      "id": "E01",
+      "title": "Interestingness as an Inductive Heuristic for Future Compression Progress",
+      "year": 2026,
+      "venue": "arXiv (cs.AI/LG)",
+      "arxiv_id": "2605.14831",
+      "authors": "Vincent Herrmann et al.",
+      "abstract": "Formalizes interestingness as an inductive heuristic for future compression progress using Kolmogorov Complexity. Directly cites epiplexity paper (2601.03220). Proves that expected future progress depends exponentially on recency of last breakthrough.",
+      "source": "Semantic Scholar: citation of arXiv:2601.03220",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Direct theoretical successor to epiplexity using algorithmic information theory. Not robot-specific. Relevant as a neighboring line of work for TRE's theoretical framing but not directly actionable."
+    },
+    {
+      "id": "E02",
+      "title": "DataMIL: Selecting Data for Robot Imitation Learning with Datamodels",
+      "year": 2025,
+      "venue": "arXiv (cs.RO/LG)",
+      "arxiv_id": "2505.09603",
+      "authors": "Shivin Dass, Alaa Khaddaj, Logan Engstrom, Aleksander Madry, Andrew Ilyas, Roberto Martín-Martín",
+      "abstract": "Policy-driven data selection for robot IL using datamodels paradigm. Directly optimizes data selection for task success using surrogate loss on task-specific data. Validated on 60+ simulation and real-world manipulation tasks with Open X-Embodiment.",
+      "source": "arXiv topic search: data selection robot imitation learning",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Data selection method for robot IL. Relevant to TRE's focus on identifying task-relevant data but uses datamodels approach (not a TRE proxy). Utility-adjacent."
+    },
+    {
+      "id": "E03",
+      "title": "Data Retrieval with Importance Weights for Few-Shot Imitation Learning",
+      "year": 2025,
+      "venue": "CoRL 2025 (arXiv cs.RO)",
+      "arxiv_id": "2509.01657",
+      "authors": "Amber Xie, Rahul Chand, Dorsa Sadigh, Joey Hejna",
+      "abstract": "Retrieval-based data selection for few-shot IL. Proposes Importance Weighted Retrieval (IWR) using Gaussian KDE to estimate density ratio between target and prior distributions. Consistent improvements on Bridge dataset.",
+      "source": "arXiv topic search: data retrieval few-shot imitation learning",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Data selection/retrieval method for few-shot IL. Related concept (identifying task-relevant data) but uses density ratio estimation rather than a complexity-based proxy."
+    },
+    {
+      "id": "E04",
+      "title": "Shaping capabilities with token-level data filtering",
+      "year": 2026,
+      "venue": "arXiv (cs.LG/AI/CL)",
+      "arxiv_id": "2601.21571",
+      "authors": "Neil Rathi et al.",
+      "abstract": "Token-level data filtering for shaping LLM capabilities during pretraining. Uses data attribution for selective filtering. Cites epiplexity.",
+      "source": "Semantic Scholar: citation of arXiv:2601.03220",
+      "triage": "REJECT",
+      "triage_reason": "LLM data filtering, not robot learning. Not related to TRE."
+    },
+    {
+      "id": "E05",
+      "title": "Understanding Multimodal Failure in Action-Chunking Behavioral Cloning",
+      "year": 2026,
+      "venue": "arXiv (cs.RO/LG)",
+      "arxiv_id": "2605.22493",
+      "authors": "",
+      "abstract": "Analyzes multimodal failure modes in action-chunking behavioral cloning policies.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Related to understanding data-structural constraints in BC. Not TRE-proxy."
+    },
+    {
+      "id": "E06",
+      "title": "Action with Visual Primitives (AVP)",
+      "year": 2026,
+      "venue": "arXiv (cs.RO/AI)",
+      "arxiv_id": "2605.22183",
+      "authors": "",
+      "abstract": "VLA architecture with visual-primitive interface. Reports 27.61% data efficiency improvement over pi_0.5.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "VLA architecture efficiency method. Efficiency-adjacent."
+    },
+    {
+      "id": "E07",
+      "title": "Beyond Pixels: Learning Invariant Rewards for Real-World Robotics From a Few Demonstrations",
+      "year": 2026,
+      "venue": "arXiv (cs.RO)",
+      "arxiv_id": "2605.22123",
+      "authors": "",
+      "abstract": "Reward learning from few demonstrations with zero-shot OOD generalization.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Sample efficiency / OOD generalization but reward learning, not complexity measure."
+    },
+    {
+      "id": "E08",
+      "title": "Evolving Scene Beliefs Inside the Action Decoder for Chunked Robot Control (EvoScene-VLA)",
+      "year": 2026,
+      "venue": "arXiv (cs.RO/AI)",
+      "arxiv_id": "2605.21862",
+      "authors": "",
+      "abstract": "Recurrent scene state across action chunks for VLA. Architecture efficiency.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "VLA architecture improvement."
+    },
+    {
+      "id": "E09",
+      "title": "Spatial Memory for Out-of-Vision Manipulation (SOMA)",
+      "year": 2026,
+      "venue": "arXiv (cs.RO)",
+      "arxiv_id": "2605.22221",
+      "authors": "",
+      "abstract": "VLA architecture with spatial memory for objects leaving field of view.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "VLA architecture paper."
+    },
+    {
+      "id": "E10",
+      "title": "CoRMA: Contrastive Representation Model Adaptation for Contact-Rich Sim-to-Real",
+      "year": 2026,
+      "venue": "arXiv (cs.RO)",
+      "arxiv_id": "2605.22321",
+      "authors": "",
+      "abstract": "Domain adaptation with semantic contact context. Data efficiency for sim-to-real.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Domain adaptation / data efficiency. Not complexity measure."
+    },
+    {
+      "id": "E11",
+      "title": "RoboFlow4D: A Lightweight Flow World Model for Robot Manipulation",
+      "year": 2026,
+      "venue": "arXiv (cs.RO)",
+      "arxiv_id": "2605.21686",
+      "authors": "",
+      "abstract": "Lightweight world model for robot manipulation with flow-based representations.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Model architecture efficiency. Lightweight design."
+    },
+    {
+      "id": "E12",
+      "title": "TMRL: Diffusion Timestep-Modulated Pretraining for Sample-Efficient Robot Learning",
+      "year": 2026,
+      "venue": "arXiv (cs.RO)",
+      "arxiv_id": "2605.21710",
+      "authors": "",
+      "abstract": "Diffusion timestep modulation as pretraining signal for sample-efficient robot learning.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Sample efficiency via pretraining strategy."
+    },
+    {
+      "id": "E13",
+      "title": "Contrastive RMA for Contact-Rich Meta-Adaptation (CoRMA)",
+      "year": 2026,
+      "venue": "arXiv (cs.RO/LG)",
+      "arxiv_id": "2605.22082",
+      "authors": "Wentian Wang et al.",
+      "abstract": "Context-based meta-adaptation for contact-rich assembly. Uses 6D semantic contact context.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "REJECT",
+      "triage_reason": "Sim-to-real adaptation for assembly. Not related to data complexity or sample efficiency metrics."
+    },
+    {
+      "id": "E14",
+      "title": "Understanding Multimodal Failure in Action-Chunking Behavioral Cloning",
+      "year": 2026,
+      "venue": "arXiv (cs.RO/LG)",
+      "arxiv_id": "2605.22493",
+      "authors": "",
+      "abstract": "Analyzes multimodal failure modes in action-chunking behavioral cloning policies.",
+      "source": "arXiv cs.RO Fri May 22 batch",
+      "triage": "SKIM_ONLY",
+      "triage_reason": "Related to understanding data-structural constraints in BC. Not TRE-proxy."
+    }
+  ],
+  "tracking_papers": {
+    "epiplexity_original": "arXiv:2601.03220 - v2 same. New citation: 2605.14831 (Interestingness as compression heuristic).",
+    "ado": "arXiv:2410.11820 - unchanged, no new citations found.",
+    "self_play_info_gain": "arXiv:2603.02218 - confirmed as citing epiplexity paper.",
+    "smolvla_lightdp": "no new follow-up papers found this round.",
+    "note": "Friday May 22 batch already covered in 2026-05-24 run. Today is Monday before new batch drops."
+  }
+}

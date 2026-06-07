@@ -1,0 +1,2552 @@
+{
+  "date": "2026-05-14",
+  "run_id": "tre-daily-discovery-2026-05-14",
+  "project": "task-relevant-epiplexity",
+  "search_rounds": 1,
+  "arXiv_api_used": true,
+  "known_foundational_papers": [
+    "2601.03220",
+    "2410.11820",
+    "2603.02218"
+  ],
+  "candidate_papers_discovered": [
+    {
+      "arxiv_id": "2605.13822",
+      "title": "Loiter UAV Reinsertion Guidance for Fixed-wing UAV Corridors",
+      "authors": [
+        "Pradeep J",
+        "Kedarisetty Siddhardha",
+        "Ashwini Ratnoo"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper considers fixed-wing unmanned aerial vehicle (UAV) corridors comprising a main lane, a circular loiter lane for managing traffic congestion, and transit lanes connecting the two. In particular, we address the problem of conflict-free reinsertion of UAVs from the loiter lane back into the main lane. The loiter lane contains a fixed number of equidistant virtual slots that UAVs can occupy"
+    },
+    {
+      "arxiv_id": "2605.13815",
+      "title": "OmniLiDAR: A Unified Diffusion Framework for Multi-Domain 3D LiDAR Generation",
+      "authors": [
+        "Youquan Liu",
+        "Weidong Yang",
+        "Ao Liang",
+        "Xiang Xu",
+        "Lingdong Kong"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "LiDAR scene generation is increasingly important for scalable simulation and synthetic data creation, especially under diverse sensing conditions that are costly to capture at scale. Typically, diffusion-based LiDAR generators are developed under single-domain settings, requiring separate models for different datasets or sensing conditions and hindering unified, controllable synthesis under hetero"
+    },
+    {
+      "arxiv_id": "2605.13782",
+      "title": "LMPath: Language-Mediated Priors and Path Generation for Aerial Exploration",
+      "authors": [
+        "Jonathan A. Diller",
+        "Fernando Cladera",
+        "Camillo J. Taylor",
+        "Vijay Kumar"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Traditional autonomous UAV search missions rely on geometric coverage patterns that ignore the semantic context of the target, leading to significant time waste in large-scale environments. In this paper we present LMPath, a pipeline for generating language-mediated exploration priors for Unmanned Aerial Vehicle (UAV) search missions that leverages semantics. Given a basic geofence and an object o"
+    },
+    {
+      "arxiv_id": "2605.13778",
+      "title": "Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs",
+      "authors": [
+        "Jiahui Niu",
+        "Kefan Gu",
+        "Yucheng Zhao",
+        "Shengwen Liang",
+        "Tiancai Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Diffusion-based vision-language-action models (dVLAs) are promising for embodied intelligence but are fundamentally limited in real-time deployment by the high latency of full inference. We propose Realtime-VLA FLASH, a speculative inference framework that eliminates most full inference calls during replanning by introducing a lightweight draft model with parallel verification via the main model's"
+    },
+    {
+      "arxiv_id": "2605.13775",
+      "title": "RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data",
+      "authors": [
+        "Harold Haodong Chen",
+        "Sirui Chen",
+        "Yingjie Xu",
+        "Wenhang Ge",
+        "Ying-Cong Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "The scalability of robotic manipulation is fundamentally bottlenecked by the scarcity of task-aligned physical interaction data. While vision-language models (VLMs) and video generation models (VGMs) hold promise for autonomous data synthesis, they suffer from semantic-spatial misalignment and physical hallucinations, respectively. To bridge this gap, we introduce RoboEvolve, a novel framework tha"
+    },
+    {
+      "arxiv_id": "2605.13757",
+      "title": "FrameSkip: Learning from Fewer but More Informative Frames in VLA Training",
+      "authors": [
+        "Bin Yu",
+        "Shijie Lian",
+        "Xiaopeng Lin",
+        "Zhaolong Shen",
+        "Yuliang Wei"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) policies are commonly trained from dense robot demonstration trajectories, often collected through teleoperation, by sampling every recorded frame as if it provided equally useful supervision. We argue that this convention creates a temporal supervision imbalance: long low-change segments dominate the training stream, while manipulation-critical transitions such as ali"
+    },
+    {
+      "arxiv_id": "2605.13754",
+      "title": "Manipulation Planning for Construction Activities with Repetitive Tasks",
+      "authors": [
+        "Wangyi Liu",
+        "Dasharadhan Mahalingam",
+        "Fanru Gao",
+        "Ci-Jyun Liang",
+        "Nilanjan Chakraborty"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In this paper, we study the problem of manipulation skill acquisition for performing construction activities consisting of repetitive tasks (e.g., building a wall or installing ceiling tiles). Our approach involves setting up a simulated construction activity in a Virtual Reality (VR) environment, where the user can provide demonstrations of the object manipulation skills needed to perform the con"
+    },
+    {
+      "arxiv_id": "2605.13751",
+      "title": "Learning Responsibility-Attributed Adversarial Scenarios for Testing Autonomous Vehicles",
+      "authors": [
+        "Yizhuo Xiao",
+        "Haotian Yan",
+        "Ying Wang",
+        "Zhongpan Zhu",
+        "Yuxin Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Establishing trustworthy safety assurance for autonomous driving systems (ADSs) requires evidence that failures arise from avoidable system deficiencies rather than unavoidable traffic conflicts. Current adversarial simulation methods can efficiently expose collisions, but generally lack mechanisms to distinguish these fundamentally different failure modes. Here we present CARS (Context-Aware, Res"
+    },
+    {
+      "arxiv_id": "2605.13748",
+      "title": "TinySDP: Real Time Semidefinite Optimization for Certifiable and Agile Edge Robotics",
+      "authors": [
+        "Ishaan Mahajan",
+        "Jon Arrizabalaga",
+        "Andrea Grillo",
+        "Fausto Vega",
+        "James Anderson"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Semidefinite programming (SDP) provides a principled framework for convex relaxations of nonconvex geometric constraints in motion planning, yet existing solvers are too computationally expensive for real-time control, particularly on resource-constrained embedded systems. To address this gap, we introduce TinySDP, the first semidefinite programming solver designed for embedded systems, enabling r"
+    },
+    {
+      "arxiv_id": "2605.13741",
+      "title": "LEXI-SG: Monocular 3D Scene Graph Mapping with Room-Guided Feed-Forward Reconstruction",
+      "authors": [
+        "Christina Kassab",
+        "Hyeonjae Gil",
+        "Matías Mattamala",
+        "Ayoung Kim",
+        "Maurice Fallon"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Scene graphs are becoming a standard representation for robot navigation, providing hierarchical geometric and semantic scene understanding. However, most scene graph mapping methods rely on depth cameras or LiDAR sensors. In this work, we present LEXI-SG, the first dense monocular visual mapping system for open-vocabulary 3D scene graphs using only RGB camera input. Our approach exploits the sema"
+    },
+    {
+      "arxiv_id": "2605.13669",
+      "title": "Bounded-Input True Proportional Navigation for Impact-Time Control",
+      "authors": [
+        "Lohitvel Gopikannan",
+        "Shashi Ranjan Kumar",
+        "Abhinav Sinha"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper proposes a nonlinear guidance strategy capable of intercepting a constant-velocity, non-maneuvering target while strictly satisfying the prescribed bounds on the control input (commanded acceleration). Unlike conventional strategies that estimate time-to-go using linearization or small-angle approximations, the proposed strategy employs true proportional-navigation guidance (TPNG) as a "
+    },
+    {
+      "arxiv_id": "2605.13665",
+      "title": "Robot Squid Game: Quadrupedal Locomotion for Traversing Narrow Tunnels",
+      "authors": [
+        "Amir Hossain Raj",
+        "Dibyendu Das",
+        "Xuesu Xiao"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Quadruped robots demonstrate exceptional potential for navigating complex terrain in critical applications such as search and rescue missions and infrastructure inspection However autonomous traversal of confined 3D environments including tunnels caves and collapsed structures remains a significant challenge Existing methods often struggle with rigid gait patterns limited adaptability to diverse g"
+    },
+    {
+      "arxiv_id": "2605.13646",
+      "title": "Causality-Aware End-to-End Autonomous Driving via Ego-Centric Joint Scene Modeling",
+      "authors": [
+        "Seokha Moon",
+        "Minseung Lee",
+        "Joon Seo",
+        "Jinkyu Kim",
+        "Jungbeom Lee"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "End-to-end autonomous driving, which bypasses traditional modular pipelines by directly predicting future trajectories from sensor inputs, has recently achieved substantial progress. However, existing methods often overlook the causal inter-dependencies in ego-vehicle planning, ignoring the reciprocal relations between the ego vehicle and surrounding agents. This causal oversight leads to inconsis"
+    },
+    {
+      "arxiv_id": "2605.13632",
+      "title": "Guide, Think, Act: Interactive Embodied Reasoning in Vision-Language-Action Models",
+      "authors": [
+        "Yiran Ling",
+        "Qing Lian",
+        "Jinghang Li",
+        "Qing Jiang",
+        "Tianming Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In this paper, we propose GTA-VLA(Guide, Think, Act), an interactive Vision-Language-Action (VLA) framework that enables spatially steerable embodied reasoning by allowing users to guide robot policies with explicit visual cues. Existing VLA models learn a direct \"Sense-to-Act\" mapping from multimodal observations to robot actions. While effective within the training distribution, such tightly cou"
+    },
+    {
+      "arxiv_id": "2605.13613",
+      "title": "Design of Magnetic Continuum Robots with Tunable Force Response Using Rotational Ring Pairs",
+      "authors": [
+        "Alex Sayres",
+        "Giovanni Pittiglio"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In this paper, we discuss a novel continuum robot design that enables the online tuning of the magnetic response at its tip. The proposed method allows for the change of both effective magnetic direction and intensity, introducing steering DOF without the need to control the external fields. This is unattainable with classical designs, which rely on fixed internal magnetic content and steer solely"
+    },
+    {
+      "arxiv_id": "2605.13548",
+      "title": "AttenA+: Rectifying Action Inequality in Robotic Foundation Models",
+      "authors": [
+        "Daojie Peng",
+        "Fulong Ma",
+        "Jiahang Cao",
+        "Qiang Zhang",
+        "Xupeng Xie"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Existing robotic foundation models, while powerful, are predicated on an implicit assumption of temporal homogeneity: treating all actions as equally informative during optimization. This \"flat\" training paradigm, inherited from language modeling, remains indifferent to the underlying physical hierarchy of manipulation. In reality, robot trajectories are fundamentally heterogeneous, where low-velo"
+    },
+    {
+      "arxiv_id": "2605.13539",
+      "title": "Integration of an Agent Model into an Open Simulation Architecture for Scenario-Based Testing of Automated Vehicles",
+      "authors": [
+        "Christian Geller",
+        "Daniel Becker",
+        "Jobst Beckmann",
+        "Lutz Eckstein"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Simulative and scenario-based testing are crucial methods in the safety assurance for automated driving systems. To ensure that simulation results are reliable, the real world must be modeled with sufficient fidelity, including not only the static environment but also the surrounding traffic of a vehicle under test. Thus, the availability of traffic agent models is of common interest to model natu"
+    },
+    {
+      "arxiv_id": "2605.13525",
+      "title": "Beyond VMAF: Towards Application-Specific Metrics for Teleoperation Video",
+      "authors": [
+        "Ines Trautmannsheimer",
+        "Richard Grauberger",
+        "Frank Diermeyer"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Automated driving has made remarkable progress, yet situations still arise where human intervention is necessary. Teleoperation provides a scalable solution to address such cases, enabling remote operators to support vehicles without being physically present. In this context, video transmission forms the operator's primary source of situational awareness, making video quality a decisive factor for"
+    },
+    {
+      "arxiv_id": "2605.13500",
+      "title": "Uncertainty-Aware 3D Position Refinement for Multi-UAV Systems",
+      "authors": [
+        "Hosam Alamleh",
+        "Damir Pulatov"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Reliable real-time 3D localization is essential for multi-UAV navigation, collision avoidance, and coordinated flight, yet onboard estimates can degrade under GNSS multipath, non-line-of-sight reception, vertical drift, and intentional interference. This paper presents a decentralized, lightweight 3D position-refinement layer that improves robustness by fusing each Unmanned Aerial Vehicle (UAV)'s "
+    },
+    {
+      "arxiv_id": "2605.13452",
+      "title": "CUBic: Coordinated Unified Bimanual Perception and Control Framework",
+      "authors": [
+        "Xingyu Wang",
+        "Pengxiang Ding",
+        "Jingkai Xu",
+        "Donglin Wang",
+        "Zhaoxin Fan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Recent advances in visuomotor policy learning have enabled robots to perform control directly from visual inputs. Yet, extending such end-to-end learning from single-arm to bimanual manipulation remains challenging due to the need for both independent perception and coordinated interaction between arms. Existing methods typically favor one side -- either decoupling the two arms to avoid interferen"
+    },
+    {
+      "arxiv_id": "2605.13442",
+      "title": "Asymptotically Optimal Ergodic Coverage on Generalized Motion Fields",
+      "authors": [
+        "Christian Hughes",
+        "Yilang Liu",
+        "Yanis Lahrach",
+        "Julia Engdahl",
+        "Houston Warren"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Autonomous robotic exploration in remote and extreme environments allows scientists to model complex transport phenomena and collective behaviors described by continuously deforming flow fields. Although these environments are naturally modeled as time-varying domains, most adaptive exploration methods assume static environments and fail to provide adequate coverage or satisfy any formal guarantee"
+    },
+    {
+      "arxiv_id": "2605.13428",
+      "title": "SID: Sliding into Distribution for Robust Few-Demonstration Manipulation",
+      "authors": [
+        "Yicheng Ma",
+        "Wei Yu",
+        "Zhian Su",
+        "Xidan Zhang",
+        "Huixu Dong"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Generalizing robotic manipulation across object poses, viewpoints, and dynamic disturbances is difficult, especially with only a few demonstrations. End-to-end visuomotor policies are expressive but data-hungry, while planning and optimization satisfy explicit constraints but do not directly capture the interaction strategies demonstrated by humans. We propose Sliding into Distribution (SID), a st"
+    },
+    {
+      "arxiv_id": "2605.13403",
+      "title": "RotVLA: Rotational Latent Action for Vision-Language-Action Model",
+      "authors": [
+        "Qiwei Li",
+        "Xicheng Gong",
+        "Xinghang Li",
+        "Peiyan Li",
+        "Quanyun Zhou"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Latent Action Models (LAMs) have emerged as an effective paradigm for handling heterogeneous datasets during Vision-Language-Action (VLA) model pretraining, offering a unified action space across embodiments. However, existing LAMs often rely on discrete quantization encode and decode pipelines, which can lead to trivial frame reconstruction behavior, limited representational capacity, and a lack "
+    },
+    {
+      "arxiv_id": "2605.13401",
+      "title": "Trajectory-Level Data Augmentation for Offline Reinforcement Learning",
+      "authors": [
+        "Tobias Schmähling",
+        "Matthias Burkhardt",
+        "Tobias Windisch"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We propose a data augmentation method for offline reinforcement learning, motivated by active positioning problems. Particularly, our approach enables the training of off-policy models from a limited number of suboptimal trajectories. We introduce a trajectory-based augmentation technique that exploits task structure and the geometric relationship between rewards, value functions, and mathematical"
+    },
+    {
+      "arxiv_id": "2605.13382",
+      "title": "BlockVLA: Accelerating Autoregressive VLA via Block Diffusion Finetuning",
+      "authors": [
+        "Ruiheng Wang",
+        "Shuanghao Bai",
+        "Haoran Zhang",
+        "Badong Chen",
+        "Xiangyu Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "While autoregressive (AR) Vision-Language-Action (VLA) models have demonstrated formidable reasoning capabilities in robotic tasks, their sequential decoding process often incurs high inference latency and may amplify error accumulation during long-horizon execution. Discrete Diffusion Language Models (dLLMs) provide a promising alternative through parallel token refinement, but their practical de"
+    },
+    {
+      "arxiv_id": "2605.13380",
+      "title": "Exploring Human-Robot Collaboration: Analysis of Interaction Modalities in Challenging Tasks",
+      "authors": [
+        "Simone Arreghini",
+        "Cristina Iani",
+        "Alessandro Giusti",
+        "Valeria Villani",
+        "Lorenzo Sabattini"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This work compares three interaction modalities for human-robot collaboration: passive, reactive, and proactive. We studied 18 participants assembling a seven-layer colored tower from memory while using nearby and distant blocks. In the passive modality participants worked alone; in the reactive modality a mobile robot helped only upon request; in the proactive modality it initiated brick delivery"
+    },
+    {
+      "arxiv_id": "2605.13328",
+      "title": "What Limits Vision-and-Language Navigation ?",
+      "authors": [
+        "Yunheng Wang",
+        "Yuetong Fang",
+        "Taowen Wang",
+        "Lusong Li",
+        "Kun Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-and-Language Navigation (VLN) is a cornerstone of embodied intelligence. However, current agents often suffer from significant performance degradation when transitioning from simulation to real-world deployment, primarily due to perceptual instability (e.g., lighting variations and motion blur) and under-specified instructions. While existing methods attempt to bridge this gap by scaling up"
+    },
+    {
+      "arxiv_id": "2605.13321",
+      "title": "HCSG: Human-Centric Semantic-Geometric Reasoning for Vision-Language Navigation",
+      "authors": [
+        "Haoxuan Xu",
+        "Tianfu Li",
+        "Wenbo Chen",
+        "Yi Liu",
+        "Jin Wu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "VLN has achieved remarkable progress by scaling data and model capacity. However, the assumption of a static environment breaks down in real-world indoor scenarios, where robots inevitably encounter dynamic pedestrians. Existing human-aware approaches typically treat humans merely as moving obstacles based on implicit visual cues, lacking the explicit reasoning required to interpret human intentio"
+    },
+    {
+      "arxiv_id": "2605.13276",
+      "title": "D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models",
+      "authors": [
+        "Yucheng Guo",
+        "Yongjian Guo",
+        "Zhong Guan",
+        "Wen Huang",
+        "Haoran Sun"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "The rapid evolution of Embodied AI has enabled Vision-Language-Action (VLA) models to excel in multimodal perception and task execution. However, applying Reinforcement Learning (RL) to these massive models in large-scale distributed environments faces severe systemic bottlenecks, primarily due to the resource conflict between high-fidelity physical simulation and the intensive VRAM/bandwidth dema"
+    },
+    {
+      "arxiv_id": "2605.13266",
+      "title": "Galilean State Estimation for Inertial Navigation Systems with Unknown Time Delay",
+      "authors": [
+        "Giulio Delama",
+        "Martin Scheiber",
+        "Yixiao Ge",
+        "Tarek Hamel",
+        "Stephan Weiss"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Many Inertial Navigation Systems (INS) use Global Navigation Satellite System (GNSS) position as the primary measurement to drive filter performance and bound error growth. However, commercial-grade GNSS receivers introduce unknown measurement delays ranging from 50 ms to 300 ms depending on sensor quality and operating mode. Such time delays can significantly degrade INS performance unless they a"
+    },
+    {
+      "arxiv_id": "2605.13208",
+      "title": "Calibration-Free Gas Source Localization with Mobile Robots: Source Term Estimation Based on Concentration Measurement Ranking",
+      "authors": [
+        "Wanting Jin",
+        "Agatha Duranceau",
+        "İzzet Kağan Erünsal",
+        "Alcherio Martinoli"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Efficient Gas Source Localization (GSL) in real-world settings is crucial, especially in emergency scenarios. Mobile robots equipped with low-cost, in-situ gas sensors offer a safer alternative to human inspection in hazardous environments. Probabilistic algorithms enhance GSL efficiency with scattered gas measurements by comparing gas concentration measurements gathered by robots to physical disp"
+    },
+    {
+      "arxiv_id": "2605.13192",
+      "title": "Dynamics Computation of Soft-Rigid Hybrid-Link System and Its Application to Motion Analysis of an Athlete Wearing Sport Prosthesis",
+      "authors": [
+        "Sunghee Kim",
+        "Yuta Shimane",
+        "Taiki Ishigaki",
+        "Ko Yamamoto"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper presents a motion analysis framework for an athlete wearing sport-specific flexible prosthesis based on the soft-rigid hybrid-link system. Such a motion analysis is a challenging problem because we need to consider the interaction force between the rigid human skeleton system and a flexible prosthesis. However, most of human musculoskeletal models are based on the computation framework "
+    },
+    {
+      "arxiv_id": "2605.13152",
+      "title": "EvObj: Learning Evolving Object-centric Representations for 3D Instance Segmentation without Scene Supervision",
+      "authors": [
+        "Jiahao Chen",
+        "Zihui Zhang",
+        "Yafei Yang",
+        "Jinxi Li",
+        "Shenxing Wei"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We introduce EvObj for unsupervised 3D instance segmentation that bridges the geometric domain gap between synthetic pretraining data and real-world point clouds. Current methods suffer from structural discrepancies when transferring object priors from synthetic datasets (e.g., ShapeNet) to real scans (e.g., ScanNet), particularly due to morphological variations and occlusion artifacts. To address"
+    },
+    {
+      "arxiv_id": "2605.13131",
+      "title": "ERPPO: Entropy Regularization-based Proximal Policy Optimization",
+      "authors": [
+        "Changha Lee",
+        "Gyusang Cho"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Multi-Agent Proximal Policy Optimization (MAPPO) is a variant of the Proximal Policy Optimization (PPO) algorithm, specifically tailored for multi-agent reinforcement learning (MARL). MAPPO optimizes cooperative multi-agent settings by employing a centralized critic with decentralized actors. However, in case of multi-dimensional environment, MAPPO can not extract optimal policy due to non-station"
+    },
+    {
+      "arxiv_id": "2605.13125",
+      "title": "MoCCA: A Movable Circle Probability of Collision Approximation",
+      "authors": [
+        "Tobias Kern",
+        "Christian Birkner"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In automated driving, crash mitigation is crucial to ensure passenger safety. Accurate avoidance requires precise knowledge of the object's position and orientation. However, sensor noise and occlusions often result in tracking and prediction uncertainties. To account for these uncertainties, estimating the Probability of Collision (POC) is a critical requirement. While Monte Carlo sampling is a c"
+    },
+    {
+      "arxiv_id": "2605.13123",
+      "title": "Multi-Depth Uniform Coverage Path Planning for Unmanned Surface Vehicle Surveying",
+      "authors": [
+        "Maider Larrazabal",
+        "Tong Yang",
+        "Izaro Goienetxea",
+        "Jaime Valls Miro"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper introduces a novel automatic coverage path planning algorithm for bathymetry surveying with unmanned surface vehicles. The detection range of the mapping sensor employed - a multibeam echo sounder - is heavily influenced by local seafloor depths. Hence, a path designed to uniformly cover the sea surface does not guarantee uniform coverage of the seafloor. Yet this is currently the typic"
+    },
+    {
+      "arxiv_id": "2605.13119",
+      "title": "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models",
+      "authors": [
+        "Zixing Lei",
+        "Changxing Liu",
+        "Yichen Xiong",
+        "Minhao Xiong",
+        "Yuanzhuo Ding"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-language-action (VLA) models are effective robot action executors, but they remain limited on long-horizon tasks due to the dual burden of extended closed-loop planning and diverse physical operations. We therefore propose VLAs-as-Tools, a strategy that distributes this burden across a high-level vision language model (VLM) agent for temporal reasoning and a family of specialized VLA tools "
+    },
+    {
+      "arxiv_id": "2605.13117",
+      "title": "SECOND-Grasp: Semantic Contact-guided Dexterous Grasping",
+      "authors": [
+        "Han Yi Shin",
+        "Heeju Ko",
+        "Jaewon Mun",
+        "Qixing Huang",
+        "Jaehyeok Lee"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Achieving reliable robotic manipulation, such as dexterous grasping, requires a synergy between physically stable interactions and semantic task guidance, yet these objectives are often treated as separate, disjoint goals. In this paper, we investigate how to integrate dexterous grasping techniques, i.e., physically stable grasps for object lifting and language-guided grasp generation, to achieve "
+    },
+    {
+      "arxiv_id": "2605.13105",
+      "title": "What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models",
+      "authors": [
+        "Yuanfang Peng",
+        "Jingjing Fu",
+        "Chuheng Zhang",
+        "Li Zhao",
+        "Jiang Bian"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Reinforcement learning (RL) fine-tuning has shown promise for Vision-Language-Action (VLA) models in robotic manipulation, but deployment-time visual shifts pose practical challenges. A key difficulty is that standard task rewards supervise task success, but offer limited guidance on whether a visual change is task-irrelevant or changes the behavior required for manipulation. We propose PAIR-VLA ("
+    },
+    {
+      "arxiv_id": "2605.13094",
+      "title": "Identification of Non-Transversal Bifurcations of Linkages",
+      "authors": [
+        "Andreas Mueller",
+        "P. C. López Custodio",
+        "J. S. Dai"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "The local analysis is an established approach to the study of singularities and mobility of linkages. Key result of such analyses is a local picture of the finite motion through a configuration. This reveals the finite mobility at that point and the tangents to smooth motion curves. It does, however, not immediately allow to distinguish between motion branches that do not intersect transversally ("
+    },
+    {
+      "arxiv_id": "2605.13086",
+      "title": "Object Manipulation of the Variable Topology Truss system",
+      "authors": [
+        "Andrew Jang-Ho Bae",
+        "Myeongjin Choi",
+        "Haorui Li",
+        "Mark Yim",
+        "TaeWon Seo"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper presents an object manipulation strategy for the Variable Topology Truss (VTT) system, a truss robot that comprises actuated truss members connected by passive spherical joints. Although truss robots were originally proposed as rapidly deployable manipulators, manipulation strategy has not been studied thoroughly. To enable manipulation, we introduce a hybrid control framework that regu"
+    },
+    {
+      "arxiv_id": "2605.13083",
+      "title": "TouchAnything: A Dataset and Framework for Bimanual Tactile Estimation from Egocentric Video",
+      "authors": [
+        "Jianyi Zhou",
+        "Ziteng Gao",
+        "Feiyang Hong",
+        "Zirui Liu",
+        "Guannan Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Egocentric human video data, which captures rich human-environment interactions and can be collected at scale, has become a key driver of embodied intelligence research. However, existing egocentric datasets typically lack tactile sensing, a critical modality that provides direct cues about contact, force, and pressure in human-object interaction. Without such signals, models struggle to learn phy"
+    },
+    {
+      "arxiv_id": "2605.13067",
+      "title": "When Absolute State Fails: Evaluating Proprioceptive Encodings for Robust Manipulation",
+      "authors": [
+        "Maxime Alvarez",
+        "Ryo Watanabe",
+        "Paul Crook",
+        "Afshin Zeinaddini Meymand",
+        "Suvin Kurian"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "As end-to-end robotic policies are progressively deployed in the real world to solve real tasks, they face a gap between the training and inference conditions. Scaling the amount and diversity of the training data has shown some success in improving zero-shot generalization, yet robots still fail when faced with new, unseen test conditions. For instance, while robots with fixed frames of reference"
+    },
+    {
+      "arxiv_id": "2605.13058",
+      "title": "MUJICA: Multi-skill Unified Joint Integration of Control Architecture for Wheeled-Legged Robots",
+      "authors": [
+        "Yuqi Li",
+        "Peng Zhai",
+        "Yueqi Zhang",
+        "Xiaoyi Wei",
+        "Quancheng Qian"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Wheeled-legged robots hold promise for traversing complex terrains and offer superior mobility compared to legged robots. However, wheeled-legged robots must effectively balance both wheeled driving and legged control. Furthermore, due to noisy proprioceptive sensing and real-world motor constraints, realizing robust and adaptive locomotion at peak performance of motors remains challenging. We pro"
+    },
+    {
+      "arxiv_id": "2605.13031",
+      "title": "Relative Pose-Velocity Estimation Using Dual IMU Measurements and Relative Position Sensing",
+      "authors": [
+        "Alessandro Melis",
+        "Tarek Bouazza",
+        "Soulaimane Berkane",
+        "Tarek Hamel"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper addresses the problem of estimating the relative pose (position and orientation) and velocity of a vehicle with respect to a moving target, where both are equipped with Inertial Measurement Units (IMUs), assuming the availability of relative position or bearing measurements. The body-target relative dynamics are formulated on $\\mathbf{SE}_2(3)$ and recast into a linear time-varying (LTV"
+    },
+    {
+      "arxiv_id": "2605.13028",
+      "title": "Local Conformal Calibration of Dynamics Uncertainty from Semantic Images",
+      "authors": [
+        "Luís Marques",
+        "Dmitry Berenson"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We introduce Observation-aware Conformal Uncertainty Local-Calibration (OCULAR), a conformal prediction-based algorithm that uses perception information to provide uncertainty quantification guarantees for unseen test-time environments. While previous conformal approaches lack the ability to discriminate between state-action space regions leading to higher or lower model mismatch, and require envi"
+    },
+    {
+      "arxiv_id": "2605.13006",
+      "title": "Occlusion-Based Object Transportation Around Obstacles With a Swarm of Miniature Robots",
+      "authors": [
+        "Breno Cunha Queiroz",
+        "Daniel MacRae"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Swarm robotics utilises decentralised self-organising systems to form complex collective behaviours built from the bottom-up using individuals that have limited capabilities. Previous work has shown that simple occlusion-based strategies can be effective in using swarm robotics for the task of transporting objects to a goal position. However, this strategy requires a clear line-of-sight between th"
+    },
+    {
+      "arxiv_id": "2605.12974",
+      "title": "Distributionally Robust Safety Under Arbitrary Uncertainties: A Safety Filtering Approach",
+      "authors": [
+        "Daniel M. Cherenson",
+        "Haejoon Lee",
+        "Taekyung Kim",
+        "Dimitra Panagou"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In this work, we study how to ensure probabilistic safety for nonlinear systems under distributional ambiguity. Our approach builds on a backup-based safety filtering framework that switches between a high-performance nominal policy and a certified backup policy to ensure safety. To handle arbitrary uncertainties from ambiguous distributions, i.e., where the distribution is not of specific structu"
+    },
+    {
+      "arxiv_id": "2605.12897",
+      "title": "DynoJEPP: Joint Estimation, Prediction and Planning in Dynamic Environments",
+      "authors": [
+        "Mikolaj Kliniewski",
+        "Jesse Morris",
+        "Yiduo Wang",
+        "Ian R. Manchester",
+        "Viorela Ila"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "DynoJEPP is a factor-graph-based framework that jointly formulates and simultaneously optimizes estimation, prediction, and planning in dynamic environments. In conventional factor-graph-based approaches that jointly formulate estimation, prediction, and planning, information from prediction and planning feeds back into state estimation, yielding corrupted estimates, undesired behaviors, and unsaf"
+    },
+    {
+      "arxiv_id": "2605.12804",
+      "title": "BiPneu: Design and Control of a Bipolar-Pressure Pneumatic System for Soft Robots",
+      "authors": [
+        "Yu Mei",
+        "Xinyu Zhou",
+        "Vedant Naik",
+        "Alan Gao",
+        "Xiaobo Tan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Positive-negative pressure regulation is critical to soft robotic actuators, enabling large motion ranges and versatile actuation modes. However, achieving high-performance regulation across both pressure polarities remains challenging due to asymmetric inflation-deflation dynamics, valve nonlinearities, and switching-induced flow disturbances. This paper presents BiPneu, a scalable and cost-effic"
+    },
+    {
+      "arxiv_id": "2605.12790",
+      "title": "Few-Shot Physics-Informed Neural Network for Shape Reconstruction of Concentric-Tube Robots",
+      "authors": [
+        "Navid Feizi",
+        "Filipe C. Pedrosa",
+        "Rajni V. Patel",
+        "Jagadeesan Jayender"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Modeling concentric tube robots (CTRs) involves complex nonlinear continuum mechanics, and despite recent progress, physics-based models often lack an accurate representation of the experimental setups. To overcome these limitations, deep neural network-based models have been explored as alternatives with superior accuracy; however, they often overlook known mechanics, require large training datas"
+    },
+    {
+      "arxiv_id": "2605.12789",
+      "title": "Lifelong Learning in Vision-Language Models: Enhanced EWC with Cross-Modal Knowledge Retention",
+      "authors": [
+        "Hamza Ahmed Durrani",
+        "Rafay Suleman Durrani"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Large language-vision models (LVLMs) such as CLIP, Flamingo, and BLIP have revolutionized AI by enabling understanding across textual and visual modalities. These models excel at tasks like image captioning, visual question answering, and cross-modal retrieval. However, they face catastrophic forgetting when learning new tasks sequentially, particularly challenging in multi-modal settings where pr"
+    },
+    {
+      "arxiv_id": "2605.12786",
+      "title": "Emotional Expression in Low-Degrees-of-Freedom Robots: Assessing Perception with Reachy Mini",
+      "authors": [
+        "Amit Rogel",
+        "Elmira Yadollahi",
+        "Guy Laban"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Emotion expression is central to human--robot interaction, yet little is known about how people interpret affect on robots with sparse, non-anthropomorphic expressive capabilities. This study examined how people perceive emotional expressions displayed by Reachy Mini (Pollen Robotics and Hugging Face), a low-degree-of-freedom (low-DoF) robot with a constrained and distinctly non-human expressive r"
+    },
+    {
+      "arxiv_id": "2605.12771",
+      "title": "Adaptive Smooth Tchebycheff Attention for Multi-Objective Policy Optimization",
+      "authors": [
+        "Alejandro Murillo-Gonzalez",
+        "Mahmoud Ali",
+        "Lantao Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Multi-objective reinforcement learning in robotic domains requires balancing complex, non-convex trade-offs between conflicting objectives. While linear scalarization methods provide stability, they are theoretically incapable of recovering solutions within non-convex regions of the Pareto front. Conversely, static non-linear scalarizations (e.g., Tchebycheff) can theoretically access these region"
+    },
+    {
+      "arxiv_id": "2605.12735",
+      "title": "The Unified Autonomy Stack: Toward a Blueprint for Generalizable Robot Autonomy",
+      "authors": [
+        "Mihir Dharmadhikari",
+        "Nikhil Khedekar",
+        "Mihir Kulkarni",
+        "Morten Nissov",
+        "Martin Jacquet"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We introduce and open-source the Unified Autonomy Stack, a system-level solution that enables resilient autonomy across diverse aerial and ground robot morphologies. The architecture centers on three synergistic modules -- multi-modal perception, multi-behavior planning, and multi-layered safe navigation -- that together deliver comprehensive mission autonomy. The stack fuses data from LiDAR, rada"
+    },
+    {
+      "arxiv_id": "2605.12719",
+      "title": "A Five-Layer MLOps Architecture for Connected Automated Driving",
+      "authors": [
+        "Bastian Lampe",
+        "Lutz Eckstein"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "The continual assurance of safety and performance of automated driving systems (ADSs) poses significant challenges. ADSs operate in complex, dynamic, open-world environments allowing a wide range of scenarios, including ones that are rare or not foreseen during initial development. While the incorporation of artificial intelligence (AI) and machine learning (ML) technology allows ADSs to learn fro"
+    },
+    {
+      "arxiv_id": "2605.12710",
+      "title": "Belief-Space Residual Risk for Automated Driving under Localization Uncertainty",
+      "authors": [
+        "Nijinshan Karunainayagam",
+        "Nils Gehrke",
+        "Frank Diermeyer"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Residual risk metrics have recently been introduced to assess the safety implications of automated driving systems. Existing approaches typically assume a deterministic ego pose and concentrate mainly on perception errors related to surrounding objects and latency effects. In practice, however, automated vehicles operate under considerable localization uncertainty, especially in complex urban sett"
+    },
+    {
+      "arxiv_id": "2605.12689",
+      "title": "3D RL-DWA: A Hybrid Reinforcement Learning and Dynamic Window Approach for Goal-Directed Local Navigation in Multi-DoF Robots",
+      "authors": [
+        "Chiara Castellani",
+        "Enrico Turco",
+        "Domenico Prattichizzo"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In this paper, we present a novel hybrid approach that combines Reinforcement Learning (RL) with Dynamic Window Approach (DWA) for adaptive 3D local navigation of high-degree-of-freedom robotic systems. Our method leverages sparse point cloud data to dynamically adjust both the motion and the shape of a deformable microrobot, enabling the system to navigate toward a goal in complex, constrained en"
+    },
+    {
+      "arxiv_id": "2605.12674",
+      "title": "Revealing Interpretable Failure Modes of VLMs",
+      "authors": [
+        "Isha Chaudhary",
+        "Vedaant V Jain",
+        "Kavya Sachdeva",
+        "Sayan Ranu",
+        "Gagandeep Singh"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language Models (VLMs) are increasingly used in safety-critical applications because of their broad reasoning capabilities and ability to generalize with minimal task-specific engineering. Despite these advantages, they can exhibit catastrophic failures in specific real-world situations, constituting failure modes.   We introduce REVELIO, a framework for systematically uncovering interpreta"
+    },
+    {
+      "arxiv_id": "2605.12654",
+      "title": "COSMIC: Concurrent Optimization of Structure, Material, and Integrated Control for robotic systems",
+      "authors": [
+        "Qinsong Guo",
+        "Liwei Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Replicating and surpassing the autonomy of natural organisms remains a long-standing goal in robotics. Yet most robotic systems have their structure, materials, and control designed separately, in sharp contrast to the co-evolution in nature. This separation often leads to suboptimal designs, and we still have a limited understanding of the individual and collective contributions of these design e"
+    },
+    {
+      "arxiv_id": "2605.12628",
+      "title": "Multistep Belief Space Dynamics Learning For Risk-Aware Control",
+      "authors": [
+        "Jason Gibson",
+        "Bogdan Vlahov",
+        "Patrick Spieler",
+        "Evangelos A. Theodorou"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "As autonomous vehicles move from a simplified research setting to practical use, there exists a large gap between the dynamic behavior of a human driving and an autonomous system. Risk-aware behavior needs to naturally develop in order to scale to the demands of the real world. A major issue for risk-aware planning and control has been predicting how dynamical uncertainty evolves through time and "
+    },
+    {
+      "arxiv_id": "2605.12625",
+      "title": "Driving Intents Amplify Planning-Oriented Reinforcement Learning",
+      "authors": [
+        "Hengtong Lu",
+        "Victor Shea-Jay Huang",
+        "Chengmin Yang",
+        "Pengfei Jing",
+        "Jifeng Dai"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Continuous-action policies trained on a single demonstrated trajectory per scene suffer from mode collapse: samples cluster around the demonstrated maneuver and the policy cannot represent semantically distinct alternatives. Under preference-based evaluation, this caps best-of-N performance -- even oracle selection cannot recover what the sampling distribution does not contain. We introduce DIAL, "
+    },
+    {
+      "arxiv_id": "2605.12624",
+      "title": "MindVLA-U1: VLA Beats VA with Unified Streaming Architecture for Autonomous Driving",
+      "authors": [
+        "Yuzhou Huang",
+        "Benjin Zhu",
+        "Hengtong Lu",
+        "Victor Shea-Jay Huang",
+        "Haiming Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Autonomous driving has progressed from modular pipelines toward end-to-end unification, and Vision-Language-Action (VLA) models are a natural extension of this journey beyond Vision-to-Action (VA). In practice, driving VLAs have often trailed VA on planning quality, suggesting that the difficulty is not simply model scale but the interface through which semantic reasoning, temporal context, and co"
+    },
+    {
+      "arxiv_id": "2605.12622",
+      "title": "Action Emergence from Streaming Intent",
+      "authors": [
+        "Pengfei Jing",
+        "Victor Shea-Jay Huang",
+        "Hengtong Lu",
+        "Jifeng Dai",
+        "Xie Yan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We formalize action emergence as a target capability for end-to-end autonomous driving: the ability to generate physically feasible, semantically appropriate, and safety-compliant actions in arbitrary, long-tail traffic scenes through scene-conditioned reasoning rather than retrieval or interpolation of learned scene-action mappings. We show that previous paradigms cannot deliver action emergence:"
+    },
+    {
+      "arxiv_id": "2605.12561",
+      "title": "Learning When to Act: Communication-Efficient Reinforcement Learning via Run-Time Assurance",
+      "authors": [
+        "Adam Haroon",
+        "Erick J. Rodríguez-Seda",
+        "Cody Fleming",
+        "Tristan Schuler"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Safe reinforcement learning (RL) typically asks $\\textit{what}$ an agent should do. We ask $\\textit{when}$ it needs to act, and show that a single policy can jointly learn control inputs and communication-efficient timing decisions under a pointwise Lyapunov safety shield. We focus on stabilization around a known equilibrium, where CARE-based LQR backups, Lyapunov certificates, and classical Lyapu"
+    },
+    {
+      "arxiv_id": "2605.12347",
+      "title": "Real-Time Whole-Body Teleoperation of a Humanoid Robot Using IMU-Based Motion Capture with Sim2Sim and Sim2Real Validation",
+      "authors": [
+        "Hamza Ahmed Durrani",
+        "Suleman Khan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Stable, low-latency whole-body teleoperation of humanoid robots is an open research challenge, complicated by kinematic mismatches between human and robot morphologies, accumulated inertial sensor noise, non-trivial control latency, and persistent sim-to-real transfer gaps. This paper presents a complete real-time whole-body teleoperation system that maps human motion, recorded with a Virdyn IMU-b"
+    },
+    {
+      "arxiv_id": "2605.12297",
+      "title": "EgoEV-HandPose: Egocentric 3D Hand Pose Estimation and Gesture Recognition with Stereo Event Cameras",
+      "authors": [
+        "Luming Wang",
+        "Hao Shi",
+        "Jiajun Zhai",
+        "Kailun Yang",
+        "Kaiwei Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Egocentric 3D hand pose estimation and gesture recognition are essential for immersive augmented/virtual reality, human-computer interaction, and robotics. However, conventional frame-based cameras suffer from motion blur and limited dynamic range, while existing event-based methods are hindered by ego-motion interference, monocular depth ambiguity, and the lack of large-scale real-world stereo da"
+    },
+    {
+      "arxiv_id": "2605.12220",
+      "title": "TriBand-BEV: Real-Time LiDAR-Only 3D Pedestrian Detection via Height-Aware BEV and High-Resolution Feature Fusion",
+      "authors": [
+        "Mohammad Khoshkdahan",
+        "Alexey Vinel"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Safe autonomous agents and mobile robots need fast real time 3D perception, especially for vulnerable road users (VRUs) such as pedestrians. We introduce a new bird's eye view (BEV) encoding, which maps the full 3D LiDAR point cloud into a light-weight 2D BEV tensor with three height bands. We explicitly reformulate 3D detection as a 2D detection problem and then reconstruct 3D boxes from the BEV "
+    },
+    {
+      "arxiv_id": "2605.12182",
+      "title": "DexTwist: Dexterous Hand Retargeting for Twist Motion via Mixed Reality-based Teleoperation",
+      "authors": [
+        "Dongmyoung Lee",
+        "Chengxi Li",
+        "Dongheui Lee"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Dexterous teleoperation via Mixed Reality (MR)-based interfaces offers a scalable paradigm for transferring human manipulation skills to dexterous robot hands. However, conventional retargeting approaches that minimize kinematic dissimilarity (e.g., joint angle or fingertip position error) often fail in contact-rich rotational manipulation, such as cap opening, key turning, and bolt screwing. This"
+    },
+    {
+      "arxiv_id": "2605.12160",
+      "title": "Premover: Fast Vision-Language-Action Control by Acting Before Instructions Are Complete",
+      "authors": [
+        "Joonha Park",
+        "Jiseung Jeong",
+        "Taesik Gong"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) policies are typically evaluated as if the user had finished typing or speaking before the robot begins acting. In real deployment, however, users take several seconds to enter a request, leaving the policy idle for a substantial fraction of the interaction. We introduce Premover, a lightweight module that converts this idle window into useful precomputation. Premover "
+    },
+    {
+      "arxiv_id": "2605.12090",
+      "title": "World Action Models: The Next Frontier in Embodied AI",
+      "authors": [
+        "Siyin Wang",
+        "Junhao Shi",
+        "Zhaoyang Fu",
+        "Xinzhe He",
+        "Feihong Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) models have achieved strong semantic generalization for embodied policy learning, yet they learn reactive observation-to-action mappings without explicitly modeling how the physical world evolves under intervention. A growing body of work addresses this limitation by integrating world models, predictive models of environment dynamics, into the action generation pipelin"
+    },
+    {
+      "arxiv_id": "2605.12071",
+      "title": "Control of Fully Actuated Aerial Vehicles: A Comparison of Model-based and Sensor-based Dynamic Inversion",
+      "authors": [
+        "Ali Sidar Yilmaz",
+        "Buday Turan",
+        "Lukas Pries",
+        "Markus Ryll"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Fully actuated multirotor platforms decouple translational force generation from vehicle attitude, enabling independent control of position and orientation and shifting performance limitations from attitude authority to actuator dynamics and control effectiveness. This paper compares a model-based nonlinear dynamic inversion controller (geometric NDI) with a sensor-based incremental dynamic invers"
+    },
+    {
+      "arxiv_id": "2605.12059",
+      "title": "RoboBlockly Studio: Conversational Block Programming with Embodied Robot Feedback for Computational Thinking",
+      "authors": [
+        "Leyi Li",
+        "Chenyu Du",
+        "Jiafei Sun",
+        "Erick Purwanto",
+        "Qing Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Computational thinking (CT) is increasingly promoted as a core literacy, yet learners and teachers face challenges in connecting abstract program logic to meaningful outcomes. We design and evaluate RoboBlockly Studio, an integrated interactive system that combines block-based programming, a conversational AI teaching agent, and embodied robot execution. RoboBlockly Studio creates a tight iterativ"
+    },
+    {
+      "arxiv_id": "2605.12053",
+      "title": "Closing the Motion Execution Gap: From Semantic Motion Task Constraints to Kinematic Control",
+      "authors": [
+        "Simon Stelter",
+        "Vanessa Hassouna",
+        "Malte Huerkamp",
+        "Michael Beetz"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper addresses the Motion Execution Gap, the disconnect between high-level symbolic task descriptions using semantic constraints and executable robot motions. Motion Statecharts are introduced as an executable symbolic representation for complex motions. They allow the arbitrary arrangement of motion constraints, monitors or nested statecharts in parallel and sequence. World-centric motion s"
+    },
+    {
+      "arxiv_id": "2605.11972",
+      "title": "Cooperative Robotics Reinforced by Collective Perception for Traffic Moderation",
+      "authors": [
+        "Mohammad Khoshkdahan",
+        "John Pravin Arockiasamy",
+        "Andy Flores Comeca",
+        "Alexey Vinel"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Collisions at non-line-of-sight (NLOS) intersections remain a major safety concern because drivers have limited visibility of approaching traffic. V2X based warnings can reduce these risks, yet many vehicles are not equipped with V2X and drivers may ignore in vehicle alerts. Collective perception (CP) can compensate for low V2X penetration by extending the awareness of connected vehicles, but it c"
+    },
+    {
+      "arxiv_id": "2605.11951",
+      "title": "From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation",
+      "authors": [
+        "Sheng Xu",
+        "Ruixing Jin",
+        "Huayi Zhou",
+        "Bo Yue",
+        "Guanren Qiao"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Although robotic manipulation has made significant progress, reliable execution remains challenging because task failures are inevitable in dynamic and unstructured environments. To handle such failures, existing frameworks typically follow a stepwise detect-reason-recover pipeline, which often incurs high latency and limited robustness due to delayed reasoning and reactive planning. Inspired by t"
+    },
+    {
+      "arxiv_id": "2605.11859",
+      "title": "EvoNav: Evolutionary Reward Function Design for Robot Navigation with Large Language Models",
+      "authors": [
+        "Zhikai Zhao",
+        "Chuanbo Hua",
+        "Federico Berto",
+        "Zihan Ma",
+        "Kanghoon Lee"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robot navigation is a crucial task with applications to social robots in dynamic human environments. While Reinforcement Learning (RL) has shown great promise for this problem, the policy quality is highly sensitive to the specification of reward functions. Hand-crafted rewards require substantial domain expertise and embed inductive biases that are difficult to audit or adapt, limiting their effe"
+    },
+    {
+      "arxiv_id": "2605.11832",
+      "title": "Learning Action Manifold with Multi-view Latent Priors for Robotic Manipulation",
+      "authors": [
+        "Junjin Xiao",
+        "Dongyang Li",
+        "Yandan Yang",
+        "Shuang Zeng",
+        "Tong Lin"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper tackles spatial perception and manipulation challenges in Vision-Language-Action (VLA) models. To address depth ambiguity from monocular input, we leverage a pre-trained multi-view diffusion model to synthesize latent novel views and propose a Geometry-Guided Gated Transformer (G3T) that aligns multi-view features under 3D geometric guidance while adaptively filtering occlusion noise. T"
+    },
+    {
+      "arxiv_id": "2605.11825",
+      "title": "Mapping Embodied Affective Touch Strategies on a Humanoid Robot",
+      "authors": [
+        "Qiaoqiao Ren",
+        "Omar Eldardeer",
+        "Francesca Cocchella",
+        "Rea Francesco",
+        "Alessandra Sciutti"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Affective touch in human-robot interaction is shaped not only by emotional intent, but also by robot embodiment, including touch location, physical constraints, and perceived agency or social role. Existing HRI studies typically focus on one or two isolated body parts, limiting understanding of how affective touch generalises across the full humanoid body. We present a study with 32 participants i"
+    },
+    {
+      "arxiv_id": "2605.11817",
+      "title": "See What Matters: Differentiable Grid Sample Pruning for Generalizable Vision-Language-Action Model",
+      "authors": [
+        "Yixu Feng",
+        "Zinan Zhao",
+        "Yanxiang Ma",
+        "Chenghao Xia",
+        "Chengbin Du"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) models have shown remarkable promise in robotics manipulation, yet their high computational cost hinders real-time deployment. Existing token pruning methods suffer from a fundamental trade-off: aggressive compression using pruning inevitably discards critical geometric details like contact points, leading to severe performance degradation. This forces a compromise, li"
+    },
+    {
+      "arxiv_id": "2605.11762",
+      "title": "NavOL: Navigation Policy with Online Imitation Learning",
+      "authors": [
+        "Xiaofei Wei",
+        "Chun Gu",
+        "Li Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Learning robust navigation policies remains a core challenge in robotics. Offline imitation learning suffers from distribution shift and compounding errors at rollout, while reinforcement learning requires reward engineering and learns inefficiently. In this paper, we propose NavOL, an online imitation learning paradigm that interacts with a simulator and updates itself using expert demonstrations"
+    },
+    {
+      "arxiv_id": "2605.11750",
+      "title": "DreamAvoid: Critical-Phase Test-Time Dreaming to Avoid Failures in VLA Policies",
+      "authors": [
+        "Xianzhe Fan",
+        "Yuxiang Lu",
+        "Shenyuan Gao",
+        "Xiaoyang Wu",
+        "Ruihua Han"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) models are often brittle in fine-grained manipulation, where minor action errors during the critical phases can rapidly escalate into irrecoverable failures. Since existing VLA models rely predominantly on successful demonstrations for training, they lack an explicit awareness of failure during these critical phases. To address this, we propose DreamAvoid, a critical-p"
+    },
+    {
+      "arxiv_id": "2605.11714",
+      "title": "Introducing Environmental Constraints to Grasping Strategies for Paper-Like Flexible Materials Using a Soft Gripper",
+      "authors": [
+        "Yi Dong",
+        "Yang Li",
+        "Jinjun Duan",
+        "Zhendong Dai"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robotic manipulation of flexible objects is widely required in both industrial and service applications. Among such objects, paper-like materials exhibit distinct mechanical characteristics compared to cloth, being more sensitive to compressive stress, where minor variations in physical properties can significantly affect grasping. This study systematically investigates grasping strategies for pap"
+    },
+    {
+      "arxiv_id": "2605.11697",
+      "title": "Rainbow Deep Q-Learning with Kinematics-Aware Design for Cooperative Delta and 3-RRS Parallel Robot Insertion",
+      "authors": [
+        "Hassen Nigatu",
+        "Gaokun Shi",
+        "Jituo Li",
+        "Wang Jin",
+        "Lu Guodong"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper presents a kinematics-aware deep reinforcement learning framework based on Rainbow Deep Q-Networks (DQN) for cooperative peg-in-hole manipulation by a Delta parallel robot and a 3-RRS (Revolute--Revolute--Spherical) parallel manipulator. A key contribution is the integration of a geometric design-optimization stage that precedes learning: the 3-RRS geometry is tuned to maximize the sing"
+    },
+    {
+      "arxiv_id": "2605.11674",
+      "title": "A Proprioceptive-Only Benchmark for Quadruped State Estimation: ATE, RPE, and Runtime Trade-offs Between Filters and Smoothers",
+      "authors": [
+        "Ylenia Nisticò",
+        "João Carlos Virgolino Soares",
+        "Joan Solà",
+        "Claudio Semini"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We compare three state-of-the-art proprioceptive state estimators for quadruped robots: MUSE [1], the Invariant Extended Kalman Filter (IEKF) [2], and the Invariant Smoother (IS) [3], on the CYN-1 sequence of the GrandTour Dataset [4]. Our goal is to give practitioners clear guidance on accuracy and computation time: we report long-term accuracy (Absolute Trajectory Error, ATE), short-term accurac"
+    },
+    {
+      "arxiv_id": "2605.11665",
+      "title": "Nautilus: From One Prompt to Plug-and-Play Robot Learning",
+      "authors": [
+        "Yufeng Jin",
+        "Jianfei Guo",
+        "Xiaogang Jia",
+        "Yu Deng",
+        "Zechu Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robot learning research is fragmented across policy families, benchmark suites, and real robots; each implementation is entangled with the others in a complex combination matrix, making it an engineering nightmare to port any single element. General-purpose coding agents may occasionally bridge specific setups, but cannot close this gap at scale because they lack the procedural priors and validati"
+    },
+    {
+      "arxiv_id": "2605.11654",
+      "title": "Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery",
+      "authors": [
+        "Chi-Nguyen Tran",
+        "Dao Sy Duy Minh",
+        "Huynh Trung Kiet",
+        "Nguyen Lam Phu Quy",
+        "Phu-Hoa Pham"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Cross-view geo-localization (CVGL), which matches an oblique drone view to a geo-referenced satellite tile, has emerged as a key alternative for autonomous drone navigation when GNSS signals are jammed, spoofed, or unavailable. Despite strong recent progress, three limitations persist: (1) global-descriptor designs compress the patch grid into a single vector without separating layout from texture"
+    },
+    {
+      "arxiv_id": "2605.11618",
+      "title": "Sampling-Based Follow-the-Leader Motion Planning for Manipulator-Mounted Continuum Robots",
+      "authors": [
+        "Chengnan Shentu",
+        "Nicholas Baldassini",
+        "Oluwagbotemi D. Iseoluwa",
+        "Radian Gondokaryono",
+        "Jessica Burgner-Kahrs"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Follow-the-leader (FTL) motion exploits the unique morphology of continuum robots (CRs) to navigate confined spaces by having the body retrace the path of the tip. While extensively studied, existing FTL methods typically assume a fixed base or a single degree-of-freedom insertion mechanism, limiting their applicability to practical systems in which CRs are mounted on robotic manipulators with ful"
+    },
+    {
+      "arxiv_id": "2605.11564",
+      "title": "RIO: Flexible Real-Time Robot I/O for Cross-Embodiment Robot Learning",
+      "authors": [
+        "Pablo Ortega-Kral",
+        "Eliot Xing",
+        "Arthur Bucker",
+        "Vernon Luk",
+        "Junseo Kim"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Despite recent efforts to collect multi-task, multi-embodiment datasets, to design recipes for training Vision-Language-Action models (VLAs), and to showcase these models on different robot platforms, generalist cross-embodiment robot capabilities remains a largely elusive ideal. Progress is limited by fragmented infrastructure: most robot code is highly specific to the exact setup the user decide"
+    },
+    {
+      "arxiv_id": "2605.11534",
+      "title": "PRISM: : Planning and Reasoning with Intent in Simulated Embodied Environments",
+      "authors": [
+        "Yunn Kang Lim",
+        "Pengzhan Sun",
+        "Ziyi Bai",
+        "Xun Xu",
+        "Angela Yao"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "When an LLM-based embodied agent fails at a household task, the culprit could be misidentified objects, forgotten sub-goals, or poor action sequencing -- yet existing benchmarks report only a single success rate, making it impossible to tell which cognitive module is responsible. We present PRISM, a diagnostic benchmark that reframes this problem: rather than asking only \\textit{did the agent succ"
+    },
+    {
+      "arxiv_id": "2605.11485",
+      "title": "Coordinated Diffusion: Generating Multi-Agent Behavior Without Multi-Agent Demonstrations",
+      "authors": [
+        "Lasse Peters",
+        "Laura Ferranti",
+        "Javier Alonso-Mora",
+        "Andrea Bajcsy"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Imitation learning powered by generative models has proven effective for modeling complex single-agent behaviors. However, teaching multi-agent systems, like multiple arms or vehicles, to coordinate through imitation learning is hindered by a fundamental data bottleneck: as the joint state-action space grows exponentially with the number of agents, collecting a sufficient amount of coordinated mul"
+    },
+    {
+      "arxiv_id": "2605.11479",
+      "title": "Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation",
+      "authors": [
+        "Hao Wang",
+        "Joshua Bowden",
+        "Colton Crosby",
+        "Somil Bansal"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Policy evaluation is a fundamental component of the development and deployment pipeline for robotic policies. In modern manipulation systems, this problem is particularly challenging: rewards are often sparse, task progression of evaluation rollouts are often non-monotonic as the policies exhibit recovery behaviors, and evaluation rollouts are necessarily of finite length. This finite length intro"
+    },
+    {
+      "arxiv_id": "2605.11473",
+      "title": "TOPPO: Rethinking PPO for Multi-Task Reinforcement Learning with Critic Balancing",
+      "authors": [
+        "Yuanpeng Li",
+        "Gefei Lin",
+        "Annie Qu",
+        "Rui Miao"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Soft Actor-Critic (SAC) and its variants dominate Multi-Task Reinforcement Learning (MTRL) due to their off-policy sample efficiency, while on-policy methods such as Proximal Policy Optimization (PPO) remain underexplored. We diagnose that PPO in MTRL suffers from a previously overlooked issue: critic-side gradient ill-conditioning, which may cause tail tasks to stall while easy tasks dominate the"
+    },
+    {
+      "arxiv_id": "2605.11459",
+      "title": "Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models",
+      "authors": [
+        "Yanyan Zhang",
+        "Chaoda Song",
+        "Vikash Singh",
+        "Xinpeng Li",
+        "Kai Ye"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) models achieve remarkable flexibility and generalization beyond classical control paradigms. However, most prevailing VLAs are trained under a single-frame observation paradigm, which leaves them structurally blind to temporal dynamics. Consequently, these models degrade severely in non-stationary scenarios, even when trained or finetuned on dynamic datasets. Existing "
+    },
+    {
+      "arxiv_id": "2605.11387",
+      "title": "Behavioral Mode Discovery for Fine-tuning Multimodal Generative Policies",
+      "authors": [
+        "Alberta Longhini",
+        "David Emukpere",
+        "Jean-Michel Renders",
+        "Seungsu Kim"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We address the problem of fine-tuning pre-trained generative policies with reinforcement learning (RL) while preserving the multimodality of their action distributions. Existing methods for RL fine-tuning of generative policies (e.g., diffusion policies) improve task performance but often collapse diverse behaviors into a single reward-maximizing mode. To mitigate this issue, we propose an unsuper"
+    },
+    {
+      "arxiv_id": "2605.11385",
+      "title": "JACoP: Joint Alignment for Compliant Multi-Agent Prediction",
+      "authors": [
+        "Qingze Liu",
+        "Alen Mrdovic",
+        "Danrui Li",
+        "Mathew Schwartz",
+        "Sejong Yoon"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Stochastic Human Trajectory Prediction (HTP) using generative modeling has emerged as a significant area of research. Although state-of-the-art models excel in optimizing the accuracy of individual agents, they often struggle to generate predictions that are collectively compliant, leading to output trajectories marred by social collisions and environmental violations, thus rendering them impracti"
+    },
+    {
+      "arxiv_id": "2605.11381",
+      "title": "Kairos: A Scalable Serving System for Physical AI",
+      "authors": [
+        "Yinwei Dai",
+        "Ganesh Ananthanarayanan",
+        "Landon Cox",
+        "Xenofon Foukas",
+        "Bozidar Radunovic"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Physical AI is experiencing rapid growth with frontier foundation models increasing its capabilities across general environments. Physical AI tasks are characterized by inference properties that are markedly different from digital AI. They consist of multiple rounds of inference and action execution, generating a chunk of actions in each inference round, and asynchronously interleaving inference a"
+    },
+    {
+      "arxiv_id": "2605.11296",
+      "title": "Computational Design of a Low-Visibility UAV Using a Human-Aligned Perceptual Metric",
+      "authors": [
+        "Jingxian Wang",
+        "Chen Yu",
+        "David Matthews",
+        "Emma Alexander",
+        "Sam Kriegman"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We introduce Phantom Twist, a type of single-propeller UAV designed to achieve low visibility through high-speed spinning and the exploitation of motion blur. We develop a two-stage automated design pipeline that optimizes the placement of functional components including batteries, control PCB, motor-propeller assembly, and counterweights. The pipeline minimizes visibility as measured by a human-a"
+    },
+    {
+      "arxiv_id": "2605.11210",
+      "title": "Distributed Pose Graph Optimization via Continuous Riemannian Dynamics",
+      "authors": [
+        "Jaeho Shin",
+        "Maani Ghaffari",
+        "Yulun Tian"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We present a framework for distributed Pose Graph Optimization (PGO) by formulating the problem as a second-order continuous-time dynamical system evolving on Lie groups. By modeling pose variables as massive particles subject to damping, the equilibrium points of the resulting Riemannian dynamics coincide with first-order critical points of the original PGO problem. Using the governing damped Eul"
+    },
+    {
+      "arxiv_id": "2605.11151",
+      "title": "RankQ: Offline-to-Online Reinforcement Learning via Self-Supervised Action Ranking",
+      "authors": [
+        "Andrew Choi",
+        "Wei Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Offline-to-online reinforcement learning (RL) improves sample efficiency by leveraging pre-collected datasets prior to online interaction. A key challenge, however, is learning an accurate critic in large state--action spaces with limited dataset coverage. To mitigate harmful updates from value overestimation, prior methods impose pessimism by down-weighting out-of-distribution (OOD) actions relat"
+    },
+    {
+      "arxiv_id": "2605.11144",
+      "title": "Forecast-aware Gaussian Splatting for Predictive 3D Representation in Language-Guided Pick-and-Place Manipulation",
+      "authors": [
+        "Kaixin Jia",
+        "Jiacheng Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We introduce Forecast-aware Gaussian Splatting (Forecast-GS), a predictive 3D representation framework for language-conditioned robotic manipulation. While recent manipulation systems have made progress by grounding language instructions into robot affordances, value maps, or relational keypoint constraints, they usually reason over the current scene and do not explicitly model the task-completed "
+    },
+    {
+      "arxiv_id": "2605.11119",
+      "title": "ASIP-Planner: Adaptive Planning for UAV Surface Inspection in Partially Known Indoor Environments",
+      "authors": [
+        "Hanyu Jin",
+        "Zhefan Xu",
+        "Haoyu Shen",
+        "Xinming Han",
+        "Kanlong Ye"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Indoor infrastructure inspection, such as tunnels and industrial facilities, requires systematic surface coverage to ensure that all inspection targets are properly observed. Unmanned Aerial Vehicles (UAVs) offer an alternative to manual inspection by conducting map-guided surface inspection using prior structural models. However, in practice, indoor inspection often relies on floorplan-derived re"
+    },
+    {
+      "arxiv_id": "2605.11114",
+      "title": "SEVO: Semantic-Enhanced Virtual Observation for Robust VLA Manipulation via Active Illumination and Data-Centric Collection",
+      "authors": [
+        "Tianchonghui Fang",
+        "Yuan Zhuang",
+        "Fei Miao"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) and imitation-learning policies trained via community toolchains on low-cost hardware frequently fail when deployed outside the training environment. Existing evaluations, including the original ACT and SmolVLA benchmarks, demonstrate high success rates under controlled, fixed backgrounds, yet community practitioners report near-zero transfer to new environments. We pr"
+    },
+    {
+      "arxiv_id": "2605.11048",
+      "title": "ForceFlow: Learning to Feel and Act via Contact-Driven Flow Matching",
+      "authors": [
+        "Shuoheng Zhang",
+        "Yifu Yuan",
+        "Hongyao Tang",
+        "Yan Zheng",
+        "Qiaojun Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Existing imitation learning methods enable robots to interact autonomously with the physical environment. However, contact-rich manipulation tasks remain a significant challenge due to complex contact dynamics that demand high-precision force feedback and control. Although recent efforts have attempted to integrate force/torque sensing into policies, how to build a simple yet effective framework t"
+    },
+    {
+      "arxiv_id": "2605.11020",
+      "title": "Trust Region Inverse Reinforcement Learning: Explicit Dual Ascent using Local Policy Updates",
+      "authors": [
+        "Anish Diwan",
+        "Davide Tateo",
+        "Christopher E. Mower",
+        "Haitham Bou-Ammar",
+        "Jan Peters"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Inverse reinforcement learning (IRL) is typically formulated as maximizing entropy subject to matching the distribution of expert trajectories. Classical (dual-ascent) IRL guarantees monotonic performance improvement but requires fully solving an RL problem each iteration to compute dual gradients. More recent adversarial methods avoid this cost at the expense of stability and monotonic dual impro"
+    },
+    {
+      "arxiv_id": "2605.11009",
+      "title": "ACSAC: Adaptive Chunk Size Actor-Critic with Causal Transformer Q-Network",
+      "authors": [
+        "Qian Chen",
+        "Junqiao Zhao",
+        "Hongtu Zhou",
+        "Hang Yu",
+        "Yanping Zhao"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Long-horizon, sparse-reward tasks pose a fundamental challenge for reinforcement learning, since single-step TD learning suffers from bootstrapping error accumulation across successive Bellman updates. Actor-critic methods with action chunking address this by operating over temporally extended actions, which reduce the effective horizon, enable fast value backups, and support temporally consistent"
+    },
+    {
+      "arxiv_id": "2605.10993",
+      "title": "ECHO: Continuous Hierarchical Memory for Vision-Language-Action Models",
+      "authors": [
+        "Yanbin Hu",
+        "Jin Cui",
+        "Jiayi Lu",
+        "Ruixuan Yang",
+        "Jun Ye"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Memory capacity is a critical factor determining the performance of Vision-Language-Action (VLA) models in long-horizon manipulation tasks. Existing memory-augmented architectures primarily rely on linear or flat storage, lacking structural priors for manipulation categories and hierarchical organization. This deficiency hinders efficient experience retrieval and limits generalization to unseen lo"
+    },
+    {
+      "arxiv_id": "2605.10942",
+      "title": "HarmoWAM: Harmonizing Generalizable and Precise Manipulation via Adaptive World Action Models",
+      "authors": [
+        "Qiuxuan Feng",
+        "Jiale Yu",
+        "Jiaming Liu",
+        "Yueru Jia",
+        "Zhuangzhe Wu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "World Action Models (WAMs) have emerged as a promising paradigm for robot control by modeling physical dynamics. Current WAMs generally follow two paradigms: the \"Imagine-then-Execute\" approach, which uses video prediction to infer actions via inverse dynamics, and the \"Joint Modeling\" approach, which jointly models actions and video representations. Based on systematic experiments, we observe a f"
+    },
+    {
+      "arxiv_id": "2605.10934",
+      "title": "Variational Inference for Lévy Process-Driven SDEs via Neural Tilting",
+      "authors": [
+        "Yaman Kindap",
+        "Manfred Opper",
+        "Benjamin Dupuis",
+        "Umut Simsekli",
+        "Tolga Birdal"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Modelling extreme events and heavy-tailed phenomena is central to building reliable predictive systems in domains such as finance, climate science, and safety-critical AI. While Lévy processes provide a natural mathematical framework for capturing jumps and heavy tails, Bayesian inference for Lévy-driven stochastic differential equations (SDEs) remains intractable with existing methods: Monte Carl"
+    },
+    {
+      "arxiv_id": "2605.10925",
+      "title": "PriorVLA: Prior-Preserving Adaptation for Vision-Language-Action Models",
+      "authors": [
+        "Xinyu Guo",
+        "Bin Xie",
+        "Wei Chai",
+        "Xianchi Deng",
+        "Tiancai Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Large-scale pretraining has made Vision-Language-Action (VLA) models promising foundations for generalist robot manipulation, yet adapting them to downstream tasks remains necessary. However, the common practice of full fine-tuning treats pretraining as initialization and can shift broad priors toward narrow training-distribution patterns. We propose PriorVLA, a novel framework that preserves pret"
+    },
+    {
+      "arxiv_id": "2605.10921",
+      "title": "RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark",
+      "authors": [
+        "Huashuo Lei",
+        "Wenxuan Song",
+        "Huarui Zhang",
+        "Jieyuan Pei",
+        "Jiayi Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Memory is a critical component of robotic intelligence, as robots must rely on past observations and actions to accomplish long-horizon tasks in partially observable environments. However, existing robotic memory benchmarks still lack multimodal annotations for memory formation, provide limited task coverage and structural complexity, and remain restricted to simulation without real-world evaluati"
+    },
+    {
+      "arxiv_id": "2605.10917",
+      "title": "Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges",
+      "authors": [
+        "Usman A. Khan",
+        "Joseph W. Durham"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We consider anonymous multi-agent path finding (MAPF) where a set of robots is tasked to travel to a set of targets on a finite, connected graph. We show that MAPF can be cast as a special class of multi-marginal optimal transport (MMOT) problems with an underlying Markovian structure, under which the exponentially large MMOT collapses to a linear program (LP) polynomial in size. Focusing on the a"
+    },
+    {
+      "arxiv_id": "2605.10904",
+      "title": "MDrive: Benchmarking Closed-Loop Cooperative Driving for End-to-End Multi-agent Systems",
+      "authors": [
+        "Marco Coscoy",
+        "Zewei Zhou",
+        "Seth Z. Zhao",
+        "Henry Wei",
+        "Angela Magtoto"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vehicle-to-Everything (V2X) communication has emerged as a promising paradigm for autonomous driving, enabling connected agents to share complementary perception information and negotiate with each other to benefit the final planning. Existing V2X benchmarks, however, fall short in two ways: (i) open-loop evaluations fail to capture the inherently closed-loop nature of driving, leading to evaluati"
+    },
+    {
+      "arxiv_id": "2605.10903",
+      "title": "CapVector: Learning Transferable Capability Vectors in Parametric Space for Vision-Language-Action Models",
+      "authors": [
+        "Wenxuan Song",
+        "Han Zhao",
+        "Fuhao Li",
+        "Ziyang Zhou",
+        "Xi Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper proposes a novel approach to address the challenge that pretrained VLA models often fail to effectively improve performance and reduce adaptation costs during standard supervised finetuning (SFT). Some advanced finetuning methods with auxiliary training objectives can improve performance and reduce the number of convergence steps. However, they typically incur significant computational "
+    },
+    {
+      "arxiv_id": "2605.10880",
+      "title": "Safe Aerial 3D Path Planning for Autonomous UAVs using Magnetic Potential Fields",
+      "authors": [
+        "Haechan Mark Bong",
+        "Giovanni Beltrame"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Safe autonomous Uncrewed Aerial Vehicle (UAV) navigation in urban environments requires real-time path planning that avoids obstacles. MaxConvNet is a potential-field planner that leverages properties of Maxwell's equations to generate a path to the goal without local minima. We extend the 2D MaxConvNet magnetic field planner to 3D, using a convolutional autoencoder to predict obstacle-aware poten"
+    },
+    {
+      "arxiv_id": "2605.10858",
+      "title": "Is Your Driving World Model an All-Around Player?",
+      "authors": [
+        "Lingdong Kong",
+        "Ao Liang",
+        "Tianyi Yan",
+        "Hongsi Liu",
+        "Wesley Yang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Today's driving world models can generate remarkably realistic dash-cam videos, yet no single model excels universally. Some generate photorealistic textures but violate basic physics; others maintain geometric consistency but fail when subjected to closed-loop planning. This disconnect exposes a critical gap: the field evaluates how real generated worlds appear, but rarely whether they behave rea"
+    },
+    {
+      "arxiv_id": "2605.10821",
+      "title": "Unified Noise Steering for Efficient Human-Guided VLA Adaptation",
+      "authors": [
+        "Junjie Lu",
+        "Xinyao Qin",
+        "Yuhua Jiang",
+        "Kaixin Wang",
+        "Chuheng Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Diffusion-based vision-language-action (VLA) models have emerged as strong priors for robotic manipulation, yet adapting them to real-world distributions remains challenging. In particular, on-robot reinforcement learning (RL) is expensive and time-consuming, so effective adaptation depends on efficient policy improvement within a limited budget of real-world interactions. Noise-space RL lowers th"
+    },
+    {
+      "arxiv_id": "2605.10819",
+      "title": "ALAM: Algebraically Consistent Latent Action Model for Vision-Language-Action Models",
+      "authors": [
+        "Zuojin Tang",
+        "Haoyun Liu",
+        "Xinyuan Chang",
+        "Changjie Wu",
+        "Dongjie Huo"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-language-action (VLA) models remain constrained by the scarcity of action-labeled robot data, whereas action-free videos provide abundant evidence of how the physical world changes. Latent action models offer a promising way to extract such priors from videos, but reconstruction-trained latent codes are not necessarily suitable for policy generation: they may predict future observations whi"
+    },
+    {
+      "arxiv_id": "2605.10760",
+      "title": "MAGS-SLAM: Monocular Multi-Agent Gaussian Splatting SLAM for Geometrically and Photometrically Consistent Reconstruction",
+      "authors": [
+        "Zhihao Cao",
+        "Qi Shao",
+        "Shuhao Zhai",
+        "Jing Zhang",
+        "Anh Nguyen"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Collaborative photorealistic 3D reconstruction from multiple agents enables rapid large-scale scene capture for virtual production and cooperative multi-robot exploration. While recent 3D Gaussian Splatting (3DGS) SLAM algorithms can generate high-fidelity real-time mapping, most of the existing multi-agent Gaussian SLAM methods still rely on RGB-D sensors to obtain metric depth and simplify cross"
+    },
+    {
+      "arxiv_id": "2605.10744",
+      "title": "C-CoT: Counterfactual Chain-of-Thought with Vision-Language Models for Safe Autonomous Driving",
+      "authors": [
+        "Kefei Tian",
+        "Yuansheng Lian",
+        "Kai Yang",
+        "Xiangdong Chen",
+        "Shen Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Safety-critical planning in complex environments, particularly at urban intersections, remains a fundamental challenge for autonomous driving. Existing methods, whether rule-based or data-driven, frequently struggle to capture complex scene semantics, infer potential risks, and make reliable decisions in rare, high-risk situations. While vision-language models (VLMs) offer promising approaches for"
+    },
+    {
+      "arxiv_id": "2605.10738",
+      "title": "Decentralized Contingency MPC based on Safe Sets for Nonlinear Multi-agent Collision Avoidance",
+      "authors": [
+        "Max Studt",
+        "Georg Schildbach"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Decentralized collision avoidance remains challenging, particularly when agents do not communicate any information related to planned trajectories. Most existing approaches either rely on conservative coordination mechanisms or provide limited guarantees on recursive feasibility and convergence. This paper develops a decentralized contingency MPC framework for multi-agent systems with nonlinear dy"
+    },
+    {
+      "arxiv_id": "2605.10707",
+      "title": "ObjView-Bench: Rethinking Difficulty and Deployment for Object-Centric View Planning",
+      "authors": [
+        "Sicong Pan",
+        "Hao Hu",
+        "Xuying Huang",
+        "Benno Wingender",
+        "Maren Bennewitz"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Object-centric view planning is a core component of active geometric 3D reconstruction in robotics, yet existing evaluations often conflate object complexity, planning difficulty, budget assumptions, and physical reachability constraints. As a result, conclusions drawn from idealized view-planning evaluations may not reliably predict performance under realistic reconstruction settings. We introduc"
+    },
+    {
+      "arxiv_id": "2605.10704",
+      "title": "xApp Empowered Resource Management for Non-Terrestrial Users in 5G O-RAN Networks",
+      "authors": [
+        "Mohammed M. H. Qazzaz",
+        "Syed Ali Zaidi",
+        "Aubida A. Al-Hameed",
+        "Abdelaziz Salama",
+        "Des Mclernon"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper introduces a proactive Unmanned Aerial Vehicle (UAV) mobility management xApp for Open Radio Access Network (O-RAN) Near Real-Time Radio Intelligent Controller (Near-RT RIC) environments, employing Double Deep Q-Network (DDQN) reinforcement learning (RL) enhanced with transfer learning to optimise handover decisions for UAVs operating along predetermined flight trajectories. Unlike reac"
+    },
+    {
+      "arxiv_id": "2605.10696",
+      "title": "VRA: Grounding Discrete-Time Joint Acceleration in Voltage-Constrained Actuation",
+      "authors": [
+        "Lingwei Zhang",
+        "Jiaming Wang",
+        "Tianlin Zhang",
+        "Zhitao Song",
+        "Xuanqi Zeng"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Discrete-time joint acceleration constraints are widely used to enforce position and velocity limits. However, under voltage-constrained electric actuators, kinematically admissible accelerations may be physically unrealizable, exposing a missing execution-level abstraction. We propose Voltage-Realizable Acceleration (VRA), a joint-level acceleration interface that grounds kinematic acceleration i"
+    },
+    {
+      "arxiv_id": "2605.10653",
+      "title": "Embodied AI in Action: Insights from SAE World Congress 2026 on Safety, Trust, Robotics, and Real-World Deployment",
+      "authors": [
+        "Jan-Mou Li",
+        "Paul Schmitt",
+        "Wei Tong",
+        "Majed Mohammed",
+        "Akshay Chalana"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Embodied artificial intelligence is rapidly moving from research into real-world systems such as autonomous vehicles, mobile robots, and industrial machines. As these systems become more capable of perceiving, deciding, and acting in dynamic environments, they also introduce new challenges in safety, trust, governance, and operational reliability. This white paper summarizes key insights from the "
+    },
+    {
+      "arxiv_id": "2605.10564",
+      "title": "DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving",
+      "authors": [
+        "Lingjun Zhang",
+        "Changjie Wu",
+        "Linzhe Shi",
+        "Jiangyang Li",
+        "Jiaxin Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "End-to-end autonomous driving systems are increasingly integrating Vision-Language Model (VLM) architectures, incorporating text reasoning or visual reasoning to enhance the robustness and accuracy of driving decisions. However, the reasoning mechanisms employed in most methods are direct adaptations from general domains, lacking in-depth exploration tailored to autonomous driving scenarios, parti"
+    },
+    {
+      "arxiv_id": "2605.10485",
+      "title": "VEGA: Visual Encoder Grounding Alignment for Spatially-Aware Vision-Language-Action Models",
+      "authors": [
+        "Hao Wang",
+        "Xiaobao Wei",
+        "Jingyang He",
+        "Chengyu Bai",
+        "Chun-Kai Fan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Precise spatial reasoning is fundamental to robotic manipulation, yet the visual backbones of current vision-language-action (VLA) models are predominantly pretrained on 2D image data without explicit 3D geometric supervision, resulting in representations that lack accurate spatial awareness. Existing implicit spatial grounding methods partially address this by aligning VLA features with those of "
+    },
+    {
+      "arxiv_id": "2605.10484",
+      "title": "OpenSGA: Efficient 3D Scene Graph Alignment in the Open World",
+      "authors": [
+        "Gang Chen",
+        "Sebastián Barbas Laina",
+        "Stefan Leutenegger",
+        "Javier Alonso-Mora"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Scene graph alignment establishes object correspondences between two 3D scene graphs constructed from partially overlapping observations. This enables efficient scene understanding and object-level relocalization when a robot revisits a place, as well as global map fusion across multiple agents. Such capabilities are essential for robots that require long-term memory for long-horizon tasks involvi"
+    },
+    {
+      "arxiv_id": "2605.10482",
+      "title": "Priority-Driven Control and Communication in Decentralized Multi-Agent Systems via Reinforcement Learning",
+      "authors": [
+        "Qingyun Guo",
+        "Junyi Shi",
+        "Tomasz Piotr Kucner",
+        "Dominik Baumann"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Event-triggered control provides a mechanism for avoiding excessive use of constrained communication bandwidth in networked multi-agent systems. However, most existing methods rely on accurate system models, which may be unavailable in practice. In this work, we propose a model-free, priority-driven reinforcement learning algorithm that learns communication priorities and control policies jointly "
+    },
+    {
+      "arxiv_id": "2605.10457",
+      "title": "Geometrically Approximated Modeling for Emitter-Centric Ray-Triangle Filtering in Arbitrarily Dynamic LiDAR Simulation",
+      "authors": [
+        "Rabin Gajmer",
+        "Joonas Haapala",
+        "Zoltan Beck"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Real-time Light Detection And Ranging (LiDAR) simulation must find, per emitted ray, the closest intersecting triangle even in dynamic scenes containing large numbers of moving and deformable objects. Dominant acceleration-structure approaches require rebuilding each frame for dynamic geometry -- a cost that compounds directly with scene dynamics and cannot be amortized regardless of how little ac"
+    },
+    {
+      "arxiv_id": "2605.10456",
+      "title": "Learning Point Cloud Geometry as a Statistical Manifold: Theory and Practice",
+      "authors": [
+        "Jinwoo Lee",
+        "Jiwoo Kim",
+        "Woojae Shin",
+        "Giseop Kim",
+        "Hyondong Oh"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Point clouds are a fundamental representation for robotic perception tasks such as localization, mapping, and object pose estimation. However, LiDAR-acquired point clouds are inherently sparse and non-uniform, providing incomplete observations of the underlying scene geometry. This makes reliable geometric reasoning challenging and degrades downstream perception performance. Existing approaches at"
+    },
+    {
+      "arxiv_id": "2605.10408",
+      "title": "VISOR: A Vision-Language Model-based Test Oracle for Testing Robot",
+      "authors": [
+        "Prasun Saurabh",
+        "Pablo Valle",
+        "Aitor Arrieta",
+        "Shaukat Ali",
+        "Paolo Arcaini"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Testing robots requires assessing whether they perform their intended tasks correctly, dependably, and with high quality, a challenge known as the test oracle problem in software testing. Traditionally, this assessment relies on task-specific symbolic oracles for task correctness and on human manual evaluation of robot behavior, which is time-consuming, subjective, and error-prone. To address this"
+    },
+    {
+      "arxiv_id": "2605.10388",
+      "title": "Temporal Sampling Frequency Matters: A Capacity-Aware Study of End-to-End Driving Trajectory Prediction",
+      "authors": [
+        "Yumao Liu",
+        "Tao Liu",
+        "Xiangyu Li",
+        "Jiaxiang Li",
+        "Ke Ma"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "End to end (E2E) autonomous driving trajectory prediction is often trained with camera frames sampled at the highest available temporal frequency, assuming that denser sampling improves performance. We question this assumption by treating temporal sampling frequency as an explicit training set design variable. Starting from high frequency E2E driving datasets, we construct frequency sweep training"
+    },
+    {
+      "arxiv_id": "2605.10307",
+      "title": "PaMoSplat: Part-Aware Motion-Guided Gaussian Splatting for Dynamic Scene Reconstruction",
+      "authors": [
+        "Yinan Deng",
+        "Jianyu Dou",
+        "Jiahui Wang",
+        "Jingyu Zhao",
+        "Yi Yang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Dynamic scene reconstruction represents a fundamental yet demanding challenge in computer vision and robotics. While recent progress in 3DGS-based methods has advanced dynamic scene modeling, obtaining high-fidelity rendering and accurate tracking in scenarios with substantial, intricate motions remains significantly challenging. To address these challenges, we propose PaMoSplat, a novel dynamic G"
+    },
+    {
+      "arxiv_id": "2605.10269",
+      "title": "Increasing the Efficiency of DETR for Maritime High-Resolution Images",
+      "authors": [
+        "Tinsae Yehuala",
+        "Hao Cheng",
+        "Ville Lehtola"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Maritime object detection is critical for the safe navigation of unmanned surface vessels (USVs), requiring accurate recognition of obstacles from small buoys to large vessels. Real-time detection is challenging due to long distances, small object sizes, large-scale variations, edge computing limitations, and the high memory demands of high-resolution imagery. Existing solutions, such as downsampl"
+    },
+    {
+      "arxiv_id": "2605.10210",
+      "title": "Nano-U: Efficient Terrain Segmentation for Tiny Robot Navigation",
+      "authors": [
+        "Federico Pizzolato",
+        "Francesco Pasti",
+        "Nicola Bellotto"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Terrain segmentation is a fundamental capability for autonomous mobile robots operating in unstructured outdoor environments. However, state-of-the-art models are incompatible with the memory and compute constraints typical of microcontrollers, limiting scalable deployment in small robotics platforms. To address this gap, we develop a complete framework for robust binary terrain segmentation on a "
+    },
+    {
+      "arxiv_id": "2605.10201",
+      "title": "HeteroGenManip: Generalizable Manipulation For Heterogeneous Object Interactions",
+      "authors": [
+        "Zhenhao Shen",
+        "Zeming Yang",
+        "Yue Chen",
+        "Yuran Wang",
+        "Shengqiang Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Generalizable manipulation involving cross-type object interactions is a critical yet challenging capability in robotics. To reliably accomplish such tasks, robots must address two fundamental challenges: \"where to manipulate\" (contact point localization) and \"how to manipulate\" (subsequent interaction trajectory planning). Existing foundation-model-based approaches often adopt end-to-end learning"
+    },
+    {
+      "arxiv_id": "2605.10177",
+      "title": "MTA-RL: Robust Urban Driving via Multi-modal Transformer-based 3D Affordances and Reinforcement Learning",
+      "authors": [
+        "Guangli Chen",
+        "Dianzhao Li",
+        "Wenjian Zhong",
+        "Bangquan Xie",
+        "Ostap Okhrin"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robust urban autonomous driving requires reliable 3D scene understanding and stable decision-making under dense interactions. However, existing end-to-end models lack interpretability, while modular pipelines suffer from error propagation across brittle interfaces. This paper proposes MTA-RL, the first framework that bridges perception and control through Multi-modal Transformer-based 3D Affordanc"
+    },
+    {
+      "arxiv_id": "2605.10166",
+      "title": "Data-Asymmetric Latent Imagination and Reranking for 3D Robotic Imitation Learning",
+      "authors": [
+        "Lianghao Luo",
+        "Xizhou Bu",
+        "Ruyan Liu",
+        "Qingqiu Huang",
+        "Chufeng Tang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robotic imitation learning typically assumes access to optimal demonstrations, yet real-world data collection often yields suboptimal, exploratory, or even failed trajectories. Discarding such data wastes valuable information about environment dynamics and failure modes, which can instead be leveraged to improve decision-making. While 3D policies reduce reliance on high-quality demonstrations thro"
+    },
+    {
+      "arxiv_id": "2605.10118",
+      "title": "Plan in Sandbox, Navigate in Open Worlds: Learning Physics-Grounded Abstracted Experience for Embodied Navigation",
+      "authors": [
+        "Zhixuan Shen",
+        "Jiawei Du",
+        "Ziyu Guo",
+        "Han Luo",
+        "Lilan Peng"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language Models (VLMs) have demonstrated exceptional general reasoning capabilities. However, their performance in embodied navigation remains hindered by a scarcity of aligned open-world vision and robot control data. Despite simulators providing a cost-effective alternative for data collection, the inherent reliance on photorealistic simulations often limits the transferability of learned"
+    },
+    {
+      "arxiv_id": "2605.10094",
+      "title": "Retrieve-then-Steer: Online Success Memory for Test-Time Adaptation of Generative VLAs",
+      "authors": [
+        "Jianchao Zhao",
+        "Huoren Yang",
+        "Yusong Hu",
+        "Yuyang Gao",
+        "Qiguan Ou"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) models show strong potential for general-purpose robotic manipulation, yet their closed-loop reliability often degrades under local deployment conditions. Existing evaluations typically treat test episodes as independent zero-shot trials. However, real robots often operate repeatedly in the same or slowly changing environments, where successful executions provide envir"
+    },
+    {
+      "arxiv_id": "2605.10086",
+      "title": "A cell-decomposition based path planner for 3D navigation in constrained workspaces",
+      "authors": [
+        "João P. L. Morais",
+        "Luciano C. A. Pimenta",
+        "Marcelo A. Santos",
+        "Guilherme V. Raffo"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper proposes a cell decomposition algorithm for binary occupancy grids that ensures mutual complete visibility from each cell to at least one adjacent cell. This decomposition establishes a simplified framework for verifying path feasibility that can be easily embedded in optimization problems. To illustrate its utility, we formulate both second-order cone programs (SOCP) and their mixed-in"
+    },
+    {
+      "arxiv_id": "2605.10063",
+      "title": "EFGCL: Learning Dynamic Motion through Spotting-Inspired External Force Guided Curriculum Learning",
+      "authors": [
+        "Keita Yoneda",
+        "Kento Kawaharazuka",
+        "Kei Okada"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Learning dynamic whole-body motions for legged robots through reinforcement learning (RL) remains challenging due to the high risk of failure, which makes efficient exploration difficult and often leads to unstable learning. In this paper, we propose External Force Guided Curriculum Learning (EFGCL), a guided RL approach based on the principle of physical guidance, in which external assistive forc"
+    },
+    {
+      "arxiv_id": "2605.10051",
+      "title": "Guided Streaming Stochastic Interpolant Policy",
+      "authors": [
+        "Puming Jiang",
+        "Meiyi Wang",
+        "Kelvin Lin",
+        "Ce Hao",
+        "Harold Soh"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Inference-time guidance is essential for steering generative robot policies toward dynamic objectives without retraining, yet existing methods are largely confined to chunk-based architectures that exhibit high latency and lack the reactivity needed for test-time preference alignment or obstacle avoidance. In this work, we formally derive the optimal guidance term for Stochastic Interpolants (SI) "
+    },
+    {
+      "arxiv_id": "2605.10034",
+      "title": "Beyond Self-Play and Scale: A Behavior Benchmark for Generalization in Autonomous Driving",
+      "authors": [
+        "Aron Distelzweig",
+        "Faris Janjoš",
+        "Andreas Look",
+        "Anna Rothenhäusler",
+        "Daniel Jost"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Recent Autonomous Driving (AD) works such as GigaFlow and PufferDrive have unlocked Reinforcement Learning (RL) at scale as a training strategy for driving policies. Yet such policies remain disconnected from established benchmarks, leaving the performance of large-scale RL for driving on standardized evaluations unknown. We present BehaviorBench -- a comprehensive test suite that closes this gap "
+    },
+    {
+      "arxiv_id": "2605.09999",
+      "title": "Muninn: Your Trajectory Diffusion Model But Faster",
+      "authors": [
+        "Gokul Puthumanaillam",
+        "Hao Jiang",
+        "Ruben Hernandez",
+        "Jose Fuentes",
+        "Paulo Padrao"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Diffusion-based trajectory planners can synthesize rich, multimodal robot motions, but their iterative denoising makes online planning and control prohibitively slow. Existing accelerations either modify the sampler or compress the network--sacrificing plan quality or requiring retraining without accounting for downstream control risk. We address the problem of making diffusion-based trajectory pl"
+    },
+    {
+      "arxiv_id": "2605.09989",
+      "title": "StereoPolicy: Improving Robotic Manipulation Policies via Stereo Perception",
+      "authors": [
+        "Evans Han",
+        "Yunfan Jiang",
+        "Yingke Wang",
+        "Haoyue Xiao",
+        "Huang Huang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Recent advances in robot imitation learning have yielded powerful visuomotor policies capable of manipulating a wide variety of objects directly from monocular visual inputs. However, monocular observations inherently lack reliable depth cues and spatial awareness, which are critical for precise manipulation in cluttered or geometrically complex scenes. To address this limitation, we introduce Ste"
+    },
+    {
+      "arxiv_id": "2605.09972",
+      "title": "HiDrive: A Closed-Loop Benchmark for High-Level Autonomous Driving",
+      "authors": [
+        "Zhongyu Xia",
+        "Guanyu Zhu",
+        "Guo Tang",
+        "Wenhao Chen",
+        "Yongtao Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "End-to-end autonomous driving has witnessed rapid progress, yet existing benchmarks are increasingly saturated, with state-of-the-art models achieving near-perfect scores on widely used open-loop and closed-loop benchmarks. This saturation does not mean that the problem has been solved; instead, it reveals that current benchmarks remain limited in scenario diversity, object variety, and the breadt"
+    },
+    {
+      "arxiv_id": "2605.09954",
+      "title": "JODA: Composable Joint Dynamics for Articulated Objects",
+      "authors": [
+        "Tianhong Gao",
+        "Cheng Yu",
+        "Yinghao Xu",
+        "Mengyu Chu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Articulated objects used in simulation and embodied AI are typically specified by geometry and kinematic structure, but lack the fine-grained dynamical effects that govern realistic mechanical behavior, such as frictional holding, detents, soft closing, and snap latching. Existing approaches either ignore the detailed structure of dynamics entirely, or use simple models with limited expressiveness"
+    },
+    {
+      "arxiv_id": "2605.09948",
+      "title": "LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models",
+      "authors": [
+        "Boyang Shen",
+        "Kaixiang Yang",
+        "Hao Wang",
+        "Qiuyu Yu",
+        "Qiang Xie"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Current Vision-Language-Action (VLA) models typically treat the deepest representation of a vision-language backbone as universally optimal for action prediction. However, robotic manipulation is composed of many frequent closed-loop spatial adjustments, for which excessive abstraction may waste computation and weaken low-level geometric cues essential for precise control. Existing early-exit stra"
+    },
+    {
+      "arxiv_id": "2605.09944",
+      "title": "Explicit Stair Geometry Conditioning for Robust Humanoid Locomotion",
+      "authors": [
+        "Jianguo Zhang",
+        "Wentai Xu",
+        "Shusheng Ye",
+        "Yuxiang He",
+        "Weimin Qi"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robust humanoid stair climbing remains challenging due to geometric discontinuities, sensitivity to step height variations, and perception uncertainty in real-world environments. Existing learning-based locomotion policies often rely on implicit terrain representations or blind proprioceptive feedback, limiting their ability to generalize across varying stair geometries and to anticipate required "
+    },
+    {
+      "arxiv_id": "2605.09939",
+      "title": "Neural Distance-Guided Path Integral Control for Tractor-Trailer Navigation",
+      "authors": [
+        "Peng Wei",
+        "Chen Peng",
+        "Stavros Vougioukas"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Autonomous and safe navigation of tractor-trailer systems requires accurate, real-time collision avoidance and dynamically feasible control, particularly in cluttered and complex agricultural environments. This is challenging due to their articulated, deformable geometries and nonlinear dynamics. Traditional methods oversimplify vehicle geometry or rely on precomputed distance fields that assume a"
+    },
+    {
+      "arxiv_id": "2605.09886",
+      "title": "Network-Efficient World Model Token Streaming",
+      "authors": [
+        "Shatadal Mishra",
+        "Ahmadreza Moradipari",
+        "Nejib Ammar"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Generative driving world models rely on compact latent state representations that must be efficiently transmitted and synchronized across distributed compute and connected vehicles. We study network-efficient streaming of a discrete world model state, where a stride-16 VQ-U-Net tokenizer (codebook size 8,192) maps each 288x512 frame to an 18x32 grid of token IDs (576 tokens/frame), equivalent to 9"
+    },
+    {
+      "arxiv_id": "2605.09869",
+      "title": "ConsistNav: Closing the Action Consistency Gap in Zero-Shot Object Navigation with Semantic Executive Control",
+      "authors": [
+        "Haosen Wang",
+        "Zhenyang Li",
+        "Yinqiang Zhang",
+        "Zongqi He",
+        "Lutao Jiang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Zero-shot object navigation has advanced rapidly with open-vocabulary detectors, image--text models, and language-guided exploration. However, even after current methods detect a plausible target hypothesis, the agent may still oscillate between exploration and pursuit, or abandon the object near success. We identify this failure mode as an action consistency gap: semantic evidence is repeatedly r"
+    },
+    {
+      "arxiv_id": "2605.09811",
+      "title": "Above and Below: Heterogeneous Multi-robot SLAM Across Surface and Underwater Domains",
+      "authors": [
+        "John McConnell",
+        "Armon Shariati",
+        "Paul Szenher",
+        "Yaxuan Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Multi-robot simultaneous localization and mapping (SLAM) is a fundamental task in multi-robot operations. Robots must have a common understanding of their location and that of their team members to complete coordinated actions. However, multi-robot SLAM between Uncrewed Surface Vessels (USVs) and Autonomous Underwater Vehicles (AUVs) has primarily been achieved through acoustic pinging between rob"
+    },
+    {
+      "arxiv_id": "2605.09801",
+      "title": "Efficient Multi-Robot Motion Planning with Precomputed Translation-Invariant Edge Bundles",
+      "authors": [
+        "Himanshu Gupta",
+        "Paul Motter",
+        "Aritra Chakrabarty",
+        "Rishabh Sodani",
+        "Srikrishna Bangalore Raghu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Solving multi-robot motion planning (MRMP) requires generating collision-free kinodynamically feasible trajectories for multiple interacting robots. We introduce Kinodynamic Translation-Invariant Edge Bundles or KiTE-Extend, a planner-agnostic action selection mechanism for sampling-based kinodynamic motion planning. KiTE-Extend uses a library of trajectory segments computed offline to guide actio"
+    },
+    {
+      "arxiv_id": "2605.09789",
+      "title": "Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching",
+      "authors": [
+        "Kejia Ren",
+        "Gaotian Wang",
+        "Andrew S. Morgan",
+        "Kaiyu Hang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Dexterous manipulation is physics-intensive and highly sensitive to modeling errors and perception noise, making sim-to-real transfer prohibitively challenging. Domain randomization (DR) is commonly used to improve the robustness of learned policies for such tasks, but conventional DR randomizes one instance per episode, offering very limited exposure to the variability of real-world dynamics. To "
+    },
+    {
+      "arxiv_id": "2605.09772",
+      "title": "Safe Exploration for Nonlinear Processes Using Online Gaussian Process Learning",
+      "authors": [
+        "Stefano Tonini",
+        "Soroush Rastegarpour",
+        "Hamid Reza Feyzmahdavian",
+        "Nicola Bastianello",
+        "Karl Henrik Johansson"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper proposes a safe data-driven control framework for nonlinear systems with partially known dynamics. The method ensures stability and constraint satisfaction during online learning, assuming only a stabilizable linear approximation of the process is available. Unmodeled nonlinear dynamics are captured by a Gaussian process residual learned in real time. Safety is enforced through a probab"
+    },
+    {
+      "arxiv_id": "2605.09672",
+      "title": "MVB-Grasp: Minimum-Volume-Box Filtering of Diffusion-based Grasps for Frontal Manipulation",
+      "authors": [
+        "Bibek Poudel",
+        "Abdul Basit",
+        "Muhammad Shafique"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "State-of-the-art 6-DoF grasp generators excel on tabletop benchmarks with overhead cameras but struggle in frontal grasping scenarios on low-cost manipulators with constrained workspaces, where kinematic limits and approach-direction constraints cause high failure rates. We address this challenge for the Unitree Z1 arm by proposing MVB-Grasp, a novel grasping stack that injects a Minimum Volume Bo"
+    },
+    {
+      "arxiv_id": "2605.09670",
+      "title": "Towards Generative Predictive Display for Vision-Based Teleoperation: A Zero-Shot Benchmark of Off-the-Shelf Video Models",
+      "authors": [
+        "Aws Khalil",
+        "Jaerock Kwon"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Teleoperation systems are fundamentally limited by communication latency, which degrades situational awareness and control performance. Predictive display aims to mitigate this limitation by presenting an estimate of the current visual state rather than delayed observations. While recent advances in generative video models enable high-quality video synthesis, their suitability for latency-sensitiv"
+    },
+    {
+      "arxiv_id": "2605.09659",
+      "title": "ASACK : Adaptive Safe Active Continual Koopman Learning for Uncertain Systems with Contractive Guarantees",
+      "authors": [
+        "Chandan Kumar Sah",
+        "Rajpal Singh",
+        "Jishnu Keshavan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Koopman operator theory provides a powerful framework for representing nonlinear dynamics through a linear operator acting on lifted observables, enabling the use of linear control techniques for nonlinear systems. However, Koopman models are typically learned from data and often degrade in performance under model uncertainty and distributional shifts between training and deployment. Although seve"
+    },
+    {
+      "arxiv_id": "2605.09656",
+      "title": "ORICF -- Open Robotics Inference and Control Framework",
+      "authors": [
+        "Andrés Meseguer Valenzuela",
+        "Luís Miguel Bartolín Arnau"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Recent advances in artificial intelligence (AI) have enabled effective perception and language models for robots, but their deployment remains computationally expensive, increasing latency and energy use. This work presents the Open Robotics Inference and Control Framework (ORICF), a modular, declarative, and model-agnostic platform for composing multimodal robotic inference pipelines. ORICF integ"
+    },
+    {
+      "arxiv_id": "2605.09633",
+      "title": "Minimizing Worst-Case Weighted Latency for Multi-Robot Persistent Monitoring: Theory and RL-Based Solutions",
+      "authors": [
+        "Weizhen Wang",
+        "Ziheng Wang",
+        "Jianping He",
+        "Xinping Guan",
+        "Xiaoming Duan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We study multi-robot persistent monitoring on weighted graphs, where node weights encode monitoring priorities and edge weights encode travel distances. The goal is to design joint robot trajectories that minimize the worst-case weighted latency across all nodes over an infinite time horizon. The widely adopted worst-case latency objective evaluates team performance over the entire time horizon an"
+    },
+    {
+      "arxiv_id": "2605.09613",
+      "title": "SABER: A Scalable Action-Based Embodied Dataset for Real-World VLA Adaptation",
+      "authors": [
+        "Narsimha Menga",
+        "Parikshit Sakurikar",
+        "Amirreza Rouhi",
+        "Satya Sai Reddy",
+        "Anirudh Govil"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robotic deployment in real-world environments depends on rich, domain-specific action data as much as on strong model architecture. General-purpose robot foundation models show modest performance in complex unseen tasks such as manipulation in a retail domain when applied out of the box. The root cause is a data gap: retail environments are structurally absent from general robot pretraining distri"
+    },
+    {
+      "arxiv_id": "2605.09595",
+      "title": "Neuromorphic Reinforcement Learning for Quadruped Locomotion Control on Uneven Terrain",
+      "authors": [
+        "Zhuangyu Han",
+        "Abhronil Sengupta"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Reinforcement learning (RL) has enabled robust quadruped locomotion over complex terrain, but most learned controllers are trained offline with backpropagation in massively parallel simulation and deployed as fixed policies, limiting adaptation to terrain variation, payload changes, actuator wear, and other real-world conditions under onboard power constraints. Local learning provides a potential "
+    },
+    {
+      "arxiv_id": "2605.09586",
+      "title": "DeformMaster: An Interactive Physics-Neural World Model for Deformable Objects from Videos",
+      "authors": [
+        "Can Li",
+        "Zhoujian Li",
+        "Ren Li",
+        "Jie Gu",
+        "Lei Lei"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "World models for deformable objects should recover not only geometry and appearance, but also underlying physical dynamics, interaction grounding, and material behavior. Learning such a model from real videos is challenging because deformable linear, planar, and volumetric objects evolve under high-dimensional deformation, noisy interactions, and complex material response. The model must therefore"
+    },
+    {
+      "arxiv_id": "2605.09538",
+      "title": "PhysHanDI: Physics-Based Reconstruction of Hand-Deformable Object Interactions",
+      "authors": [
+        "Jihyun Lee",
+        "Changmin Lee",
+        "Donghwan Kim",
+        "Tae-Kyun Kim"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "While existing methods for reconstructing hand-object interactions have made impressive progress, they either focus on rigid or part-wise rigid objects-limiting their ability to model real-world objects (e.g., cloth, stuffed animals) that exhibit highly non-rigid deformations-or model deformable objects without full 3D hand reconstruction. To bridge this gap, we present PhysHanDI (Physics-based Re"
+    },
+    {
+      "arxiv_id": "2605.09537",
+      "title": "Drift is a Sampling Error: SNR-Aware Power Distributions for Long-Horizon Robotic Planning",
+      "authors": [
+        "Kewei Chen",
+        "Yayu Long",
+        "Mingsheng Shang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Despite rapid progress in Vision-Language-Action (VLA) models for robotic control, instruction drift remains a persistent failure mode in long-horizon tasks. This paper reconceptualizes this phenomenon, positing that instruction drift is fundamentally a systematic sampling error: local greedy sampling is prone to collapsing into \"Negative Pivotal Windows\"--irreversible local optima with high local"
+    },
+    {
+      "arxiv_id": "2605.09513",
+      "title": "QueST: Persistent Queries as Semantic Monitors for Drift Suppression in Long-Horizon Tracking",
+      "authors": [
+        "Mayank Anand",
+        "Mohammad Saqlain",
+        "Kyan Mahajan",
+        "Priya Shukla",
+        "Gora Chand Nandi"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Tracking points in videos is typically formulated as frame-to-frame correspondence, where each point is matched locally to the next frame. While this works over short horizons, errors accumulate under articulation, occlusion, and viewpoint change, leading to silent semantic drift that existing trackers cannot detect or correct. In this work, we revisit long-horizon tracking from a monitoring persp"
+    },
+    {
+      "arxiv_id": "2605.09494",
+      "title": "LASSA Architecture-Based Autonomous Fault-Tolerant Control of Unmanned Underwater Vehicles",
+      "authors": [
+        "Hong Chen",
+        "Zixiang Tang",
+        "Yuanbao Chen",
+        "Yu Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Unmanned underwater vehicles (UUVs) operate persistently in communication-constrained environments, thus requiring high-level autonomous fault-tolerant control under faulty operating conditions. Existing approaches rely heavily on predefined hard-coded rules and struggle to achieve effective fault-tolerant control against unforeseen faults. Although large language models (LLMs) possess powerful co"
+    },
+    {
+      "arxiv_id": "2605.09465",
+      "title": "High Precision Hydraulic Excavator Control for Heavy-Duty Grading",
+      "authors": [
+        "Lennart Werner",
+        "Pol Eyschen",
+        "Sean Costello",
+        "Andrei Cramariuc",
+        "Marco Hutter"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "High-precision heavy-duty grading is a common step in earthworks, traditionally carried out manually by skilled operators. Removing a significant amount of material while achieving a high-precision surface requires substantial machine-specific experience. Different hydraulic architectures react differently to operator inputs and soil interaction forces, which makes generalizable controllers challe"
+    },
+    {
+      "arxiv_id": "2605.09441",
+      "title": "Beyond Isolation: A Unified Benchmark for General-Purpose Navigation",
+      "authors": [
+        "Samson Sun",
+        "Tianyi Yang",
+        "Tengyue Wang",
+        "Yikai Xue",
+        "Zhengjie Xu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "The pursuit of general-purpose embodied agents is hindered by fragmented evaluation protocols that isolate navigation skills and fixate on specific robot morphologies, failing to reflect real-world scenarios where agents must orchestrate diverse behaviors across varying embodiments. To bridge this gap, we introduce OmniNavBench, a benchmark for cross-skill coordination and cross-embodiment general"
+    },
+    {
+      "arxiv_id": "2605.09418",
+      "title": "MAG-VLAQ: Multi-modal Aerial-Ground Query Aggregation for Cross-View Place Recognition",
+      "authors": [
+        "Zhengyi Xu",
+        "Yuhang Ming",
+        "Zhihao Zhan",
+        "Hanyu Zhu",
+        "Javier Civera"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Multi-modal cross-view place recognition remains a fundamental challenge in computer vision and robotics due to the severe viewpoint, modality, and spatial-structure discrepancies between ground observations and aerial references. To address this challenge, we present MAG-VLAQ, a foundation-model-enhanced query aggregation framework for multi-modal aerial-ground cross-view place recognition. Speci"
+    },
+    {
+      "arxiv_id": "2605.09410",
+      "title": "RePO-VLA: Recovery-Driven Policy Optimization for Vision-Language-Action Models",
+      "authors": [
+        "Weijia Liufu",
+        "Xiaoyu Guo",
+        "Ruiyi Chen",
+        "Jingzhi Liu",
+        "Kaidong Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) models remain brittle in long-horizon, contact-rich manipulation because success-only imitation provides little supervision for execution drift, while failed rollouts are often discarded. We introduce RePO-VLA, a recovery-driven policy optimization framework that assigns distinct roles to success, recovery, and failure trajectories. RePO-VLA first applies Recovery-Awar"
+    },
+    {
+      "arxiv_id": "2605.09387",
+      "title": "NEXUS: Continual Learning of Symbolic Constraints for Safe and Robust Embodied Planning",
+      "authors": [
+        "Tiehan Cui",
+        "Peipei Liu",
+        "Yanxu Mao",
+        "Congying Liu",
+        "Mingzhe Xing"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "While Large Language Models (LLMs) have catalyzed progress in embodied intelligence, a fundamental gap between their inherent probabilistic uncertainty and the strict determinism and verifiable safety required in the physical world. To mitigate this gap, this paper introduces NEXUS, a modular framework designed for continual learning in embodied agents. Different from prior works that treat symbol"
+    },
+    {
+      "arxiv_id": "2605.09383",
+      "title": "Safety-Critical LiDAR-Inertial Odometry with On-Manifold Deterministic Protection Level",
+      "authors": [
+        "Yueqi Zhu",
+        "Yan Pan",
+        "Chufan Rui",
+        "Jiasheng Luo",
+        "Shihua Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In safety-critical scenarios, the protection level of the autonomous navigation system is crucial for enabling mobile robots to perform safe tasks. However, existing studies on probabilistic navigation systems for robots usually perform offline accuracy evaluations using limited datasets and assume that the results can be applied to unknown real-world environments. As a result, current autonomous "
+    },
+    {
+      "arxiv_id": "2605.09376",
+      "title": "Mismatch-Aware Adaptive Constraint Tightening for Bicycle-Model Trajectory Optimization",
+      "authors": [
+        "Lingxue Lyu",
+        "Zihui Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Trajectory optimization for autonomous vehicles usually relies on the kinematic bicycle model because of its   computational simplicity. However, when the planned trajectory is executed under the true vehicle dynamics, which   include lateral slip, tire stiffness and yaw-lateral coupling, safety constraints can be violated owing to the model   mismatch. In this paper, we make three theoretical con"
+    },
+    {
+      "arxiv_id": "2605.09344",
+      "title": "PECMAN: Perception-enabled Collaborative Multi-Agent Navigation in Unknown Environments",
+      "authors": [
+        "Tianchonghui Fang",
+        "Shaunak Roy",
+        "Shalabh Gupta"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Most path planners assume fully known, static environments, assumptions that fail when robots navigate in dynamic and partially observable environments. SMART-3D addresses these issues by real-time replanning, where it morphs the underlying RRT* tree whenever new obstacles or structures are discovered in the environment. Instead of rebuilding the tree entirely from scratch, SMART-3D prunes invalid"
+    },
+    {
+      "arxiv_id": "2605.09218",
+      "title": "Flame3D: Zero-shot Compositional Reasoning of 3D Scenes with Agentic Language Models",
+      "authors": [
+        "Sagar Bharadwaj",
+        "Ziyong Ma",
+        "Anurag Ghosh",
+        "Srinivasan Seshan",
+        "Anthony Rowe"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "3D scene understanding spans reasoning about free space, object grounding, hypothetical object insertions, complex geometric relationships, and integrating all of these with external tools and data sources. Existing 3D understanding methods typically rely on large-scale 3D-language training or focus on object grounding and simple spatial relationships. We argue that the broad generalization that m"
+    },
+    {
+      "arxiv_id": "2605.09216",
+      "title": "Continuum Robot Modeling with Action Conditioned Flow Matching",
+      "authors": [
+        "Jiong Lin",
+        "Jinchen Ruan",
+        "Hod Lipson"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Predicting the shape of tendon driven continuum robots (TDCRs) at steady state from actuation remains challenging due to continuous deformation, complex tendon routing, compliance, friction, and fabrication variability. In this paper, we address this problem as kinematic self modeling conditioned on action. We present a lightweight 3D printed TDCR hardware platform and an RGB-D data collection pip"
+    },
+    {
+      "arxiv_id": "2605.09196",
+      "title": "RigidFormer: Learning Rigid Dynamics using Transformers",
+      "authors": [
+        "Zhiyang Dou",
+        "Minghao Guo",
+        "Haixu Wu",
+        "Doug Roble",
+        "Tuur Stuyck"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Learning-based simulation of multi-object rigid-body dynamics remains difficult because contact is discontinuous and errors compound over long horizons. Most existing methods remain tied to mesh connectivity and vertex-level message passing, which limits their applicability to mesh-free inputs such as point clouds and leads to high computational cost. Efficiently modeling high-fidelity rigid-body "
+    },
+    {
+      "arxiv_id": "2605.09171",
+      "title": "SHIELD: Scalable Optimal Control with Certification using Duality and Convexity",
+      "authors": [
+        "Hansung Kim",
+        "Siddharth H. Nair",
+        "Francesco Borrelli"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "We present SHIELD, a hierarchical algorithm that reduces both the decision-variable dimension and the constraint set in $\\ell_1$-regularized convex programs. From strong convexity and Lagrangian duality, we derive certificates that \\emph{safely} discard constraints and decision variables while guaranteeing that all removed constraints remain satisfied and all removed variables are null. To further"
+    },
+    {
+      "arxiv_id": "2605.09153",
+      "title": "Beyond Self-Play: Hierarchical Reasoning for Continuous Motion in Closed-Loop Traffic Simulation",
+      "authors": [
+        "Weifan Zhang",
+        "Xiaofeng Zhao",
+        "Adel Bazzi",
+        "Mingrui Li",
+        "Yifan Wei"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Closed-loop traffic simulation requires agents that are both scalable and behaviorally realistic. Recent self-play reinforcement learning approaches demonstrate strong scalability, but their equilibrium strategies fail to capture the socially aware behaviors of real human drivers. We propose a hierarchical architecture that goes beyond self-play by combining high-level multi-agent interaction reas"
+    },
+    {
+      "arxiv_id": "2605.09127",
+      "title": "IMPACT: An Implicit Active-Set Augmented Lagrangian for Fast Contact-Implicit Trajectory Optimization",
+      "authors": [
+        "Jiayun Li",
+        "Dejian Gong",
+        "Georgia Chalvatzaki"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Contact-implicit trajectory optimization (CITO) has attracted growing attention as a unified framework for planning and control in contact-rich robotic tasks. Recent approaches have demonstrated promising results in manipulation and locomotion without requiring a prescribed contact-mode schedule. It is well known that the underlying mathematical programs with complementarity constraints (MPCCs) re"
+    },
+    {
+      "arxiv_id": "2605.09093",
+      "title": "HyDRA Scorpion: A Cost-effective and Modular ROV for Real-Time Underwater Inspection, Intervention, and Object Detection",
+      "authors": [
+        "Anika Tabassum Orchi",
+        "Md Farhan Zaman",
+        "Md Darain Khan",
+        "Md Alamgir",
+        "Mahbubul Islam"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "A Remotely Operated Vehicle (ROV) is a tethered underwater robot used for tasks like inspection and intervention. While essential tools for underwater science, the high cost of commercial ROVs and a persistent gap between mechanically capable platforms and those with integrated intelligence create a significant barrier to access. HyDRA Scorpion differs from conventional systems by addressing these"
+    },
+    {
+      "arxiv_id": "2605.09073",
+      "title": "Smoothing Out the Edges: Continuous-Time Estimation with Gaussian Process Motion Priors on Factor Graphs",
+      "authors": [
+        "Connor Holmes",
+        "Sven Lilge",
+        "Zi Cong Guo",
+        "Frank Dellaert",
+        "Timothy D. Barfoot"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Continuous-time state estimation is gaining in popularity due to its abilities to provide smooth solutions, handle asynchronous sensors, and interpolate between data points. While there are two main paradigms, parametric (e.g., temporal basis functions, splines) and nonparametric (Gaussian processes), the latter has seen less adoption despite its technical advantages and relative ease of implement"
+    },
+    {
+      "arxiv_id": "2605.09055",
+      "title": "Octopus Protocol: One-Shot Hardware Discovery and Control for AI Agents via Infrastructure-as-Prompts",
+      "authors": [
+        "Quilee Simeon",
+        "Justin M. Wei",
+        "Yile Fan"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Recent agentic-robotics systems, from Code-asPolicies to modern vision-language-action (VLA) foundation models, presuppose that drivers, SDKs, or ROS-style primitives for the target hardware already exist. Writing those primitives is the dominant engineering cost of bringing up new hardware for agent control. We present Octopus Protocol, a system that collapses that cost to a single shell command."
+    },
+    {
+      "arxiv_id": "2605.09050",
+      "title": "Automated Robotic Moisture Monitoring in Agricultural Fields",
+      "authors": [
+        "Senthil Palanisamy",
+        "Akila I. S"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Monitoring moisture level of land in a large-scale plantation is tedious. The main objective of this project is to use a robotic kit in collaboration with the on-field moisture sensor circuits, thereby creating an efficient and economical moisture monitoring system. A large agriculture field is divided into smaller grids. Each grid is placed with a moisture sensor. Whenever a sensor reports the so"
+    },
+    {
+      "arxiv_id": "2605.09046",
+      "title": "Terminal Matters: Kinodynamic Planning with a Terminal Cost and Learned Uncertainty in Belief State-Cost Space",
+      "authors": [
+        "Zhuoyun Zhong",
+        "Seyedali Golestaneh",
+        "Constantinos Chamzas"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "In many real-world robotic tasks, robots must generate dynamically feasible motions that reliably reach desired goals even under uncertainty. Yet existing sampling-based kinodynamic planners typically optimize accumulated trajectory costs and treat goal reaching as a feasibility check, rather than explicitly optimizing terminal-state quality, such as goal preference or goal-reaching reliability. I"
+    },
+    {
+      "arxiv_id": "2605.09005",
+      "title": "Towards Backdoor-Based Ownership Verification for Vision-Language-Action Models",
+      "authors": [
+        "Ming Sun",
+        "Rui Wang",
+        "Xingrui Yu",
+        "Lihua Jing",
+        "Hangyu Du"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action models (VLAs) support generalist robotic control by enabling end-to-end decision policies directly from multi-modal inputs. As trained VLAs are increasingly shared and adapted, protecting model ownership becomes essential for secure deployment and responsible open-source usage. In this paper, we present GuardVLA, the first backdoor-based ownership verification framework spec"
+    },
+    {
+      "arxiv_id": "2605.08947",
+      "title": "A low-cost mockup to simulate robotic laser cutting in nuclear decommissioning",
+      "authors": [
+        "Frederico Fernandes Afonso Silva",
+        "Murilo Marques Marinho",
+        "Bruno Vilhena Adorno"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "This paper introduces a low-cost experimental mockup to simulate the laser cutting process of containers in nuclear decommissioning. It is composed of a three-axis table supporting a cuboid container with ultraviolet-sensitive faces, a six-degree-of-freedom serial manipulator holding an ultraviolet torch that simulates the laser, and a visual system based on cameras and fiducial markers. The syste"
+    },
+    {
+      "arxiv_id": "2605.08937",
+      "title": "Raymoval: Raycasting-based Dynamic Object Removal for Static 3D Mapping",
+      "authors": [
+        "Daebeom Kim",
+        "Seungjae Lee",
+        "Seoyeon Jang",
+        "Kevin Christiansen Marsim",
+        "Hyun Myung"
+      ],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Static mapping is fundamental to robot navigation, providing a persistent geometric prior and a consistent reference for long-term autonomy. However, dynamic objects leave residual traces and cause surface loss, which reduces map consistency. We propose a raycasting-based module for dynamic object removal in static 3D mapping. Each scan is projected onto an azimuth-elevation grid, and for every vi"
+    }
+  ],
+  "total_new_candidates": 192,
+  "total_csRO_in_batch": 200
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-04-25",
+  "project": "bimanual-microassembly-phd",
+  "search_engines": ["SearXNG (Baidu + Bing)"],
+  "limitations": ["arXiv blocked", "Google Scholar blocked", "Hacker News blocked"],
+  "papers_discovered": [
+    {
+      "id": "N01",
+      "title": "BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination",
+      "year": 2026,
+      "arxiv_id": "2604.05831",
+      "published_date": "2026-04-07",
+      "source": "arXiv via SearXNG",
+      "relevance": 5
+    },
+    {
+      "id": "N02",
+      "title": "Task-Aware Bimanual Affordance Prediction",
+      "year": 2026,
+      "arxiv_id": "2604.08726",
+      "published_date": "2026-04-09",
+      "source": "arXiv via SearXNG",
+      "relevance": 5
+    },
+    {
+      "id": "N03",
+      "title": "π0.7: Physical Intelligence Foundation Model",
+      "year": 2026,
+      "arxiv_id": "2604.15483",
+      "published_date": "2026-04-16",
+      "source": "Inherited from 2026-04-24 report",
+      "relevance": 5,
+      "authors": ["Chelsea Finn", "Sergey Levine"],
+      "institution": "Physical Intelligence"
+    },
+    {
+      "id": "N04",
+      "title": "MEM: Multi-Scale Embodied Memory for VLA",
+      "year": 2026,
+      "arxiv_id": "2603.03596",
+      "published_date": "2026-03",
+      "source": "Inherited from 2026-04-24 report",
+      "relevance": 4
+    },
+    {
+      "id": "N09",
+      "title": "VLBiMan: Vision-Language Anchored One-Shot Enables Generalizable Bimanual Manipulation",
+      "year": 2026,
+      "venue": "ICLR 2026",
+      "source": "Inherited from 2026-04-24 report",
+      "relevance": 5
+    },
+    {
+      "id": "H01",
+      "title": "RDT-1B: A Diffusion Foundation Model for Bimanual Manipulation",
+      "year": 2024,
+      "arxiv_id": "2410.07864",
+      "published_date": "2024-10",
+      "source": "arXiv via SearXNG",
+      "relevance": 5,
+      "institution": "Tsinghua University"
+    },
+    {
+      "id": "H02",
+      "title": "DA-VIL: Adaptive Dual-Arm Manipulation with Reinforcement Learning",
+      "year": 2024,
+      "arxiv_id": "2410.19712",
+      "published_date": "2024-10-25",
+      "source": "arXiv via SearXNG",
+      "relevance": 4
+    },
+    {
+      "id": "H03",
+      "title": "Learning Dual-Arm Push and Grasp Synergy in Dense Clutter",
+      "year": 2024,
+      "arxiv_id": "2412.04052",
+      "published_date": "2024-12-05",
+      "venue": "RA-L",
+      "source": "arXiv via SearXNG",
+      "relevance": 4
+    },
+    {
+      "id": "D01",
+      "title": "Rapid Adaptation of Particle Dynamics for Generalized Deformable Object Mobile Manipulation",
+      "year": 2026,
+      "arxiv_id": "2603.1824",
+      "source": "IROS 2025 / arXiv",
+      "relevance": 4,
+      "authors": ["Li Fei-Fei team"]
+    }
+  ],
+  "scientist_tracking": {
+    "Chelsea Finn": {
+      "latest": "π0.7 (arXiv:2604.15483), 2026-04-16",
+      "status": "tracked"
+    },
+    "Sergey Levine": {
+      "latest": "π0.7 co-author, 2026-04-16",
+      "status": "tracked"
+    },
+    "Pieter Abbeel": {
+      "latest": "unknown (network limited)",
+      "status": "limited_access"
+    },
+    "Jeff Clune": {
+      "latest": "search_confused_with_Jeff_Bezos",
+      "status": "blocked"
+    },
+    "NVIDIA Robotics Lab": {
+      "latest": "unknown (network limited)",
+      "status": "limited_access"
+    }
+  },
+  "hacker_news": {
+    "status": "blocked",
+    "note": "news.ycombinator.com not accessible"
+  }
+}

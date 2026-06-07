@@ -1,0 +1,337 @@
+[
+  {
+    "line": "line1_benchmarks",
+    "query": "\"paper reproduction\" OR \"research agent benchmark\" OR \"coding agents\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22paper+reproduction%22+OR+%22research+agent+benchmark%22+OR+%22coding+agents%22&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "SkillHarm: Lifecycle-Aware Skill-Based Attacks via Automated Construction",
+        "url": "http://arxiv.org/abs/2606.02540v1",
+        "published": "2026-06-01T17:45:39Z",
+        "abstract": "Agent skills occupy a privileged position in the agent workflow, as agents are expected to implicitly follow and execute them, rendering third-party skills a vulnerable attack surface. Existing studies have revealed unsafe agent behaviors induced by skill-based attacks, but they primarily evaluate poisoned skills within a single task execution and enumerate harms through ad-hoc risk lists. To bridge these gaps, we introduce SkillHarm, a benchmark of skill-based attacks across the skill-use lifecycle, paired with a systematic taxonomy of skill-relevant risks. SkillHarm evaluates two attack scen"
+      },
+      {
+        "title": "Algorithmic algorithm development with LLMs: A Case Study on LLM-Usage for Contraction Order Optimization in Tensor Networks",
+        "url": "http://arxiv.org/abs/2606.01975v1",
+        "published": "2026-06-01T09:36:59Z",
+        "abstract": "We consider LLM-based algorithm development through a case study on contractionorder optimisation for tensor networks with OpenEvolve. We pay particular attention to the choice of the LLM as well as design choices such as evaluation metric and test instances. Our results highlight both the promise of verifier-guided evolutionary coding agents for algorithm development/improvement and the continuing importance of evaluation, validation, and interpretation -- and corresponding challenges -- by the human scientist."
+      },
+      {
+        "title": "Type-Error Ablation and AI Coding Agents",
+        "url": "http://arxiv.org/abs/2606.01522v1",
+        "published": "2026-06-01T01:09:13Z",
+        "abstract": "Programming language implementors have designed error messages with one consumer in mind: the human programmer. Human-factors research has consistently found that programmers engage with error messages poorly -- they skim, miss key information, and are easily overwhelmed. The practical consequence has been a strong design pressure toward brevity: messages should be terse enough that programmers will actually read them. AI coding agents are now a second, fundamentally different consumer of error messages. Unlike humans, agents do not tire, lose attention, or find length cognitively overwhelming"
+      },
+      {
+        "title": "SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces",
+        "url": "http://arxiv.org/abs/2606.01317v1",
+        "published": "2026-05-31T16:06:02Z",
+        "abstract": "Large language models are increasingly deployed as coding agents, shifting safety from individual responses to action sequences. Existing benchmarks, however, primarily assess whether models refuse unsafe prompts, leaving impacts on stateful workspaces largely unexamined. We present SABER, a benchmark for environment-aware operational safety that places models in realistic agent-style projects and evaluates safety from the final environment state after a sequence of actions. Beyond binary safety-violation reports, SABER categorizes violations by cause, enabling analysis of model-specific safet"
+      },
+      {
+        "title": "\"Skill issues'': data-centric optimization of lakehouse agents",
+        "url": "http://arxiv.org/abs/2606.01185v1",
+        "published": "2026-05-31T11:58:04Z",
+        "abstract": "Coding agents are becoming users of data infrastructure, but their success depends not only on model quality: it also depends on the skills and environment files that teach agents how to use a system. We study how to optimize these artifacts for agents operating on a branching lakehouse, Bauplan. In our setting, headless APIs and Git-like data primitives expose data workflows through code, branches, commits, and merges. Our central observation is that a branching lakehouse turns data-agent evaluation from an output-matching problem into a state-verification problem: agent-generated pipeline co"
+      },
+      {
+        "title": "When Parallelism Pays Off: Cohesion-Aware Task Partitioning for Multi-Agent Coding",
+        "url": "http://arxiv.org/abs/2606.00953v1",
+        "published": "2026-05-31T02:10:12Z",
+        "abstract": "Multi-agent Large Language Model (LLM) systems offer a way to decompose complex tasks, such as coding, through parallelization and context isolation. However, adding agents in practice introduces inter-agent communication overhead, which incurs extra cost and can sometimes offset the efficiency gains. We formalize multi-agent orchestration as a graph partitioning problem that captures the communication-to-computation trade-off: task decomposition can shorten critical-path computation, but cross-agent dependencies require costly context transfer. We instantiate this view in repository-level sof"
+      },
+      {
+        "title": "Idleness is Relative: Exploiting Tool-Call Idle Windows for Offloading in Agentic Systems with MORI",
+        "url": "http://arxiv.org/abs/2606.00866v1",
+        "published": "2026-05-30T19:44:25Z",
+        "abstract": "Modern LLM serving systems increasingly host agentic workloads, whose sessions issue tens of model invocations interleaved with tool calls, accumulating KV cache that can be reused across steps. As requests' total KV cache size easily exceeds GPU HBM capacity, researchers offload them to CPU DRAM. However, tool-call durations span orders of magnitude, and the cost of transferring KV cache between tiers makes it impractical to re-place entries on every call. We observe that agentic programs exhibit a two-phase structure: busy phases of rapid short tool calls and idle phases dominated by long-ru"
+      },
+      {
+        "title": "Sandboxed Coding Agents are Competitive Omni-modal Task Solvers",
+        "url": "http://arxiv.org/abs/2606.00579v1",
+        "published": "2026-05-30T07:04:27Z",
+        "abstract": "As multimodal LLMs increasingly target video and audio, it is often assumed that such tasks require native omnimodal models. We show that this is not always the case: coding agents with only text+image access and a sandboxed tool-use interface can match, and in several settings outperform, SOTA native omnimodal models and predefined multimodal agent scaffolds across multiple audio-video benchmarks. Our trajectory analysis suggests that their strength comes from writing code and orchestrating tools to extract relevant evidence from transcripts, frames, and other modality signals, thereby conver"
+      },
+      {
+        "title": "GPU Forecasters: Language Models as Selective Surrogates for Kernel Runtime Optimization",
+        "url": "http://arxiv.org/abs/2605.31464v1",
+        "published": "2026-05-29T15:56:08Z",
+        "abstract": "GPU kernels are the workhorse of modern deep learning, and optimizing them (via evolutionary search or coding agents) usually requires repeated measurement on target hardware. While these measurements provide the ground-truth signal necessary for kernel search, they are costly, because each evaluation of a kernel requires compilation and repeated execution on a GPU. As improvements in LLM inference reduce the cost of writing novel kernels and LLM-driven searches scale to large search budgets, on-device evaluation becomes a bottleneck. To address this, we study how LLMs can serve as selective G"
+      },
+      {
+        "title": "PithTrain: A Compact and Agent-Native MoE Training System",
+        "url": "http://arxiv.org/abs/2605.31463v1",
+        "published": "2026-05-29T15:52:58Z",
+        "abstract": "Mixture-of-Experts (MoE) has become the dominant architecture for frontier language models. To meet this demand, production frameworks have built optimized MoE training stacks over years of engineering effort. Yet evolving these stacks for new architectures and system optimizations remains expensive. With the rise of AI coding agents, they could automate parts of training-framework development and accelerate this evolution. But applying them to these existing frameworks carries hidden costs, invisible to today's throughput-only evaluations. We name this missing dimension agent-task efficiency "
+      }
+    ]
+  },
+  {
+    "line": "line2_autonomous_science",
+    "query": "\"autonomous scientific research\" OR \"AI Scientist\" OR \"self-driving lab\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22autonomous+scientific+research%22+OR+%22AI+Scientist%22+OR+%22self-driving+lab%22&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?",
+        "url": "http://arxiv.org/abs/2605.30329v1",
+        "published": "2026-05-28T17:57:37Z",
+        "abstract": "Autonomous AI research agents aim to accelerate scientific discovery by automating the research pipeline, from hypothesis generation to peer review. However, existing benchmarks rarely test a fundamental bottleneck: whether Large Language Models can judge the methodological viability of a research idea before expending time and computational resources. We introduce SoundnessBench, a curated benchmark of 1,099 machine-learning research proposals reconstructed from ICLR submissions, labeled with reviewer soundness sub-scores, and audited against source papers. SoundnessBench should be interprete"
+      },
+      {
+        "title": "ProjectionBench: Evaluating Scientific Hypothesis Generation in LLMs Under Progressive Information Disclosure",
+        "url": "http://arxiv.org/abs/2605.30284v1",
+        "published": "2026-05-28T17:38:19Z",
+        "abstract": "Scientific discovery is an inherently creative and uncertain process, requiring reasoning beyond the recall of known knowledge. While many benchmarks have been proposed to evaluate large language model (LLM) performance on deep research tasks via multi-hop retrieval, their innovative reasoning abilities essential for true scientific discovery remain largely untested. We introduce a benchmark framework for evaluating model performance in scientific discovery and reasoning, building up from a raw problem to the classical null hypothesis test. In our framework, models initially receive only the t"
+      },
+      {
+        "title": "DeepSurvey: Enhancing Analytical Depth and Citation Reliability in Automated Survey Generation",
+        "url": "http://arxiv.org/abs/2605.29522v1",
+        "published": "2026-05-28T07:40:10Z",
+        "abstract": "As scientific literature grows rapidly, automated survey generation has become a key capability for AI scientists and human researchers. However, existing systems suffer from limited analytical depth due to reliance on abstracts and isolated paper processing, and unreliable citations from imprecise retrieval and post-hoc grounding, producing superficial surveys and may mislead researchers. We present DeepSurvey, an agentic system that addresses both. To enhance depth, DeepSurvey extracts structured keynotes from full-text papers, models cross-paper relationships through clustering and comparat"
+      },
+      {
+        "title": "CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists",
+        "url": "http://arxiv.org/abs/2605.26029v2",
+        "published": "2026-05-25T16:57:06Z",
+        "abstract": "We introduce CausaLab, a scalable environment for evaluating interactive causal discovery by LLM agents. Unlike prior evaluations, CausaLab evaluates both whether an agent can solve a problem using causal evidence and whether its answer is grounded in a faithful recovered causal mechanism. Each episode places an agent in a synthetic laboratory: it receives prior measurement records, intervenes on a manipulator crystal, and predicts the resonance frequency of a held-out reactor crystal governed by the same mechanism. The hidden data-generating process is a randomly sampled structural causal mod"
+      },
+      {
+        "title": "LECTOR: Joint Optimization of Scientific Reasoning Graphs and Introduction Generation",
+        "url": "http://arxiv.org/abs/2605.25964v1",
+        "published": "2026-05-25T15:41:16Z",
+        "abstract": "AI Scientists have shown promising progress across multiple stages of the research pipeline, among which automatic scientific paper writing remains a formidable challenge. The Introduction writing is especially challenging, which demands not only linguistic fluency, but logical soundness and verifiable faithfulness. Most AI-assisted methods treat the task as text generation instead of reasoning and structuring, leading to severe drawbacks, e.g., hallucinating citations. To address this, we first formulate the Content-Conditional Introduction Generation (CCIG) task, which requires grounding the"
+      },
+      {
+        "title": "AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery",
+        "url": "http://arxiv.org/abs/2605.23204v1",
+        "published": "2026-05-22T03:40:30Z",
+        "abstract": "Scientific research is being reshaped by AI systems that move beyond isolated assistance toward longer-horizon workflows spanning literature grounding, hypothesis generation, experimentation, validation, reporting, and revision. This shift marks a transition from task-level AI for science to workflow-level research automation. Yet current systems remain fragmented, differing in autonomy, domain scope, execution environment, validation mechanism, and human oversight, while still struggling with evidence preservation, reproducibility, weak-direction rejection, provenance tracking, cross-domain r"
+      },
+      {
+        "title": "AiraXiv: An AI-Driven Open-Access Platform for Human and AI Scientists",
+        "url": "http://arxiv.org/abs/2605.21481v1",
+        "published": "2026-05-20T17:59:03Z",
+        "abstract": "Recent advances in artificial intelligence (AI) have accelerated the growth of both human-authored and AI-generated research outputs, placing increasing strain on traditional academic publishing systems and challenging the scalability of conference- and journal-centered paradigms amid rising submission volumes, reviewer workload, and venue size. To address these challenges, we explore an AI-era publishing paradigm in which both human and AI scientists participate as authors and readers, and papers evolve through continuous, feedback-driven iteration. We propose AiraXiv, an AI-driven open-acces"
+      },
+      {
+        "title": "AutoResearchClaw: Self-Reinforcing Autonomous Research with Human-AI Collaboration",
+        "url": "http://arxiv.org/abs/2605.20025v2",
+        "published": "2026-05-19T15:49:51Z",
+        "abstract": "Automating scientific discovery requires more than generating papers from ideas. Real research is iterative: hypotheses are challenged from multiple perspectives, experiments fail and inform the next attempt, and lessons accumulate across cycles. Existing autonomous research systems often model this process as a linear pipeline: they rely on single-agent reasoning, stop when execution fails, and do not carry experience across runs. We present AutoResearchClaw, a multi-agent autonomous research pipeline built on five mechanisms: structured multi-agent debate for hypothesis generation and result"
+      },
+      {
+        "title": "Harnessing AtomisticSkills for Agentic Atomistic Research",
+        "url": "http://arxiv.org/abs/2605.24002v1",
+        "published": "2026-05-18T21:45:36Z",
+        "abstract": "Computational materials science and chemistry span vast knowledge domains and fractured software ecosystems. Although large language models (LLMs) have demonstrated research capabilities, scaling monolithic agents to manage the rigor and complexity of atomistic research remains a challenge. Here, we introduce AtomisticSkills, an open-source harness framework that empowers general-purpose AI coding agents to conduct atomistic research across materials science, chemistry, and drug discovery. By hierarchically decomposing scientific workflows into agent skills and tools, AtomisticSkills provides "
+      },
+      {
+        "title": "MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility",
+        "url": "http://arxiv.org/abs/2605.16616v1",
+        "published": "2026-05-15T20:35:32Z",
+        "abstract": "Autonomous research systems capable of generating complete scientific manuscripts have advanced rapidly, yet robust and realistic evaluation frameworks have failed to keep pace. To bridge this gap, we introduce MLReplicate, an end-to-end benchmark evaluating autonomous research systems on machine learning reproducibility. The benchmark was constructed from ICML 2025 outstanding papers reformulated into standardized input specifications and evaluated across 6 state-of-the-art research systems: AI SCIENTIST-V1, AI SCIENTIST-V2, AGENT LABORATORY, CYCLERESEARCHER, AI RESEARCHER, and TINY SCIENTIST"
+      }
+    ]
+  },
+  {
+    "line": "line3_infrastructure",
+    "query": "\"RO-Crate\" OR \"MLflow\" OR \"DVC\" OR \"Hydra\" \"reproducibility\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22RO-Crate%22+OR+%22MLflow%22+OR+%22DVC%22+OR+%22Hydra%22+%22reproducibility%22&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "JWST's Little Red Dots as collapsed Supermassive Dark Stars",
+        "url": "http://arxiv.org/abs/2606.02539v1",
+        "published": "2026-06-01T17:45:27Z",
+        "abstract": "The nature of the ``Little Red Dots'' (LRDs) is one of the most profound mysteries posed by the JWST data. One promising class of models that can reproduce the observed LRDs spectra and morphology are quasi-stars: massive envelopes surrounding accreting black holes formed via the collapse of supermassive stars (SMSs). However, the canonical SMS pathway relies on a highly restricted set of environmental and structural conditions: strong Lyman--Werner (LW) backgrounds to suppress H$_2$ cooling, high and sustained gas inflow rates to enforce entropy stratified envelopes, and assume non-zero rotat"
+      },
+      {
+        "title": "Counterintuitive Magnetic Connectivity and Energetic Particle Flux Differences among Nearby Spacecraft During the 2023 February 24 Solar Energetic Particle Event",
+        "url": "http://arxiv.org/abs/2606.02445v1",
+        "published": "2026-06-01T16:16:15Z",
+        "abstract": "For solar energetic particles (SEPs), it is generally expected that observers magnetically closer to the eruption source region exhibit higher particle intensities than those poorly connected to the eruption site. However, the 2023 February 24 SEP event departs from this simple picture: Earth and STA, near 1 au, are nominally better connected to the source region, whereas Solar Orbiter (SolO), at 0.77 au but less favorably connected, observed SEP fluxes more than an order of magnitude higher. This difference cannot be simply explained by nominal magnetic connectivity or radial scaling of SEP f"
+      },
+      {
+        "title": "Spectral Audit of In-Context Operator Networks",
+        "url": "http://arxiv.org/abs/2606.02427v1",
+        "published": "2026-06-01T16:04:21Z",
+        "abstract": "Existing evaluations of neural operators and in-context operator learning rely primarily on prediction error, but accurate output prediction does not guarantee the correct local dynamical structure. A model may match solutions while exhibiting incorrect sensitivities, distorted frequency response, spurious mode coupling, or unstable tangent behavior. We introduce a Jacobian-based spectral audit for in-context operator learning. For a fixed prompt, we differentiate the network output with respect to the query function and view the resulting Jacobian as a learned tangent operator. Projecting it "
+      },
+      {
+        "title": "Modeling the Thermal Low-Frequency Radio Sun with Ray Tracing",
+        "url": "http://arxiv.org/abs/2606.02413v1",
+        "published": "2026-06-01T15:56:46Z",
+        "abstract": "Incoherent radio emission at meter--decimeter wavelengths provides a key diagnostic of the coronal thermal plasma, but at frequencies below $\\sim$\\,1\\,GHz coronal refraction can substantially bend ray paths and modify the apparent source size and brightness distribution. We develop a forward-modeling framework that combines refractive ray tracing through a global 3D coronal model with radiative transfer along each ray. The method tracks the ray-tube cross-sectional area $S(s)$ using a step-wise perturbation retracing approach and incorporates a geometric magnification term proportional to $d\\l"
+      },
+      {
+        "title": "Layered Ego Networks in Email Communication: From Enron to the Jmail Archive",
+        "url": "http://arxiv.org/abs/2606.02376v1",
+        "published": "2026-06-01T15:23:27Z",
+        "abstract": "Email archives offer a rare view of social relationships through repeated communication, but it remains unclear how well classical ego network layering applies to digital interaction data. This paper compares two public email archives with sharply contrasting structures: Enron, a workplace corpus involving around 150 users, and Jmail, a single-ego archive centered on an exceptionally active focal actor whose communication volume is more than twenty times higher than the average Enron user. We ask, in each case, whether Dunbar-like layered organization is recoverable from email communication fr"
+      },
+      {
+        "title": "Spin Correlations in Two-Particle Systems: A Pedagogically Motivated Comparison of Computational Approaches",
+        "url": "http://arxiv.org/abs/2606.02361v1",
+        "published": "2026-06-01T15:11:47Z",
+        "abstract": "In this work we present a pedagogically motivated analysis of spin-correlation calculations in a quantum system composed of two spin-$1/2$ particles. Rather than aiming at new physical results, our purpose is to clarify and bring attention to different strategies for evaluating expectation values of the form $\\langle ψ| S^{(1)}_{\\hat{\\boldsymbol{u}}} S^{(2)}_{\\hat{\\boldsymbol{v}}} | ψ\\rangle$, which play an important role in discussions of entanglement and Bell-type correlations. We compare three complementary approaches. The first follows a direct algebraic evaluation in the product basis, cl"
+      },
+      {
+        "title": "SeClaw: Spec-Driven Security Task Synthesis for Evaluating Autonomous Agents",
+        "url": "http://arxiv.org/abs/2606.02302v1",
+        "published": "2026-06-01T14:23:42Z",
+        "abstract": "Autonomous LLM agents increasingly operate in stateful environments where they access tools, files, memory, and external services. While such capabilities enable complex real-world workflows, they also introduce security risks that are difficult to capture with existing evaluations. Current agent security benchmarks often rely on manually curated tasks, provide limited coverage of emerging threats, and focus primarily on final outcomes rather than the execution processes that lead to unsafe behavior. We introduce SeClaw, a framework that combines specification-driven security task synthesis wi"
+      },
+      {
+        "title": "CityTrajBench: A Unified Benchmark for City-Scale Vehicle Trajectory Generation",
+        "url": "http://arxiv.org/abs/2606.02287v1",
+        "published": "2026-06-01T14:08:56Z",
+        "abstract": "Urban trajectory generation is a fundamental task for transportation simulation, urban planning, and mobility analytics. However, systematic comparison across trajectory generation methods remains difficult because existing studies often rely on different datasets, preprocessing pipelines, trajectory representations, and evaluation metrics. This fragmentation makes it unclear whether reported performance differences arise from the generation mechanism itself or from inconsistent experimental protocols. To address this issue, we present CityTrajBench, a unified benchmark framework and protocol "
+      },
+      {
+        "title": "Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025",
+        "url": "http://arxiv.org/abs/2606.02255v1",
+        "published": "2026-06-01T13:43:10Z",
+        "abstract": "Human annotation is the empirical foundation of much NLP research, from dataset construction to model evaluation, but papers often leave unclear who produced the annotations and how the annotation process was controlled. We provide the first large-scale, task-level audit of human annotation reporting across major NLP venues, asking which annotation details are documented, which are missing, and how reporting varies across time, topic, venue, and intended use of human judgment. We introduce a unified taxonomy of annotation-reporting practices and validate an LLM-assisted extraction pipeline aga"
+      },
+      {
+        "title": "Why Are DMD Students Lazy? Understanding the Copying Behavior in Few-Step Distillation",
+        "url": "http://arxiv.org/abs/2606.02237v1",
+        "published": "2026-06-01T13:30:19Z",
+        "abstract": "Distribution Matching Distillation (DMD) compresses pretrained diffusion models into efficient few-step generators by aligning their noised distributions across all scales. In principle, such distribution-level supervision remains agnostic to specific noise-data pairings of the teacher; this provides the student the freedom to remap latent noise, a behavior consistently observed in low-dimensional settings. Surprisingly, we find that in high-dimensional settings, distilled students spontaneously reproduce the original noise-data pairings of the teacher, a phenomenon we term copying. We demonst"
+      }
+    ]
+  },
+  {
+    "line": "line4_ontologies",
+    "query": "\"experiment protocol\" OR \"structured experiment specification\" OR \"executable research object\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22experiment+protocol%22+OR+%22structured+experiment+specification%22+OR+%22executable+research+object%22&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "Benchmarking Optimizers for MLPs in Tabular Deep Learning",
+        "url": "http://arxiv.org/abs/2604.15297v2",
+        "published": "2026-04-16T17:57:02Z",
+        "abstract": "MLP is a heavily used backbone in modern deep learning (DL) architectures for supervised learning on tabular data, and AdamW is the go-to optimizer used to train tabular DL models. Unlike architecture design, however, the choice of optimizer for tabular DL has not been examined systematically, despite new optimizers showing promise in other domains. To fill this gap, we benchmark 15 optimizers on 17 tabular datasets for training MLP-based models in the standard supervised learning setting under a shared experiment protocol. Our main finding is that the Muon optimizer consistently outperforms A"
+      },
+      {
+        "title": "Convex Loss Functions for Support Vector Machines (SVMs) and Neural Networks",
+        "url": "http://arxiv.org/abs/2601.21331v4",
+        "published": "2026-01-29T06:47:51Z",
+        "abstract": "We propose a new convex loss for Support Vector Machines, both for the binary classification and for the regression models. Therefore, we show the mathematical derivation of the dual problems and we experiment with them on several small datasets. The minimal dimension of those datasets is due to the difficult scalability of the SVM method to bigger instances. This preliminary study should prove that using pattern correlations inside the loss function could enhance the generalisation performances. Our method consistently achieved comparable or superior performance, with improvements of up to 2."
+      },
+      {
+        "title": "Lessons learned from field demonstrations of model predictive control and reinforcement learning for residential and commercial HVAC: A review",
+        "url": "http://arxiv.org/abs/2503.05022v6",
+        "published": "2025-03-06T22:48:22Z",
+        "abstract": "A large body of simulation research suggests that model predictive control (MPC) and reinforcement learning (RL) for heating, ventilation, and air-conditioning (HVAC) in residential and commercial buildings could reduce energy costs, pollutant emissions, and strain on power grids. Despite this potential, neither MPC nor RL has seen widespread industry adoption. Field demonstrations could accelerate MPC and RL adoption by providing real-world data that support the business case for deployment. Here we review 24 papers that document field demonstrations of MPC and RL in residential buildings and"
+      },
+      {
+        "title": "Online Adaptation for Myographic Control of Natural Dexterous Hand and Finger Movements",
+        "url": "http://arxiv.org/abs/2412.17991v1",
+        "published": "2024-12-23T21:20:32Z",
+        "abstract": "One of the most elusive goals in myographic prosthesis control is the ability to reliably decode continuous positions simultaneously across multiple degrees-of-freedom. Goal: To demonstrate dexterous, natural, biomimetic finger and wrist control of the highly advanced robotic Modular Prosthetic Limb. Methods: We combine sequential temporal regression models and reinforcement learning using myographic signals to predict continuous simultaneous predictions of 7 finger and wrist degrees-of-freedom for 9 non-amputee human subjects in a minimally-constrained freeform training process. Results: We d"
+      },
+      {
+        "title": "Semiclassical gravity phenomenology under the causal-conditional quantum measurement prescription II: Heisenberg picture and apparent optical entanglement",
+        "url": "http://arxiv.org/abs/2411.05578v1",
+        "published": "2024-11-08T14:07:18Z",
+        "abstract": "The evolution of quantum states influenced by semiclassical gravity is distinct from that in quantum gravity theory due to the presence of a state-dependent gravitational potential. This state-dependent potential introduces nonlinearity into the state evolution, of which the theory is named Schroedinger-Newton (SN) theory. The formalism for understanding the continuous quantum measurement process on the quantum state in the context of semiclassical gravity theory has been previously discussed using the Schrödinger picture in Paper I [1]. In this work, an equivalent formalism using the Heisenbe"
+      },
+      {
+        "title": "User-centered evaluation of the Wearable Walker lower limb exoskeleton, preliminary assessment based on the Experience protocol",
+        "url": "http://arxiv.org/abs/2408.08734v1",
+        "published": "2024-08-16T13:33:27Z",
+        "abstract": "Using lower-limbs exoskeletons provides potential advantages in terms of productivity and safety associated with reduced stress. However, complex issues in human-robot interaction are still open, such as the physiological effects of exoskeletons and the impact on the user's subjective experience. In this work, an innovative exoskeleton, the Wearable Walker, is assessed using the EXPERIENCE benchmarking protocol from the EUROBENCH project. The Wearable Walker is a lower-limb exoskeleton that enhances human abilities, such as carrying loads. The device uses a unique control approach called Blend"
+      },
+      {
+        "title": "GResilience: Trading Off Between the Greenness and the Resilience of Collaborative AI Systems",
+        "url": "http://arxiv.org/abs/2311.04569v1",
+        "published": "2023-11-08T10:01:39Z",
+        "abstract": "A Collaborative Artificial Intelligence System (CAIS) works with humans in a shared environment to achieve a common goal. To recover from a disruptive event that degrades its performance and ensures its resilience, a CAIS may then need to perform a set of actions either by the system, by the humans, or collaboratively together. As for any other system, recovery actions may cause energy adverse effects due to the additional required energy. Therefore, it is of paramount importance to understand which of the above actions can better trade-off between resilience and greenness. In this in-progress"
+      },
+      {
+        "title": "VideoGLUE: Video General Understanding Evaluation of Foundation Models",
+        "url": "http://arxiv.org/abs/2307.03166v3",
+        "published": "2023-07-06T17:47:52Z",
+        "abstract": "We evaluate the video understanding capabilities of existing foundation models (FMs) using a carefully designed experiment protocol consisting of three hallmark tasks (action recognition,temporal localization, and spatiotemporal localization), eight datasets well received by the community, and four adaptation methods tailoring an FM for downstream tasks. Furthermore, we jointly profile FMs' efficacy and efficiency when adapting to general video understanding tasks using cost measurements during both training and inference. Our main findings areas follows. First, task-specialized models signifi"
+      },
+      {
+        "title": "The near room-temperature upsurge of electrical resistivity in Lu-H-N is not superconductivity, but a metal-to-poor-conductor transition",
+        "url": "http://arxiv.org/abs/2307.00201v1",
+        "published": "2023-07-01T02:34:52Z",
+        "abstract": "Since the discovery of superconductivity in mercury at 4 K in 1911, searching for materials with superconductivity at higher temperatures towards practical conditions has been a primary enduring goal. The recent report of room-temperature superconductivity at near-ambient pressure in nitrogen-doped lutetium hydride (Lu-H-N) by Dasenbrock-Gammon et al. (Hereafter referred as D-G) seems a great step approaching the ultimate goal. Specifically, they claimed evidence of superconductivity on Lu-H-N with a maximum Tc of 294 K at 1 GPa. However, the failure to observe the drastic temperature-dependen"
+      },
+      {
+        "title": "Super-resolution atomic microscopy using orbit angular momentum laser with temporal modulation",
+        "url": "http://arxiv.org/abs/2209.11917v2",
+        "published": "2022-09-24T03:55:56Z",
+        "abstract": "In this paper we propose a dark-state-based trapping strategy to break the optical diffraction limit for microscopy. We utilize a spatially dependent coupling field and a probe laser field with temporal and spatial modulation to interact with three-level atoms. The temporal modulation allows us to reduce the full width at half maximum (FWHM) of point spread function, and the spatial modulation help us obtain better spatial resolution than Gaussian beam. In addition, we also propose a proof-of-principle experiment protocol and discuss its feasibility."
+      }
+    ]
+  },
+  {
+    "line": "line5_case_studies",
+    "query": "\"causal discovery\" \"benchmark\" OR \"time series forecasting\" \"benchmark\" OR \"robot learning\" \"reproducibility\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22causal+discovery%22+%22benchmark%22+OR+%22time+series+forecasting%22+%22benchmark%22+OR+%22robot+learning%22+%22reproducibility%22&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "Mitigating Perceptual Judgment Bias in Multimodal LLM-as-a-Judge via Perceptual Perturbation and Reward Modeling",
+        "url": "http://arxiv.org/abs/2606.02578v1",
+        "published": "2026-06-01T17:59:46Z",
+        "abstract": "Recent multimodal large language models have demonstrated strong reasoning ability, yet their reliability as automated evaluators remains limited by a critical weakness: when visual evidence conflicts with textual cues, MLLM judges tend to reward plausible narratives over perceptually correct answers. We identify and systematically analyze this phenomenon, which we term Perceptual Judgment Bias. Through controlled visual perturbations, existing multimodal judges frequently anchor on the response text instead of their own visual perception, leading to inconsistent and non-verifiable evaluations"
+      },
+      {
+        "title": "RoboDream: Compositional World Models for Scalable Robot Data Synthesis",
+        "url": "http://arxiv.org/abs/2606.02577v1",
+        "published": "2026-06-01T17:59:38Z",
+        "abstract": "Scaling robot learning requires large-scale, diverse demonstrations, yet real-world data collection via teleoperation remains prohibitively expensive and time-consuming. While video diffusion models offer a promising avenue for data scaling, existing generative approaches are often limited to superficial visual augmentation, or suffer from embodiment hallucinations that yield physically infeasible motions. We present a generalizable embodiment-centric world model that achieves scalable data generation by synthesizing photorealistic demonstrations with novel objects, in novel scenes, and from n"
+      },
+      {
+        "title": "ProtoAda: Prototype-Guided Adaptive Adapter Expansion and Geometric Consolidation for Multimodal Continual Instruction Tuning",
+        "url": "http://arxiv.org/abs/2606.02576v1",
+        "published": "2026-06-01T17:59:13Z",
+        "abstract": "Multimodal Large Language Models (MLLMs) achieve strong performance through instruction tuning, but real-world deployment requires them to continually acquire new vision-language capabilities, making Multimodal Continual Instruction Tuning (MCIT) essential. To reduce inter-task interference and promote collaboration, recent methods often employ sparse architectures like Mixture of LoRA Experts with image-text similarity routing. However, tasks with distinct response structures could share highly similar visual-linguistic semantics and thus be wrongly routed to the same expert; image-text simil"
+      },
+      {
+        "title": "Quantum Simulation of Nucleon-Antinucleon Interaction in Large-$N$ QCD$_2$ on an IBM Quantum Nighthawk Processor",
+        "url": "http://arxiv.org/abs/2606.02574v1",
+        "published": "2026-06-01T17:58:37Z",
+        "abstract": "We report a quantum simulation of the nucleon--antinucleon interaction in large-$N$ two-dimensional quantum chromodynamics (QCD$_2$) on the IBM Quantum Nighthawk processor. In the large-$N$ limit, QCD$_2$ admits a bosonized description in which baryons emerge as topological solitons (kinks) of an effective mesonic field theory, providing a controlled, nonperturbative framework for baryon--antibaryon dynamics. We formulate the problem by mapping the continuum bosonized Hamiltonian to a spin-chain representation equivalent to an XXZ model with anisotropy set by the QCD parameters. In this mappin"
+      },
+      {
+        "title": "HumanNOVA: Photorealistic, Universal and Rapid 3D Human Avatar Modeling from a Single Image",
+        "url": "http://arxiv.org/abs/2606.02573v1",
+        "published": "2026-06-01T17:58:11Z",
+        "abstract": "In this paper, we present HumanNOVA, a photorealistic, universal, and rapid model for generating 3D human avatars from a single RGB image. Achieving both photorealism and generalization is challenging due to the scarcity of diverse, high-quality 3D human data. To address this, we build a scalable data generation pipeline that follows two strategies. The first one is to leverage existing rigged assets and animate them with extensive poses from daily life. The second strategy is to utilize existing multi-camera captures of humans and employ fitting to generate more diverse views for training. Th"
+      },
+      {
+        "title": "AdaCodec: A Predictive Visual Code for Video MLLMs",
+        "url": "http://arxiv.org/abs/2606.02569v1",
+        "published": "2026-06-01T17:56:35Z",
+        "abstract": "Video is temporally redundant: adjacent frames usually share most objects, background, and layout. Yet existing video multimodal large language models (video MLLMs) usually encode each sampled frame as an independent RGB image, causing visual tokens to repeat content already present in earlier frames. This suggests a more direct video interface: send a full reference frame only when the scene cannot be predicted well from prior context, and otherwise transmit a compact description of inter-frame changes. We call this interface a \\emph{predictive visual code}, and instantiate it for video MLLMs"
+      },
+      {
+        "title": "ClinEnv: An Interactive Multi-Stage Long Horizon EHR Environment for Agents",
+        "url": "http://arxiv.org/abs/2606.02568v1",
+        "published": "2026-06-01T17:56:26Z",
+        "abstract": "Clinical practice is not the selection of an answer from enumerated options: a physician gathers heterogeneous information incrementally and commits to sequential, irreversible decisions under uncertainty. Static benchmarks cannot probe and existing interactive medical benchmarks each compromise on at least one of them. We present ClinEnv, an interactive benchmark that evaluates LLMs as attending physicians over real inpatient admissions under a paradigm we term Longitudinal Inpatient Simulation. Each case is automatically constructed into an ordered sequence of decision stages; at every stage"
+      },
+      {
+        "title": "VLMs are Good Teachers for Video Reasoning via Adaptive Test-Time Optimization",
+        "url": "http://arxiv.org/abs/2606.02564v1",
+        "published": "2026-06-01T17:54:26Z",
+        "abstract": "The recent \"Reasoning with Video\" paradigm utilizes Video Generation Models (VGMs) to generate temporally coherent visual trajectories to complete reasoning tasks. Although state-of-the-art VGMs excel at visual quality, they often struggle to understand and follow task-specific rules, leading to logical failures across diverse reasoning scenarios. Existing efforts try to utilize Vision-Language Models (VLMs) as problem pre-solvers to produce or refine textual guidance for the VGM. However, textual descriptions fail to capture intricate spatiotemporal details, and VGMs often struggle to faithfu"
+      },
+      {
+        "title": "Permissive Safety Through Trusted Inference: Verifiable Belief-Space Neural Safety Filters for Assured Interactive Robotics",
+        "url": "http://arxiv.org/abs/2606.02562v1",
+        "published": "2026-06-01T17:54:00Z",
+        "abstract": "Autonomous robots that interact with people must make safe and efficient decisions under human-induced uncertainty, such as their preferences, goals, competency, and willingness to cooperate. Safety filters are a popular approach for ensuring safety in interactive robotics, since their modular design separates safety from performance, allowing robots to operate safely around people with minimal impact on task efficiency. While traditional safety filters typically operate only in the physical space, neglecting the robot's ability to learn and adapt online, the recently proposed belief-space saf"
+      },
+      {
+        "title": "HERO'S JOURNEY: Testing Complex Rule Induction with Text Games",
+        "url": "http://arxiv.org/abs/2606.02556v1",
+        "published": "2026-06-01T17:51:40Z",
+        "abstract": "We introduce HERO'S JOURNEY, a benchmark for rule induction in goal-directed episodic tasks, where agents must infer hidden rules from demonstrations and act on them through multi-step execution. HERO'S JOURNEY covers eight tasks across attribute and procedural induction families, each with four structural rule forms, controllable lexical grounding, and identifiability conditions. Evaluating state-of-the-art LLMs, we find that models show evidence of rule induction, but the ability is limited and uneven across tasks. Meanwhile, process execution adds an execution bottleneck for models, whereas"
+      }
+    ]
+  }
+]

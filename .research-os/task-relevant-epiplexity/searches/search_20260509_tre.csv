@@ -1,0 +1,9 @@
+search_run_id,query,engine,date,raw_count,new_papers_count,notes
+search_20260509_a1,epiplexity robot learning compute-bounded,searxng,2026-05-09,20,3,含Epiplexity原始论文+相关机器人工作
+search_20260509_a2,sample efficient robot learning low compute,searxng,2026-05-09,20,2,含模仿学习数据效率相关
+search_20260509_a3,data filtering imitation learning robot,searxng,2026-05-09,20,1,含数据筛选相关
+search_20260509_a4,SmolVLA LightDP robot efficiency,searxng,2026-05-09,20,0,搜索噪声多，未命中目标
+search_20260509_a5,Adaptive Data Optimization robot learning,searxng,2026-05-09,20,0,ADO相关搜索已在arXiv直接访问
+search_20260509_b1,Data Scaling Laws Imitation Learning Robot,searxng,2026-05-09,20,0,搜索噪声多
+search_20260509_b2,curriculum robot learning data selection,searxng,2026-05-09,20,0,搜索噪声多
+search_20260509_b3,OpenVLA-OFT robot policy low compute,searxng,2026-05-09,20,1,命中OpenVLA

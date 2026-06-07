@@ -1,0 +1,17 @@
+{
+  "paper_id": "paper_arxiv_2511_05275",
+  "title": "TwinVLA: Data-Efficient Bimanual Manipulation with Twin Single-Arm Vision-Language-Action Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "arxiv_id": "2511.05275",
+  "citation_count": 0,
+  "source": "arxiv_keyword",
+  "discovered_date": "2026-05-11",
+  "verdict": "DEEP_READ",
+  "triage_source": "local_llm",
+  "relevance_score": 75,
+  "open_source_code": {
+    "available": false
+  },
+  "notes": "Cross-embodiment twin VLA approach; two single-arm VLAs composed for bimanual tasks; data-efficient; CoRL 2024 cited; new for asset library"
+}

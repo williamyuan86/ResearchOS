@@ -1,0 +1,17 @@
+{
+  "paper_id": "paper_arxiv_2410_24091",
+  "title": "3D-ViTac: Learning Fine-Grained Manipulation with Visuo-Tactile Sensing",
+  "year": 2024,
+  "venue": "arXiv",
+  "arxiv_id": "2410.24091",
+  "citation_count": 0,
+  "source": "arxiv_keyword",
+  "discovered_date": "2026-05-11",
+  "verdict": "SKIM_ONLY",
+  "triage_source": "local_llm",
+  "relevance_score": 58,
+  "open_source_code": {
+    "available": false
+  },
+  "notes": "Visuo-tactile bimanual cooperation; tactile for fine manipulation; relevant but older work (2024)"
+}

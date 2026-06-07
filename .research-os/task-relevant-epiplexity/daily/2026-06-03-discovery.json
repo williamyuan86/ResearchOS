@@ -1,0 +1,359 @@
+{
+  "date": "2026-06-03",
+  "project": "task-relevant-epiplexity",
+  "search_run_id": "tre-daily-discovery-2026-06-03",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "browser venue-first + arXiv/web_fetch supplement + human-authored TRE triage rules"
+  },
+  "source_policy": "OpenReview / official proceedings first; arXiv cs.RO/recent as supplement only",
+  "queries_executed": [
+    {
+      "line": "line_1_epiplexity_robot",
+      "category": "openreview",
+      "query": "site:openreview.net \"epiplexity\" robot learning compute-bounded",
+      "status": "executed",
+      "highlights": [
+        "Interestingness as an Inductive Heuristic for ... (mentions compute-bounded MDL and epiplexity; non-robot)"
+      ]
+    },
+    {
+      "line": "line_1_epiplexity_robot",
+      "category": "openreview_forum",
+      "query": "site:openreview.net/forum?id= \"MDL\" robot policy learning",
+      "status": "executed",
+      "highlights": [
+        "NBDI: A Simple and Effective Termination Condition for Skill...",
+        "Causal Curiosity: RL Agents Discovering Self-supervised ...",
+        "Large Language Models as Commonsense Knowledge for ..."
+      ]
+    },
+    {
+      "line": "line_1_epiplexity_robot",
+      "category": "official_proceedings",
+      "query": "site:proceedings.mlr.press \"task-relevant information\" robot data efficiency",
+      "status": "attempted_blocked",
+      "highlights": [
+        "Google CAPTCHA / sorry page after repeated browser searches; retained query in log"
+      ]
+    },
+    {
+      "line": "line_2_sample_efficiency_low_compute",
+      "category": "openreview",
+      "query": "site:openreview.net \"sample efficient\" robot learning \"low compute\"",
+      "status": "executed",
+      "highlights": [
+        "Extracting Strong Policies for Robotics Tasks from Zero-Order ...",
+        "VALUE-BASED DEEP RL SCALES PREDICTABLY",
+        "MAMBA: an Effective World Model Approach for Meta-..."
+      ]
+    },
+    {
+      "line": "line_2_sample_efficiency_low_compute",
+      "category": "openreview_forum",
+      "query": "site:openreview.net/forum?id= \"data filtering\" imitation learning robot",
+      "status": "executed",
+      "highlights": [
+        "Selecting Data for Robot Imitation Learning with Datamodels",
+        "ALOHA Unleashed",
+        "Semi-Supervised Cross-Domain Imitation Learning",
+        "Learning to Discern",
+        "SARM"
+      ]
+    },
+    {
+      "line": "line_2_sample_efficiency_low_compute",
+      "category": "official_proceedings",
+      "query": "site:roboticsconference.org \"OOD generalization\" robot training data",
+      "status": "planned_after_captcha_not_executed",
+      "highlights": [
+        "Browser search budget hit Google CAPTCHA; arXiv supplement used only after OpenReview/forum coverage"
+      ]
+    },
+    {
+      "line": "line_3_small_model_efficiency",
+      "category": "openreview",
+      "query": "site:openreview.net \"small model\" robot learning efficient",
+      "status": "planned_after_captcha_not_executed",
+      "highlights": [
+        "Logged but not completed because Google search moved to CAPTCHA"
+      ]
+    },
+    {
+      "line": "line_3_small_model_efficiency",
+      "category": "openreview_forum",
+      "query": "site:openreview.net/forum?id= \"SmolVLA\" OR \"LightDP\" robot efficiency",
+      "status": "planned_after_captcha_not_executed",
+      "highlights": [
+        "Logged but not completed because Google search moved to CAPTCHA"
+      ]
+    },
+    {
+      "line": "line_3_small_model_efficiency",
+      "category": "official_proceedings",
+      "query": "site:papers.nips.cc \"small model\" robot learning efficient",
+      "status": "planned_after_captcha_not_executed",
+      "highlights": [
+        "Logged but not completed because Google search moved to CAPTCHA"
+      ]
+    },
+    {
+      "line": "line_4_key_teams_latest",
+      "category": "openreview",
+      "query": "site:openreview.net Physical Intelligence robot foundation model efficiency",
+      "status": "planned_after_captcha_not_executed",
+      "highlights": [
+        "Logged but not completed because Google search moved to CAPTCHA"
+      ]
+    },
+    {
+      "line": "line_4_key_teams_latest",
+      "category": "official_proceedings",
+      "query": "site:papers.nips.cc Stanford Berkeley robot learning efficient",
+      "status": "attempted_navigation_mixup",
+      "highlights": [
+        "Search tab showed unrelated reproduction-agent query due concurrent tab reuse; not trusted as source"
+      ]
+    },
+    {
+      "line": "line_4_key_teams_latest",
+      "category": "official_proceedings",
+      "query": "site:corl.org NVIDIA robot learning data efficiency",
+      "status": "planned_after_captcha_not_executed",
+      "highlights": [
+        "Logged but not completed because Google search moved to CAPTCHA"
+      ]
+    }
+  ],
+  "source_coverage_warning": "Google browser search hit CAPTCHA after several venue-first queries; all 4 lines have logged venue-first queries, but line_3/line_4 official search coverage is incomplete today. arXiv is used only as supplement/triage source, not sole intended path.",
+  "dedup_script": "../bimanual-microassembly-phd/code/filter_known_papers.py (resolved to .research-os/bimanual-microassembly-phd/code/filter_known_papers.py)",
+  "dedup_result": {
+    "total": 17,
+    "already_known_count": 0,
+    "genuinely_new_count": 17,
+    "assets_indexed": {
+      "arxiv": 210,
+      "doi": 0,
+      "title": 220
+    }
+  },
+  "candidates": [
+    {
+      "id": "D01",
+      "arxiv_id": "2606.02577",
+      "title": "RoboDream: Compositional World Models for Scalable Robot Data Synthesis",
+      "authors": "Junjie Ye, Rong Xue, Basile Van Hoorick, Runhao Li, Harshitha Rajaprakash, Pavel Tokmakov, Muhammad Zubair Irshad, Vitor Guizilini, Yue Wang",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Embodiment-centric world model synthesizes photorealistic demonstrations with novel objects/scenes/viewpoints by anchoring generation to rendered robot motion and explicit scene/object priors; generated data improves downstream policy performance and reduces real-world data needs.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "Very close TRE test case: same motion/trajectory skeleton can be reborn into many contexts; directly probes whether task-relevant reusable structure rather than raw teleop volume drives sample efficiency."
+    },
+    {
+      "id": "D02",
+      "arxiv_id": "2606.02486",
+      "title": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation",
+      "authors": "Shahram Najam Syed, Arthur Jakobsson, Haoran Hao, Jeffrey Ichnowski",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "AHEAD adds a 4.9M-parameter latent world model to frozen 7B OpenVLA; predicts future patch tokens with velocity/acceleration and task saliency for dynamic manipulation, improving success across simulation and real xArm tasks.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "Strong low-compute structural adapter: small task-salient predictive module dramatically improves frozen VLA under dynamic/OOD timing stress."
+    },
+    {
+      "id": "D03",
+      "arxiv_id": "2606.02280",
+      "title": "Dynamics Are Learned, Not Told: Semi-Supervised Discovery of Latent Dynamics Geometries For Zero-Shot Policy Adaptation",
+      "authors": "Zhiming Xu",
+      "year": 2026,
+      "venue": "ICML 2026 / arXiv cs.RO",
+      "abstract": "Learns outcome-centric latent dynamics geometry via contrastive learning; controls encoder Lipschitz constant to improve zero-shot adaptation under unmodeled/time-varying dynamics shifts.",
+      "source": "arXiv cs.RO supplement; comment says ICML 2026",
+      "verdict": "DEEP_READ",
+      "reason": "Direct TRE proxy analogue: task-relevant latent geometry is tied to regret and OOD robustness without privileged parameters."
+    },
+    {
+      "id": "D04",
+      "arxiv_id": "2606.02027",
+      "title": "World-Task Factorization for Robot Learning",
+      "authors": "Eduardo Sebastián, Adrian Pfisterer, Vito Mengers, Oliver Brock, Amanda Prorok",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Separates world factors from task factors using Bayesian model evidence and AICON analytical world structure plus compact learned policy over gradient paths; improves OOD and hardware transfer.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "One of today’s best conceptual matches: formalizes reusable world structure vs compact task learning, close to TRE’s learnable task-relevant structure framing."
+    },
+    {
+      "id": "D05",
+      "arxiv_id": "2606.01865",
+      "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+      "authors": "Zhaoting Li et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Uses paired undesired and corrective action chunks from human interventions as contrastive set supervision for diffusion policies; improves robustness to noisy data and aggregated dataset quality.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "Negative/corrective chunks expose high-information failure structure; useful for TRE proxy design around learnable signal quality, not raw successful-demo count."
+    },
+    {
+      "id": "D06",
+      "arxiv_id": "2606.01047",
+      "title": "Learning Multi-Modal Trajectory Policies for Data-Efficient Robotic Manipulation",
+      "authors": "Zijia Chen, Yuenan Hou, Xinhua Jiang, Yu Li, Weijie Li, Li Liu",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "MATE uses multi-modal MoE and cross-modal cosine routing to reduce modality interference under scarce demonstrations; improves LIBERO success and real ping-pong trajectory guidance.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "Data scarcity + modality interference is a concrete compute/data-bounded setting; routing stability is a structural-efficiency mechanism worth comparing against TRE."
+    },
+    {
+      "id": "D07",
+      "arxiv_id": "2606.00664",
+      "title": "SKIP: Sparse Keyframe Interpolation Paradigm for Efficient Embodied World Models",
+      "authors": "Ziheng He, Yixiang Chen, Ning Yang, Zhanqian Wu, Qisen Ma, Yuan Xu, Jiabing Yang, Peiyan Li, Xiangnan Wu et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Identifies sparse task-relevant keyframes, generates only them, then reconstructs intervals; 4.16x faster than dense rollout generation and preserves policy-training utility with small success drops vs real data.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "Directly names sparse task-relevant events and compute-efficient generation; this is near-perfect evidence for TRE-style event density over raw frame count."
+    },
+    {
+      "id": "D08",
+      "arxiv_id": "2606.00537",
+      "title": "PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking",
+      "authors": "Junnan Nie, Jiayi Li, Jiachen Zhang, Junyi Lao, Chenghao Liu, Tianle Zhang, Songfang Huang",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Training-free test-time selection of action-chunk execution horizon from phase-dependent kinematic structure; improves RoboTwin2.0 and real ALOHA/Franka success.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "Phase-dependent kinematic structure extracted from predicted chunks is a compact task-relevant control signal; useful TRE feature family."
+    },
+    {
+      "id": "D09",
+      "arxiv_id": "2606.00253",
+      "title": "Per-Group Error, Not Total MSE: Fine-Tuning Vision-Language-Action Models for 11-DoF Mobile Manipulation",
+      "authors": "Pau Montagut Bofi et al.",
+      "year": 2026,
+      "venue": "ICRA 2026 Workshop / arXiv cs.RO",
+      "abstract": "Shows lowest aggregate MSE is not best real-robot checkpoint for heterogeneous action spaces; per-group arm/base/head/gripper error better predicts 11-DoF mobile manipulation performance; includes SmolVLA 450M vs pi0.5.",
+      "source": "arXiv cs.RO supplement; workshop noted by authors",
+      "verdict": "DEEP_READ",
+      "reason": "Important TRE measurement warning: aggregate loss/data metrics can be misleading; task-relevant decomposed errors better predict robot success, especially for small VLA."
+    },
+    {
+      "id": "D10",
+      "arxiv_id": "2606.01036",
+      "title": "Position: Good Embodied Reward Models Need Bad Behavior Data",
+      "authors": "Ran Tian et al.",
+      "year": 2026,
+      "venue": "ICML 2026 Position Track Spotlight / arXiv cs.RO",
+      "abstract": "Argues embodied reward models need failed/suboptimal/hazardous behaviors; successful-only data causes false positives, modest bad behavior data improves preference alignment.",
+      "source": "arXiv cs.RO supplement; comment says ICML 2026 position spotlight",
+      "verdict": "SKIM_ONLY",
+      "reason": "Relevant to data composition and failure information value, but position paper and reward-model focus make it secondary for TRE core."
+    },
+    {
+      "id": "D11",
+      "arxiv_id": "2606.00985",
+      "title": "Make Your VLA More Robust Without More Data By Interleaving Motion Planning",
+      "authors": "Dan BW Choe et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "MPVI interleaves motion planning with VLA for long-horizon mobile manipulation; improves BEHAVIOR-1K task progress by 113% without more training data.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "SKIM_ONLY",
+      "reason": "Strong no-more-data robustness baseline, but it solves execution/planning rather than estimating training data structure."
+    },
+    {
+      "id": "D12",
+      "arxiv_id": "2606.01238",
+      "title": "Training-Free Imitation Learning with Closed-Form Diffusion Policies",
+      "authors": "Raghav Mishra et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Closed-form score from demonstrations enables training-free diffusion policies with real-time CPU inference and inference-time editing/augmentation of neural diffusion policies.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "SKIM_ONLY",
+      "reason": "Highly relevant to low-compute imitation learning, but less directly about task-relevant data valuation."
+    },
+    {
+      "id": "D13",
+      "arxiv_id": "2606.00252",
+      "title": "HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads",
+      "authors": "Songyang Liu et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Finetunes high-level VLA from VR demonstrations, then uses rollouts and iterative batched RL to improve suspended-load placement on humanoids.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "SKIM_ONLY",
+      "reason": "Sample-efficient tuning baseline for humanoids, but not clearly a TRE/data-complexity method."
+    },
+    {
+      "id": "D14",
+      "arxiv_id": "2606.01095",
+      "title": "Beyond Task Success: Behavioral and Representational Diagnostics for WAM and VLA",
+      "authors": "Phan Quoc Hung Mai et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "Model-agnostic diagnostics compare WAMs and VLAs via behavioral rollout analysis and sparse-autoencoder feature analysis, measuring predictive/reactive/memorized internal representations and runtime cost.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "DEEP_READ",
+      "reason": "Useful instrumentation paper for TRE: goes beyond success to detect behaviorally actionable future-oriented structure and runtime cost."
+    },
+    {
+      "id": "D15",
+      "arxiv_id": "2606.02274",
+      "title": "Dexterity-BEV: Aligning 3D World and Actions for Generalizable Robot Policies Learning",
+      "authors": "Huayi Zhou, Wei Gao, Dekun Lu, Ruiji Liu, Zhanqi Zhang et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "3D aligned vertex map/spectrum input representation and shared coordinate action alignment for generalizable manipulation policies.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "SKIM_ONLY",
+      "reason": "Good VLA generalization baseline via 3D alignment, but not central to compute-bounded data valuation."
+    },
+    {
+      "id": "D16",
+      "arxiv_id": "2606.01955",
+      "title": "WALL-WM: Carving World Action Modeling at the Event Joints",
+      "authors": "Shalfun Li, Victor Yao, Charles Yang, Truth Qu et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "abstract": "World-action modeling organized around event joints; abstract/page partially truncated during fetch, enough to identify it as event-structured WAM.",
+      "source": "arXiv cs.RO recent supplement",
+      "verdict": "SKIM_ONLY",
+      "reason": "Potentially relevant event-structured world model, but abstract extraction was incomplete today; keep as skim until full text verified."
+    },
+    {
+      "id": "D17",
+      "arxiv_id": "2606.00162",
+      "title": "Modeling Robotics Dataset Construction as an Artifact-Based Build Process",
+      "authors": "Leon Pohl et al.",
+      "year": 2026,
+      "venue": "CASE 2026 / arXiv cs.RO",
+      "abstract": "Bagzel models ROS-bag-to-ML dataset construction as dependency graph build process, improving warm/incremental dataset generation runtime up to 386x/7.21x.",
+      "source": "arXiv cs.RO supplement; accepted CASE 2026",
+      "verdict": "SKIM_ONLY",
+      "reason": "Useful dataset pipeline infrastructure for compute budgets, but not a TRE proxy paper."
+    }
+  ],
+  "browser_resource_report": {
+    "cleanup_status": "web-pilot cleanup/close executed: both returned already_closed/no_active_session; OpenClaw TRE Google CAPTCHA/search tab closed manually after extraction",
+    "tabs_closed": "1 TRE Google/CAPTCHA tab manually closed; web-pilot reported 0 because no active web-pilot session",
+    "tabs_after": "1 non-TRE/user-or-other-task Google search page plus 1 Google cookie iframe remained in OpenClaw browser; no TRE-specific task tab intentionally retained",
+    "reused_existing_tabs": true,
+    "leaked_tabs_detected": false
+  },
+  "notes": [
+    "memory_search unavailable due embedding provider 404; used loaded MEMORY.md and local project files instead.",
+    "web_search unavailable due missing Brave API key.",
+    "arXiv API/fetch used as supplement after browser venue-first queries."
+  ]
+}

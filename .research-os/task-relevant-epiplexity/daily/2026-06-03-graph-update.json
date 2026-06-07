@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-03",
+  "project": "task-relevant-epiplexity",
+  "added_deep_read_papers": [
+    "paper_2606.02577",
+    "paper_2606.02486",
+    "paper_2606.02280",
+    "paper_2606.02027",
+    "paper_2606.01865",
+    "paper_2606.01047",
+    "paper_2606.00664",
+    "paper_2606.00537",
+    "paper_2606.00253",
+    "paper_2606.01095"
+  ],
+  "graph_counts": {
+    "papers": 19,
+    "methods": 42,
+    "problems": 46,
+    "edges": 93,
+    "tre_connections": 19
+  }
+}

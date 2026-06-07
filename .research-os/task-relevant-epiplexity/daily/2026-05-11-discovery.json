@@ -1,0 +1,215 @@
+{
+  "date": "2026-05-11",
+  "run_id": "tre-daily-discovery-2026-05-11",
+  "project": "task-relevant-epiplexity",
+  "search_rounds": 5,
+  "search_queries": [
+    "task-relevant information robot data efficiency",
+    "compute budget robot policy data efficiency",
+    "curriculum learning robot imitation data selection",
+    "OOD generalization robot training data",
+    "information theory robot policy data quality"
+  ],
+  "known_papers_verified": [
+    "2601.03220",
+    "2410.11820",
+    "2603.02218"
+  ],
+  "candidate_papers": [
+    {
+      "arxiv_id": "2603.28740",
+      "title": "FocusVLA: Focused Visual Utilization for Vision-Language-Action Models",
+      "authors": "Yichi Zhang, Weihao Yuan, Yizhuo Zhang, Xidong Zhang, Jia Wan",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "medium",
+      "reason": "VLA token efficiency bottleneck：过多 visual tokens 导致 attention 难以聚焦正确区域，与 TRE 的信息结构化主题部分相关（信息选择性），但方法论上不同（架构层面，非数据层面）"
+    },
+    {
+      "arxiv_id": "2603.12942",
+      "title": "ReMem-VLA: Empowering Vision-Language-Action Model with Memory via Dual-Level Recurrent Queries",
+      "authors": "Hang Li, Fengyi Shen, Dong Chen, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "medium",
+      "reason": "VLA 记忆机制，解决 Markov 假设导致的误差累积问题，与 TRE 的数据压缩/结构化叙事有一定关联，但核心在架构而非数据效率"
+    },
+    {
+      "arxiv_id": "2602.10983",
+      "title": "Scaling World Model for Hierarchical Manipulation Policies",
+      "authors": "Qian Long, Yueze Wang, Jiaxi Song, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "medium",
+      "reason": "VLA + World Model，OOD 泛化。与 TRE 同样关心低数据/高泛化场景，但方法论不同（世界模型 vs TRE proxy）"
+    },
+    {
+      "arxiv_id": "2601.19406",
+      "title": "Sim-and-Human Co-training for Data-Efficient and Generalizable Robotic Manipulation",
+      "authors": "Kaipeng Fang, Weiqing Liang, Yuyang Li, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO cs.AI",
+      "relevance_to_tre": "medium",
+      "reason": "Sim + Real 人机协同训练，数据效率主题。与 TRE 数据效率目标高度相关，但方法论不同（数据源组合而非结构度量）"
+    },
+    {
+      "arxiv_id": "2604.11351",
+      "title": "WM-DAgger: Enabling Efficient Data Aggregation for Imitation Learning with World Models",
+      "authors": "Anlan Yu, Zaishu Chen, Peili Song, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "medium-high",
+      "reason": "World Model + DAgger，数据聚合效率。与 TRE 同样关心样本效率，核心思想（减少所需 demonstrations）接近 TRE 的数据选择动机"
+    },
+    {
+      "arxiv_id": "2510.10975",
+      "title": "RoVer: Robot Reward Model as Test-Time Verifier for Vision-Language-Action Model",
+      "authors": "Mingtong Dai, Lingbo Liu, Yongjie Bai, et al.",
+      "year": 2025,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "medium-high",
+      "reason": "明确提出 VLA 继续 scaling data/model 太贵（prohibitively expensive），提出 test-time verifier。动机与 TRE 的 compute-bounded 约束高度共鸣"
+    },
+    {
+      "arxiv_id": "2509.24797",
+      "title": "Fidelity-Aware Data Composition for Robust Robot Generalization",
+      "authors": "Zizhao Tong, Di Chen, Sicheng Hu, et al.",
+      "year": 2025,
+      "venue": "arXiv cs.RO cs.AI cs.LG",
+      "relevance_to_tre": "medium",
+      "reason": "数据组合保真度，与 TRE 同样关心数据质量问题"
+    },
+    {
+      "arxiv_id": "2603.03818",
+      "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+      "authors": "Huihan Liu, Changyeon Kim, Bo Liu, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.LG cs.AI cs.RO",
+      "relevance_to_tre": "low-medium",
+      "reason": "VLA 持续学习，与 TRE 关系较远，方法层面非数据层面"
+    },
+    {
+      "arxiv_id": "2603.02688",
+      "title": "Retrieval-Augmented Robots via Retrieve-Reason-Act",
+      "authors": "Izat Temiraliev, Diji Yang, Yi Zhang",
+      "year": 2026,
+      "venue": "arXiv cs.AI cs.RO",
+      "relevance_to_tre": "low",
+      "reason": "RAG robot，与 TRE 相关性弱"
+    },
+    {
+      "arxiv_id": "2603.01229",
+      "title": "RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design",
+      "authors": "Tianxing Chen, Yuran Wang, Mingleyang Li, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO cs.AI",
+      "relevance_to_tre": "low",
+      "reason": "Memory benchmark，与 TRE 不直接相关"
+    },
+    {
+      "arxiv_id": "2601.21416",
+      "title": "Spotlighting Task-Relevant Features: Object-Centric Representations for Better Generalization in Robotic Manipulation",
+      "authors": "Alexandre Chapin, Bruno Machado, Emmanuel Dellandréa, Liming Chen",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "medium",
+      "reason": "标题中含 'task-relevant'，但方法为 object-centric 表征学习，与 TRE 的 task-relevant 信息度量思想有微弱的命名共鸣"
+    },
+    {
+      "arxiv_id": "2604.16263",
+      "title": "Semantic Area Graph Reasoning for Multi-Robot Language-Guided Search",
+      "authors": "Ruiyang Wang, Hao-Lun Hsu, Jiwoo Kim, Miroslav Pajic",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "low",
+      "reason": "多机器人协调，非个体数据效率"
+    },
+    {
+      "arxiv_id": "2604.11135",
+      "title": "AIM: Intent-Aware Unified world action Modeling with Spatial Value Maps",
+      "authors": "Liaoyuan Fan, Zetian Xu, Chen Cao, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO cs.LG",
+      "relevance_to_tre": "low",
+      "reason": "VLA + world modeling，专注表征而非数据效率"
+    },
+    {
+      "arxiv_id": "2604.07607",
+      "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
+      "authors": "Ryan Punamiya, Simar Kareer, Zeyi Liu, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO cs.CV",
+      "relevance_to_tre": "low",
+      "reason": "数据集构建，与 TRE 数据效率关系弱"
+    },
+    {
+      "arxiv_id": "2602.22073",
+      "title": "AdaSpot: Spend Resolution Where It Matters for Precise Event Spotting",
+      "authors": "Artur Xarles, Sergio Escalera, Thomas B. Moeslund, Albert Clapés",
+      "year": 2026,
+      "venue": "arXiv cs.CV",
+      "relevance_to_tre": "low",
+      "reason": "视频事件定位，与机器人策略学习关系弱"
+    },
+    {
+      "arxiv_id": "2602.20055",
+      "title": "To Move or Not to Move: Constraint-based Planning Enables Zero-Shot Generalization for Interactive Navigation",
+      "authors": "Apoorva Vashisth, Manav Kulshrestha, Pranav Bakshi, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO cs.AI cs.CV",
+      "relevance_to_tre": "low",
+      "reason": "导航泛化，与 TRE 机器人操作场景不符"
+    },
+    {
+      "arxiv_id": "2512.16724",
+      "title": "VERM: Leveraging Foundation Models to Create a Virtual Eye for Efficient 3D Robotic Manipulation",
+      "authors": "Yixiang Chen, Yan Huang, Keji He, et al.",
+      "year": 2025,
+      "venue": "arXiv cs.RO cs.CV (RA-L 2025)",
+      "relevance_to_tre": "low-medium",
+      "reason": "Foundation model + 3D manipulation，与 TRE 低算力场景有微弱共鸣"
+    },
+    {
+      "arxiv_id": "2511.18950",
+      "title": "Compressor-VLA: Instruction-Guided Visual Token Compression for Efficient Robotic Manipulation",
+      "authors": "Juntao Gao, Feiyang Ye, Jing Zhang, Wenjing Qian",
+      "year": 2025,
+      "venue": "arXiv cs.RO cs.CV cs.LG",
+      "relevance_to_tre": "medium",
+      "reason": "VLA token compression，直接涉及 VLA 推理效率，与 TRE 的计算受限学习有共鸣"
+    },
+    {
+      "arxiv_id": "2511.16449",
+      "title": "VLA-Pruner: Temporal-Aware Dual-Level Visual Token Pruning for Efficient Vision-Language-Action Inference",
+      "authors": "Ziyan Liu, Yeqiu Chen, Hongyi Cai, et al.",
+      "year": 2025,
+      "venue": "arXiv cs.CV cs.AI",
+      "relevance_to_tre": "medium",
+      "reason": "VLA token pruning，推理效率优化，与 TRE 算力受限主题相关"
+    },
+    {
+      "arxiv_id": "2509.23220",
+      "title": "GLUE: Global-Local Unified Encoding for Imitation Learning via Key-Patch Tracking",
+      "authors": "Ye Chen, Zichen Zhou, Jianyu Dou, et al.",
+      "year": 2025,
+      "venue": "arXiv cs.RO",
+      "relevance_to_tre": "medium",
+      "reason": "Imitation learning + OOD generalization，关注关键 patch，与 TRE 数据信息密度思想有关联"
+    }
+  ],
+  "new_papers_today": [
+    "2603.28740", "2603.12942", "2602.10983", "2601.19406", "2604.11351",
+    "2510.10975", "2509.24797", "2603.03818", "2603.02688", "2603.01229",
+    "2601.21416", "2604.16263", "2604.11135", "2604.07607", "2602.22073",
+    "2602.20055", "2512.16724", "2511.18950", "2511.16449", "2509.23220"
+  ],
+  "de_dup_note": "filter_known_papers.py 需要 JSON stdin 输入，本次通过脚本手动排除已知 arXiv ID（2601.03220, 2410.11820, 2603.02218）。20 篇全新候选中，3 篇高度相关（WM-DAgger、RoVer、FocusVLA/ReMem-VLA），其余为中等或低相关",
+  "high_relevance_papers": [
+    {"arxiv_id": "2604.11351", "title": "WM-DAgger", "reason": "World Model + DAgger，数据聚合效率，与 TRE 样本效率核心高度共鸣"},
+    {"arxiv_id": "2510.10975", "title": "RoVer", "reason": "明确提出 scaling data/model 太贵，test-time verifier，与 compute-bounded 约束高度共鸣"},
+    {"arxiv_id": "2603.28740", "title": "FocusVLA", "reason": "token 效率/选择性，与 TRE 的 task-relevant 信息选择有共鸣"}
+  ],
+  "epiplexity_followup_status": "无新的 epiplexity × robot learning 直接工作。Epiplexity (2601.03220) 自 2026-01 发布以来，未出现明确机器人领域的 follow-up 工作",
+  "search_coverage": "搜索覆盖：arXiv cs.RO/cs.AI/cs.LG 2025-2026 相关论文，5 路查询，未发现直接与 epiplexity 方法相关的机器人论文",
+  "summary": "今日扫描发现 20 篇全新候选论文。最高相关：WM-DAgger（数据聚合）、RoVer（test-time verifier，解决 scaling 昂贵问题）、FocusVLA（token 效率）。VLA 效率方向持续热（Compressor-VLA、VLA-Pruner），与 TRE 的计算受限主题共鸣。Epiplexity 仍无机器人 follow-up。"
+}

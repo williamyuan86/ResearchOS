@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_00253",
+  "title": "Per-Group Error, Not Total MSE: Fine-Tuning Vision-Language-Action Models for 11-DoF Mobile Manipulation",
+  "authors": "Pau Montagut Bofi et al.",
+  "year": 2026,
+  "venue": "ICRA 2026 Workshop / arXiv cs.RO",
+  "arxiv_id": "2606.00253",
+  "abstract": "Shows lowest aggregate MSE is not best real-robot checkpoint for heterogeneous action spaces; per-group arm/base/head/gripper error better predicts 11-DoF mobile manipulation performance; includes SmolVLA 450M vs pi0.5.",
+  "source": "arXiv cs.RO supplement; workshop noted by authors",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Important TRE measurement warning: aggregate loss/data metrics can be misleading; task-relevant decomposed errors better predict robot success, especially for small VLA.",
+  "added_date": "2026-06-03"
+}

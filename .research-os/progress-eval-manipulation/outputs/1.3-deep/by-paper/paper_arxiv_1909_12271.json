@@ -1,0 +1,79 @@
+{
+  "paper_id": "arxiv_1909_12271",
+  "title": "RLBench: The Robot Learning Benchmark & Learning Environment",
+  "arXiv": "1909.12271",
+  "venue": "ICRA/IROS 2019",
+  "authors": ["Stephen James"],
+  "authors_alias": "James et al.",
+  "submit_date": "2019-09-26",
+
+  "core_problem": {
+    "background": "2019年机器人学习领域的核心瓶颈：缺乏大规模标准化benchmark来支撑few-shot learning、imitation learning和multi-task learning研究。当时的benchmark规模小、任务单一、数据收集成本高。",
+    "central_question": "如何构建一个大规模、多任务、可扩展的机器人操纵benchmark，使得few-shot learning等方法能够被系统评估？",
+    "context_type": "Benchmark/数据集基础设施工作，属于背景性支撑工作"
+  },
+
+  "key_contributions": [
+    "100个完全独特、手工设计的任务，难度从简单（目标到达）到复杂（打开烤箱放置托盘）",
+    "提供多种感知模态：RGB、Depth、分割遮罩，来自肩后立体相机和手眼单目相机",
+    "本体感受观测（proprioceptive observations）",
+    "利用运动规划器在预设路点上自动生成无限数量的演示轨迹，实现高效数据采集",
+    "提出机器人领域首个大规模few-shot learning挑战",
+    "任务可扩展：用户可提交新任务及对应的运动规划演示"
+  ],
+
+  "key_weaknesses": [
+    "基于PyRep仿真环境，仿真-现实迁移（sim-to-real）gap是其固有局限",
+    "任务由人工设计，数量虽达100但仍然有限，无法覆盖真实世界的长尾分布",
+    "动作空间和观测格式与真实机器人存在差异，限制了策略直接部署",
+    "演示由运动规划器生成，不代表人类示教风格，可能影响模仿学习策略的泛化",
+    "缺乏对语言指令的支持，仅支持视觉示教",
+    "发布于2019年，当前（2024年）看来benchmark规模和任务复杂度相对有限"
+  ],
+
+  "research_value": {
+    "as_benchmark_platform": "高度适用——任务多样、标注丰富、可自动生成演示，适合评估few-shot和imitation learning方法",
+    "for_tcc_autcc": "可作为manipulation任务评估平台；多阶段任务（如打开烤箱放置托盘）与TCC/AUTCC时序关联性任务有潜在关联；RGB-D多模态观测与TCC视觉分析可对齐",
+    "usable_datasets": "RLBench任务演示数据（自动生成的轨迹）",
+    "pretrained_models": "无预训练模型提供；但其任务设计可用于训练和评估各类RL/IL策略"
+  },
+
+  "relation_to_tcc_autcc": {
+    "potential_integration": [
+      "RLBench的多阶段任务（如烤箱-托盘任务）可作为时序关联性（temporal relational reasoning）测试场景",
+      "RGB-D多模态输入可用于验证TCC/AUTCC在仿真环境视觉输入上的表征能力",
+      "无限演示数据可用于评估不同demonstration效率的策略学习方法"
+    ],
+    "alignment_notes": "仿真环境上手动设计的任务与真实场景存在差异，评估结果需谨慎泛化"
+  },
+
+  "knowledge_graph": {
+    "entities": [
+      {"id": "RLBench", "type": "Benchmark", "props": {"task_count": 100, "modalities": ["RGB", "Depth", "Segmentation"], "year": 2019}},
+      {"id": "PyRep", "type": "SimulationEnvironment", "props": {"purpose": "robotics simulation", "based_on": "CoppeliaSim/V-REP"}},
+      {"id": "MotionPlanning", "type": "DataCollectionMethod", "props": {"mechanism": "waypoint-based planner", "output": "infinite demonstrations"}},
+      {"id": "FewShotLearning", "type": "ResearchProblem", "props": {"target": "robot manipulation"}},
+      {"id": "ImitationLearning", "type": "ResearchProblem", "props": {"data_source": "motion-planned demos"}},
+      {"id": "MultiTaskLearning", "type": "ResearchProblem", "props": {"task_count": 100}},
+      {"id": "ProprioceptiveObservation", "type": "Modality", "props": {"description": "joint angles, velocities, torques"}},
+      {"id": "VisualObservation", "type": "Modality", "props": {"cameras": ["over-the-shoulder stereo", "eye-in-hand monocular"]}},
+      {"id": "RT-1", "type": "Model", "props": {"architecture": "transformer-based", "later_used_in": "OpenX-Embodiment"}},
+      {"id": "ICRA", "type": "Venue", "props": {"year": 2019}}
+    ],
+    "relations": [
+      {"from": "RLBench", "to": "PyRep", "type": "implemented_on"},
+      {"from": "RLBench", "to": "MotionPlanning", "type": "uses_for_demos"},
+      {"from": "RLBench", "to": "FewShotLearning", "type": "designed_for"},
+      {"from": "RLBench", "to": "ImitationLearning", "type": "supports"},
+      {"from": "RLBench", "to": "MultiTaskLearning", "type": "provides_tasks_for"},
+      {"from": "VisualObservation", "to": "RLBench", "type": "provided_by"},
+      {"from": "ProprioceptiveObservation", "to": "RLBench", "type": "provided_by"}
+    ]
+  },
+
+  "strategic_positioning": {
+    "role": "基础设施型工作：为机器人manipulation研究提供标准化的训练和评估环境",
+    "impact": "在2019年具有较高影响力，被广泛采用；后续出现更大规模benchmark（如Meta-World等）",
+    "current_relevance": "中等——作为轻量级仿真benchmark仍有参考价值，但规模和复杂度已被 OXE 等超越"
+  }
+}

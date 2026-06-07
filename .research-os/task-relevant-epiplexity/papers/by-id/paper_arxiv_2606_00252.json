@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_00252",
+  "title": "HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads",
+  "authors": "Songyang Liu et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.00252",
+  "abstract": "Finetunes high-level VLA from VR demonstrations, then uses rollouts and iterative batched RL to improve suspended-load placement on humanoids.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "SKIM_ONLY",
+  "triage_reason": "Sample-efficient tuning baseline for humanoids, but not clearly a TRE/data-complexity method.",
+  "added_date": "2026-06-03"
+}

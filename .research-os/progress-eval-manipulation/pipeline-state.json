@@ -1,0 +1,91 @@
+{
+  "project_id": "proj_progress-eval-manipulation",
+  "project_name": "progress-eval-manipulation",
+  "schema_version": "2.0.0",
+  "orchestrator_version": "2.4.0",
+  "code_schema_version": "1.0.0",
+  "verification_policy": "strict",
+  "language": "auto",
+  "auto_mode": false,
+  "debug_mode": false,
+  "cache_policy": "reuse_if_same_input",
+  "retention_mode": "debug",
+  "current_phase": "1.3",
+  "current_state": "DEEP_ANALYSIS",
+  "runtime_state": null,
+  "created_at": "2026-04-09T21:19:00+08:00",
+  "active_graph_backend": "sqlite+neo4j",
+  "loop_counters": {
+    "topic_selection": {
+      "iteration": 0,
+      "max": 3
+    },
+    "experiment": {
+      "iteration": 0,
+      "max": 2
+    }
+  },
+  "skill_outputs": {},
+  "decision_log": [],
+  "artifact_refs": {
+    "papers_registered": 10,
+    "code_assets": 0,
+    "llm_traces": 0,
+    "cache_hits": 0,
+    "graph_updates": 0,
+    "failures_logged": 0
+  },
+  "stage_verification": {
+    "last_stage_run_id": "run_1.2_20260409",
+    "last_claimed_status": "completed",
+    "last_verified_status": "verified_complete",
+    "last_completion_ratio": 1.0,
+    "blocking_items": []
+  },
+  "parsed_input": {
+    "topic": "Trajectory-level progress-based evaluation for long-horizon robotic manipulation. Core thesis: Success Rate (SR) is insufficient as a primary evaluation metric for long-horizon robotic manipulation tasks. We propose TCC/AUTCC as trajectory-level progress metrics, with AEI/HKA as secondary diagnostic analyses. The paper argues for a shift from outcome-based (terminal binary) evaluation to process-aware, trajectory-level evaluation.",
+    "scope": {
+      "years": "2020-2026",
+      "venues": [
+        "CoRL",
+        "ICRA",
+        "IROS",
+        "RSS",
+        "NeurIPS",
+        "ICML",
+        "ICLR",
+        "AAAI",
+        "IJCAI",
+        "ACL",
+        "EMNLP"
+      ],
+      "keywords": [
+        "robotic manipulation evaluation",
+        "long-horizon manipulation",
+        "task success rate",
+        "trajectory evaluation",
+        "progress metrics",
+        "TCC",
+        "AUTCC",
+        "calibration",
+        "robotic manipulation benchmark",
+        "partial task completion"
+      ]
+    },
+    "local_pdf_dir": null,
+    "target_venue": "ICRA/CoRL/NeurIPS"
+  },
+  "paper_outline_v2": {
+    "title": "Beyond Success Rate: Trajectory-Level Evaluation of Long-Horizon Robotic Manipulation",
+    "core_claim": "SR is insufficient for long-horizon robotic manipulation evaluation; trajectory-level progress evaluation (TCC/AUTCC) is needed",
+    "primary_metrics": [
+      "TCC",
+      "AUTCC"
+    ],
+    "secondary_diagnostics": [
+      "AEI (Action Economy Index)",
+      "HKA (Human Kinematic Alignment)"
+    ],
+    "key_contrast": "Same SR, different behavior / ranking inversion under AUTCC"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "timestamp": "2026-04-01T18:46:00+08:00",
+  "papers_analyzed": 7,
+  "schema_version": "2.0.0",
+  "batch_info": {
+    "batch1_analyzed": ["aloha-act", "decoupled-if", "odil", "dcoda"],
+    "batch2_analyzed": ["peract2", "dexmimicgen", "dexman"],
+    "total_deep_read": 10,
+    "remaining": ["iace", "anybimanual", "dual-arm-grasp"]
+  },
+  "papers": [
+    {
+      "paper_id": "aloha-act",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ALOHA+ACT)",
+      "venue": "RSS 2023 | Citations: ~500+",
+      "url": "https://arxiv.org/abs/2304.13705",
+      "code": "https://github.com/tonyzhaozh/aloha",
+      "one_line_summary": "Low-cost teleop system (~$20k) + ACT algorithm achieving 80-90% success on fine manipulation tasks with only 10 minutes of human demonstrations.",
+      "core_contribution": "ALOHA democratizes bimanual teleoperation hardware by reducing cost by 25x (~$20k vs prior ~$500k systems). ACT (Action Chunking with Transformers) innovates by predicting action sequences rather than single steps, using a conditional VAE with bidirectional Transformer encoder that enables closed-loop correction during execution.",
+      "method_details": "ALOHA: Custom low-cost bilateral teleop using modified WidowX arms + tactile Fingertip sensors + 3D-printed parts. ACT: Conditional VAE that takes observation-action pairs and predicts action chunks using joint-space action chunking with a Transformer encoder.",
+      "key_numbers": {
+        "success_rate": "80-90% on 6 fine manipulation tasks",
+        "demonstration_time": "10 minutes per task",
+        "hardware_cost": "~$20,000 (vs prior ~$500,000 systems)"
+      },
+      "failure_modes": [
+        "Handles elastic objects poorly",
+        "Requires kinesthetic demonstrations",
+        "No force/torque feedback — purely visual",
+        "Single-task focused; no generalization across object instances"
+      ],
+      "strategic_positioning": "Most influential paper in the space (500+ citations). Established the cheap-hybrid + imitation learning paradigm. Strong baseline to build on or compare against.",
+      "direct_relevance_to_phd": "ACT's action chunking + closed-loop correction directly applicable to micro-assembly where peg-in-hole insertion requires continuous error correction.",
+      "open_source_status": "Fully open source (code + hardware designs + training data)",
+      "tags": ["teleoperation", "imitation-learning", "low-cost-hardware"],
+      "priority": 1
+    },
+    {
+      "paper_id": "peract2",
+      "title": "Benchmarking and Learning for Robotic Bimanual Manipulation Tasks",
+      "venue": "arXiv 2024 | Citations: ~50+",
+      "url": "https://arxiv.org/abs/2407.00278",
+      "code": "bimanual.github.io",
+      "one_line_summary": "Extends RLBench to bimanual manipulation with 13 new tasks and 23 variations. Presents PerAct2 language-conditioned behavioral cloning agent for bimanual 6-DoF manipulation.",
+      "core_contribution": "First rigorous bimanual manipulation benchmark on RLBench with 13 tasks/23 variations. PerAct2 extends language-conditioned BC to bimanual 6-DoF manipulation with voxel-based 3D representation fused with language embeddings.",
+      "method_details": "Extends RLBench with bimanual 6-DoF tasks; PerAct2 uses a voxel-based 3D representation fused with language embeddings, predicting per-timestep actions for both arms jointly. Extends multiple SOTA BC methods (GATO, RT-2 analogues) to bimanual setting for fair comparison.",
+      "key_numbers": {
+        "tasks": "13 new bimanual tasks",
+        "variations": "23 task variations",
+        "success_rate": "0-57% (varies significantly by task)",
+        "benchmark": "Open benchmark at bimanual.github.io"
+      },
+      "failure_modes": [
+        "Low success rates on many tasks (0-57%)",
+        "Uses parallel jaw grippers — not dexterous hands",
+        "Language-conditioned but still limited generalization",
+        "Sim-only evaluation — no real robot validation"
+      ],
+      "strategic_positioning": "Valuable as a benchmark + task taxonomy framework. Provides standardized evaluation protocol. However, methods themselves are less relevant for fine manipulation due to low success rates.",
+      "direct_relevance_to_phd": "Use PerAct2's benchmark taxonomy as a template for designing evaluation protocols for micro-assembly tasks. The task taxonomy is useful for structuring PhD experiments.",
+      "open_source_status": "Open code at bimanual.github.io",
+      "tags": ["benchmark", "behavioral-cloning", "language-conditioned"],
+      "priority": 7
+    },
+    {
+      "paper_id": "dexmimicgen",
+      "title": "DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation",
+      "venue": "NVIDIA 2025 | Citations: new",
+      "url": "https://dexmimicgen.github.io",
+      "code": "dexmimicgen.github.io",
+      "one_line_summary": "Generates 20,000+ bimanual dexterous manipulation demonstrations from 60 source human demos across 9 tasks, multiple simulators, and real-world.",
+      "core_contribution": "Addresses the fundamental data bottleneck in bimanual dexterous manipulation by automated data generation. Takes 60 human teleoperation demos and generates 20,000+ diverse demonstrations via domain randomization across simulators (Isaac Gym, etc.) and real-world transfer.",
+      "method_details": "Takes 60 human teleoperation demos and generates 20,000+ diverse bimanual dexterous demonstrations via domain randomization across simulators (Isaac Gym, etc.) and real-world transfer. Automated task variation generation. Multiple robot hand embodiments supported.",
+      "key_numbers": {
+        "data_scaling": "60 demos → 20,000+ demonstrations",
+        "tasks": "9 tasks covered",
+        "success_rate_threading": "69.3%",
+        "success_rate_piece_assembly": "80.7%",
+        "success_rate_easier_tasks": "up to 97%"
+      },
+      "failure_modes": [
+        "Still limited to simulation-generated variations",
+        "Real-world transfer success depends on domain gap",
+        "Dexterous hand control still challenging for sub-mm precision",
+        "Threading only 69.3% — meaningful room for improvement"
+      ],
+      "strategic_positioning": "The practical breakthrough: 333× data scaling solves the fundamental data bottleneck. Threading (69.3%) + Piece Assembly (80.7%) directly match micro-assembly tasks. Strong practical method for PhD data infrastructure.",
+      "direct_relevance_to_phd": "Use DexMimicGen as data infrastructure for generating micro-assembly training data. The 60→20,000 demo generation pipeline directly addresses your data collection bottleneck.",
+      "open_source_status": "Open source at dexmimicgen.github.io",
+      "tags": ["data-generation", "simulation", "dexterous-manipulation"],
+      "priority": 2
+    },
+    {
+      "paper_id": "dexman",
+      "title": "DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos",
+      "venue": "arXiv 2025 | Citations: new (Oct 2025)",
+      "url": "https://arxiv.org/abs/2510.08475",
+      "code": null,
+      "one_line_summary": "Converts human visual demonstrations into bimanual dexterous manipulation skills for humanoid robots in simulation. Novel contact-based rewards for RL policy. Surpasses previous methods by 19% on OakInk-v2.",
+      "core_contribution": "Pose-free correspondence learning: converts RGB video demonstrations into skills without camera calibration or motion capture. Novel contact-based reward shaping captures gripper-object interaction geometry for RL policy training.",
+      "method_details": "Converts RGB video demonstrations into skills via pose-free correspondence learning; trains RL policy with contact-based reward shaping that captures gripper-object interaction geometry. Uses generated synthetic videos alongside real videos for data diversity. Evaluated on OakInk-v2 bimanual dexterous tasks.",
+      "key_numbers": {
+        "improvement_over_sota": "19% on OakInk-v2",
+        "data_input": "RGB video (no calibration needed)",
+        "approach": "Contact-based RL reward shaping"
+      },
+      "failure_modes": [
+        "Simulation-only evaluation",
+        "Contact-based rewards may not transfer well to real-world contact dynamics",
+        "Synthetic video quality affects skill quality",
+        "No real robot validation"
+      ],
+      "strategic_positioning": "Most innovative in data acquisition: removes calibration friction entirely. Contact-based RL reward shaping is novel and directly applicable to assembly contact geometry. Useful for learning from diverse video sources.",
+      "direct_relevance_to_phd": "Study DexMan's contact-based reward design for RL fine-tuning on precision micro-assembly tasks. The pose-free video-to-skill pipeline could enable learning from diverse human demonstration videos without robot-specific data.",
+      "open_source_status": "No code URL provided yet",
+      "tags": ["video-learning", "contact-rewards", "simulation"],
+      "priority": 3
+    },
+    {
+      "paper_id": "decoupled-if",
+      "title": "Rethinking Bimanual Robotic Manipulation: Decoupled Interaction Framework",
+      "venue": "arXiv 2025 | Citations: new (preprint)",
+      "url": "https://arxiv.org/abs/2503.09186",
+      "one_line_summary": "Decoupled per-arm models + lightweight selective interaction module achieving 23.5% boost over SOTA with 1/6 model size.",
+      "tags": ["architecture", "decoupled-design", "efficiency"],
+      "priority": 4
+    },
+    {
+      "paper_id": "odil",
+      "title": "One-Shot Dual-Arm Imitation Learning (ODIL)",
+      "venue": "ICRA 2025 | Citations: new",
+      "url": "https://arxiv.org/abs/2503.06831",
+      "one_line_summary": "Single RGB-D observation + one demonstration enables zero-shot dual-arm skill transfer without any per-task training.",
+      "tags": ["one-shot-learning", "visual-servoing", "zero-shot-transfer"],
+      "priority": 5
+    },
+    {
+      "paper_id": "dcoda",
+      "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+      "venue": "CoRL 2025 | Citations: new",
+      "url": "https://arxiv.org/abs/2505.04860",
+      "one_line_summary": "Offline data augmentation for eye-in-hand bimanual imitation learning using constrained diffusion models.",
+      "tags": ["data-augmentation", "diffusion-models", "imitation-learning"],
+      "priority": 6
+    }
+  ],
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "paper_id": "aloha-act",
+      "reason": "Foundational infrastructure (500+ citations, full open source). Action chunking solves error compounding. Strong baseline to build on."
+    },
+    {
+      "rank": 2,
+      "paper_id": "dexmimicgen",
+      "reason": "333× data scaling (60→20,000 demos). Threading 69.3% + Piece Assembly 80.7% directly match micro-assembly. Opens source. Practical breakthrough."
+    },
+    {
+      "rank": 3,
+      "paper_id": "dexman",
+      "reason": "Pose-free video-to-skill removes calibration friction. Contact-based RL reward shaping is novel and applicable to assembly contact geometry. 19% improvement."
+    },
+    {
+      "rank": 4,
+      "paper_id": "decoupled-if",
+      "reason": "Architecture innovation addressing arm interference. 1/6 model size is significant for deployment."
+    },
+    {
+      "rank": 5,
+      "paper_id": "odil",
+      "reason": "Zero-shot from single demo. Most sample-efficient. Could extend with force feedback."
+    },
+    {
+      "rank": 6,
+      "paper_id": "dcoda",
+      "reason": "Addresses data scarcity with diffusion augmentation. Requires eye-in-hand setup."
+    },
+    {
+      "rank": 7,
+      "paper_id": "peract2",
+      "reason": "Valuable as benchmark taxonomy. Methods less relevant due to low success rates (0-57%)."
+    }
+  ],
+  "synthesis": {
+    "combined_insight": "Full pipeline now mapped: ALOHA+ACT provides teleop infrastructure → DexMimicGen solves data generation → DexMan enables video-based learning → Decoupled IF optimizes architecture. For micro-assembly PhD: use DexMimicGen for data, DexMan's contact rewards for RL fine-tuning, PerAct2 taxonomy for evaluation design.",
+    "gap_identified": "All papers focus on macro-scale dual-arm manipulation. Threading at 69.3% is best available for fine tasks — still meaningful room for improvement. Sub-mm precision with force-closed insertion remains the uncovered PhD opportunity.",
+    "recommended_next": "Analyze remaining DEEP_READ papers: iace, anybimanual, dual-arm-grasp. Then proceed to gap identification phase."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "paper_id": "2601.21998",
+  "title": "Causal World Modeling for Robot Control",
+  "authors": ["Lin Li", "Qihang Zhang", "Yiming Luo", "Shuai Yang", "Ruilin Wang", "Fei Han", "Mingrui Yu", "Zelin Gao", "Nan Xue", "Xing Zhu", "Yujun Shen", "Yinghao Xu"],
+  "venue": "arXiv",
+  "year": 2026,
+  "arxiv_id": "2601.21998",
+  "core_contribution": "提出LingBot-VA自回归扩散框架，同时学习帧预测和策略执行，通过共享潜在空间、闭环rollout机制和异步推理pipeline，实现长程操作的高效控制和数据高效的post-training泛化",
+  "relevance_score": 10,
+  "method_analysis": {
+    "core_methods": [
+      "视频世界模型",
+      "自回归扩散框架",
+      "Mixture-of-Transformers (MoT) 共享潜在空间",
+      "闭环rollout机制",
+      "异步推理pipeline"
+    ],
+    "action_dependent_pomdp_connection": [
+      "视频世界模型学习动作与视觉动态的因果关系，直接对应P(o_t|s_t,a_t)的因果建模",
+      "闭环rollout机制对应POMDP中的环境交互和状态估计",
+      "共享潜在空间整合视觉和动作token，是动作依赖感知的实现方式"
+    ],
+    "migration_to_welding": [
+      "视频世界模型可用于焊接过程模拟和预测",
+      "闭环rollout对焊接实时反馈控制有意义",
+      "异步推理pipeline可用于高效焊接控制"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["模拟基准", "真实世界场景"],
+    "baselines": ["现有世界模型方法"],
+    "evaluation_metrics": ["长程操作能力", "数据效率", "泛化能力"]
+  },
+  "implications": {
+    "借鉴点": [
+      "因果世界模型学习P(o_t|s_t,a_t)的因果结构",
+      "视频世界模型提供近未来想象能力",
+      "MoT架构提供高效的视觉-动作融合"
+    ],
+    "three_paper_framework_mapping": {
+      "paper2_causal_world_model": "核心支撑论文 - 因果世界模型直接对应"
+    }
+  },
+  "open_source": "https://github.com/robbyant/lingbot-va",
+  "timestamp": "2026-03-22T13:45:00Z"
+}

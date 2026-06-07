@@ -1,0 +1,32 @@
+{
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.1_20260514",
+  "timestamp": "2026-05-14T06:00:00+08:00",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  },
+  "search_run_id": "search_20260514_candidates",
+  "query_sources": [
+    "arxiv_keyword_bimanual_manipulation_2025",
+    "arxiv_hn_tracking",
+    "top_conference_recent"
+  ],
+  "total_candidates": 12,
+  "new_papers_count": 4,
+  "reused_from_library_count": 8,
+  "after_dedup_count": 12,
+  "results": [
+    {"paper_id": "paper_arxiv_2410_07864", "title": "RDT-1B: A Diffusion Foundation Model for Bimanual Manipulation", "arxiv_id": "2410.07864", "year": 2025, "venue": "ICLR 2025", "relevance_score": 95, "open_source_code": {"available": true}},
+    {"paper_id": "paper_arxiv_2604.20444", "title": "VTouch++: A Multimodal Dataset with Vision-Based Tactile Enhancement for Bimanual Manipulation", "arxiv_id": "2604.20444", "year": 2026, "venue": "arXiv", "relevance_score": 80},
+    {"paper_id": "paper_arxiv_2602.10105", "title": "DexImit: Learning Bimanual Dexterous Manipulation from Human Demonstrations", "arxiv_id": "2602.10105", "year": 2026, "venue": "arXiv", "relevance_score": 78},
+    {"paper_id": "paper_arxiv_2509_19454", "title": "ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation", "arxiv_id": "2509.19454", "year": 2025, "venue": "ICRA 2026", "relevance_score": 88}
+  ],
+  "discovery_stats": {
+    "arxiv_online": 10,
+    "local_pdf": 0,
+    "citation_chain": 2,
+    "top_venues_hit": ["ICLR 2025", "ICRA 2026", "CVPR 2025", "RSS 2025"]
+  }
+}

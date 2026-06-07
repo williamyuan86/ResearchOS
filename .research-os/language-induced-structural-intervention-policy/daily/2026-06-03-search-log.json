@@ -1,0 +1,98 @@
+[
+  {
+    "line": "line1",
+    "kind": "openreview",
+    "query": "site:openreview.net \"causal confusion imitation learning robot\" \"language conditioned\"",
+    "results": []
+  },
+  {
+    "line": "line1",
+    "kind": "openreview_forum",
+    "query": "site:openreview.net/forum?id= \"object-aware deconfounding imitation learning\" \"natural language\"",
+    "results": []
+  },
+  {
+    "line": "line1",
+    "kind": "pmlr",
+    "query": "site:proceedings.mlr.press \"causal confusion\" \"imitation learning\" robot",
+    "results": []
+  },
+  {
+    "line": "line1",
+    "kind": "rss",
+    "query": "site:roboticsconference.org \"causal attention\" \"robot manipulation\" generalization",
+    "results": []
+  },
+  {
+    "line": "line2",
+    "kind": "openreview",
+    "query": "site:openreview.net \"language induced causal graph\" robot",
+    "results": []
+  },
+  {
+    "line": "line2",
+    "kind": "openreview_forum",
+    "query": "site:openreview.net/forum?id= \"structural intervention policy\" language robot",
+    "results": []
+  },
+  {
+    "line": "line2",
+    "kind": "neurips",
+    "query": "site:papers.nips.cc \"object-level attention\" robot language",
+    "results": []
+  },
+  {
+    "line": "line2",
+    "kind": "corl",
+    "query": "site:corl.org \"causal confusion visual imitation learning\"",
+    "results": {
+      "google_error": "Search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Acorl.org%2B%2522causal%2Bconfusion%2Bvisual%2Bimitation%2Blearning%2522%26start%3D0%26hl%3Den&hl=en&q=EgRoHO8-GLCs_dAGIjCbjdh28iHGcc3ZT5q-It5BQqkGeffRV4BJ2WRDHeNzVUKCsGbrwXAYxxfVsQktrQkyAnJSWgFD",
+      "duckduckgo_fallback": []
+    }
+  },
+  {
+    "line": "line2",
+    "kind": "ieee_ras",
+    "query": "site:ieee-ras.org \"object-level attention\" robot language",
+    "results": {
+      "google_error": "Search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aieee-ras.org%2B%2522object-level%2Battention%2522%2Brobot%2Blanguage%26start%3D0%26hl%3Den&hl=en&q=EgRoHO8-GLKs_dAGIjC19ceH7X9YkRT7bMMfscwJ0GihrpwZMAiHX3NWzLq0r8_9GvIbimzL2BhcbeAD3tsyAnJSWgFD",
+      "duckduckgo_fallback": []
+    }
+  },
+  {
+    "line": "line3",
+    "kind": "openreview",
+    "query": "site:openreview.net Chelsea Finn Sergey Levine Yuke Zhu Haoyu Wu robot language imitation learning 2026",
+    "results": {
+      "google_error": "Search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aopenreview.net%2BChelsea%2BFinn%2BSergey%2BLevine%2BYuke%2BZhu%2BHaoyu%2BWu%2Brobot%2Blanguage%2Bimitation%2Blearning%2B2026%26start%3D0%26hl%3Den&hl=en&q=EgRoHO8-GLWs_dAGIjAR9cHATw0iXWumbMOYPFjJkOnzz2RqLIidlU4s_rBWaM5z1s4koYTpynRUzT9bOdoyAnJSWgFD",
+      "duckduckgo_fallback": []
+    }
+  },
+  {
+    "line": "line3",
+    "kind": "openreview_forum",
+    "query": "site:openreview.net/forum?id= Chelsea Finn \"language\" \"robot\"",
+    "results": {
+      "google_error": "Search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aopenreview.net%252Fforum%253Fid%253D%2BChelsea%2BFinn%2B%2522language%2522%2B%2522robot%2522%26start%3D0%26hl%3Den&hl=en&q=EgRoHO8-GLes_dAGIjBUlbQhSd7WTr586TT-3hJfKB-ZOpsIwKkykIeAWCRQaqP8xn-A0BFvw_vz14X_msYyAnJSWgFD",
+      "duckduckgo_fallback": []
+    }
+  },
+  {
+    "line": "line3",
+    "kind": "pmlr",
+    "query": "site:proceedings.mlr.press Sergey Levine robot language imitation learning",
+    "results": {
+      "google_error": "Search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aproceedings.mlr.press%2BSergey%2BLevine%2Brobot%2Blanguage%2Bimitation%2Blearning%26start%3D0%26hl%3Den&hl=en&q=EgRoHO8-GLqs_dAGIjCopyj0MjZp_Yl3v0QJy3pwlp079yL_TRItZ3hT18d8nahzPuKkBKABQTqvVkYxjfYyAnJSWgFD",
+      "duckduckgo_fallback": []
+    }
+  },
+  {
+    "line": "line3",
+    "kind": "rss",
+    "query": "site:roboticsconference.org Yuke Zhu language robot manipulation",
+    "results": {
+      "google_error": "Search failed: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Aroboticsconference.org%2BYuke%2BZhu%2Blanguage%2Brobot%2Bmanipulation%26start%3D0%26hl%3Den&hl=en&q=EgRoHO8-GLys_dAGIjDq1f1m2PD7EzBafcp_AkA7Aswob7Z66N4ipmhVt573U6i8Ovv33X33olHSqDvuGeAyAnJSWgFD",
+      "duckduckgo_fallback": []
+    }
+  }
+]

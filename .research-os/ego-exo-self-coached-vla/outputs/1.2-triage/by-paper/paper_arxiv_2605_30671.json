@@ -1,0 +1,57 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "paper_id": "paper_arxiv_2605_30671",
+  "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "one_line_reason": "Ego-camera orientation and wrist-camera coupling are useful evidence features for egocentric manipulation analysis, but the paper is more perception/tooling than self-coached VLA.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 0,
+    "total": 2
+  },
+  "method_snapshot": {
+    "core_problem": "Egocentric manipulation videos confound hand motion and camera motion; recovering camera orientation is hard when hands occlude scene geometry.",
+    "problem_solved": "Uses wrist-motion/camera kinematic coupling as a learnable visual concept for ego-camera orientation.",
+    "importance": "Skill Schema ego verification may need orientation-normalized wrist/object evidence. This is useful support tech, especially for first-person execution video processing.",
+    "method_overview": "The method exploits the physical coupling between wrist motion and ego camera motion, especially when scene geometry is occluded, to estimate ego-camera orientation. This can help produce cleaner visual evidence for failure detection.",
+    "key_components": [
+      {
+        "name": "kinematic coupling concept",
+        "function": "links wrist/camera motion",
+        "coordination": "improves ego orientation estimation"
+      },
+      {
+        "name": "ego-camera orientation estimator",
+        "function": "separates camera from hand/object motion",
+        "coordination": "preprocesses ego video evidence"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Orientation prediction/visual concept learning; exact loss unknown."
+    },
+    "innovations": {
+      "method": "Uses wrist-camera coupling rather than scene geometry.",
+      "theory": "Embodied visual concept based on physical kinematics.",
+      "system": "Ego-video perception module.",
+      "experiment": "Stored abstract mentions TACO benchmark."
+    },
+    "core_difference_vs_sota": "Challenges scene-geometry-only orientation recovery under hand occlusion.",
+    "experiment_takeaway": "Potentially valuable for preprocessing ego execution video, but not central enough for immediate deep read.",
+    "limitations_and_future_work": "Does not provide reward, critique, VLA improvement, or ego-exo schema extraction.",
+    "one_line_summary": "Useful ego-video perception support for later, not a core paper now."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

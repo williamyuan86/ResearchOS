@@ -1,0 +1,179 @@
+{
+  "total": 15,
+  "already_known_count": 1,
+  "genuinely_new_count": 14,
+  "assets_indexed": {
+    "arxiv": 196,
+    "doi": 0,
+    "title": 206
+  },
+  "already_known": [
+    {
+      "id": "N08",
+      "title": "Wall-OSS-0.5 Technical Report",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.30877",
+      "doi": "",
+      "match_key": "physbrain report technical",
+      "reason": "标题高度相似 (score=0.67) → paper_arxiv_2605_15298.json",
+      "asset_file": "paper_arxiv_2605_15298.json"
+    }
+  ],
+  "genuinely_new": [
+    {
+      "id": "N01",
+      "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.30484",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N02",
+      "title": "Primitive Subspaces Mediate Few-Shot Transfer in VLAs",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.30695",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N03",
+      "title": "DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.31286",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N04",
+      "title": "HARP-VLA: Human-Robot Aligned Representation Learning for Vision-Language-Action Model",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.31234",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N05",
+      "title": "BOKBO (Best of K Bad Options): Calibrated Abstention for VLA Policies",
+      "year": 2026,
+      "venue": "arXiv:cs.LG/cs.RO",
+      "arxiv_id": "2605.30660",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N06",
+      "title": "Feat2Go: Visual Feature-Grounded Value Estimation for Embodied Reinforcement Learning",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.30795",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N07",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.30834",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N09",
+      "title": "Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.31067",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N10",
+      "title": "Building Generalization Into Behavior Generation Via Adaptive Compositions of Regularities",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.31110",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N11",
+      "title": "PInVerify: An Offline Embodied Benchmark for Active Instance Verification",
+      "year": 2026,
+      "venue": "CVPR 2026 FMEA Workshop / arXiv",
+      "arxiv_id": "2605.30639",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N12",
+      "title": "Probing Collision Grounding in Vision-Language Models for Safe Human-Robot Collaboration",
+      "year": 2026,
+      "venue": "arXiv:cs.CV/cs.RO",
+      "arxiv_id": "2605.31196",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N13",
+      "title": "Structured interactions improve distributed coordination beyond model scaling in a real-world multi-robot system",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.30383",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N14",
+      "title": "Surface Constraint Policy for Learning Surface-Constrained and Dynamically Feasible Robot Skills",
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.31321",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "N15",
+      "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+      "year": 2026,
+      "venue": "arXiv:cs.CV/cs.RO",
+      "arxiv_id": "2605.30671",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    }
+  ]
+}

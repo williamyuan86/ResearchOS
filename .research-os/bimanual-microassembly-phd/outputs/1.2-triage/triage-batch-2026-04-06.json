@@ -1,0 +1,111 @@
+{
+  "batch_id": "bimanual-microassembly-triage-20260406",
+  "project": "bimanual-microassembly-phd",
+  "stage": "1.2-triage",
+  "completed_at": "2026-04-06T06:00:00+08:00",
+  "discovery_source": "arXiv keywords + scientist tracking",
+  "total_candidates": 16,
+  "papers": [
+    {
+      "paper_id": "P23",
+      "title": "PhysGraph",
+      "status": "DEEP_READ",
+      "notes": "物理接地图Transformer，多手零样本 (arXiv 2026-03)"
+    },
+    {
+      "paper_id": "P24",
+      "title": "Fabrica",
+      "status": "DEEP_READ",
+      "notes": "CoRL 2025 Best Paper Award，双臂多部件装配 (arXiv 2025-06)"
+    },
+    {
+      "paper_id": "P25",
+      "title": "H-RDT",
+      "status": "DEEP_READ",
+      "notes": "人类视频→双臂，CVPR 2025 RoboTwin冠军 (arXiv 2025-07)"
+    },
+    {
+      "paper_id": "P26",
+      "title": "DynamicVLA",
+      "status": "DEEP_READ",
+      "notes": "动态物体VLA，200K合成数据 (arXiv 2026-01)"
+    },
+    {
+      "paper_id": "P27",
+      "title": "BiDemoSyn",
+      "status": "DEEP_READ",
+      "notes": "单次演示→数千可行双臂 (arXiv 2025-12)"
+    },
+    {
+      "paper_id": "P28",
+      "title": "Scaling WM",
+      "status": "DEEP_READ",
+      "notes": "世界模型分层规划，OOD 14%→69% (arXiv 2026-02)"
+    },
+    {
+      "paper_id": "P29",
+      "title": "DexImit",
+      "status": "DEEP_READ",
+      "notes": "人类视频四阶段管道 (arXiv 2026-02)"
+    },
+    {
+      "paper_id": "P30",
+      "title": "DexImit-sw",
+      "status": "SKIM_ONLY",
+      "notes": "灵巧手为主，非标准双臂"
+    },
+    {
+      "paper_id": "P31",
+      "title": "PerAct2",
+      "status": "SKIM_ONLY",
+      "notes": "Benchmark"
+    },
+    {
+      "paper_id": "P32",
+      "title": "Touch G.O.G.",
+      "status": "SKIM_ONLY",
+      "notes": "单臂"
+    },
+    {
+      "paper_id": "P33",
+      "title": "Ctrl-World",
+      "status": "SKIM_ONLY",
+      "notes": "世界模型评估"
+    },
+    {
+      "paper_id": "P34",
+      "title": "BiNoMaP",
+      "status": "SKIM_ONLY",
+      "notes": "非抓取操作"
+    },
+    {
+      "paper_id": "P35",
+      "title": "AsyncVLA",
+      "status": "REJECT",
+      "notes": "导航为主"
+    },
+    {
+      "paper_id": "P36",
+      "title": "DySL-VLA",
+      "status": "REJECT",
+      "notes": "效率优化"
+    },
+    {
+      "paper_id": "P37",
+      "title": "Cutting the Cord",
+      "status": "REJECT",
+      "notes": "硬件平台"
+    },
+    {
+      "paper_id": "P38",
+      "title": "RoboMIND 2.0",
+      "status": "REJECT",
+      "notes": "数据集论文"
+    }
+  ],
+  "summary": {
+    "DEEP_READ": 7,
+    "SKIM_ONLY": 5,
+    "REJECT": 4
+  }
+}

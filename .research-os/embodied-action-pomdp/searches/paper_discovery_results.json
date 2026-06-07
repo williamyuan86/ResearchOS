@@ -1,0 +1,640 @@
+{
+  "search_batch_id": "embodied-action-pomdp-2026-03-22",
+  "project": "Action-dependent POMDP for Embodied AI",
+  "search_timestamp": "2026-03-22T09:33:00+08:00",
+  "searches": [
+    {
+      "query": "embodied AI POMDP",
+      "direction": "Embodied AI + POMDP",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19235",
+          "title": "Generation Models Know Space: Unleashing Implicit 3D Priors for Scene Understanding",
+          "authors": "Multiple authors",
+          "abstract": "While Multimodal Large Language Models demonstrate impressive semantic capabilities, they often suffer from spatial blindness, struggling with fine-grained geometric reasoning and physical dynamics. This work proposes VEGA-3D, which leverages implicit spatial prior within large-scale video generation models.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19199",
+          "title": "FASTER: Rethinking Real-Time Flow VLAs",
+          "authors": "Multiple authors",
+          "abstract": "Real-time execution is crucial for deploying Vision-Language-Action models. This paper presents a systematic analysis of reaction time factors and proposes Fast Action Sampling for ImmediaTE Reaction (FASTER).",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19183",
+          "title": "Sparse Autoencoders Reveal Interpretable and Steerable Features in VLA Models",
+          "authors": "Multiple authors",
+          "abstract": "Vision-Language-Action models have emerged as a promising approach for general-purpose robot manipulation. This work applies mechanistic interpretability techniques to better understand VLA models.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19137",
+          "title": "GSMem: 3D Gaussian Splatting as Persistent Spatial Memory for Zero-Shot Embodied Exploration and Reasoning",
+          "authors": "Multiple authors",
+          "abstract": "Effective embodied exploration requires agents to accumulate and retain spatial knowledge over time. This work proposes GSMem using 3D Gaussian Splatting as persistent spatial memory.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19131",
+          "title": "From Inference Efficiency to Embodied Efficiency: Revisiting Efficiency Metrics for Vision-Language-Action Models",
+          "authors": "Multiple authors",
+          "abstract": "This paper finds that conventional efficiency metrics do not reflect actual performance on robotic platforms, and proposes embodied efficiency metrics.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19078",
+          "title": "Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning",
+          "authors": "Multiple authors",
+          "abstract": "This work presents ABD-Net, a graph neural network architecture grounded in the computational structure of forward dynamics for articulated robots.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18624",
+          "title": "REST: Receding Horizon Explorative Steiner Tree for Zero-Shot Object-Goal Navigation",
+          "authors": "Multiple authors",
+          "abstract": "Zero-shot object-goal navigation requires navigating unknown environments to find a target object without task-specific training. This work proposes REST framework.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "partial observability robot manipulation",
+      "direction": "Embodied AI + POMDP",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19201",
+          "title": "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+          "authors": "Multiple authors",
+          "abstract": "Contact-rich manipulation tasks require accurate perception of contact forces, friction changes, and state transitions that cannot be reliably inferred from vision alone. This work presents OmniVTA framework.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18336",
+          "title": "ManiDreams: An Open-Source Library for Robust Object Manipulation via Uncertainty-aware Task-specific Intuitive Physics",
+          "authors": "Multiple authors",
+          "abstract": "This paper argues that robust manipulation under uncertainty is fundamentally an integration problem: uncertainties must be represented, propagated, and constrained within the planning loop.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18271",
+          "title": "SG-CoT: An Ambiguity-Aware Robotic Planning Framework using Scene Graph Representations",
+          "authors": "Multiple authors",
+          "abstract": "Ambiguity poses a major challenge to large language models used as robotic planners. This work presents Scene Graph-Chain-of-Thought framework.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18784",
+          "title": "ViTac-Tracing: Visual-Tactile Imitation Learning of Deformable Object Tracing",
+          "authors": "Multiple authors",
+          "abstract": "This work proposes a novel visual-tactile imitation learning method for deformable object tracing with a unified model.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.17969",
+          "title": "Specification-Aware Distribution Shaping for Robotics Foundation Models",
+          "authors": "Multiple authors",
+          "abstract": "This work proposes a specification-aware action distribution optimization framework that enforces STL constraints during execution of pretrained robotics foundation models.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "action-conditioned perception",
+      "direction": "Embodied AI + POMDP",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19233",
+          "title": "Not All Features Are Created Equal: A Mechanistic Study of Vision-Language-Action Models",
+          "authors": "Multiple authors",
+          "abstract": "This work applies activation injection, sparse autoencoders, and linear probes to six VLA models to understand how they translate multimodal inputs into actions.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19029",
+          "title": "ATG-MoE: Autoregressive trajectory generation with mixture-of-experts for assembly skill learning",
+          "authors": "Multiple authors",
+          "abstract": "This paper proposes ATG-MoE, an end-to-end autoregressive trajectory generation method with mixture of experts for assembly skill learning.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18811",
+          "title": "V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors",
+          "authors": "Multiple authors",
+          "abstract": "This work presents V-Dreamer, a framework that generates simulation-ready environments and executable trajectories from natural language instructions.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.17850",
+          "title": "ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models",
+          "authors": "Multiple authors",
+          "abstract": "This work proposes ProbeFlow, a training-free adaptive inference framework for continuous robotic control with flow matching.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "active perception manipulation",
+      "direction": "Active Perception",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19201",
+          "title": "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+          "authors": "Multiple authors",
+          "abstract": "Contact-rich manipulation requires accurate perception of contact forces. This work presents visuo-tactile world modeling with predictive contact dynamics.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19137",
+          "title": "GSMem: 3D Gaussian Splatting as Persistent Spatial Memory",
+          "authors": "Multiple authors",
+          "abstract": "Uses 3D Gaussian Splatting for persistent spatial memory enabling spatial recollection and novel view rendering for embodied exploration.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19078",
+          "title": "Articulated-Body Dynamics Network",
+          "authors": "Multiple authors",
+          "abstract": "This work presents ABD-Net grounded in forward dynamics for articulated robots, capturing how actions propagate through the body.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18669",
+          "title": "CSSDF-Net: Safe Motion Planning Based on Neural Implicit Representations of Configuration Space Distance Field",
+          "authors": "Multiple authors",
+          "abstract": "Proposes learning a continuous SDF directly in configuration space for safe motion planning in high-dimensional manipulators.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18589",
+          "title": "Benchmarking Visual Feature Representations for LiDAR-Inertial-Visual Odometry",
+          "authors": "Multiple authors",
+          "abstract": "This paper benchmarks visual feature representations for robust state estimation in challenging environments.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "visibility planning robot",
+      "direction": "Active Perception",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19137",
+          "title": "GSMem: 3D Gaussian Splatting as Persistent Spatial Memory",
+          "authors": "Multiple authors",
+          "abstract": "Endows agent with Spatial Recollection: ability to render photorealistic novel views from optimal, previously unoccupied viewpoints.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18624",
+          "title": "REST: Receding Horizon Explorative Steiner Tree for Zero-Shot Object-Goal Navigation",
+          "authors": "Multiple authors",
+          "abstract": "Builds explicit open-vocabulary 3D map from online RGB-D streams and grows agent-centric tree of safe and informative paths.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.17712",
+          "title": "AERR-Nav: Adaptive Exploration-Recovery-Reminiscing Strategy for Zero-Shot Object Navigation",
+          "authors": "Multiple authors",
+          "abstract": "Proposes adaptive exploration-recovery-reminiscing strategy for navigation in unknown multi-floor environments.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19229",
+          "title": "NavTrust: Benchmarking Trustworthiness for Embodied Navigation",
+          "authors": "Multiple authors",
+          "abstract": "First benchmark exposing embodied navigation agents to diverse RGB-Depth corruptions and instruction variations.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "view planning object recognition",
+      "direction": "Active Perception",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19137",
+          "title": "GSMem: 3D Gaussian Splatting as Persistent Spatial Memory",
+          "authors": "Multiple authors",
+          "abstract": "Enables agent to render optimal views for high-fidelity VLM reasoning from persistent spatial memory.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19166",
+          "title": "Meanings and Measurements: Multi-Agent Probabilistic Grounding for Vision-Language Navigation",
+          "authors": "Multiple authors",
+          "abstract": "Proposes MAPG framework for grounding semantic references and spatial relations within 3D scenes.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "bimanual robot manipulation",
+      "direction": "Bimanual Manipulation",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.18400",
+          "title": "Graph-of-Constraints Model Predictive Control for Reactive Multi-agent Task and Motion Planning",
+          "authors": "Multiple authors",
+          "abstract": "Introduces GoC-MPC for reactive multi-agent manipulation tasks with dynamic agent coordination and disturbance recovery.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19074",
+          "title": "CAMO: A Conditional Neural Solver for the Multi-objective Multiple Traveling Salesman Problem",
+          "authors": "Multiple authors",
+          "abstract": "Proposes CAMO for multi-agent coordination with multi-objective trade-offs.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19170",
+          "title": "ADMM-Based Distributed MPC with Control Barrier Functions for Safe Multi-Robot Quadrupedal Locomotion",
+          "authors": "Multiple authors",
+          "abstract": "Proposes decentralized MPC with CBF constraints for safety-critical trajectory planning in multi-robot systems.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.15469",
+          "title": "RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly",
+          "authors": "Multiple authors",
+          "abstract": "Benchmark for robotic collaborative manipulation for industrial assembly tasks.",
+          "venue": "AAAI 2026",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "dual arm manipulation planning",
+      "direction": "Bimanual Manipulation",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.18400",
+          "title": "Graph-of-Constraints Model Predictive Control for Reactive Multi-agent Task and Motion Planning",
+          "authors": "Multiple authors",
+          "abstract": "Addresses multi-agent TAMP problems with partially ordered tasks and dynamic agent assignments.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19029",
+          "title": "ATG-MoE: Autoregressive trajectory generation with mixture-of-experts for assembly skill learning",
+          "authors": "Multiple authors",
+          "abstract": "End-to-end trajectory generation for multi-skill industrial assembly with dual-arm capabilities.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "bimanual assembly",
+      "direction": "Bimanual Manipulation",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19029",
+          "title": "ATG-MoE: Autoregressive trajectory generation with mixture-of-experts for assembly skill learning",
+          "authors": "Multiple authors",
+          "abstract": "Evaluates on eight representative assembly skills from a pressure-reducing valve assembly task.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.15469",
+          "title": "RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly",
+          "authors": "Multiple authors",
+          "abstract": "Benchmarking robotic collaborative manipulation for industrial automation.",
+          "venue": "AAAI 2026",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18520",
+          "title": "Robotic Agentic Platform for Intelligent Electric Vehicle Disassembly",
+          "authors": "Multiple authors",
+          "abstract": "RAPID platform for perception-driven manipulation and flexible automation in EV battery recycling.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "causal representation learning robotics",
+      "direction": "Causal Representation",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19235",
+          "title": "Generation Models Know Space: Unleashing Implicit 3D Priors for Scene Understanding",
+          "authors": "Multiple authors",
+          "abstract": "Leverages implicit spatial prior within video generation models for physical-world understanding.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19233",
+          "title": "Sparse Autoencoders Reveal Interpretable and Steerable Features in VLA Models",
+          "authors": "Multiple authors",
+          "abstract": "Shows that individual SAE features causally influence robot behavior - steering general features induces behaviors consistent with their semantic meaning.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18271",
+          "title": "SG-CoT: An Ambiguity-Aware Robotic Planning Framework using Scene Graph Representations",
+          "authors": "Multiple authors",
+          "abstract": "Uses scene graph representation to ground LLM reasoning in physical observations.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19078",
+          "title": "Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning",
+          "authors": "Multiple authors",
+          "abstract": "Grounded in forward dynamics - captures how forces and motion propagate through articulated body.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "counterfactual robot reasoning",
+      "direction": "Causal Representation",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.18336",
+          "title": "ManiDreams: Uncertainty-aware Task-specific Intuitive Physics",
+          "authors": "Multiple authors",
+          "abstract": "Explicitly addresses three sources of uncertainty: perceptual, parametric, and structural - relevant to counterfactual reasoning.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19235",
+          "title": "Generation Models Know Space: Unleashing Implicit 3D Priors",
+          "authors": "Multiple authors",
+          "abstract": "Proposes paradigm shift by leveraging implicit spatial prior within large-scale video generation models.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "causal state estimation",
+      "direction": "Causal Representation",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19078",
+          "title": "Articulated-Body Dynamics Network",
+          "authors": "Multiple authors",
+          "abstract": "Dynamics-grounded prior that captures how actions propagate through the body - relevant to state estimation.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18336",
+          "title": "ManiDreams: Uncertainty-aware Manipulation",
+          "authors": "Multiple authors",
+          "abstract": "Addresses uncertainty representation, propagation, and constraint within planning loop.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "long horizon robot task",
+      "direction": "Long-horizon / Error Recovery",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.19199",
+          "title": "FASTER: Rethinking Real-Time Flow VLAs",
+          "authors": "Multiple authors",
+          "abstract": "Addresses reaction latency for long-horizon trajectory execution in dynamic tasks.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18494",
+          "title": "MemoAct: Atkinson-Shiffrin-Inspired Memory-Augmented Visuomotor Policy",
+          "authors": "Multiple authors",
+          "abstract": "Memory-augmented policy with distinct memory tiers for precise task state tracking and robust long-horizon retention.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.17850",
+          "title": "ProbeFlow: Training-Free Adaptive Flow Matching",
+          "authors": "Multiple authors",
+          "abstract": "On long-horizon LIBERO benchmark, probe automatically allocates denser schedule to navigate semantic bottlenecks.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18624",
+          "title": "REST: Receding Horizon Explorative Steiner Tree",
+          "authors": "Multiple authors",
+          "abstract": "Training-free framework for zero-shot object-goal navigation in unknown environments.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18503",
+          "title": "Computationally Efficient Density-Driven Optimal Control",
+          "authors": "Multiple authors",
+          "abstract": "Enables long-horizon predictive control for large-scale multi-agent swarms.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "robot error recovery",
+      "direction": "Long-horizon / Error Recovery",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.18400",
+          "title": "Graph-of-Constraints Model Predictive Control for Reactive Multi-agent Task and Motion Planning",
+          "authors": "Multiple authors",
+          "abstract": "Naturally supports disturbance recovery and adapts online from visual observations alone.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.17712",
+          "title": "AERR-Nav: Adaptive Exploration-Recovery-Reminiscing Strategy",
+          "authors": "Multiple authors",
+          "abstract": "Enables robots to dynamically transition between exploration, recovery, and reminiscing states.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18336",
+          "title": "ManiDreams: Robust Object Manipulation",
+          "authors": "Multiple authors",
+          "abstract": "Maintains robust performance under various perturbations where RL baseline degrades significantly.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18669",
+          "title": "CSSDF-Net: Safe Motion Planning",
+          "authors": "Multiple authors",
+          "abstract": "Enables online reactive avoidance and safety-constrained trajectory optimization.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "query": "fault tolerant manipulation",
+      "direction": "Long-horizon / Error Recovery",
+      "results": [
+        {
+          "paper_id": "arXiv:2603.18336",
+          "title": "ManiDreams: Robust Object Manipulation via Uncertainty-aware Intuitive Physics",
+          "authors": "Multiple authors",
+          "abstract": "Framework for robust manipulation under uncertainty - adds robustness without retraining.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.19201",
+          "title": "OmniVTA: Visuo-Tactile World Modeling",
+          "authors": "Multiple authors",
+          "abstract": "60Hz reflexive controller corrects deviations between predicted and observed tactile signals in closed loop.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18546",
+          "title": "HEP Statistical Inference for UAV Fault Detection",
+          "authors": "Multiple authors",
+          "abstract": "Statistical methods for fault detection with controlled false alarm rates.",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "paper_id": "arXiv:2603.18669",
+          "title": "CSSDF-Net: Safe Motion Planning",
+          "authors": "Multiple authors",
+          "abstract": "Safe motion planning with collision avoidance in static and dynamic scenes.",
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ]
+    }
+  ],
+  "paper_id_list": [
+    "arXiv:2603.19235",
+    "arXiv:2603.19199",
+    "arXiv:2603.19183",
+    "arXiv:2603.19137",
+    "arXiv:2603.19131",
+    "arXiv:2603.19078",
+    "arXiv:2603.18624",
+    "arXiv:2603.19201",
+    "arXiv:2603.18336",
+    "arXiv:2603.18271",
+    "arXiv:2603.18784",
+    "arXiv:2603.17969",
+    "arXiv:2603.19233",
+    "arXiv:2603.19029",
+    "arXiv:2603.18811",
+    "arXiv:2603.17850",
+    "arXiv:2603.19074",
+    "arXiv:2603.19170",
+    "arXiv:2603.15469",
+    "arXiv:2603.18520",
+    "arXiv:2603.19166",
+    "arXiv:2603.18669",
+    "arXiv:2603.18589",
+    "arXiv:2603.18400",
+    "arXiv:2603.17712",
+    "arXiv:2603.19229",
+    "arXiv:2603.18494",
+    "arXiv:2603.18503"
+  ],
+  "triage_candidates": [
+    {
+      "paper_id": "arXiv:2603.19201",
+      "title": "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+      "relevance": "HIGH",
+      "reason": "Addresses action-dependent perception - contact forces cannot be inferred from vision alone. Directly relevant to action-conditioned observation models."
+    },
+    {
+      "paper_id": "arXiv:2603.18336",
+      "title": "ManiDreams: Uncertainty-aware Task-specific Intuitive Physics",
+      "relevance": "HIGH",
+      "reason": "Addresses uncertainty representation and propagation - key challenge for action-dependent POMDP. Handles perceptual, parametric, structural uncertainty."
+    },
+    {
+      "paper_id": "arXiv:2603.18400",
+      "title": "Graph-of-Constraints Model Predictive Control for Reactive Multi-agent Task and Motion Planning",
+      "relevance": "HIGH",
+      "reason": "Addresses disturbance recovery and dynamic agent coordination - relevant to error recovery in bimanual manipulation."
+    },
+    {
+      "paper_id": "arXiv:2603.19137",
+      "title": "GSMem: 3D Gaussian Splatting as Persistent Spatial Memory",
+      "relevance": "MEDIUM",
+      "reason": "Novel view synthesis for active perception - addresses view planning for object recognition."
+    },
+    {
+      "paper_id": "arXiv:2603.19029",
+      "title": "ATG-MoE: Autoregressive trajectory generation with mixture-of-experts for assembly skill learning",
+      "relevance": "MEDIUM",
+      "reason": "Assembly skill learning - relevant to bimanual manipulation for welding/soldering tasks."
+    },
+    {
+      "paper_id": "arXiv:2603.18494",
+      "title": "MemoAct: Atkinson-Shiffrin-Inspired Memory-Augmented Visuomotor Policy",
+      "relevance": "MEDIUM",
+      "reason": "Long-horizon memory retention - relevant to long-horizon task planning."
+    },
+    {
+      "paper_id": "arXiv:2603.19078",
+      "title": "Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning",
+      "relevance": "MEDIUM",
+      "reason": "Captures how actions propagate through body - relevant to action-dependent state estimation."
+    },
+    {
+      "paper_id": "arXiv:2603.18669",
+      "title": "CSSDF-Net: Safe Motion Planning Based on Neural Implicit Representations of Configuration Space Distance Field",
+      "relevance": "MEDIUM",
+      "reason": "Safe motion planning for manipulators - relevant to collision avoidance in dual-arm scenarios."
+    }
+  ],
+  "summary": {
+    "total_papers_found": 28,
+    "total_searches_executed": 15,
+    "papers_with_high_relevance": 3,
+    "papers_with_medium_relevance": 5,
+    "year_coverage": "2026 (most recent)"
+  }
+}

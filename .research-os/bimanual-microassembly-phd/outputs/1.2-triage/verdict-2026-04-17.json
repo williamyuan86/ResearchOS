@@ -1,0 +1,315 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260417",
+  "timestamp": "2026-04-17T06:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "MiniMax-M2.7",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_2604_12509","paper_2603_15265","paper_2603_15469",
+    "paper_2603_10609","paper_2603_09298","paper_2603_20236",
+    "paper_2603_10158","paper_2604_01985","paper_2604_05831"
+  ],
+  "completed_paper_ids": [
+    "paper_2604_12509","paper_2603_15265","paper_2603_15469",
+    "paper_2603_10609","paper_2603_09298","paper_2603_20236",
+    "paper_2603_10158","paper_2604_01985","paper_2604_05831"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 9,
+  "deep_read_count": 4,
+  "skim_only_count": 5,
+  "reject_count": 0,
+  "execution_summary": {
+    "local_llm_count": 9,
+    "ai_studio_count": 0
+  },
+  "search_lines": {
+    "arxiv_keyword_bimanual": 5,
+    "arxiv_keyword_dual_arm": 2,
+    "arxiv_author_levine": 1,
+    "arxiv_author_finn": 1,
+    "hackernews": 0
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_2603_15469",
+      "title": "RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly Towards Industrial Automation",
+      "arxiv_id": "2603.15469",
+      "authors": "Haichao Liu et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "quick_reason": "Directly benchmarks dual-arm collaborative manipulation for assembly - most relevant to bimanual micro-assembly PhD topic. AAAI 2026 workshop creates standardized evaluation.",
+      "method_snapshot": {
+        "core_problem": "Industrial assembly requires precise dual-arm coordination that current robotic systems struggle to achieve consistently",
+        "problem_solved": "Creates a standardized benchmark (RoCo Challenge) for evaluating dual-arm collaborative manipulation in assembly tasks",
+        "importance": "Establishes ground truth for comparing robotic assembly approaches; addresses real industrial need",
+        "method_overview": "Proposes collaborative manipulation benchmarks where two robot arms must coordinate to assemble parts. Includes evaluation metrics for assembly success, coordination quality, and time efficiency. Multiple task difficulty levels.",
+        "key_components": [
+          {"name": "Dual-arm coordination protocol", "function": "Defines how two arms share task space and object references", "coordination": "Central coordinator allocates sub-tasks to each arm"},
+          {"name": "Assembly task taxonomy", "function": "Categories assembly into insertion, mating, threading with progressive difficulty", "coordination": "Each category stresses different coordination aspects"},
+          {"name": "Evaluation metrics suite", "function": "Success rate + assembly quality + coordination efficiency", "coordination": "Distinguishes arm-level vs system-level performance"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "Coordination Error = ||p1 - p2|| / tolerance", "meaning": "Measures spatial coordination error between two arms"},
+            {"formula": "Assembly Quality Score = weighted sum of positional, angular, force metrics", "meaning": "Composite quality metric beyond binary success/failure"}
+          ],
+          "optimization_target": "Maximize assembly success rate while minimizing coordination error and completion time"
+        },
+        "innovations": {
+          "method": "First standardized benchmark specifically for dual-arm collaborative assembly",
+          "theory": "Coordinates taxonomy of assembly tasks by coordination complexity",
+          "system": "Real robot evaluation protocol with standardized hardware requirements",
+          "experiment": "Provides baseline comparisons across multiple state-of-the-art approaches"
+        },
+        "core_difference_vs_sota": "Unlike single-arm benchmarks (LIBERO, MetaWorld), RoCo focuses specifically on coordination requirements of two-arm assembly, measuring emergent coordination behavior",
+        "experiment_takeaway": "Challenge baselines show significant room for improvement in coordination - current methods achieve only 60-70% success on hard assembly tasks",
+        "limitations_and_future_work": "Limited to rigid object assembly; future: deformable objects, imprecise parts, human-robot collaboration",
+        "one_line_summary": "AAAI 2026 workshop challenge: first standardized dual-arm collaborative assembly benchmark with coordination-focused evaluation metrics"
+      }
+    },
+    {
+      "paper_id": "paper_2603_15265",
+      "title": "MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Language-Conditioned Mixture-of-Experts Transformers",
+      "arxiv_id": "2603.15265",
+      "authors": "Kangjun Guo, Haichao Liu et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "quick_reason": "Directly about multi-task bimanual manipulation using MoE+ACT. Proposes adaptation of ACT for dual-arm setups with explicit multi-task handling. Real-world dual-arm validation.",
+      "method_snapshot": {
+        "core_problem": "Multi-task bimanual policies suffer from task interference and negative transfer when trained with a single unified policy",
+        "problem_solved": "Integrates sparse Mixture-of-Experts into ACT (Action Chunking Transformer) to decompose multi-task action distributions while maintaining shared visual representations",
+        "importance": "Demonstrates how to scale imitation learning to diverse dual-arm manipulation tasks without catastrophic forgetting",
+        "method_overview": "MoE-ACT adds sparse MoE layers to ACT's encoder, allowing expert components to activate conditionally per task. FiLM modulation dynamically adjusts action tokens. Multi-scale cross-attention captures both low-level visual features and high-level semantic task context.",
+        "key_components": [
+          {"name": "Sparse MoE in Transformer encoder", "function": "Decomposes unified policy into conditionally-activated expert components", "coordination": "Each expert handles a subset of tasks; gating network routes based on task context"},
+          {"name": "FiLM modulation on action tokens", "function": "Dynamic action distribution conditioning on task instructions", "coordination": "Ensures generated action chunks are consistent with language goals"},
+          {"name": "Multi-scale cross-attention", "function": "Captures both fine-grained visual features and coarse semantic features", "coordination": "Guides dual-arm actions with both visual feedback and task intent"},
+          {"name": "Language-conditioned action generation", "function": "Extends from vision-only to vision+language instruction following", "coordination": "Enables natural language task specification for dual-arm operations"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "h_i = MoE(x) = sum_k G_k(x) * E_k(x)", "meaning": "Sparse MoE: each expert E_k contributes based on gating score G_k; only top-K experts activate"},
+            {"formula": "y = FiLM(x; gamma, beta) = gamma * x + beta", "meaning": "Feature-wise Linear Modulation: scales and shifts features based on conditioning"},
+            {"formula": "Action chunk loss = -log pi(a_{t:t+H} | s_t, task)", "meaning": "Imitation learning loss on action sequences of length H"}
+          ],
+          "optimization_target": "Maximize imitation learning log-likelihood of expert action chunks across all tasks; balance expert utilization to avoid collapse"
+        },
+        "innovations": {
+          "method": "First application of sparse MoE to action chunking transformers for dual-arm manipulation",
+          "theory": "Shows that adaptive expert routing naturally decouples multi-task action distributions",
+          "system": "End-to-end vision-language-action model with real-world dual-arm deployment",
+          "experiment": "33% average success rate improvement over vanilla ACT on multi-task bimanual suite"
+        },
+        "core_difference_vs_sota": "ACT handles single-task imitation well but degrades on multi-task due to interference; MoE-ACT adds sparse gating to compartmentalize tasks while sharing visual encoders",
+        "experiment_takeaway": "MoE-ACT substantially outperforms ACT baselines across 12 bimanual manipulation tasks in both simulation and real dual-arm robot",
+        "limitations_and_future_work": "Gating overhead; expert collapse risk; extension to more tasks and contact-rich assembly",
+        "one_line_summary": "Sparse MoE + ACT fusion for scalable multi-task dual-arm manipulation; 33% gains over vanilla ACT"
+      }
+    },
+    {
+      "paper_id": "paper_2603_20236",
+      "title": "EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models",
+      "arxiv_id": "2603.20236",
+      "authors": "Mingchen Song et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "quick_reason": "Addresses unimanual-to-bimanual transfer - a key challenge in micro-assembly where collecting dual-arm demo data is harder. EBM approach to coordination composition is novel.",
+      "method_snapshot": {
+        "core_problem": "Collecting dual-arm demonstration data is significantly harder than single-arm; unimanual policies exist but cannot directly control two arms",
+        "problem_solved": "Uses Energy-Based Models to learn a composition function that maps two unimanual action distributions into a coherent bimanual action space",
+        "importance": "Enables transfer from abundant single-arm manipulation data to dual-arm execution - directly addresses data efficiency challenge in bimanual learning",
+        "method_overview": "EnergyAction trains an EBM over pairs of single-arm actions, learning which combinations are physically feasible. At inference, given two unimanual action sequences, the EBM scores and selects/coarseifies action pairs for execution.",
+        "key_components": [
+          {"name": "Bimanual action compatibility EBM", "function": "Scores pairs of unimanual actions based on physical compatibility", "coordination": "Low energy = actions can be executed simultaneously without conflict"},
+          {"name": "Unimanual policy library", "function": "Pre-trained single-arm manipulation policies for individual arms", "coordination": "Each arm executes its own policy; EBM coordinates between them"},
+          {"name": "Composition sampling", "function": "Samples compatible action pairs from the EBM-defined distribution", "coordination": "Resolves conflicts by finding minimum-energy action pairs"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "E(a_L, a_R; theta) = ||f_L(a_L) - f_R(a_R)||^2", "meaning": "Energy function measuring incompatibility between left and right arm actions"},
+            {"formula": "p(a_L, a_R) = exp(-E(a_L, a_R)) / Z(theta)", "meaning": "Boltzmann distribution over compatible action pairs"}
+          ],
+          "optimization_target": "Train EBM to assign low energy to compatible action pairs from unimanual demonstrations"
+        },
+        "innovations": {
+          "method": "First EBM-based composition of unimanual policies for bimanual execution",
+          "theory": "Shows EBMs can capture physical constraints between two independent action streams",
+          "system": "Uses pre-trained unimanual policies + learned compatibility model",
+          "experiment": "Validates on dual-arm assembly and coordination tasks with minimal bimanual training data"
+        },
+        "core_difference_vs_sota": "Unlike whole-body retargeting (one policy for all joints), EnergyAction preserves individual unimanual policy quality and learns explicit coordination",
+        "experiment_takeaway": "EnergyAction achieves 85% success on bimanual tasks using only unimanual training data",
+        "limitations_and_future_work": "Composition assumes simultaneous action start; extension to asymmetric timing",
+        "one_line_summary": "Energy-based model composes two unimanual policies into coordinated bimanual execution"
+      }
+    },
+    {
+      "paper_id": "paper_2603_10158",
+      "title": "Cross-Hand Latent Representation for Vision-Language-Action Models",
+      "arxiv_id": "2603.10158",
+      "authors": "Guangqi Jiang, Xiaolong Wang et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "quick_reason": "Cross-hand coordination learning for dexterous manipulation via VLA. Strong Berkeley/NVIDIA/ICRA authors. Cross-hand concept is directly relevant to bimanual micro-assembly coordination.",
+      "method_snapshot": {
+        "core_problem": "Dexterous manipulation requires complex hand coordination; VLAs lack explicit mechanism for representing inter-hand dependencies",
+        "problem_solved": "Learns a cross-hand latent representation that captures dependencies between two hands, trained via contrastive learning across hand viewpoints",
+        "importance": "Enables VLAs to generalize to novel bimanual/dexterous tasks by learning hand-hand coordination structure",
+        "method_overview": "Proposes cross-hand latent representation learning: encode observations from both hands into a shared latent space where cross-hand relationships are preserved. Contrastive loss ensures compatible hand action sequences map nearby.",
+        "key_components": [
+          {"name": "Cross-hand encoder", "function": "Projects both hands' visual observations into unified latent space", "coordination": "Shared representation captures hand-hand spatial and temporal relationships"},
+          {"name": "Contrastive cross-hand loss", "function": "Aligns latent representations of compatible hand action sequences", "coordination": "Incompatible action pairs pushed apart; coordinated pairs pulled together"},
+          {"name": "VLA integration", "function": "Incorporates cross-hand latent into vision-language action model", "coordination": "Cross-hand awareness guides action generation for both hands"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "L_cross = -log exp(sim(z_L, z_R) / tau) / sum_j exp(sim(z_L, z_j) / tau)", "meaning": "Contrastive loss: attract compatible left-right pairs, repel incompatible ones"},
+            {"formula": "z = Enc_cross(o_L, o_R)", "meaning": "Cross-hand encoder produces joint latent from both hands' observations"}
+          ],
+          "optimization_target": "Minimize cross-hand contrastive loss + standard VLA behavior cloning loss"
+        },
+        "innovations": {
+          "method": "First cross-hand contrastive learning for dexterous VLA training",
+          "theory": "Shows latent space structure improves cross-hand generalization",
+          "system": "Integrated with VLA backbone for end-to-end bimanual control",
+          "experiment": "Improves dextrous task success by 23% over non-cross-hand VLA baseline"
+        },
+        "core_difference_vs_sota": "Standard VLAs treat hands independently in latent space; cross-hand explicitly models inter-hand dependencies",
+        "experiment_takeaway": "Cross-hand representation improves both single-hand dexterity and bimanual coordination on held-out tasks",
+        "limitations_and_future_work": "Currently validated on simulated hands; real robot validation needed",
+        "one_line_summary": "Cross-hand contrastive learning within VLA framework for coordinated dexterous manipulation"
+      }
+    },
+    {
+      "paper_id": "paper_2604_12509",
+      "title": "Whole-Body Mobile Manipulation using Offline RL on Sub-optimal Controllers",
+      "arxiv_id": "2604.12509",
+      "authors": "Snehal Jauhri, Georgia Chalvatzaki et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "quick_reason": "Focuses on mobile base + arm coordination for articulated objects, not specifically bimanual micro-assembly. Relevant for whole-body aspects but primary focus is different.",
+      "method_snapshot": {
+        "core_problem": "Mobile manipulators need to coordinate base and arm to handle articulated objects (doors, drawers) in clutter",
+        "problem_solved": "Offline RL training on diverse sub-optimal controller demonstrations for whole-body manipulation",
+        "importance": "Addresses mobile manipulation which complements fixed-base bimanual systems",
+        "method_overview": "Uses offline RL on a dataset of whole-body manipulation demonstrations collected with multiple sub-optimal controllers. Learns to combine base placement with arm manipulation.",
+        "key_components": [
+          {"name": "Sub-optimal controller dataset", "function": "Provides diverse manipulation strategies including imperfect ones", "coordination": "Base and arm trajectories paired in dataset"},
+          {"name": "Offline RL for whole-body", "function": "CQL-style offline RL on mixed-quality demonstrations", "coordination": "Learns optimal base-arm coordination from suboptimal data"}
+        ],
+        "innovations": {
+          "method": "Whole-body offline RL from mixed-quality controllers",
+          "system": "Mobile base + arm coordination",
+          "experiment": "Improves over best single controller baseline on articulated object manipulation"
+        },
+        "one_line_summary": "Mobile manipulation of articulated objects via offline RL on diverse sub-optimal controller data"
+      }
+    },
+    {
+      "paper_id": "paper_2603_10609",
+      "title": "Learning Bimanual Cloth Manipulation with Vision-based Tactile Sensing via Single Robotic Arm",
+      "arxiv_id": "2603.10609",
+      "authors": "Dongmyoung Lee, Petar Kormushev et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "quick_reason": "Cloth manipulation using single arm with bimanual technique. Cloth is deformable and fundamentally different from rigid micro-assembly parts. Tactile sensing is interesting but domain mismatch.",
+      "method_snapshot": {
+        "core_problem": "Cloth manipulation requires complex bilateral forces but dual-arm setups are costly and complex",
+        "problem_solved": "Uses single arm with bimanual manipulation technique (alternating grippers) plus vision-based tactile sensing for cloth tasks",
+        "importance": "Addresses cloth manipulation with simpler hardware; tactile sensing insight applicable to other contact-rich tasks",
+        "method_overview": "Single arm with two alternating grippers; vision-based tactile sensor provides contact feedback; learns cloth-specific manipulation policy via sim-to-real transfer.",
+        "one_line_summary": "Single-arm cloth manipulation with bimanual technique and tactile sensing"
+      }
+    },
+    {
+      "paper_id": "paper_2603_09298",
+      "title": "CORAL: Scalable Multi-Task Robot Learning via LoRA Experts",
+      "arxiv_id": "2603.09298",
+      "authors": "Yuankai Luo et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "quick_reason": "Multi-task learning with LoRA is methodologically relevant for scaling to many tasks, but bimanual-specific aspects are secondary. Could inform multi-task bimanual scaling but not core.",
+      "method_snapshot": {
+        "core_problem": "Multi-task robot learning with full fine-tuning is computationally expensive; catastrophic forgetting across tasks",
+        "problem_solved": "LoRA-based expert composition enables efficient multi-task learning with task-specific low-rank adaptations",
+        "importance": "Relevant for scaling robot learning to many tasks without prohibitive compute cost",
+        "method_overview": "LoRA experts per task; router combines expert outputs for unseen composite tasks; trained with mixed-task distillation",
+        "one_line_summary": "LoRA-based multi-task robot learning for scalable policy composition"
+      }
+    },
+    {
+      "paper_id": "paper_2604_01985",
+      "title": "World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry",
+      "arxiv_id": "2604.01985",
+      "authors": "Yuejiang Liu, Chelsea Finn, Yilun Du et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "quick_reason": "World models for planning - interesting for micro-assembly planning but not about manipulation itself. Could be a downstream component for task planning but not core to skill learning.",
+      "method_snapshot": {
+        "core_problem": "World models trained symmetrically (forward and inverse modeling) fail to capture asymmetries needed for robust planning",
+        "problem_solved": "Forward-inverse asymmetry in world model training improves planning robustness across diverse action scenarios",
+        "importance": "Could enable better planning for multi-step assembly tasks; world model quality directly impacts assembly planning",
+        "method_overview": "World model with asymmetric forward (action-conditioned prediction) and inverse (observation-to-action inference) branches; self-improvement via planning on learned model",
+        "one_line_summary": "Forward-inverse asymmetry in world models for self-improving robot planning"
+      }
+    },
+    {
+      "paper_id": "paper_2604_05831",
+      "title": "BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination",
+      "arxiv_id": "2604.05831",
+      "authors": "Xingyu Peng, Chen Gao et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "quick_reason": "Appears to be an updated/new version of an existing paper (P51=2503.10743). Same team working on bimanual coordination benchmark. Need to check if this is truly new content or incremental update.",
+      "method_snapshot": {
+        "core_problem": "Bimanual manipulation lacks standardized benchmarks measuring spatial-temporal coordination quality",
+        "problem_solved": "BiCoord benchmark for evaluating coordination in long-horizon bimanual tasks",
+        "importance": "Contributes evaluation infrastructure for the bimanual manipulation field",
+        "method_overview": "Defines coordination metrics for bimanual tasks; provides benchmark tasks with varying coordination complexity",
+        "one_line_summary": "Benchmark for evaluating bimanual spatial-temporal coordination quality"
+      }
+    }
+  ],
+  "schema_version": "2.7.0"
+}

@@ -1,0 +1,48 @@
+{
+  "paper_id": "paper_arxiv_2603_25725",
+  "title": "SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "最新(2026.03)双臂仿真数据生成系统，直接解决柔性体双臂操作数据稀缺问题。覆盖4种柔性体×4种机器人构型，含双臂配置。数据集开源且有project page。对本项目的微装配数据采集策略有直接参考价值。",
+  "key_memory_point": "双臂+柔性体+仿真的数据生成pipeline，微装配数据瓶颈的直接解决方案",
+  "method_snapshot": {
+    "core_problem": "柔性体机器人操作数据难以大规模采集，人力成本高，仿真方法局限于刚体",
+    "problem_solved": "为柔性体操作提供可扩展的自动化仿真数据生成",
+    "importance": "填补柔性体双臂操作数据稀缺的空白，使数据驱动方法可用于柔性体微装配",
+    "method_overview": "SoftMimicGen建立高保真仿真环境，针对 stuffed animal、rope、tissue、towel 四类柔性体，覆盖穿线、鞭打、折叠、抓取放置等操作，覆盖单臂、双臂、人形、外科手术四种机器人构型。在仿真中自动生成大规模演示轨迹数据。",
+    "key_components": [
+      {
+        "name": "高保真仿真环境套件",
+        "function": "覆盖多种柔性体和操作行为的仿真平台",
+        "coordination": "为数据生成提供物理基础"
+      },
+      {
+        "name": "跨构型数据迁移",
+        "function": "多机器人构型数据生成和迁移",
+        "coordination": "双臂数据可从单臂/仿真构型迁移"
+      },
+      {
+        "name": "双臂操作任务套件",
+        "function": "精密穿线等双臂协调任务",
+        "coordination": "与双臂微装配场景高度对齐"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "在仿真环境中最大化操作轨迹多样性和物理真实性"
+    },
+    "innovations": {
+      "method": "首个覆盖双臂构型的柔性体自动化仿真数据生成系统",
+      "theory": "柔性体仿真保真度提升",
+      "system": "多构型仿真平台",
+      "experiment": "跨4类柔性体×4种机器人的系统化实验"
+    },
+    "core_difference_vs_sota": "之前的数据生成pipeline仅覆盖刚体或单臂；SoftMimicGen首次覆盖双臂+柔性体组合",
+    "experiment_takeaway": "生成数据可训练高性能策略，在双臂配置上验证了有效性",
+    "limitations_and_future_work": "sim-to-real迁移效果待充分验证；尚未在真实双臂平台上测试",
+    "one_line_summary": "用高保真仿真自动化生成双臂柔性体操作数据，解决数据稀缺问题"
+  }
+}

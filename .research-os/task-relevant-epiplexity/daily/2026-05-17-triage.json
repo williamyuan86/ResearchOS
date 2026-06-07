@@ -1,0 +1,799 @@
+{
+  "date": "2026-05-17",
+  "run_id": "tre-daily-discovery-2026-05-17",
+  "project": "task-relevant-epiplexity",
+  "total_candidates": 31,
+  "new_candidates": 31,
+  "deep_read": 0,
+  "skim_only": 11,
+  "reject": 20,
+  "search_queries": [
+    "arXiv cs.RO new listings via curl (DNS 8.8.8.8)",
+    "31 truly new papers (not in yesterday triage 2026-05-16, not in global paper library)"
+  ],
+  "notes": "Brave API unavailable. Fetched arXiv cs.RO new listing via curl with --dns-servers 8.8.8.8. All 31 papers passed filter_known_papers.py as genuinely new. No DEEP_READ papers today. Key SKIM_ONLYs include MemCompiler (memory compilation), Robometer (reward modeling), ActivePusher (active learning), DIVER (diffusion RL).",
+  "epiplexity_followup": "No DEEP_READ papers today. The new cs.RO listing did not surface any direct epiplexity/TRE follow-up papers. The 2601.03220 (Epiplexity original) has 8 months of follow-up time but no papers in the cs.RO new window directly reference it.",
+  "competitor_check": {
+    "Level1_CIVIL/AutoFocus-IL/OREO/CAGE": "Not found in today's new listing",
+    "ADO_2410.11820": "Not found in today's new listing",
+    "SelfPlayLearnableIG_2603.02218": "Not found in today's new listing"
+  },
+  "deep_read_papers": [],
+  "skim_only_papers": [
+    {
+      "arxiv_id": "2506.04646",
+      "title": "ActivePusher: Active Learning and Planning with Residual Physics for Nonprehensile Manipulation",
+      "authors": [
+        "Zhuoyun Zhong",
+        "Seyedali Golestaneh",
+        "Constantinos Chamzas"
+      ],
+      "abstract": "Planning with learned dynamics models offers a promising approach toward versatile real-world manipulation, particularly in nonprehensile settings such as pushing or rolling, where accurate analytical models are difficult to obtain. However, collecting training data for learning-based methods can be costly and inefficient, as it often relies on randomly sampled interactions that are not necessarily the most informative. Furthermore, learned models tend to exhibit high uncertainty in underexplored regions of the skill space, undermining the reliability of long-horizon planning. To address these challenges, we propose ActivePusher, a novel framework that combines residual-physics modeling with uncertainty-based active learning, to focus data acquisition on the most informative skill parameters. Additionally, ActivePusher seamlessly integrates with model-based kinodynamic planners, leveraging uncertainty estimates to bias control sampling toward more reliable actions. We evaluate our approach in both simulation and real-world environments, and demonstrate that it consistently improves data efficiency and achieves higher planning success rates in comparison to baseline methods. The source code is available at this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Active learning + residual physics for nonprehensile manipulation; data-efficient via active learning but not TRE-core",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2509.14159",
+      "title": "MIMIC-D: Multi-modal Imitation for MultI-agent Coordination with Decentralized Diffusion Policies",
+      "authors": [
+        "Dayi Dong",
+        "Maulik Bhatt",
+        "Seoyeon Choi",
+        "Negar Mehr"
+      ],
+      "abstract": "As robots become more integrated in society, their ability to coordinate with other robots and humans on multi-modal tasks (those with multiple valid solutions) is crucial. Such behaviors can be learned from expert demonstrations via imitation learning (IL), but when expert demonstrations are multi-modal, standard IL approaches usually average across modes or collapse to a single mode, preventing effective coordination. Being inspired by diffusion models' ability to capture complex multi-modal trajectory distributions in single-agent settings, we develop a diffusion-based framework for coordinated multi-modal behavior in multi-agent systems. However, existing multi-agent diffusion approaches typically require a centralized planner or explicit communication among agents. This assumption can fail in real-world scenarios where robots must operate independently or with agents like humans that they cannot directly communicate with. Therefore, we propose MIMIC-D, a joint training with decentralized execution paradigm for multi-modal multi-agent IL via diffusion. We jointly train all agents' policies with only local information to achieve implicit coordination. In simulation and hardware experiments, our method exhibits robust multi-modal coordination behavior in various tasks and environments, improving upon state-of-the-art baselines.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Multi-modal multi-agent coordination via diffusion; addresses data efficiency in multi-agent IL",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2510.05213",
+      "title": "VER: Vision Expert Transformer for Robot Learning via Foundation Distillation and Dynamic Routing",
+      "authors": [
+        "Yixiao Wang",
+        "Mingxiao Huo",
+        "Zhixuan Liang",
+        "Yushi Du",
+        "Lingfeng Sun",
+        "Haotian Lin",
+        "Jinghuan Shang",
+        "Chensheng Peng",
+        "Mohit Bansal",
+        "Mingyu Ding",
+        "Masayoshi Tomizuka"
+      ],
+      "abstract": "Pretrained vision foundation models (VFMs) advance robotic learning via rich visual representations, yet individual VFMs typically excel only in specific domains, limiting generality across tasks. Distilling multiple VFMs into a unified representation for policy can mitigate this limitation but often yields inflexible task-specific feature selection and requires costly full re-training to incorporate robot-domain knowledge. We propose VER, a Vision Expert transformer for Robot learning. During pretraining, VER distills multiple VFMs into a vision expert library. It then fine-tunes only a lightweight routing network (fewer than 0.4% of parameters) to dynamically select task-relevant experts from the pretrained library for downstream robot tasks. We further introduce Patchwise Expert Routing with Curriculum Top-K Annealing to improve both flexibility and precision of dynamic expert selection. Moreover, VER supports parameter-efficient finetuning for scalable expert utilization and adaptive robot-domain knowledge integration. Across 17 diverse robotic tasks and multiple policy heads, VER achieves state-of-the-art performance. We find that VER reduces large-norm outliers in task-irrelevant regions (e.g., background) and concentrates on task-critical regions. Visualizations and codes can be found in this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Vision Expert Transformer with dynamic routing and distillation; compute-efficient VLA for robot learning",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2511.02776",
+      "title": "XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations",
+      "authors": [
+        "Shichao Fan",
+        "Kun Wu",
+        "Zhengping Che",
+        "Xinhua Wang",
+        "Di Wu",
+        "Fei Liao",
+        "Ning Liu",
+        "Yixue Zhang",
+        "Zhen Zhao",
+        "Zhiyuan Xu",
+        "Meng Li",
+        "Qingjie Liu",
+        "Shanghang Zhang",
+        "Min Wan",
+        "Jian Tang"
+      ],
+      "abstract": "Recent progress in large-scale robotic datasets and vision-language models (VLMs) has advanced research on vision-language-action (VLA) models. However, existing VLA models still face two fundamental challenges: (i) producing precise low-level actions from high-dimensional observations, (ii) bridging domain gaps across heterogeneous data sources, including diverse robot embodiments and human demonstrations. Existing methods often encode latent variables from either visual dynamics or robotic actions to guide policy learning, but they fail to fully exploit the complementary multi-modal knowledge present in large-scale, heterogeneous datasets. In this work, we present X Robotic Model 1 (XR-1), a novel framework for versatile and scalable VLA learning across diverse robots, tasks, and environments. XR-1 introduces the \\emph{Unified Vision-Motion Codes (UVMC)}, a discrete latent representation learned via a dual-branch VQ-VAE that jointly encodes visual dynamics and robotic motion. UVMC addresses these challenges by (i) serving as an intermediate representation between the observations and actions, and (ii) aligning multimodal dynamic information from heterogeneous data sources to capture complementary knowledge. To effectively exploit UVMC, we propose a three-stage training paradigm: (i) self-supervised UVMC learning, (ii) UVMC-guided pretraining on large-scale cross-embodiment robotic datasets, and (iii) task-specific post-training. We validate XR-1 through extensive real-world experiments with more than 14,000 rollouts on six different robot embodiments, spanning over 120 diverse manipulation tasks. XR-1 consistently outperforms state-of-the-art baselines such as $\\pi_{0.5}$, $\\pi_0$, RDT, UniVLA, and GR00T-N1.5 while demonstrating strong generalization to novel objects, background variations, distractors, and illumination changes. Our project is at this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "XR-1: unified VLA via vision-motion discrete codes; cross-embodiment efficiency but not TRE measurement",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2603.02115",
+      "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+      "authors": [
+        "Anthony Liang",
+        "Yigit Korkmaz",
+        "Jiahui Zhang",
+        "Minyoung Hwang",
+        "Abrar Anwar",
+        "Sidhant Kaushik",
+        "Aditya Shah",
+        "Alex S. Huang",
+        "Luke Zettlemoyer",
+        "Dieter Fox",
+        "Yu Xiang",
+        "Anqi Li",
+        "Andreea Bobu",
+        "Abhishek Gupta",
+        "Stephen Tu",
+        "Erdem Biyik",
+        "Jesse Zhang"
+      ],
+      "abstract": "General-purpose robot reward models are typically trained to predict absolute task progress from expert demonstrations, providing only local, frame-level supervision. While effective for expert demonstrations, this paradigm scales poorly to large-scale robotics datasets where failed and suboptimal trajectories are abundant and assigning dense progress labels is ambiguous. We introduce Robometer, a scalable reward modeling framework that combines intra-trajectory progress supervision with inter-trajectory preference supervision. Robometer is trained with a dual objective: a frame-level progress loss that anchors reward magnitude on expert data, and a trajectory-comparison preference loss that imposes global ordering constraints across trajectories of the same task, enabling effective learning from both real and augmented failed trajectories. To support this formulation at scale, we curate RBM-1M, a reward-learning dataset comprising over one million trajectories spanning diverse robot embodiments and tasks, including substantial suboptimal and failure data. Across benchmarks and real-world evaluations, Robometer learns more generalizable reward functions than prior methods and improves robot learning performance across a diverse set of downstream applications. Code, model weights, and videos at this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Robometer: reward modeling via trajectory comparisons; scalable reward from diverse data, related to sample efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.07594",
+      "title": "MemCompiler: Compile, Don&#39;t Inject -- State-Conditioned Memory for Embodied Agents",
+      "authors": [
+        "Xin Ding",
+        "Xinrui Wang",
+        "Yifan Yang",
+        "Hao Wu",
+        "Shiqi Jiang",
+        "Qianxi Zhang",
+        "Liang Mi",
+        "Hanxin Zhu",
+        "Kun Li",
+        "Yunxin Liu",
+        "Zhibo Chen",
+        "Ting Cao"
+      ],
+      "abstract": "Existing memory systems for embodied agents typically inject retrieved memory as static context at episode start, a paradigm we term Ahead-of-time Monolithic Memory Injection (AMMI). However, this static design quickly becomes misaligned with the agent's evolving state and may degrade lightweight executors below the no-memory baseline. To address this, we propose MemCompiler, which reframes memory utilization as State-Conditioned Memory Compilation. A learned Memory Compiler reads a structured Brief State capturing the agent's current execution state and dynamically selects and compiles only relevant memory into executable guidance. This guidance is delivered through a text channel and a latent Soft-Mem channel that preserves perceptual information not expressible in text. Across Alf World, EmbodiedBench, and ScienceWorld, MemCompiler consistently improves over no-memory across open-source backbones (up to +129%), matches or approaches frontier closed-source systems, and reduces per-step latency by 60%, demonstrating that state-aware memory compilation improves both effectiveness and efficiency.",
+      "verdict": "SKIM_ONLY",
+      "reason": "MemCompiler: state-conditioned memory compilation for embodied agents; compute-efficient memory via compilation",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.11459",
+      "title": "Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models",
+      "authors": [
+        "Yanyan Zhang",
+        "Chaoda Song",
+        "Vikash Singh",
+        "Xinpeng Li",
+        "Kai Ye",
+        "Zhe Hu",
+        "Zhongzhu Pu",
+        "Yu Yin",
+        "Vipin Chaudhary"
+      ],
+      "abstract": "Vision-Language-Action (VLA) models achieve remarkable flexibility and generalization beyond classical control paradigms. However, most prevailing VLAs are trained under a single-frame observation paradigm, which leaves them structurally blind to temporal dynamics. Consequently, these models degrade severely in non-stationary scenarios, even when trained or finetuned on dynamic datasets. Existing approaches either require expensive retraining or suffer from latency bottlenecks and poor temporal consistency across action chunks. We propose Pace-and-Path Correction, a training-free, closed-form inference-time operator that wraps any chunked-action VLA. From a single quadratic cost, joint minimization yields a unified solution that decomposes orthogonally into two distinct channels. The pace channel compresses execution along the planned direction, while the path channel applies an orthogonal spatial offset, jointly absorbing the perceived dynamics within the chunk window. We evaluate our approach on a comprehensive diagnostic benchmark MoveBench designed to isolate motion as the sole controlled variable. Empirical results demonstrate that our framework consistently outperforms state-of-the-art training-free wrappers and dynamic-adaptive methods and improves success rates by up to 28.8% and 25.9% in absolute terms over foundational VLA models in dynamic-only and static-dynamic mixed environments, respectively.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Training-free pace-and-path correction for VLAs; temporally-aware VLA inference but not data efficiency measurement",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2507.04049",
+      "title": "DIVER: Reinforced Diffusion Breaks Imitation Bottlenecks in End-to-End Autonomous Driving",
+      "authors": [
+        "Ziying Song",
+        "Lin Liu",
+        "Hongyu Pan",
+        "Bencheng Liao",
+        "Mingzhe Guo",
+        "Lei Yang",
+        "Yongchang Zhang",
+        "Shaoqing Xu",
+        "Caiyan Jia",
+        "Yadan Luo"
+      ],
+      "abstract": "Most end-to-end autonomous driving methods rely on imitation learning from single expert demonstrations, often leading to conservative and homogeneous behaviors that limit generalization in complex real-world scenarios. In this work, we propose DIVER, an end-to-end driving framework that integrates reinforcement learning with diffusion-based generation to produce diverse and feasible trajectories. At the core of DIVER lies a reinforced diffusion-based generation mechanism. First, the model conditions on map elements and surrounding agents to generate multiple reference trajectories from a single ground-truth trajectory, alleviating the limitations of imitation learning that arise from relying solely on single expert demonstrations. Second, reinforcement learning is employed to guide the diffusion process, where reward-based supervision enforces safety and diversity constraints on the generated trajectories, thereby enhancing their practicality and generalization capability. Furthermore, to address the limitations of L2-based open-loop metrics in capturing trajectory diversity, we propose a novel Diversity metric to evaluate the diversity of multi-mode this http URL experiments on the closed-loop NAVSIM and Bench2Drive benchmarks, as well as the open-loop nuScenes dataset, demonstrate that DIVER significantly improves trajectory diversity, effectively addressing the mode collapse problem inherent in imitation learning.",
+      "verdict": "SKIM_ONLY",
+      "reason": "DIVER: reinforced diffusion breaks imitation bottlenecks; addresses mode collapse and diversity in imitation learning",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2511.14751",
+      "title": "Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers",
+      "authors": [
+        "Yutian Chen",
+        "Yuheng Qiu",
+        "Ruogu Li",
+        "Ali Agha",
+        "Shayegan Omidshafiei",
+        "Jay Patrikar",
+        "Sebastian Scherer"
+      ],
+      "abstract": "We propose Confidence-Guided Token Merging (Co-Me), an acceleration mechanism for visual geometric transformers without retraining or finetuning the base model. Co-Me distilled a light-weight confidence predictor to rank tokens by uncertainty and selectively merge low-confidence ones, effectively reducing computation while maintaining spatial coverage. Compared to similarity-based merging or pruning, the confidence signal in Co-Me reliably indicates regions emphasized by the transformer, enabling substantial acceleration without degrading performance. Co-Me applies seamlessly to various multi-view and streaming visual geometric transformers, achieving speedups that scale with sequence length. When applied to VGGT and Pi3, Co-Me achieves up to 21.5x and 20.4x speedup, making visual geometric transformers practical for real-time 3D perception and reconstruction.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Co-Me: confidence-guided token merging for visual transformers; compute-efficient via token pruning",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2603.14851",
+      "title": "AutoMoT: A Unified Vision-Language-Action Model with Asynchronous Mixture-of-Transformers for End-to-End Autonomous Driving",
+      "authors": [
+        "Wenhui Huang",
+        "Songyan Zhang",
+        "Qihang Huang",
+        "Zhidong Wang",
+        "Zhiqi Mao",
+        "Collister Chua",
+        "Zhan Chen",
+        "Long Chen",
+        "Chen Lv"
+      ],
+      "abstract": "Integrating vision-language models (VLMs) into end-to-end (E2E) autonomous driving (AD) systems has shown promise in improving scene understanding. However, existing integration strategies suffer from several limitations: they either struggle to resolve distribution misalignment between reasoning and action spaces, underexploit the general reasoning capabilities of pretrained VLMs, or incur substantial inference latency during action policy generation, which degrades driving performance. To address these challenges, we propose AutoMoT in this work, an end-to-end AD framework that unifies reasoning and action generation within a single vision-language-action (VLA) model. Our approach leverages a mixture-of-transformer (MoT) architecture with joint attention sharing, which preserves the general reasoning capabilities of pre-trained VLMs while enabling efficient fast-slow inference through asynchronous execution at different task frequencies. Extensive experiments on multiple benchmarks, under both open- and closed-loop settings, demonstrate that AutoMoT achieves competitive performance compared to state-of-the-art methods. We further investigate the functional boundary of pre-trained VLMs in AD, examining when AD-tailored fine-tuning is necessary. Our results show that pre-trained VLMs can achieve competitive multi-task scene understanding performance through semantic prompting alone, while fine-tuning remains essential for action-level tasks such as decision-making and trajectory planning. We refer to this https URL for the demonstration videos and qualitative results.",
+      "verdict": "SKIM_ONLY",
+      "reason": "AutoMoT: async MoT for end-to-end driving VLA; compute-efficient architecture",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.13276",
+      "title": "D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models",
+      "authors": [
+        "Yucheng Guo",
+        "Yongjian Guo",
+        "Zhong Guan",
+        "Wen Huang",
+        "Haoran Sun",
+        "Haodong Yue",
+        "Xiaolong Xiang",
+        "Shuai Di",
+        "Zhen Sun",
+        "Luqiao Wang",
+        "Junwu Xiong",
+        "Yicheng Gong"
+      ],
+      "abstract": "The rapid evolution of Embodied AI has enabled Vision-Language-Action (VLA) models to excel in multimodal perception and task execution. However, applying Reinforcement Learning (RL) to these massive models in large-scale distributed environments faces severe systemic bottlenecks, primarily due to the resource conflict between high-fidelity physical simulation and the intensive VRAM/bandwidth demands of deep learning. This conflict often leaves overall throughput constrained by execution-phase inefficiencies. To address these challenges, we propose D-VLA, a high-concurrency, low-latency distributed RL framework for large-scale embodied foundation models. D-VLA introduces \"Plane Decoupling,\" physically isolating high-frequency training data from low-frequency weight control to eliminate interference between simulation and optimization. We further design a four-thread asynchronous \"Swimlane\" pipeline, enabling full parallel overlap of sampling, inference, gradient computation, and parameter distribution. Additionally, a dual-pool VRAM management model and topology-aware replication resolve memory fragmentation and optimize communication efficiency. Experiments on benchmarks like LIBERO show that D-VLA significantly outperforms mainstream RL frameworks in throughput and sampling efficiency for billion-parameter VLA models. In trillion-parameter scalability tests, our framework maintains exceptional stability and linear speedup, providing a robust system for high-performance general-purpose embodied agents.",
+      "verdict": "SKIM_ONLY",
+      "reason": "D-VLA: distributed async RL for VLAs; system-level compute efficiency for large VLA training",
+      "source": "arxiv_csRO_new_2026-05-17"
+    }
+  ],
+  "reject_papers": [
+    "2408.16307",
+    "2502.17347",
+    "2510.18766",
+    "2511.17299",
+    "2602.00992",
+    "2602.16898",
+    "2602.19532",
+    "2602.21302",
+    "2604.09860",
+    "2604.10892",
+    "2604.19092",
+    "2604.25284",
+    "2605.09046",
+    "2605.12622",
+    "2605.12624",
+    "2605.12625",
+    "2602.00807",
+    "2602.17407",
+    "2603.03577",
+    "2603.11729"
+  ],
+  "triage_results": [
+    {
+      "arxiv_id": "2408.16307",
+      "title": "Safe Bayesian Optimization for Complex Control Systems via Additive Gaussian Processes",
+      "authors": [
+        "Hongxuan Wang",
+        "Xiaocong Li",
+        "Lihao Zheng",
+        "Adrish Bhaumik",
+        "Prahlad Vadakkepat"
+      ],
+      "abstract": "Automatic controller tuning is attractive for robotics and mechatronic systems whose dynamics are difficult to model accurately, but direct black-box optimization can be unsafe because each query is executed on the physical plant. Existing safe Bayesian optimization (BO) methods provide high-probability safety guarantees, yet their practical use in multi-loop control is limited by two coupled difficulties: the controller parameter space is often moderately high-dimensional, and hardware evaluations are too expensive to allow hundreds or thousands of exploratory trials. This paper proposes \\textsc{SafeCtrlBO}, a safe BO method for simultaneously tuning multiple coupled controllers. The method uses additive Gaussian-process kernels to encode low-order structure across controller gains and reduce the sample complexity associated with dense full-dimensional kernels. It also replaces the expensive potential-expander computation used in \\textsc{SafeOpt}-style exploration with a boundary-based expansion rule that preserves the intended safe-set expansion behavior under explicit geometric conditions and is validated empirically. Experiments on synthetic benchmarks and on a permanent magnet synchronous motor (PMSM) speed-control platform show that \\textsc{SafeCtrlBO} reaches high-performing controller parameters with fewer hardware evaluations than representative safe BO baselines, while maintaining the prescribed high-probability safety criterion and avoiding violations of the hard signal-safety constraint in the hardware study. The code implementation is publicly available at this https URL.",
+      "verdict": "REJECT",
+      "reason": "Safe Bayesian optimization for control; not about robot data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2502.17347",
+      "title": "SoFFT: Spatial Fourier Transform for Modeling Continuum Soft Robots",
+      "authors": [
+        "Daniele Caradonna",
+        "Diego Bianchi",
+        "Franco Angelini",
+        "Egidio Falotico"
+      ],
+      "abstract": "Continuum soft robots, composed of flexible materials, exhibit theoretically infinite degrees of freedom, enabling notable adaptability in unstructured environments. Cosserat Rod Theory has emerged as a prominent framework for modeling these robots efficiently, representing continuum soft robots as time-varying curves, known as backbones. In this work, we propose viewing the robot's backbone as a signal in space and time, applying the Fourier transform to describe its deformation compactly. This approach unifies existing modeling strategies within the Cosserat Rod Theory framework, offering insights into commonly used heuristic methods. Moreover, the Fourier transform enables the development of a data-driven methodology to experimentally capture the robot's deformation. The proposed approach is validated through numerical simulations and experiments on a real-world prototype, demonstrating a reduction in the degrees of freedom while preserving the accuracy of the deformation representation.",
+      "verdict": "REJECT",
+      "reason": "Soft robot modeling via Fourier; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2506.04646",
+      "title": "ActivePusher: Active Learning and Planning with Residual Physics for Nonprehensile Manipulation",
+      "authors": [
+        "Zhuoyun Zhong",
+        "Seyedali Golestaneh",
+        "Constantinos Chamzas"
+      ],
+      "abstract": "Planning with learned dynamics models offers a promising approach toward versatile real-world manipulation, particularly in nonprehensile settings such as pushing or rolling, where accurate analytical models are difficult to obtain. However, collecting training data for learning-based methods can be costly and inefficient, as it often relies on randomly sampled interactions that are not necessarily the most informative. Furthermore, learned models tend to exhibit high uncertainty in underexplored regions of the skill space, undermining the reliability of long-horizon planning. To address these challenges, we propose ActivePusher, a novel framework that combines residual-physics modeling with uncertainty-based active learning, to focus data acquisition on the most informative skill parameters. Additionally, ActivePusher seamlessly integrates with model-based kinodynamic planners, leveraging uncertainty estimates to bias control sampling toward more reliable actions. We evaluate our approach in both simulation and real-world environments, and demonstrate that it consistently improves data efficiency and achieves higher planning success rates in comparison to baseline methods. The source code is available at this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Active learning + residual physics for nonprehensile manipulation; data-efficient via active learning but not TRE-core",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2509.14159",
+      "title": "MIMIC-D: Multi-modal Imitation for MultI-agent Coordination with Decentralized Diffusion Policies",
+      "authors": [
+        "Dayi Dong",
+        "Maulik Bhatt",
+        "Seoyeon Choi",
+        "Negar Mehr"
+      ],
+      "abstract": "As robots become more integrated in society, their ability to coordinate with other robots and humans on multi-modal tasks (those with multiple valid solutions) is crucial. Such behaviors can be learned from expert demonstrations via imitation learning (IL), but when expert demonstrations are multi-modal, standard IL approaches usually average across modes or collapse to a single mode, preventing effective coordination. Being inspired by diffusion models' ability to capture complex multi-modal trajectory distributions in single-agent settings, we develop a diffusion-based framework for coordinated multi-modal behavior in multi-agent systems. However, existing multi-agent diffusion approaches typically require a centralized planner or explicit communication among agents. This assumption can fail in real-world scenarios where robots must operate independently or with agents like humans that they cannot directly communicate with. Therefore, we propose MIMIC-D, a joint training with decentralized execution paradigm for multi-modal multi-agent IL via diffusion. We jointly train all agents' policies with only local information to achieve implicit coordination. In simulation and hardware experiments, our method exhibits robust multi-modal coordination behavior in various tasks and environments, improving upon state-of-the-art baselines.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Multi-modal multi-agent coordination via diffusion; addresses data efficiency in multi-agent IL",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2510.05213",
+      "title": "VER: Vision Expert Transformer for Robot Learning via Foundation Distillation and Dynamic Routing",
+      "authors": [
+        "Yixiao Wang",
+        "Mingxiao Huo",
+        "Zhixuan Liang",
+        "Yushi Du",
+        "Lingfeng Sun",
+        "Haotian Lin",
+        "Jinghuan Shang",
+        "Chensheng Peng",
+        "Mohit Bansal",
+        "Mingyu Ding",
+        "Masayoshi Tomizuka"
+      ],
+      "abstract": "Pretrained vision foundation models (VFMs) advance robotic learning via rich visual representations, yet individual VFMs typically excel only in specific domains, limiting generality across tasks. Distilling multiple VFMs into a unified representation for policy can mitigate this limitation but often yields inflexible task-specific feature selection and requires costly full re-training to incorporate robot-domain knowledge. We propose VER, a Vision Expert transformer for Robot learning. During pretraining, VER distills multiple VFMs into a vision expert library. It then fine-tunes only a lightweight routing network (fewer than 0.4% of parameters) to dynamically select task-relevant experts from the pretrained library for downstream robot tasks. We further introduce Patchwise Expert Routing with Curriculum Top-K Annealing to improve both flexibility and precision of dynamic expert selection. Moreover, VER supports parameter-efficient finetuning for scalable expert utilization and adaptive robot-domain knowledge integration. Across 17 diverse robotic tasks and multiple policy heads, VER achieves state-of-the-art performance. We find that VER reduces large-norm outliers in task-irrelevant regions (e.g., background) and concentrates on task-critical regions. Visualizations and codes can be found in this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Vision Expert Transformer with dynamic routing and distillation; compute-efficient VLA for robot learning",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2510.18766",
+      "title": "Sharing the Load: Autonomous Multi-Rover Cargo Transport",
+      "authors": [
+        "Alexander Krawciw",
+        "Luka Antonyshyn",
+        "Sven Lilge",
+        "Nicolas Olmedo",
+        "Faizan Rehmatullah",
+        "Maxime Desjardins-Goulet",
+        "Pascal Toupin",
+        "Timothy D. Barfoot"
+      ],
+      "abstract": "A future lunar habitat, as part of the Artemis program, will require a significant amount of logistics infrastructure. Cargo that is transported to the Moon will need to be moved from a landing site to other key locations that may be up to 5 km away. Teach and repeat navigation is well suited to this task as utility rovers will need to repeat these cargo routes many times. One of the most significant challenges involves the modules that will be assembled together to form the habitat. Canada is studying potential Lunar Utility Vehicle (LUV) designs to carry these large payloads between the landing site and the location of the habitat. As the details of the cargo continue to evolve, using two, smaller LUVs to carry cargo together would provide high capacity and mission flexibility. In this paper, we develop and implement a distributed model-predictive controller that allows vehicles to carry cargo that is shared between them. The algorithm is compared to baselines in small-scale before being implemented onboard two 800 kg path-to-flight rovers and field tested carrying a 475 kg cargo between them. A custom cargo coupling decouples the kinematics of each vehicle while fully supporting the cargo's mass. In our field test, the rovers maintain a relative separation error of 9.2 cm and maximum error of 33.4 cm. This multi-vehicle control architecture retains the high-quality path tracking of lidar teach and repeat for each rover. We demonstrate that kinematic freedom of the vehicles allows a single controller to provide mission improvements for other operations as well.",
+      "verdict": "REJECT",
+      "reason": "Multi-rover cargo transport; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2511.02776",
+      "title": "XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations",
+      "authors": [
+        "Shichao Fan",
+        "Kun Wu",
+        "Zhengping Che",
+        "Xinhua Wang",
+        "Di Wu",
+        "Fei Liao",
+        "Ning Liu",
+        "Yixue Zhang",
+        "Zhen Zhao",
+        "Zhiyuan Xu",
+        "Meng Li",
+        "Qingjie Liu",
+        "Shanghang Zhang",
+        "Min Wan",
+        "Jian Tang"
+      ],
+      "abstract": "Recent progress in large-scale robotic datasets and vision-language models (VLMs) has advanced research on vision-language-action (VLA) models. However, existing VLA models still face two fundamental challenges: (i) producing precise low-level actions from high-dimensional observations, (ii) bridging domain gaps across heterogeneous data sources, including diverse robot embodiments and human demonstrations. Existing methods often encode latent variables from either visual dynamics or robotic actions to guide policy learning, but they fail to fully exploit the complementary multi-modal knowledge present in large-scale, heterogeneous datasets. In this work, we present X Robotic Model 1 (XR-1), a novel framework for versatile and scalable VLA learning across diverse robots, tasks, and environments. XR-1 introduces the \\emph{Unified Vision-Motion Codes (UVMC)}, a discrete latent representation learned via a dual-branch VQ-VAE that jointly encodes visual dynamics and robotic motion. UVMC addresses these challenges by (i) serving as an intermediate representation between the observations and actions, and (ii) aligning multimodal dynamic information from heterogeneous data sources to capture complementary knowledge. To effectively exploit UVMC, we propose a three-stage training paradigm: (i) self-supervised UVMC learning, (ii) UVMC-guided pretraining on large-scale cross-embodiment robotic datasets, and (iii) task-specific post-training. We validate XR-1 through extensive real-world experiments with more than 14,000 rollouts on six different robot embodiments, spanning over 120 diverse manipulation tasks. XR-1 consistently outperforms state-of-the-art baselines such as $\\pi_{0.5}$, $\\pi_0$, RDT, UniVLA, and GR00T-N1.5 while demonstrating strong generalization to novel objects, background variations, distractors, and illumination changes. Our project is at this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "XR-1: unified VLA via vision-motion discrete codes; cross-embodiment efficiency but not TRE measurement",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2511.17299",
+      "title": "MonoSpheres: Large-Scale Monocular SLAM-Based UAV Exploration through Perception-Coupled Mapping and Planning",
+      "authors": [
+        "Tomáš Musil",
+        "Matěj Petrlík",
+        "Martin Saska"
+      ],
+      "abstract": "Autonomous exploration of unknown environments is a key capability for mobile robots, but it is largely unsolved for robots equipped with only a single monocular camera and no dense range sensors. In this paper, we present a novel approach to monocular vision-based exploration that can safely cover large-scale unstructured indoor and outdoor 3D environments by explicitly accounting for the properties of a sparse monocular SLAM frontend in both mapping and planning. The mapping module solves the problems of sparse depth data, free-space gaps, and large depth uncertainty by oversampling free space in texture-sparse areas and keeping track of obstacle position uncertainty. The planning module handles the added free-space uncertainty through rapid replanning and perception-aware heading control. We further show that frontier-based exploration is possible with sparse monocular depth data when parallax requirements and the possibility of textureless surfaces are taken into account. We evaluate our approach extensively in diverse real-world and simulated environments, including ablation studies. To the best of the authors' knowledge, the proposed method is the first to achieve 3D monocular exploration in real-world unstructured outdoor environments. We open-source our implementation to support future research.",
+      "verdict": "REJECT",
+      "reason": "Monocular SLAM UAV exploration; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2602.00992",
+      "title": "Geometry-Aware Sampling-Based Motion Planning on Riemannian Manifolds",
+      "authors": [
+        "Phone Thiha Kyaw",
+        "Jonathan Kelly"
+      ],
+      "abstract": "In many robot motion planning problems, task objectives and physical constraints induce non-Euclidean geometry on the configuration space, yet many planners operate using Euclidean distances that ignore this structure. We address the problem of planning collision-free motions that minimize length under configuration-dependent Riemannian metrics, corresponding to geodesics on the configuration manifold. Conventional numerical methods for computing such paths do not scale well to high-dimensional systems, while sampling-based planners trade scalability for geometric fidelity. To bridge this gap, we propose a sampling-based motion planning framework that operates directly on Riemannian manifolds. We introduce a computationally efficient midpoint-based approximation of the Riemannian geodesic distance and prove that it matches the true Riemannian distance with third-order accuracy. Building on this approximation, we design a local planner that traces the manifold using first-order retractions guided by Riemannian natural gradients. Experiments on a two-link planar arm and a 7-DoF Franka manipulator under a kinetic-energy metric, as well as on rigid-body planning in $\\mathrm{SE}(2)$ with non-holonomic motion constraints, demonstrate that our approach consistently produces lower-cost trajectories than Euclidean-based planners and classical numerical geodesic-solver baselines.",
+      "verdict": "REJECT",
+      "reason": "Geometry-aware motion planning on manifolds; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2602.16898",
+      "title": "MALLVI: A Multi-Agent Framework for Integrated Generalized Robotics Manipulation",
+      "authors": [
+        "Mehrshad Taji",
+        "Arad Mahdinezhad Kashani",
+        "Iman Ahmadi",
+        "AmirHossein Jadidi",
+        "Saina Kashani",
+        "Babak Khalaj"
+      ],
+      "abstract": "Task planning for robotic manipulation with large language models (LLMs) is an emerging area. Prior approaches rely on specialized models, fine tuning, or prompt tuning, and often operate in an open loop manner without robust environmental feedback, making them fragile in dynamic settings. MALLVI presents a Multi Agent Large Language and Vision framework that enables closed-loop feedback driven robotic manipulation. Given a natural language instruction and an image of the environment, MALLVI generates executable atomic actions for a robot manipulator. After action execution, a Vision Language Model (VLM) evaluates environmental feedback and decides whether to repeat the process or proceed to the next step. Rather than using a single model, MALLVI coordinates specialized agents, Decomposer, Localizer, Thinker, and Reflector, to manage perception, localization, reasoning, and high level planning. An optional Descriptor agent provides visual memory of the initial state. The Reflector supports targeted error detection and recovery by reactivating only relevant agents, avoiding full replanning. Experiments in simulation and real-world settings show that iterative closed loop multi agent coordination improves generalization and increases success rates in zero shot manipulation tasks. Code available at this https URL .",
+      "verdict": "REJECT",
+      "reason": "Multi-agent LLM/VLM framework for manipulation; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2602.19532",
+      "title": "Bellman Value Decomposition for Task Logic in Safe Optimal Control",
+      "authors": [
+        "William Sharpless",
+        "Oswin So",
+        "Dylan Hirsch",
+        "Sylvia Herbert",
+        "Chuchu Fan"
+      ],
+      "abstract": "Real-world tasks involve nuanced combinations of goal and safety specifications. In high dimensions, the challenge is exacerbated: formal automata become cumbersome, and the combination of sparse rewards tends to require laborious tuning. In this work, we consider the innate structure of the Bellman Value as a means to naturally organize the problem for improved automatic performance. Namely, we prove the Bellman Value for a complex task defined in temporal logic can be decomposed into a graph of Bellman Values, connected by a set of well-known Bellman equations (BEs): the Reach-Avoid BE, the Avoid BE, and a novel type, the Reach-Avoid-Loop BE. To solve the Value and optimal policy, we propose VDPPO, which embeds the decomposed Value graph into a two-layer neural net, bootstrapping the implicit dependencies. We conduct a variety of simulated and hardware experiments to test our method on complex, high-dimensional tasks involving heterogeneous teams and nonlinear dynamics. Ultimately, we find this approach greatly improves performance over existing baselines, balancing safety and liveness automatically.",
+      "verdict": "REJECT",
+      "reason": "Bellman Value Decomposition for safe control; not about robot data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2602.21302",
+      "title": "Learning Dynamic Rope Manipulation Using Task-Level Iterative Learning Control",
+      "authors": [
+        "Krishna Suresh",
+        "Chris Atkeson"
+      ],
+      "abstract": "We introduce a Task-Level Iterative Learning Control method for dynamic manipulation of ropes. We demonstrate this method on a non-planar rope manipulation task called the flying knot. Using a single human demonstration and a simplified rope model, the method learns directly on hardware without reliance on large amounts of demonstration data or massive amounts of simulation. At each iteration, the algorithm inverts a model of the robot and rope by solving a quadratic program to propagate task-space errors into action updates. We evaluate performance across 7 different kinds of ropes, including chain, latex surgical tubing, and braided and twisted ropes, ranging in thicknesses of 7--25\\,mm and densities of 0.013--0.5\\,kg/m. Learning achieves a 100\\% success rate within 10 trials on all ropes. Furthermore, the method can successfully transfer between most rope types in 2--5 trials. this https URL",
+      "verdict": "REJECT",
+      "reason": "Learning rope manipulation via iterative control; single demo learning but not TRE",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2603.02115",
+      "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+      "authors": [
+        "Anthony Liang",
+        "Yigit Korkmaz",
+        "Jiahui Zhang",
+        "Minyoung Hwang",
+        "Abrar Anwar",
+        "Sidhant Kaushik",
+        "Aditya Shah",
+        "Alex S. Huang",
+        "Luke Zettlemoyer",
+        "Dieter Fox",
+        "Yu Xiang",
+        "Anqi Li",
+        "Andreea Bobu",
+        "Abhishek Gupta",
+        "Stephen Tu",
+        "Erdem Biyik",
+        "Jesse Zhang"
+      ],
+      "abstract": "General-purpose robot reward models are typically trained to predict absolute task progress from expert demonstrations, providing only local, frame-level supervision. While effective for expert demonstrations, this paradigm scales poorly to large-scale robotics datasets where failed and suboptimal trajectories are abundant and assigning dense progress labels is ambiguous. We introduce Robometer, a scalable reward modeling framework that combines intra-trajectory progress supervision with inter-trajectory preference supervision. Robometer is trained with a dual objective: a frame-level progress loss that anchors reward magnitude on expert data, and a trajectory-comparison preference loss that imposes global ordering constraints across trajectories of the same task, enabling effective learning from both real and augmented failed trajectories. To support this formulation at scale, we curate RBM-1M, a reward-learning dataset comprising over one million trajectories spanning diverse robot embodiments and tasks, including substantial suboptimal and failure data. Across benchmarks and real-world evaluations, Robometer learns more generalizable reward functions than prior methods and improves robot learning performance across a diverse set of downstream applications. Code, model weights, and videos at this https URL.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Robometer: reward modeling via trajectory comparisons; scalable reward from diverse data, related to sample efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2604.09860",
+      "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+      "authors": [
+        "Xuning Yang",
+        "Rishit Dagli",
+        "Alex Zook",
+        "Hugo Hadfield",
+        "Ankit Goyal",
+        "Stan Birchfield",
+        "Fabio Ramos",
+        "Jonathan Tremblay"
+      ],
+      "abstract": "The pursuit of general-purpose robotics has yielded impressive foundation models, yet simulation-based benchmarking remains a bottleneck due to rapid performance saturation and a lack of true generalization testing. Existing benchmarks often exhibit significant domain overlap between training and evaluation, trivializing success rates and obscuring insights into robustness. We introduce RoboLab, a simulation benchmarking framework designed to address these challenges. Concretely, our framework is designed to answer two questions: (1) to what extent can we understand the performance of a real-world policy by analyzing its behavior in simulation, and (2) which factor most strongly affect policy behavior. First, RoboLab enables human-authored and LLM-enabled generation of scenes and tasks in a robot- and policy-agnostic manner within a high-fidelity simulation environment. We introduce an accompanying RoboLab-120 benchmark, consisting of 120 tasks categorized into three competency axes: visual, procedural, relational, across three difficulty levels. Second, we introduce a systematic analysis of real-world policies that quantify both their performance and the sensitivity of their behavior to controlled perturbations, exposing significant performance gap in current state-of-the-art models. By providing granular metrics and a scalable toolset, RoboLab offers a scalable framework for evaluating the true generalization capabilities of task-generalist robotic policies. Project website: this https URL.",
+      "verdict": "REJECT",
+      "reason": "RoboLab simulation benchmark; not about data efficiency measurement",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2604.10892",
+      "title": "HECTOR: Human-centric Hierarchical Coordination and Supervision of Robotic Fleets under Continual Temporal Tasks",
+      "authors": [
+        "Shen Wang",
+        "Yinhang Luo",
+        "Jie Li",
+        "Meng Guo"
+      ],
+      "abstract": "Robotic fleets can be extremely efficient when working concurrently and collaboratively, e.g., for delivery, surveillance, search and rescue. However, it can be demanding or even impractical for an operator to directly control each robot. Thus, autonomy of the fleet and its online interaction with the operator are both essential, particularly in dynamic and partially unknown environments. The operator might need to add new tasks, cancel some tasks, change priorities and modify planning results. How to design the procedure for these interactions and efficient algorithms to fulfill these needs have been mostly neglected in the related literature. Thus, this work proposes a human-centric coordination and supervision scheme (HECTOR) for large-scale robotic fleets under continual and uncertain temporal tasks. It consists of three hierarchical layers: (I) the bidirectional and multimodal protocol of online human-fleet interaction, where the operator interacts with and supervises the whole fleet; (II) the rolling assignment of currently-known tasks to teams within a certain horizon, and (III) the dynamic coordination within a team given the detected subtasks during online execution. The overall mission can be as general as temporal logic formulas over collaborative actions. Such hierarchical structure allows human interaction and supervision at different granularities and triggering conditions, to both improve computational efficiency and reduce human effort. Extensive human-in-the-loop simulations are performed over heterogeneous fleets under various temporal tasks and environmental uncertainties.",
+      "verdict": "REJECT",
+      "reason": "Robotic fleet coordination under temporal tasks; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2604.19092",
+      "title": "RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation",
+      "authors": [
+        "Feng Jiang",
+        "Yang Chen",
+        "Kyle Xu",
+        "Yuchen Liu",
+        "Haifeng Wang",
+        "Zhenhao Shen",
+        "Jasper Lu",
+        "Shengze Huang",
+        "Yuanfei Wang",
+        "Chen Xie",
+        "Ruihai Wu"
+      ],
+      "abstract": "Recent advances in large-scale video world models have enabled increasingly realistic future prediction, raising the prospect of using generated videos as scalable supervision for robot learning. However, for embodied manipulation, perceptual realism alone is not sufficient: generated interactions must also be physically consistent and executable by robotic agents. Existing benchmarks provide valuable assessments of visual quality and physical plausibility, but they do not systematically evaluate whether predicted behaviors can be translated into executable actions that complete manipulation tasks. We introduce RoboWM-Bench, a manipulation-centric benchmark for embodiment-grounded evaluation of video world models. RoboWM-Bench converts generated human-hand and robotic manipulation videos into embodied action sequences and validates them through execution in physically grounded simulation environments. Built on real-to-sim scene reconstruction and diverse manipulation tasks, RoboWM-Bench enables standardized, reproducible, and scalable evaluation of physical executability. Using RoboWM-Bench, we evaluate state-of-the-art video world models and observe that visual plausibility and embodied executability are not always aligned. Our analysis highlights several recurring factors that affect execution performance, including spatial reasoning, contact prediction, and non-physical geometric distortions, particularly in complex and long-horizon interactions. These findings provide a more fine-grained view of current model capabilities and underscore the value of embodiment-aware evaluation for guiding physically grounded world modeling in robotic manipulation.",
+      "verdict": "REJECT",
+      "reason": "RoboWM-Bench world model evaluation; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2604.25284",
+      "title": "Optimal UGV-UAV Cooperative Partitioning and Inspection of Shortest Paths",
+      "authors": [
+        "Ninh Nguyen",
+        "Srinivas Akella"
+      ],
+      "abstract": "We study cooperative shortest path planning for an unmanned ground vehicle (UGV) assisted by an unmanned aerial vehicle (UAV) in environments with unknown road blockages that are only discovered when a robot reaches the damaged point. This formulation generalizes the original Canadian Traveller Problem (CTP), which assumes a single ground vehicle and that the traversability status of all incident edges is revealed upon arrival at a vertex. We first analyze the case where the start and the goal are connected by $k$ disjoint paths, and prove that the worst-case competitive ratio $\\rho$ for a single UGV is $2k-1$. With UAV assistance, and under the simplifying assumption of negligible initial transit and deadheading UAV costs, the ratio improves to $\\rho = 2\\frac{v_G}{v_A + v_G}k - 1$, where $v_G$ and $v_A$ denote the UGV and UAV speed, respectively. To address general graphs and non-negligible UAV initial transit and deadheading costs, we present an optimal path partitioning strategy that assigns path prefix inspection to the UGV and path suffix inspection to the UAV, and prove the optimality of the UAV inspection strategy on general graphs. We evaluate our algorithm by performing experiments on road networks from the world's 50 most populous cities, with randomized blockages, and show that the proposed method reduces UGV travel times by up to 30%.",
+      "verdict": "REJECT",
+      "reason": "UGV-UAV cooperative path planning; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.07594",
+      "title": "MemCompiler: Compile, Don&#39;t Inject -- State-Conditioned Memory for Embodied Agents",
+      "authors": [
+        "Xin Ding",
+        "Xinrui Wang",
+        "Yifan Yang",
+        "Hao Wu",
+        "Shiqi Jiang",
+        "Qianxi Zhang",
+        "Liang Mi",
+        "Hanxin Zhu",
+        "Kun Li",
+        "Yunxin Liu",
+        "Zhibo Chen",
+        "Ting Cao"
+      ],
+      "abstract": "Existing memory systems for embodied agents typically inject retrieved memory as static context at episode start, a paradigm we term Ahead-of-time Monolithic Memory Injection (AMMI). However, this static design quickly becomes misaligned with the agent's evolving state and may degrade lightweight executors below the no-memory baseline. To address this, we propose MemCompiler, which reframes memory utilization as State-Conditioned Memory Compilation. A learned Memory Compiler reads a structured Brief State capturing the agent's current execution state and dynamically selects and compiles only relevant memory into executable guidance. This guidance is delivered through a text channel and a latent Soft-Mem channel that preserves perceptual information not expressible in text. Across Alf World, EmbodiedBench, and ScienceWorld, MemCompiler consistently improves over no-memory across open-source backbones (up to +129%), matches or approaches frontier closed-source systems, and reduces per-step latency by 60%, demonstrating that state-aware memory compilation improves both effectiveness and efficiency.",
+      "verdict": "SKIM_ONLY",
+      "reason": "MemCompiler: state-conditioned memory compilation for embodied agents; compute-efficient memory via compilation",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.09046",
+      "title": "Terminal Matters: Kinodynamic Planning with a Terminal Cost and Learned Uncertainty in Belief State-Cost Space",
+      "authors": [
+        "Zhuoyun Zhong",
+        "Seyedali Golestaneh",
+        "Constantinos Chamzas"
+      ],
+      "abstract": "In many real-world robotic tasks, robots must generate dynamically feasible motions that reliably reach desired goals even under uncertainty. Yet existing sampling-based kinodynamic planners typically optimize accumulated trajectory costs and treat goal reaching as a feasibility check, rather than explicitly optimizing terminal-state quality, such as goal preference or goal-reaching reliability. In this work, we introduce a terminal-cost formulation for kinodynamic planning that allows terminal-state quality to be optimized alongside accumulated trajectory cost. We prove that AO-RRT, an asymptotically optimal kinodynamic planner, preserves its asymptotic optimality under this augmented objective. We further extend the formulation to belief space and prove that minimizing the Wasserstein distance between the terminal belief and the goal improves a lower bound on the probability of reaching the goal region. The resulting planner, KiTe, uses this terminal-cost objective to encode goal preferences and improve reliability under uncertainty. To support systems without analytical uncertainty models, we learn dynamics and process uncertainty directly from data and integrate the learned belief dynamics into planning. Experiments on Flappy Bird, Car Parking, and Planar Pushing show that KiTe consistently improves goal-reaching success under uncertainty. Real-world Planar Pushing experiments further demonstrate that KiTe can plan effectively with learned dynamics and uncertainty. Source code is available at this https URL.",
+      "verdict": "REJECT",
+      "reason": "Kinodynamic planning with terminal cost; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.11459",
+      "title": "Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models",
+      "authors": [
+        "Yanyan Zhang",
+        "Chaoda Song",
+        "Vikash Singh",
+        "Xinpeng Li",
+        "Kai Ye",
+        "Zhe Hu",
+        "Zhongzhu Pu",
+        "Yu Yin",
+        "Vipin Chaudhary"
+      ],
+      "abstract": "Vision-Language-Action (VLA) models achieve remarkable flexibility and generalization beyond classical control paradigms. However, most prevailing VLAs are trained under a single-frame observation paradigm, which leaves them structurally blind to temporal dynamics. Consequently, these models degrade severely in non-stationary scenarios, even when trained or finetuned on dynamic datasets. Existing approaches either require expensive retraining or suffer from latency bottlenecks and poor temporal consistency across action chunks. We propose Pace-and-Path Correction, a training-free, closed-form inference-time operator that wraps any chunked-action VLA. From a single quadratic cost, joint minimization yields a unified solution that decomposes orthogonally into two distinct channels. The pace channel compresses execution along the planned direction, while the path channel applies an orthogonal spatial offset, jointly absorbing the perceived dynamics within the chunk window. We evaluate our approach on a comprehensive diagnostic benchmark MoveBench designed to isolate motion as the sole controlled variable. Empirical results demonstrate that our framework consistently outperforms state-of-the-art training-free wrappers and dynamic-adaptive methods and improves success rates by up to 28.8% and 25.9% in absolute terms over foundational VLA models in dynamic-only and static-dynamic mixed environments, respectively.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Training-free pace-and-path correction for VLAs; temporally-aware VLA inference but not data efficiency measurement",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.12622",
+      "title": "Action Emergence from Streaming Intent",
+      "authors": [
+        "Pengfei Jing",
+        "Victor Shea-Jay Huang",
+        "Hengtong Lu",
+        "Jifeng Dai",
+        "Yan Xie",
+        "Benjin Zhu"
+      ],
+      "abstract": "We formalize action emergence as a target capability for end-to-end autonomous driving: the ability to generate physically feasible, semantically appropriate, and safety-compliant actions in arbitrary, long-tail traffic scenes through scene-conditioned reasoning rather than retrieval or interpolation of learned scene-action mappings. We show that previous paradigms cannot deliver action emergence: autoregressive trajectory decoders collapse the inherently multimodal future into a single averaged output, while diffusion and flow-matching generators express multimodality but are not steerable by reasoned intent. We propose Streaming Intent as a concrete way to approach action emergence: a mechanism that makes driving intent (i) semantically streamed through a continuous chain-of-thought that causally derives the intent from scene understanding, and (ii) temporally streamed across clips so that intent commitments remain coherent along the driving horizon. We realize Streaming Intent in a VLA model we call SI (Streaming Intent). SI autoregressively decodes a four-step chain-of-thought and emits an intent token; the decoded intent then drives classifier-free guidance (CFG) on a flow-matching action head, requiring only two denoising steps to generate the final trajectory. On the Waymo End-to-End benchmark, SI achieves competitive aggregate performance, with an RFS score of 7.96 on the validation set and 7.74 on the test set. Beyond aggregate metrics, the model demonstrates -- to our knowledge for the first time in a fully end-to-end VLA -- intent-faithful controllability: for a fixed scene, varying the intent class at inference yields qualitatively distinct yet consistently high-quality plans, arising purely from data-driven learning without any pre-built trajectory bank or hand-coded post-hoc selector.",
+      "verdict": "REJECT",
+      "reason": "Streaming intent for autonomous driving; not robot manipulation data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.12624",
+      "title": "MindVLA-U1: VLA Beats VA with Unified Streaming Architecture for Autonomous Driving",
+      "authors": [
+        "Yuzhou Huang",
+        "Benjin Zhu",
+        "Hengtong Lu",
+        "Victor Shea-Jay Huang",
+        "Haiming Zhang",
+        "Wei Chen",
+        "Jifeng Dai",
+        "Yan Xie",
+        "Hongsheng Li"
+      ],
+      "abstract": "Autonomous driving has progressed from modular pipelines toward end-to-end unification, and Vision-Language-Action (VLA) models are a natural extension of this journey beyond Vision-to-Action (VA). In practice, driving VLAs have often trailed VA on planning quality, suggesting that the difficulty is not simply model scale but the interface through which semantic reasoning, temporal context, and continuous control are combined. We argue that this gap reflects how VLA has been built -- as isolated subtask improvements that fail to compose coherent driving capabilities -- rather than what VLA is. We present MindVLA-U1, the first unified streaming VLA architecture for autonomous driving. A unified VLM backbone produces AR language tokens (optional) and flow-matching continuous action trajectories in a single forward pass over one shared representation, preserving the natural output form of each modality. A full streaming design processes the driving video framewise rather than as fixed video-action chunks under costly temporal VLM modeling. Planned trajectories evolve smoothly across frames while a learned streaming memory channel carries temporal context and updates. The unified architecture enables fast/slow systems on dense &amp; sparse MoT backbones via flexible self-attention context management, and exposes a measurable language-control path for action: language-predicted driving intents steers the action diffusion via classifier-free guidance (CFG), turning language-side intent into control signals for continuous action planning. On the long-tail WOD-E2E benchmark, MindVLA-U1 surpasses experienced human drivers for the first time (8.20 RFS vs. 8.13 GT RFS) with 2 diffusion steps, achieves state-of-the-art planning ADEs over prior VA/VLA by large margins, and matches VA latency (16 FPS vs. RAP's 18 FPS at 1B scale) while preserving natural language interfaces for human-vehicle interaction.",
+      "verdict": "REJECT",
+      "reason": "MindVLA-U1 unified streaming VLA for driving; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.12625",
+      "title": "Driving Intents Amplify Planning-Oriented Reinforcement Learning",
+      "authors": [
+        "Hengtong Lu",
+        "Victor Shea-Jay Huang",
+        "Chengmin Yang",
+        "Pengfei Jing",
+        "Jifeng Dai",
+        "Yan Xie",
+        "Benjin Zhu"
+      ],
+      "abstract": "Continuous-action policies trained on a single demonstrated trajectory per scene suffer from mode collapse: samples cluster around the demonstrated maneuver and the policy cannot represent semantically distinct alternatives. Under preference-based evaluation, this caps best-of-N performance -- even oracle selection cannot recover what the sampling distribution does not contain. We introduce DIAL, a two-stage Driving-Intent-Amplified reinforcement Learning framework for preference-aligned continuous-action driving policies. In the first stage, DIAL conditions the flow-matching action head on a discrete intent label with classifier-free guidance (CFG), which expands the sampling distribution along distinct maneuver modes and breaks single-demonstration mode collapse. In the second stage, DIAL carries this expanded distribution into preference RL through multi-intent GRPO, which spans all intent classes within every preference group and prevents fine-tuning from re-collapsing around the currently preferred mode. Instantiated for end-to-end driving with eight rule-derived intents and evaluated on WOD-E2E: competitive Vision-to-Action (VA) and Vision-Language-Action (VLA) Supervised Finetuning (SFT) baselines plateau below the human-driven demonstration at best-of-128, with the strongest prior (RAP) capping at Rater Feedback Score (RFS) 8.5 even with best-of-64; intent-CFG sampling lifts this ceiling to RFS 9.14 at best-of-128, surpassing both the prior best (RAP 8.5) and the human-driven demonstration (8.13) for the first time; and multi-intent GRPO improves held-out RFS from 7.681 to 8.211, while every single-intent baseline peaks lower and degrades by training end. These results suggest that the bottleneck of preference RL on continuous-action policies trained from demonstrations is not only how to update the policy, but to expand and preserve the sampling distribution being optimized.",
+      "verdict": "REJECT",
+      "reason": "Driving intents + RL for driving; not robot manipulation",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2507.04049",
+      "title": "DIVER: Reinforced Diffusion Breaks Imitation Bottlenecks in End-to-End Autonomous Driving",
+      "authors": [
+        "Ziying Song",
+        "Lin Liu",
+        "Hongyu Pan",
+        "Bencheng Liao",
+        "Mingzhe Guo",
+        "Lei Yang",
+        "Yongchang Zhang",
+        "Shaoqing Xu",
+        "Caiyan Jia",
+        "Yadan Luo"
+      ],
+      "abstract": "Most end-to-end autonomous driving methods rely on imitation learning from single expert demonstrations, often leading to conservative and homogeneous behaviors that limit generalization in complex real-world scenarios. In this work, we propose DIVER, an end-to-end driving framework that integrates reinforcement learning with diffusion-based generation to produce diverse and feasible trajectories. At the core of DIVER lies a reinforced diffusion-based generation mechanism. First, the model conditions on map elements and surrounding agents to generate multiple reference trajectories from a single ground-truth trajectory, alleviating the limitations of imitation learning that arise from relying solely on single expert demonstrations. Second, reinforcement learning is employed to guide the diffusion process, where reward-based supervision enforces safety and diversity constraints on the generated trajectories, thereby enhancing their practicality and generalization capability. Furthermore, to address the limitations of L2-based open-loop metrics in capturing trajectory diversity, we propose a novel Diversity metric to evaluate the diversity of multi-mode this http URL experiments on the closed-loop NAVSIM and Bench2Drive benchmarks, as well as the open-loop nuScenes dataset, demonstrate that DIVER significantly improves trajectory diversity, effectively addressing the mode collapse problem inherent in imitation learning.",
+      "verdict": "SKIM_ONLY",
+      "reason": "DIVER: reinforced diffusion breaks imitation bottlenecks; addresses mode collapse and diversity in imitation learning",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2511.14751",
+      "title": "Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers",
+      "authors": [
+        "Yutian Chen",
+        "Yuheng Qiu",
+        "Ruogu Li",
+        "Ali Agha",
+        "Shayegan Omidshafiei",
+        "Jay Patrikar",
+        "Sebastian Scherer"
+      ],
+      "abstract": "We propose Confidence-Guided Token Merging (Co-Me), an acceleration mechanism for visual geometric transformers without retraining or finetuning the base model. Co-Me distilled a light-weight confidence predictor to rank tokens by uncertainty and selectively merge low-confidence ones, effectively reducing computation while maintaining spatial coverage. Compared to similarity-based merging or pruning, the confidence signal in Co-Me reliably indicates regions emphasized by the transformer, enabling substantial acceleration without degrading performance. Co-Me applies seamlessly to various multi-view and streaming visual geometric transformers, achieving speedups that scale with sequence length. When applied to VGGT and Pi3, Co-Me achieves up to 21.5x and 20.4x speedup, making visual geometric transformers practical for real-time 3D perception and reconstruction.",
+      "verdict": "SKIM_ONLY",
+      "reason": "Co-Me: confidence-guided token merging for visual transformers; compute-efficient via token pruning",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2602.00807",
+      "title": "Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds",
+      "authors": [
+        "Xianzhe Fan",
+        "Shengliang Deng",
+        "Xiaoyang Wu",
+        "Yuxiang Lu",
+        "Zhuoling Li",
+        "Mi Yan",
+        "Yujia Zhang",
+        "Zhizheng Zhang",
+        "He Wang",
+        "Hengshuang Zhao"
+      ],
+      "abstract": "Existing Vision-Language-Action (VLA) models typically take 2D images as visual input, which limits their spatial understanding in complex scenes. How can we incorporate 3D information to enhance VLA capabilities? We conduct a pilot study across different observation spaces and visual representations. The results show that explicitly lifting visual input into point clouds yields representations that better complement their corresponding 2D representations. To address the challenges of (1) scarce 3D data and (2) the domain gap induced by cross-environment differences and depth-scale biases, we propose Any3D-VLA. It unifies the simulator, sensor, and model-estimated point clouds within a training pipeline, constructs diverse inputs, and learns domain-agnostic 3D representations that are fused with the corresponding 2D representations. Simulation and real-world experiments demonstrate Any3D-VLA's advantages in improving performance and mitigating the domain gap. Our project homepage is available at this https URL.",
+      "verdict": "REJECT",
+      "reason": "Any3D-VLA: 3D point cloud for VLA robustness; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2602.17407",
+      "title": "Bluetooth Phased-array Aided Inertial Navigation Using Factor Graphs: Experimental Verification",
+      "authors": [
+        "Glen Hjelmerud Mørkbak Sørensen",
+        "Torleiv H. Bryne",
+        "Kristoffer Gryte",
+        "Tor Arne Johansen"
+      ],
+      "abstract": "Phased-array Bluetooth systems have emerged as a low-cost alternative for performing aided inertial navigation in GNSS-denied use cases such as warehouse logistics, drone landings, and autonomous docking. Basing a navigation system off of commercial-off-the-shelf components may reduce the barrier of entry for phased-array radio navigation systems, albeit at the cost of significantly noisier measurements and relatively short feasible range. In this paper, we compare robust estimation strategies for a factor graph optimisation-based estimator using experimental data collected from multirotor drone flight. We evaluate performance in loss-of-GNSS scenarios when aided by Bluetooth angular measurements, as well as range or barometric pressure.",
+      "verdict": "REJECT",
+      "reason": "Bluetooth phased-array navigation; not about data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2603.03577",
+      "title": "From Local Matches to Global Masks: Template-Guided Instance Detection and Segmentation in Open-World Scenes",
+      "authors": [
+        "Qifan Zhang",
+        "Sai Haneesh Allu",
+        "Jikai Wang",
+        "Yangxiao Lu",
+        "Yu Xiang"
+      ],
+      "abstract": "Detecting and segmenting novel object instances in open-world environments is a fundamental problem in robotic perception. Given only a small set of template images, a robot must locate and segment a specific object instance in a cluttered, previously unseen scene. Existing proposal-based approaches are highly sensitive to proposal quality and often fail under occlusion and background clutter. We propose L2G-Det, a local-to-global instance detection framework that bypasses explicit object proposals by leveraging dense patch-level matching between templates and the query image. Locally matched patches generate candidate points, which are refined through a candidate selection module to suppress false positives. The filtered points are then used to prompt an augmented Segment Anything Model (SAM) with instance-specific object tokens, enabling reliable reconstruction of complete instance masks. Experiments demonstrate improved performance over proposal-based methods in challenging open-world settings.",
+      "verdict": "REJECT",
+      "reason": "Template-guided instance detection; robotic perception but not data efficiency",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2603.11729",
+      "title": "Adapting Dijkstra for Buffers and Unlimited Transfers",
+      "authors": [
+        "Denys Katkalo",
+        "Andrii Rohovyi",
+        "Toby Walsh"
+      ],
+      "abstract": "In recent years, RAPTOR based algorithms have been considered the state-of-the-art for path-finding with unlimited transfers without preprocessing. However, this status largely stems from the evolution of routing research, where Dijkstra-based solutions were superseded by timetable-based algorithms without a systematic comparison. In this work, we revisit classical Dijkstra-based approaches for public transit routing with unlimited transfers and demonstrate that Time-Dependent Dijkstra (TD-Dijkstra) outperforms MR. However, efficient TD-Dijkstra implementations rely on filtering dominated connections during preprocessing, which assumes passengers can always switch to a faster connection. We show that this filtering is unsound when stops have buffer times, as it cannot distinguish between seated passengers who may continue without waiting and transferring passengers who must respect the buffer. To address this limitation, we introduce Transfer Aware Dijkstra (TAD), a modification that scans entire trip sequences rather than individual edges, correctly handling buffer times while maintaining performance advantages over MR. Our experiments on London and Switzerland networks show that we can achieve a greater than two time speed-up over MR while producing optimal results on both networks with and without buffer times.",
+      "verdict": "REJECT",
+      "reason": "Dijkstra adaptation for transit routing; not robot-related",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2603.14851",
+      "title": "AutoMoT: A Unified Vision-Language-Action Model with Asynchronous Mixture-of-Transformers for End-to-End Autonomous Driving",
+      "authors": [
+        "Wenhui Huang",
+        "Songyan Zhang",
+        "Qihang Huang",
+        "Zhidong Wang",
+        "Zhiqi Mao",
+        "Collister Chua",
+        "Zhan Chen",
+        "Long Chen",
+        "Chen Lv"
+      ],
+      "abstract": "Integrating vision-language models (VLMs) into end-to-end (E2E) autonomous driving (AD) systems has shown promise in improving scene understanding. However, existing integration strategies suffer from several limitations: they either struggle to resolve distribution misalignment between reasoning and action spaces, underexploit the general reasoning capabilities of pretrained VLMs, or incur substantial inference latency during action policy generation, which degrades driving performance. To address these challenges, we propose AutoMoT in this work, an end-to-end AD framework that unifies reasoning and action generation within a single vision-language-action (VLA) model. Our approach leverages a mixture-of-transformer (MoT) architecture with joint attention sharing, which preserves the general reasoning capabilities of pre-trained VLMs while enabling efficient fast-slow inference through asynchronous execution at different task frequencies. Extensive experiments on multiple benchmarks, under both open- and closed-loop settings, demonstrate that AutoMoT achieves competitive performance compared to state-of-the-art methods. We further investigate the functional boundary of pre-trained VLMs in AD, examining when AD-tailored fine-tuning is necessary. Our results show that pre-trained VLMs can achieve competitive multi-task scene understanding performance through semantic prompting alone, while fine-tuning remains essential for action-level tasks such as decision-making and trajectory planning. We refer to this https URL for the demonstration videos and qualitative results.",
+      "verdict": "SKIM_ONLY",
+      "reason": "AutoMoT: async MoT for end-to-end driving VLA; compute-efficient architecture",
+      "source": "arxiv_csRO_new_2026-05-17"
+    },
+    {
+      "arxiv_id": "2605.13276",
+      "title": "D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models",
+      "authors": [
+        "Yucheng Guo",
+        "Yongjian Guo",
+        "Zhong Guan",
+        "Wen Huang",
+        "Haoran Sun",
+        "Haodong Yue",
+        "Xiaolong Xiang",
+        "Shuai Di",
+        "Zhen Sun",
+        "Luqiao Wang",
+        "Junwu Xiong",
+        "Yicheng Gong"
+      ],
+      "abstract": "The rapid evolution of Embodied AI has enabled Vision-Language-Action (VLA) models to excel in multimodal perception and task execution. However, applying Reinforcement Learning (RL) to these massive models in large-scale distributed environments faces severe systemic bottlenecks, primarily due to the resource conflict between high-fidelity physical simulation and the intensive VRAM/bandwidth demands of deep learning. This conflict often leaves overall throughput constrained by execution-phase inefficiencies. To address these challenges, we propose D-VLA, a high-concurrency, low-latency distributed RL framework for large-scale embodied foundation models. D-VLA introduces \"Plane Decoupling,\" physically isolating high-frequency training data from low-frequency weight control to eliminate interference between simulation and optimization. We further design a four-thread asynchronous \"Swimlane\" pipeline, enabling full parallel overlap of sampling, inference, gradient computation, and parameter distribution. Additionally, a dual-pool VRAM management model and topology-aware replication resolve memory fragmentation and optimize communication efficiency. Experiments on benchmarks like LIBERO show that D-VLA significantly outperforms mainstream RL frameworks in throughput and sampling efficiency for billion-parameter VLA models. In trillion-parameter scalability tests, our framework maintains exceptional stability and linear speedup, providing a robust system for high-performance general-purpose embodied agents.",
+      "verdict": "SKIM_ONLY",
+      "reason": "D-VLA: distributed async RL for VLAs; system-level compute efficiency for large VLA training",
+      "source": "arxiv_csRO_new_2026-05-17"
+    }
+  ],
+  "truly_new_count": 31,
+  "filter_result": {
+    "total_input": 31,
+    "already_known": 0,
+    "genuinely_new": 31
+  }
+}

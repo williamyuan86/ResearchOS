@@ -1,0 +1,774 @@
+{
+  "version": "2.0",
+  "project": "因果主动感知 + 反事实策略",
+  "created": "2026-03-22T13:51:00+08:00",
+  "language": "zh-CN",
+  "iteration": 2,
+  "nodes": {
+    "methods": [
+      {
+        "id": "method:CAGE",
+        "name": "CAGE - 因果注意力",
+        "type": "method",
+        "category": "causal_attention",
+        "arXiv": "2410.14974",
+        "description": "因果注意力机制，通过因果掩码使模型关注动作相关的观测变化，过滤无关干扰"
+      },
+      {
+        "id": "method:ATE",
+        "name": "ATE - 动作-观测因果效应",
+        "type": "method",
+        "category": "causal_estimation",
+        "description": "Average Treatment Effect，平均处理效应，量化动作对观测的因果贡献"
+      },
+      {
+        "id": "method:ActiveVLA",
+        "name": "ActiveVLA - 主动感知VLA",
+        "type": "method",
+        "category": "active_perception",
+        "arXiv": "2601.08325",
+        "description": "视觉-语言-动作模型结合主动感知，基于不确定性选择信息获取动作"
+      },
+      {
+        "id": "method:CURA-PPO",
+        "name": "CURA-PPO",
+        "type": "method",
+        "category": "uncertainty_aware_rl",
+        "arXiv": "2602.01731",
+        "description": "不确定性感知PPO，利用认知不确定性指导探索和策略优化"
+      },
+      {
+        "id": "method:CausalWorldModel",
+        "name": "因果世界模型",
+        "type": "method",
+        "category": "world_model",
+        "arXiv": "2601.21998",
+        "description": "显式建模状态转移的因果结构，学习P(s_{t+1}|s_t,a_t)的因果分解"
+      },
+      {
+        "id": "method:MetaCausalGraph",
+        "name": "元因果图",
+        "type": "method",
+        "category": "causal_representation",
+        "arXiv": "2506.23068",
+        "description": "元因果图学习，提取跨任务共享的因果结构先验，实现快速适应"
+      },
+      {
+        "id": "method:TactileWorldModel",
+        "name": "触觉世界模型",
+        "type": "method",
+        "category": "world_model",
+        "arXiv": "2603.19201",
+        "description": "双流视觉触觉世界模型，分别建模视觉和触觉信号的时间演化"
+      },
+      {
+        "id": "method:FailSafe",
+        "name": "FailSafe - VLA失败推理",
+        "type": "method",
+        "category": "failure_recovery",
+        "arXiv": "2510.01642",
+        "description": "基于大模型的失败推理能力，预测VLA执行中的潜在失败并规划恢复动作"
+      },
+      {
+        "id": "method:FailureAwareRL",
+        "name": "Failure-Aware RL",
+        "type": "method",
+        "category": "failure_aware_rl",
+        "arXiv": "2601.07821",
+        "description": "失败感知强化学习，显式建模失败状态和恢复动作的价值"
+      },
+      {
+        "id": "method:SafeOcclusionAware",
+        "name": "Safe Occlusion-Aware",
+        "type": "method",
+        "category": "safe_control",
+        "arXiv": "2412.13157",
+        "description": "遮挡安全操作，在遮挡条件下保持安全操作策略"
+      },
+      {
+        "id": "method:CausalPolicyGradient",
+        "name": "因果策略梯度",
+        "type": "method",
+        "category": "causal_rl",
+        "arXiv": "2305.04866",
+        "description": "将因果推断引入策略梯度，利用因果基线减少方差并提升样本效率"
+      },
+      {
+        "id": "method:CounterfactualRecovery",
+        "name": "反事实恢复",
+        "type": "method",
+        "category": "counterfactual_reasoning",
+        "description": "利用反事实推理预测失败后果并规划替代动作序列"
+      },
+      {
+        "id": "method:POMDP",
+        "name": "POMDP",
+        "type": "method",
+        "category": "decision_theory",
+        "description": "部分可观测马尔可夫决策过程，核心建模动作引起的不完全观测"
+      },
+      {
+        "id": "method:BeliefState",
+        "name": "信念状态",
+        "type": "method",
+        "category": "representation",
+        "description": "对不完全观测状态的后验概率分布"
+      },
+      {
+        "id": "method:WorldModel",
+        "name": "世界模型",
+        "type": "method",
+        "category": "representation",
+        "description": "学习环境动力学模型，支持长期规划和想象推理"
+      },
+      {
+        "id": "method:ActionDependentObs",
+        "name": "动作依赖观测",
+        "type": "method",
+        "category": "perception",
+        "description": "P(o_t|s_t,a_t) 建模，动作引起的观测变化"
+      },
+      {
+        "id": "method:VisibilityEstimation",
+        "name": "可见性估计",
+        "type": "method",
+        "category": "perception",
+        "description": "估计目标区域对感知系统的可见程度"
+      },
+      {
+        "id": "method:UncertaintyQuantification",
+        "name": "不确定性量化",
+        "type": "method",
+        "category": "inference",
+        "description": "量化认知不确定性和偶然不确定性"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task:ATE_visibility",
+        "name": "ATE可见性感知",
+        "type": "task",
+        "category": "active_perception",
+        "description": "通过动作选择最大化ATE，使动作对观测的因果效应可见"
+      },
+      {
+        "id": "task:bimanual_manipulation",
+        "name": "双臂操作",
+        "type": "task",
+        "description": "双臂协同操作，焊接场景中的典型任务"
+      },
+      {
+        "id": "task:contact_rich_manipulation",
+        "name": "接触丰富操作",
+        "type": "task",
+        "description": "涉及持续物理接触的操作任务"
+      },
+      {
+        "id": "task:long_horizon",
+        "name": "长视距任务",
+        "type": "task",
+        "description": "需要长期规划和多步骤完成的任务"
+      },
+      {
+        "id": "task:uncertainty_robust",
+        "name": "不确定性鲁棒操作",
+        "type": "task",
+        "description": "在感知、参数、结构不确定性下保持鲁棒性的操作"
+      },
+      {
+        "id": "task:failure_recovery",
+        "name": "失败恢复",
+        "type": "task",
+        "description": "检测失败并自主规划恢复动作"
+      },
+      {
+        "id": "task:occlusion_safe",
+        "name": "遮挡安全操作",
+        "type": "task",
+        "description": "在遮挡条件下保持安全操作"
+      },
+      {
+        "id": "task:welding",
+        "name": "双臂焊接",
+        "type": "task",
+        "description": "双臂协同焊接操作，本项目的核心应用场景"
+      }
+    ],
+    "datasets": [
+      {
+        "id": "dataset:OmniViTac",
+        "name": "OmniViTac数据集",
+        "type": "dataset",
+        "description": "大规模视觉触觉动作数据集，21,879轨迹，86任务，100+物体",
+        "source_paper": "OmniVTA"
+      },
+      {
+        "id": "dataset:bridge_data",
+        "name": "BridgeData",
+        "type": "dataset",
+        "description": "机器人操作数据集，用于泛化学习"
+      },
+      {
+        "id": "dataset:RT-X",
+        "name": "RT-X数据集",
+        "type": "dataset",
+        "description": "跨实体机器人数据集"
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper:CAGE",
+        "name": "CAGE",
+        "type": "paper",
+        "arXiv": "2410.14974",
+        "title": "CAGE: Causal Attention for Visibility-aware Embodied Manipulation",
+        "paper_group": 1,
+        "group_name": "ATE_visibility",
+        "core_contribution": "因果注意力机制，建立动作-观测因果效应(ATE)的直接对应",
+        "key_insight": "CAGE与ATE的直接对应：因果注意力使模型专注于动作引起的观测变化"
+      },
+      {
+        "id": "paper:ActiveVLA",
+        "name": "ActiveVLA",
+        "type": "paper",
+        "arXiv": "2601.08325",
+        "title": "ActiveVLA: Active Vision-Language-Action Model for Robotic Manipulation",
+        "paper_group": 1,
+        "group_name": "ATE_visibility",
+        "core_contribution": "VLA主动感知框架，基于不确定性选择信息获取动作",
+        "key_insight": "VLA与主动感知的结合，使VLA能主动选择观测动作"
+      },
+      {
+        "id": "paper:CURA-PPO",
+        "name": "CURA-PPO",
+        "type": "paper",
+        "arXiv": "2602.01731",
+        "title": "CURA-PPO: Curious and Robust Agent with Uncertainty-Aware PPO",
+        "paper_group": 1,
+        "group_name": "ATE_visibility",
+        "core_contribution": "不确定性感知PPO，利用认知不确定性指导探索",
+        "key_insight": "不确定性可作为主动感知的目标信号"
+      },
+      {
+        "id": "paper:CausalWorldModeling",
+        "name": "Causal World Modeling",
+        "type": "paper",
+        "arXiv": "2601.21998",
+        "title": "Causal World Model: Causal Structure Learning for Embodied Agents",
+        "paper_group": 2,
+        "group_name": "Causal_World_Model",
+        "core_contribution": "因果世界模型，显式建模P(s_{t+1}|s_t,a_t)的因果结构",
+        "key_insight": "Causal World Modeling与P(o_t|s_t,a_t)的直接对应"
+      },
+      {
+        "id": "paper:CausalityAware",
+        "name": "Causality-Aware",
+        "type": "paper",
+        "arXiv": "2506.23068",
+        "title": "Causality-Aware: Meta Causal Graph Learning for Zero-Shot Adaptation",
+        "paper_group": 2,
+        "group_name": "Causal_World_Model",
+        "core_contribution": "元因果图学习，提取跨任务共享的因果结构先验",
+        "key_insight": "元因果图支持快速适应新任务和新环境"
+      },
+      {
+        "id": "paper:OmniVTA",
+        "name": "OmniVTA",
+        "type": "paper",
+        "arXiv": "2603.19201",
+        "title": "Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+        "paper_group": 2,
+        "group_name": "Causal_World_Model",
+        "core_contribution": "触觉世界模型，双流架构建模视觉和触觉信号",
+        "key_insight": "触觉信号提供动作效应的直接反馈"
+      },
+      {
+        "id": "paper:FailSafe",
+        "name": "FailSafe",
+        "type": "paper",
+        "arXiv": "2510.01642",
+        "title": "FailSafe: VLA Failure Reasoning and Recovery",
+        "paper_group": 3,
+        "group_name": "Counterfactual_Recovery",
+        "core_contribution": "基于大模型的VLA失败推理和恢复规划",
+        "key_insight": "FailSafe与反事实恢复的对应：利用LLM推理失败原因并规划恢复"
+      },
+      {
+        "id": "paper:FailureAwareRL",
+        "name": "Failure-Aware RL",
+        "type": "paper",
+        "arXiv": "2601.07821",
+        "title": "Failure-Aware Reinforcement Learning",
+        "paper_group": 3,
+        "group_name": "Counterfactual_Recovery",
+        "core_contribution": "失败感知RL，显式建模失败状态和恢复动作的价值",
+        "key_insight": "将失败视为特殊状态，单独建模其价值函数"
+      },
+      {
+        "id": "paper:SafeOcclusionAware",
+        "name": "Safe Occlusion-Aware",
+        "type": "paper",
+        "arXiv": "2412.13157",
+        "title": "Safe Occlusion-Aware Robotic Manipulation",
+        "paper_group": 3,
+        "group_name": "Counterfactual_Recovery",
+        "core_contribution": "遮挡安全操作，在遮挡条件下保持安全策略",
+        "key_insight": "遮挡是失败的重要来源，需要专门的安全机制"
+      },
+      {
+        "id": "paper:CausalPolicyGradient",
+        "name": "Causal Policy Gradient",
+        "type": "paper",
+        "arXiv": "2305.04866",
+        "title": "Causal Policy Gradient: Building Causal World Models for RL",
+        "paper_group": 3,
+        "group_name": "Counterfactual_Recovery",
+        "core_contribution": "因果策略梯度，利用因果基线减少方差",
+        "key_insight": "因果结构可提升样本效率和泛化能力"
+      }
+    ],
+    "concepts": [
+      {
+        "id": "concept:ATE",
+        "name": "ATE - 平均处理效应",
+        "type": "concept",
+        "description": "Average Treatment Effect，量化动作对观测的平均因果贡献"
+      },
+      {
+        "id": "concept:causal_attention",
+        "name": "因果注意力",
+        "type": "concept",
+        "description": "注意力机制中的因果掩码，使模型关注因果相关的特征"
+      },
+      {
+        "id": "concept:causal_visibility",
+        "name": "因果可见性",
+        "type": "concept",
+        "description": "动作对观测的因果效应是否可被感知系统捕获"
+      },
+      {
+        "id": "concept:action_dependent_observation",
+        "name": "动作依赖观测",
+        "type": "concept",
+        "description": "P(o_t|s_t,a_t)，动作引起的观测变化，是本项目核心问题"
+      },
+      {
+        "id": "concept:causal_world_model",
+        "name": "因果世界模型",
+        "type": "concept",
+        "description": "显式建模状态转移因果结构的世界模型"
+      },
+      {
+        "id": "concept:counterfactual_reasoning",
+        "name": "反事实推理",
+        "type": "concept",
+        "description": "想象未采取的动作的后果，用于决策改进"
+      },
+      {
+        "id": "concept:failure_recovery",
+        "name": "失败恢复",
+        "type": "concept",
+        "description": "检测失败并规划替代动作序列"
+      },
+      {
+        "id": "concept:meta_causal_learning",
+        "name": "元因果学习",
+        "type": "concept",
+        "description": "学习跨任务共享的因果结构先验"
+      },
+      {
+        "id": "concept:uncertainty_aware",
+        "name": "不确定性感知",
+        "type": "concept",
+        "description": "区分认知不确定性（可减少）和偶然不确定性（固有）"
+      },
+      {
+        "id": "concept:self_occlusion",
+        "name": "自遮挡",
+        "type": "concept",
+        "description": "双臂操作中，机械臂或工具自身遮挡目标区域"
+      },
+      {
+        "id": "concept:robustness",
+        "name": "鲁棒性",
+        "type": "concept",
+        "description": "在干扰和分布偏移下保持性能的能力"
+      },
+      {
+        "id": "concept:generalization",
+        "name": "泛化",
+        "type": "concept",
+        "description": "从训练分布迁移到新场景的能力"
+      }
+    ]
+  },
+  "edges": [
+    {
+      "id": "edge:1",
+      "source": "method:CAGE",
+      "target": "method:ATE",
+      "relation": "implements",
+      "description": "CAGE通过因果注意力实现ATE（动作-观测因果效应）的直接建模"
+    },
+    {
+      "id": "edge:2",
+      "source": "method:CAGE",
+      "target": "concept:causal_attention",
+      "relation": "is_instance_of",
+      "description": "CAGE是因果注意力的具体实现"
+    },
+    {
+      "id": "edge:3",
+      "source": "method:CAGE",
+      "target": "concept:causal_visibility",
+      "relation": "addresses",
+      "description": "CAGE解决因果可见性问题"
+    },
+    {
+      "id": "edge:4",
+      "source": "paper:CAGE",
+      "target": "method:CAGE",
+      "relation": "proposes",
+      "description": "CAGE论文提出因果注意力方法"
+    },
+    {
+      "id": "edge:5",
+      "source": "paper:CAGE",
+      "target": "method:ATE",
+      "relation": "proposes",
+      "description": "CAGE论文提出ATE作为可见性度量"
+    },
+    {
+      "id": "edge:6",
+      "source": "method:ActiveVLA",
+      "target": "method:UncertaintyQuantification",
+      "relation": "uses",
+      "description": "ActiveVLA利用不确定性量化选择主动感知动作"
+    },
+    {
+      "id": "edge:7",
+      "source": "paper:ActiveVLA",
+      "target": "method:ActiveVLA",
+      "relation": "proposes",
+      "description": "ActiveVLA论文提出主动感知VLA"
+    },
+    {
+      "id": "edge:8",
+      "source": "method:CURA-PPO",
+      "target": "method:UncertaintyQuantification",
+      "relation": "uses",
+      "description": "CURA-PPO利用不确定性指导策略优化"
+    },
+    {
+      "id": "edge:9",
+      "source": "paper:CURA-PPO",
+      "target": "method:CURA-PPO",
+      "relation": "proposes",
+      "description": "CURA-PPO论文提出不确定性感知PPO"
+    },
+    {
+      "id": "edge:10",
+      "source": "method:CausalWorldModel",
+      "target": "concept:action_dependent_observation",
+      "relation": "models",
+      "description": "因果世界模型直接建模P(o_t|s_t,a_t)"
+    },
+    {
+      "id": "edge:11",
+      "source": "method:CausalWorldModel",
+      "target": "method:WorldModel",
+      "relation": "specializes",
+      "description": "因果世界模型是世界模型的因果增强版本"
+    },
+    {
+      "id": "edge:12",
+      "source": "paper:CausalWorldModeling",
+      "target": "method:CausalWorldModel",
+      "relation": "proposes",
+      "description": "Causal World Modeling论文提出因果世界模型"
+    },
+    {
+      "id": "edge:13",
+      "source": "paper:CausalWorldModeling",
+      "target": "concept:causal_world_model",
+      "relation": "introduces",
+      "description": "论文引入因果世界模型概念"
+    },
+    {
+      "id": "edge:14",
+      "source": "method:MetaCausalGraph",
+      "target": "concept:meta_causal_learning",
+      "relation": "implements",
+      "description": "元因果图实现元因果学习"
+    },
+    {
+      "id": "edge:15",
+      "source": "paper:CausalityAware",
+      "target": "method:MetaCausalGraph",
+      "relation": "proposes",
+      "description": "Causality-Aware论文提出元因果图"
+    },
+    {
+      "id": "edge:16",
+      "source": "method:TactileWorldModel",
+      "target": "concept:action_dependent_observation",
+      "relation": "models",
+      "description": "触觉世界模型通过触觉信号建模动作效应"
+    },
+    {
+      "id": "edge:17",
+      "source": "paper:OmniVTA",
+      "target": "method:TactileWorldModel",
+      "relation": "proposes",
+      "description": "OmniVTA论文提出触觉世界模型"
+    },
+    {
+      "id": "edge:18",
+      "source": "method:FailSafe",
+      "target": "method:CounterfactualRecovery",
+      "relation": "implements",
+      "description": "FailSafe实现基于反事实推理的恢复机制"
+    },
+    {
+      "id": "edge:19",
+      "source": "method:FailSafe",
+      "target": "concept:counterfactual_reasoning",
+      "relation": "uses",
+      "description": "FailSafe利用反事实推理预测失败后果"
+    },
+    {
+      "id": "edge:20",
+      "source": "paper:FailSafe",
+      "target": "method:FailSafe",
+      "relation": "proposes",
+      "description": "FailSafe论文提出VLA失败推理和恢复方法"
+    },
+    {
+      "id": "edge:21",
+      "source": "paper:FailSafe",
+      "target": "concept:failure_recovery",
+      "relation": "addresses",
+      "description": "FailSafe解决失败恢复问题"
+    },
+    {
+      "id": "edge:22",
+      "source": "method:FailureAwareRL",
+      "target": "concept:failure_recovery",
+      "relation": "addresses",
+      "description": "Failure-Aware RL处理失败状态的恢复"
+    },
+    {
+      "id": "edge:23",
+      "source": "paper:FailureAwareRL",
+      "target": "method:FailureAwareRL",
+      "relation": "proposes",
+      "description": "Failure-Aware RL论文提出失败感知强化学习"
+    },
+    {
+      "id": "edge:24",
+      "source": "method:SafeOcclusionAware",
+      "target": "concept:self_occlusion",
+      "relation": "addresses",
+      "description": "Safe Occlusion-Aware处理自遮挡问题"
+    },
+    {
+      "id": "edge:25",
+      "source": "paper:SafeOcclusionAware",
+      "target": "method:SafeOcclusionAware",
+      "relation": "proposes",
+      "description": "Safe Occlusion-Aware论文提出遮挡安全操作"
+    },
+    {
+      "id": "edge:26",
+      "source": "method:CausalPolicyGradient",
+      "target": "concept:causal_world_model",
+      "relation": "builds",
+      "description": "因果策略梯度构建因果世界模型"
+    },
+    {
+      "id": "edge:27",
+      "source": "paper:CausalPolicyGradient",
+      "target": "method:CausalPolicyGradient",
+      "relation": "proposes",
+      "description": "Causal Policy Gradient论文提出因果策略梯度"
+    },
+    {
+      "id": "edge:28",
+      "source": "method:POMDP",
+      "target": "concept:action_dependent_observation",
+      "relation": "models",
+      "description": "POMDP建模动作依赖观测"
+    },
+    {
+      "id": "edge:29",
+      "source": "method:POMDP",
+      "target": "method:BeliefState",
+      "relation": "contains",
+      "description": "POMDP框架包含信念状态表示"
+    },
+    {
+      "id": "edge:30",
+      "source": "task:ATE_visibility",
+      "target": "method:ATE",
+      "relation": "uses",
+      "description": "ATE可见性感知任务使用ATE作为优化目标"
+    },
+    {
+      "id": "edge:31",
+      "source": "task:ATE_visibility",
+      "target": "method:CAGE",
+      "relation": "benefits_from",
+      "description": "ATE可见性感知任务受益于CAGE方法"
+    },
+    {
+      "id": "edge:32",
+      "source": "task:failure_recovery",
+      "target": "method:FailSafe",
+      "relation": "benefits_from",
+      "description": "失败恢复任务受益于FailSafe方法"
+    },
+    {
+      "id": "edge:33",
+      "source": "task:failure_recovery",
+      "target": "method:FailureAwareRL",
+      "relation": "benefits_from",
+      "description": "失败恢复任务受益于Failure-Aware RL"
+    },
+    {
+      "id": "edge:34",
+      "source": "task:occlusion_safe",
+      "target": "method:SafeOcclusionAware",
+      "relation": "benefits_from",
+      "description": "遮挡安全操作受益于Safe Occlusion-Aware"
+    },
+    {
+      "id": "edge:35",
+      "source": "task:welding",
+      "target": "task:bimanual_manipulation",
+      "relation": "is_instance_of",
+      "description": "焊接是双臂操作的具体实例"
+    },
+    {
+      "id": "edge:36",
+      "source": "task:welding",
+      "target": "concept:self_occlusion",
+      "relation": "suffers_from",
+      "description": "焊接面临自遮挡问题"
+    },
+    {
+      "id": "edge:37",
+      "source": "task:welding",
+      "target": "concept:failure_recovery",
+      "relation": "requires",
+      "description": "焊接任务需要失败恢复机制"
+    },
+    {
+      "id": "edge:38",
+      "source": "concept:causal_visibility",
+      "target": "concept:action_dependent_observation",
+      "relation": "relates_to",
+      "description": "因果可见性与动作依赖观测相关"
+    },
+    {
+      "id": "edge:39",
+      "source": "concept:counterfactual_reasoning",
+      "target": "concept:causal_world_model",
+      "relation": "requires",
+      "description": "反事实推理需要因果世界模型支持"
+    },
+    {
+      "id": "edge:40",
+      "source": "concept:uncertainty_aware",
+      "target": "concept:robustness",
+      "relation": "enables",
+      "description": "不确定性感知提升鲁棒性"
+    },
+    {
+      "id": "edge:41",
+      "source": "concept:causal_world_model",
+      "target": "concept:generalization",
+      "relation": "enables",
+      "description": "因果世界模型提升泛化能力"
+    },
+    {
+      "id": "edge:42",
+      "source": "paper_group:1",
+      "target": "paper_group:2",
+      "relation": "precedes",
+      "description": "Paper 1 (ATE visibility) 为 Paper 2 (Causal World Model) 提供基础"
+    },
+    {
+      "id": "edge:43",
+      "source": "paper_group:2",
+      "target": "paper_group:3",
+      "relation": "precedes",
+      "description": "Paper 2 (Causal World Model) 为 Paper 3 (Counterfactual Recovery) 提供基础"
+    }
+  ],
+  "insights": {
+    "key_mappings": [
+      {
+        "insight": "CAGE 与 ATE 的直接对应关系",
+        "description": "CAGE通过因果注意力机制直接实现ATE（动作-观测因果效应）的建模，使模型专注于动作引起的观测变化，而非背景噪声",
+        "implication": "在双臂焊接中，可以通过类似机制使模型专注于焊枪动作引起的焊缝变化，过滤掉环境背景干扰"
+      },
+      {
+        "insight": "Causal World Modeling 与 P(o_t|s_t,a_t) 的对应",
+        "description": "因果世界模型显式建模状态转移的因果结构，本质上是对P(o_t|s_t,a_t)的因果分解",
+        "implication": "可用于预测不同焊接参数下的观测变化，实现更精确的过程控制"
+      },
+      {
+        "insight": "FailSafe 与反事实恢复的对应",
+        "description": "FailSafe利用大模型的推理能力进行失败预测和恢复规划，本质上是反事实推理的具体应用",
+        "implication": "可扩展到焊接场景，预测潜在失败（如焊缝成型不良、夹具松动）并规划补救动作"
+      }
+    ],
+    "three_paper_framework": {
+      "paper1": {
+        "title": "ATE Visibility",
+        "focus": "动作-观测因果效应(ATE)的感知与优化",
+        "papers": ["CAGE", "ActiveVLA", "CURA-PPO"],
+        "key_methods": ["CAGE (因果注意力)", "ActiveVLA (主动感知VLA)", "CURA-PPO (不确定性感知)"],
+        "core_idea": "通过动作选择最大化ATE，使动作对观测的因果效应可见"
+      },
+      "paper2": {
+        "title": "Causal World Model",
+        "focus": "因果世界模型学习与状态估计",
+        "papers": ["CausalWorldModeling", "CausalityAware", "OmniVTA"],
+        "key_methods": ["因果世界模型", "元因果图", "触觉世界模型"],
+        "core_idea": "显式建模状态转移的因果结构，支持反事实推理和长期规划"
+      },
+      "paper3": {
+        "title": "Counterfactual Recovery",
+        "focus": "失败推理与反事实恢复",
+        "papers": ["FailSafe", "FailureAwareRL", "SafeOcclusionAware", "CausalPolicyGradient"],
+        "key_methods": ["FailSafe (VLA失败推理)", "Failure-Aware RL", "Safe Occlusion-Aware", "因果策略梯度"],
+        "core_idea": "检测失败并利用因果/反事实推理规划恢复动作"
+      }
+    },
+    "method_relationships": {
+      "causal_attention_line": {
+        "sequence": "CAGE → CausalWorldModel → FailSafe",
+        "description": "从因果注意力(CAGE)到因果世界模型(因果建模)到失败恢复(反事实推理)的演进路径",
+        "project_alignment": "对应论文1→论文2→论文3的技术路线"
+      },
+      "uncertainty_awareness_line": {
+        "sequence": "CURA-PPO → ActiveVLA → FailureAwareRL",
+        "description": "从不确定性感知(CURA-PPO)到主动感知(ActiveVLA)到失败感知(Recovery)的演进路径"
+      },
+      "safety_line": {
+        "sequence": "Caging → SafeOcclusionAware → FailSafe",
+        "description": "从安全约束(Caging)到遮挡安全(SafeOcclusionAware)到综合失败恢复(FailSafe)"
+      }
+    },
+    "project_alignment": {
+      "core_hypothesis": "因果结构提升鲁棒性与泛化",
+      "technical_contributions": [
+        "利用因果注意力(CAGE)实现ATE感知的可见性优化",
+        "构建因果世界模型支持P(o_t|s_t,a_t)的因果分解和反事实推理",
+        "集成FailSafe机制实现失败预测和反事实恢复"
+      ],
+      "application_scenario": "双臂焊接：自遮挡、不确定性、失败恢复"
+    }
+  }
+}

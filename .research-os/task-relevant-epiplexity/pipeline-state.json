@@ -1,0 +1,37 @@
+{
+  "project": "task-relevant-epiplexity",
+  "last_updated": "2026-06-07T08:33:00+08:00",
+  "stage": "daily_discovery",
+  "config": {
+    "description": "TRE for compute-bounded robot learning",
+    "core_queries": [
+      "epiplexity robot learning compute bounded",
+      "task-relevant information robot data efficiency",
+      "learnable information robot manipulation",
+      "MDL robot policy learning",
+      "data complexity measure robot imitation learning",
+      "sample efficient robot low compute",
+      "curriculum robot manipulation data selection",
+      "small model robot efficient"
+    ]
+  },
+  "last_discovery": {
+    "date": "2026-06-07",
+    "candidates_evaluated": 42,
+    "already_known_filtered": 4,
+    "genuinely_new": 38,
+    "deep_read": [],
+    "skim_only": [
+      "2606.06493","2606.06491","2606.06461","2606.06323","2606.06281","2606.06155",
+      "2606.05773","2606.05699","2606.05687","2606.05669","2606.05663","2606.05660",
+      "2606.05645","2606.05588","2606.05501","2606.05468","2606.05437","2606.05422",
+      "2606.05407","2606.05395","2606.05372","2606.03985","2606.03963","2606.03847",
+      "2606.03834","2606.03598","2606.03385","2606.02519","2606.06292"
+    ],
+    "reject": [
+      "2606.06370","2606.06366","2606.06255","2606.06077","2606.05903",
+      "2606.03756","2606.03735","2606.03694","2606.03476","2606.03392","2606.06014","2606.05975"
+    ]
+  },
+  "notes": "DEEP_READ = 0 today. Notable gap: no paper from Jun 1-7 window directly addresses information-theoretic data complexity, MDL robot policy, or TRE proxy computation. Closest to TRE: DVAC (2606.03847) uses denoising variance as intrinsic signal for adaptive replanning. Search coverage: arXiv primary (DuckDuckGo web_search returned 0 results; Brave API no key; SearXNG not configured; site:openreview.net and site:proceedings.mlr.press returned 0). Recommendation: direct OpenReview URL access for venue-confirmed papers."
+}

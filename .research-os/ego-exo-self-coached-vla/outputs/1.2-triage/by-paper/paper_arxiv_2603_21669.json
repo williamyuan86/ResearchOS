@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "paper_id": "paper_arxiv_2603_21669",
+  "title": "PRM-as-a-Judge: A Dense Evaluation Paradigm for Fine-Grained Robotic Auditing",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "one_line_reason": "Dense process-style robotic auditing closely matches the project's step-level progress/failure judge, though the exact VLA/action-training linkage needs verification.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 1,
+    "total": 3
+  },
+  "method_snapshot": {
+    "core_problem": "Robot evaluation is often sparse and final-outcome based, missing fine-grained process errors that matter for correction and replay.",
+    "problem_solved": "Uses a process/reward-model-as-judge style dense evaluation paradigm for fine-grained robotic auditing.",
+    "importance": "This is conceptually very close to Schema-grounded Ego Critic: judge intermediate steps, produce dense evaluation, and expose actionable error points.",
+    "method_overview": "From the title/metadata, the method likely adapts process reward model judging to robotics, producing dense judgments over execution traces rather than a single success/fail label. It should be deep-read for taxonomy, calibration, and whether it produces language explanations.",
+    "key_components": [
+      {
+        "name": "dense robotic judge",
+        "function": "evaluates intermediate process states",
+        "coordination": "can become critic/evaluator"
+      },
+      {
+        "name": "fine-grained auditing",
+        "function": "localizes where execution diverges",
+        "coordination": "supports failure-mode labels"
+      },
+      {
+        "name": "PRM-style scoring",
+        "function": "uses process reward modeling logic",
+        "coordination": "ties reward and critique"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Likely process-level scoring/judging objective; exact formulation unknown."
+    },
+    "innovations": {
+      "method": "Process-style dense judging for robot execution.",
+      "theory": "Not visible from metadata.",
+      "system": "Auditing/evaluation module.",
+      "experiment": "Needs deep read."
+    },
+    "core_difference_vs_sota": "Dense process auditing instead of terminal success-only evaluation.",
+    "experiment_takeaway": "Potentially important for Stage 0 diagnostic validation.",
+    "limitations_and_future_work": "Could remain evaluation-only without correcting actions; needs integration with replay/training.",
+    "one_line_summary": "A likely high-value reference for converting robot execution into dense critic judgments."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

@@ -1,0 +1,211 @@
+{
+  "project": "因果主动感知 + 反事实策略",
+  "generated_at": "2026-03-22",
+  "iteration": 2,
+  "language": "zh-CN",
+  "three_paper_framework": {
+    "paper_1": {
+      "title": "ATE for Visibility",
+      "core_formula": "ATE(a) = E[o|do(a)] - E[o|do(a₀)]",
+      "key_concepts": ["动作因果效应", "多步可见性规划", "遮挡预测", "主动规避"]
+    },
+    "paper_2": {
+      "title": "Causal World Model",
+      "core_formula": "z_t = f(z_{t-1}, a_{t-1}), P(z|do(a)) = P(z), P(o_t|s_t,a_t) = Σ_z P(o_t|z)P(z|s_t,a_t)",
+      "key_concepts": ["因果状态表示", "干预不变性", "因果分解"]
+    },
+    "paper_3": {
+      "title": "Counterfactual Recovery",
+      "core_formula": "P(cause|s,a,o), Y_cf = Y(a')|X=x,A=a, π(a_recover|cause)",
+      "key_concepts": ["失败分类", "反事实推理", "恢复策略"]
+    }
+  },
+  "ideas": [
+    {
+      "id": "idea-iter2-p1-1",
+      "paper": "Paper 1: ATE for Visibility",
+      "title": "动作因果效应可量化网络 (Quantifiable ATE Network)",
+      "gap_addressed": ["gap-1", "gap-4"],
+      "iteration1_difference": "迭代1侧重可见性预测（预测可见概率），迭代2侧重动作因果效应量化（预测动作对观测的因果贡献）",
+      "core_innovation": "显式量化每个动作对目标可见性的因果贡献量 ATE(a)，而非仅预测可见概率",
+      "technical_approach": {
+        "ate_estimator": "ATE(a; s) = Φ(s, a) - Φ(s, a₀) - 使用神经网络Φ直接估计动作a相对于基准a₀的因果效应",
+        "causal_attention": "通过因果掩码机制隔离动作引起的观测变化，过滤静态背景和随机噪声",
+        "counterfactual_baseline": "构建动作空间a₀的基线分布，计算相对效应而非绝对效应",
+        "gradient_based_optimization": "∇_a ATE(a; s) 提供动作改进方向，直接指导可见性优化"
+      },
+      "novelty": "首次将 ATE 作为可优化的因果信号引入主动感知，动作优化从概率预测升级为因果效应量化",
+      "feasibility": "高 - CAGE 已验证因果注意力+ATE的技术路径",
+      "impact_score": 8.5
+    },
+    {
+      "id": "idea-iter2-p1-2",
+      "paper": "Paper 1: ATE for Visibility",
+      "title": "遮挡因果归因网络 (Occlusion Causal Attribution Network)",
+      "gap_addressed": ["gap-1", "gap-4"],
+      "iteration1_difference": "迭代1预测遮挡发生，迭代2归因遮挡根源（哪个物体导致遮挡）",
+      "core_innovation": "不仅预测遮挡发生，还通过因果归因识别导致遮挡的具体物体/因素",
+      "technical_approach": {
+        "occlusion_graph": "构建场景遮挡图 G = (V, E)，V=物体节点，E=遮挡关系边",
+        "causal_attribution": "使用 do-calculus 计算每个物体对遮挡的因果贡献：C_i = P(occluded | do(V_i moves))",
+        "selective_interaction": "基于归因结果选择与遮挡因果性最强的物体进行交互（移动/移除/抓取）",
+        "occlusion_reasoning": "推理遮挡的时间持续性：短暂遮挡（可等待）vs 永久遮挡（需干预）"
+      },
+      "novelty": "将遮挡问题从二元预测升级为因果归因，实现针对性规避而非被动等待",
+      "feasibility": "中 - 需要场景理解和物体关系建模",
+      "impact_score": 8.2
+    },
+    {
+      "id": "idea-iter2-p1-3",
+      "paper": "Paper 1: ATE for Visibility",
+      "title": "主动可见性规避策略 (Active Visibility Avoidance Policy)",
+      "gap_addressed": ["gap-1", "gap-4"],
+      "iteration1_difference": "迭代1的策略是最大化可见性，迭代2的策略是规避可见性下降",
+      "core_innovation": "从"如何提高可见性"转为"如何避免可见性下降"，将目标从正向优化转为风险规避",
+      "technical_approach": {
+        "risk_averse_objective": "π*(a|s) = argmin_a Risk(s, a) = argmin_a P(decrease_visibility | do(a), s)",
+        "worst_case_optimization": "考虑遮挡最坏情况：a* = argmax_a min_{o∈OcclusionSpace} R(s, a, o)",
+        "safe_boundary": "维护可见性安全边界：在边界内任意动作不会导致可见性下降到阈值以下",
+        "recovery_primitives": "预定义一组"可见性恢复原语"，当风险动作不可避免时触发"
+      },
+      "novelty": "引入风险规避范式到主动感知，更适合安全关键的焊接场景",
+      "feasibility": "高 - 可借鉴 fail-safe 设计",
+      "impact_score": 8.0
+    },
+    {
+      "id": "idea-iter2-p2-1",
+      "paper": "Paper 2: Causal World Model",
+      "title": "因果结构因子分解网络 (Causal Structure Factorization Network)",
+      "gap_addressed": ["gap-2", "gap-6"],
+      "iteration1_difference": "迭代1学习干预不变表示（隐式），迭代2显式分解因果因子（显式）",
+      "core_innovation": "将潜状态 z 分解为因果因子 z = (z_causal, z_noncausal)，仅 z_causal 参与动作相关的状态转移",
+      "technical_approach": {
+        "factorized_latent": "z_t = [z_t^C; z_t^N] - 因果因子 + 非因果因子，因果因子对干预不变",
+        "causal_discovery": "通过干预数据学习因果图结构 G，识别哪些状态因子受动作影响",
+        "selective_update": "z_{t+1}^C = f_C(z_t^C) (动作不改变因果因子), z_{t+1}^N = f_N(z_t^N, a_t) (非因果因子受动作影响)",
+        "observation_reconstruction": "P(o_t|s_t, a_t) = Σ_{z^C, z^N} P(o_t|z^C, z^N) P(z^C|z_t^C) P(z^N|z_t^N, a_t)"
+      },
+      "novelty": "从隐式干预不变学习升级为显式因果因子分解，理论保证更强",
+      "feasibility": "中 - 需要因果发现模块",
+      "impact_score": 8.5
+    },
+    {
+      "id": "idea-iter2-p2-2",
+      "paper": "Paper 2: Causal World Model",
+      "title": "干预不变性验证网络 (Intervention Invariance Verification Network)",
+      "gap_addressed": ["gap-2", "gap-6"],
+      "iteration1_difference": "迭代1假设干预不变，迭代2验证并确保干预不变性",
+      "core_innovation": "引入对抗性验证器，确保学习的表示真正满足干预不变性 P(z|do(a)) = P(z)",
+      "technical_approach": {
+        "invariance_discriminator": "训练判别器 D 区分真实状态 z 和干预后状态 z_do(a)，通过对抗训练确保无法区分",
+        "consistency_loss": "L_consistency = ||z - E[z|do(a)]|| - 强制状态表示在干预前后保持一致",
+        "counterfactual_validation": "在仿真中进行干预实验，验证模型预测的干预效果与实际一致",
+        "theoretical_guarantee": "通过信息瓶颈确保表示仅保留干预不变信息"
+      },
+      "novelty": "首次引入形式化验证到因果状态学习，确保反事实推理的正确性",
+      "feasibility": "中 - 对抗训练复杂度较高",
+      "impact_score": 8.3
+    },
+    {
+      "id": "idea-iter2-p2-3",
+      "paper": "Paper 2: Causal World Model",
+      "title": "因果感知信念状态估计器 (Causal-Aware Belief State Estimator)",
+      "gap_addressed": ["gap-2", "gap-6"],
+      "iteration1_difference": "迭代1的信念状态更新忽略动作因果，迭代2将因果结构融入信念更新",
+      "core_innovation": "在 POMDP 信念更新中显式融入因果结构，实现更准确的状态估计",
+      "technical_approach": {
+        "causal_belief_update": "b_{t+1}(z) ∝ P(o_{t+1}|z, do(a_t)) Σ_{z'} P(z'|z, a_t) b_t(z')",
+        "action_effect_modeling": "显式建模动作对不同状态因子的不同影响：P(z'_i | z, a) 对 i∈Causal vs i∈NonCausal",
+        "uncertainty_decomposition": "分解信念不确定度：σ_total² = σ_causal² + σ_observation² + σ_transition²",
+        "active_cause_discovery": "选择最大程度减少因果不确定度的动作：a* = argmax_a I(z_causal; a)"
+      },
+      "novelty": "首次将因果结构与 POMDP 信念状态统一，因果知识直接指导感知动作选择",
+      "feasibility": "中 - 需要因果发现与贝叶斯更新的深度结合",
+      "impact_score": 8.8
+    },
+    {
+      "id": "idea-iter2-p3-1",
+      "paper": "Paper 3: Counterfactual Recovery",
+      "title": "因果根因追溯网络 (Causal Root Cause Tracing Network)",
+      "gap_addressed": ["gap-3", "gap-5"],
+      "iteration1_difference": "迭代1使用因果图推理根因，迭代2使用数据驱动的因果归因学习根因",
+      "core_innovation": "通过神经网络直接学习从失败观测到根因的映射，跳过显式图构建",
+      "technical_approach": {
+        "cause_embedding": "使用 Transformer 编码失败上下文 (s, a, o) 得到失败表示 h_fail",
+        "cause_predictor": "P(cause | h_fail) = Softmax(MLP(h_fail)) - 从预定义根因集合中预测根因",
+        "causal_chain_inference": "推断导致失败的关键因果链：a_t → s_t → o_t → failure",
+        "counterfactual_intervention": "如果干预因果链中的某个环节，失败是否可避免"
+      },
+      "novelty": "端到端根因学习 vs 迭代1的图推理，更适合复杂场景",
+      "feasibility": "高 - 可借鉴大模型失败推理 (FailSafe)",
+      "impact_score": 8.3
+    },
+    {
+      "id": "idea-iter2-p3-2",
+      "paper": "Paper 3: Counterfactual Recovery",
+      "title": "反事实动作优化器 (Counterfactual Action Optimizer)",
+      "gap_addressed": ["gap-3", "gap-5"],
+      "iteration1_difference": "迭代1在反事实预测空间搜索恢复动作，迭代2直接优化恢复动作的因果效应",
+      "core_innovation": "不搜索动作，而是直接优化恢复动作使能见好目标状态的因果效应最大化",
+      "technical_approach": {
+        "goal_directed_ate": "ATE_recover(a) = E[goal_achieved | do(a)] - E[goal_achieved | do(a_baseline)]",
+        "gradient_based_optimization": "∇_a ATE_recover 直接给出恢复动作的改进方向",
+        "causal_consistency_check": "验证恢复动作的因果链：action → intermediate_state → goal_state",
+        "multi_step_recovery": "使用 ATE 优化多步恢复计划，每步最大化累计因果效应"
+      },
+      "novelty": "从动作搜索升级为因果效应优化，更高效、可解释",
+      "feasibility": "中 - 需要准确的目标状态定义",
+      "impact_score": 8.0
+    },
+    {
+      "id": "idea-iter2-p3-3",
+      "paper": "Paper 3: Counterfactual Recovery",
+      "title": "层次化因果恢复策略 (Hierarchical Causal Recovery Policy)",
+      "gap_addressed": ["gap-3", "gap-5"],
+      "iteration1_difference": "迭代1的恢复策略是平面的，迭代2设计层次化的恢复策略",
+      "core_innovation": "设计三层恢复策略：故障检测 → 根因诊断 → 策略执行",
+      "technical_approach": {
+        "failure_detector": "第一层：检测是否失败，使用不确定性估计 + 异常检测",
+        "cause_diagnoser": "第二层：诊断失败根因，使用因果归因网络",
+        "recovery_executor": "第三层：根据根因选择恢复策略，使用层次化策略网络",
+        "abstraction_level": "不同层次使用不同时间粒度：检测(ms) → 诊断(s) → 执行(s~min)"
+      },
+      "novelty": "引入层次化结构到恢复系统，更适合长任务复杂失败模式",
+      "feasibility": "高 - 模块化设计便于实现",
+      "impact_score": 8.5
+    }
+  ],
+  "summary": {
+    "total_ideas": 9,
+    "iteration2_key_differences": {
+      "paper_1": "从可见性预测 → 因果效应量化；从遮挡检测 → 遮挡归因；从最大化可见性 → 规避可见性下降",
+      "paper_2": "从隐式干预不变 → 显式因子分解；从假设不变 → 验证不变；从标准信念更新 → 因果感知信念更新",
+      "paper_3": "从图推理 → 端到端学习；从动作搜索 → 因果效应优化；从平面策略 → 层次化策略"
+    },
+    "by_paper": {
+      "paper_1_ate_visibility": 3,
+      "paper_2_causal_world_model": 3,
+      "paper_3_counterfactual_recovery": 3
+    },
+    "top_impact_ideas": [
+      "idea-iter2-p2-3: 因果感知信念状态估计器 (8.8)",
+      "idea-iter2-p1-1: 动作因果效应可量化网络 (8.5)",
+      "idea-iter2-p2-1: 因果结构因子分解网络 (8.5)",
+      "idea-iter2-p3-3: 层次化因果恢复策略 (8.5)"
+    ],
+    "innovation_evolution": {
+      "paper_1": {
+        "iter1": "可见性预测器 + 多步规划器",
+        "iter2": "ATE量化 + 遮挡归因 + 主动规避"
+      },
+      "paper_2": {
+        "iter1": "干预不变表示 + 动作条件潜变量模型",
+        "iter2": "因果因子分解 + 干预不变验证 + 因果感知信念更新"
+      },
+      "paper_3": {
+        "iter1": "因果图故障诊断 + 反事实错误恢复",
+        "iter2": "因果根因追溯 + 反事实动作优化 + 层次化恢复"
+      }
+    }
+  }
+}

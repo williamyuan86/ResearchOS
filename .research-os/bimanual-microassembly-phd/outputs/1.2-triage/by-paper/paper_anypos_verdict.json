@@ -1,0 +1,53 @@
+{
+  "paper_id": "paper_arxiv_2507_12768",
+  "title": "AnyPos: Automated Task-Agnostic Actions for Bimanual Manipulation",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "解决VLA模型依赖任务特定示教数据的核心瓶颈。提出任务无关动作范式+ATARA随机动作收集+AnyPos逆动力学模型。在双臂操作上验证，51%精度提升。直接服务于微装配中高效数据采集的痛点。",
+  "key_memory_point": "任务无关动作范式 + 逆动力学解耦双臂 + 30倍数据采集加速",
+  "method_snapshot": {
+    "core_problem": "VLA模型双臂操作依赖任务特定人类示教，泛化差，数据采集成本高",
+    "problem_solved": "用随机动作+逆动力学模型实现任务无关的双臂动作生成",
+    "importance": "从根本上降低双臂操作的数据采集成本，支持多任务泛化",
+    "method_overview": "提出ATARA（自动化任务无关随机动作）：通过随机动作探索收集数据，比人类遥操作快30倍。AnyPos逆动力学模型包含：(1) Arm-Decoupled Estimation（双臂解耦估计）；(2) Direction-Aware Decoder（方向感知解码器）。配合视频条件动作验证模块。在lift、pick-place、clicking等任务上验证。",
+    "key_components": [
+      {
+        "name": "ATARA随机动作收集",
+        "function": "自动化双臂数据采集，无需任务特定示教",
+        "coordination": "大幅降低数据采集成本和时间"
+      },
+      {
+        "name": "Arm-Decoupled Estimation",
+        "function": "将双臂逆动力学分解为双臂独立建模",
+        "coordination": "提高逆动力学预测精度"
+      },
+      {
+        "name": "Direction-Aware Decoder",
+        "function": "考虑动作方向性约束的解码",
+        "coordination": "保证动作可行性"
+      },
+      {
+        "name": "视频条件动作验证",
+        "function": "用视频重放验证学习策略的可行性",
+        "coordination": "过滤不可行动作轨迹"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "逆动力学预测精度 + 任务成功率"
+    },
+    "innovations": {
+      "method": "任务无关动作范式（新范式）；双臂解耦的逆动力学建模",
+      "theory": "动作执行与任务条件解耦",
+      "system": "ATARA+AnyPos流水线",
+      "experiment": "双臂lift/pick-place/clicking实验"
+    },
+    "core_difference_vs_sota": "不同于依赖特定任务示教的VLA；通过随机动作探索+逆动力学泛化到多任务",
+    "experiment_takeaway": "30-40%成功率提升，51%测试精度提升",
+    "limitations_and_future_work": "在更复杂的长程微装配任务上效果待验证；随机动作覆盖率受限于探索空间",
+    "one_line_summary": "让双臂机器人通过随机动作自我学习，不需要昂贵的人类示教"
+  }
+}

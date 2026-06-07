@@ -1,0 +1,84 @@
+# 🔔 每日论文更新 — 2026-04-26
+## 项目：bimanual-microassembly-phd
+
+> **执行时间**：2026-04-26 06:00-06:40 (Asia/Shanghai)  
+> **执行状态**：⚠️ 网络受限，部分自动化流程降级执行  
+> **注意**：arXiv/Google Scholar/Semantic Scholar 无法访问，使用 SearXNG + 历史数据
+
+---
+
+## 🆕 新论文发现（7 篇高度相关）
+
+去重后确认为全新论文，未在现有知识图谱和资产库中出现。
+
+| # | 论文ID | 标题 | 年份 | arXiv ID | 核心相关性 |
+|---|--------|------|------|----------|-----------|
+| 1 | P85 | **BiCoord: A Bimanual Manipulation Benchmark** | 2026 | 2604.05831 | ⭐⭐⭐⭐⭐ 双臂长期任务协调benchmark |
+| 2 | P86 | **CRAFT: Video Diffusion for Bimanual Robot Data Generation** | 2026 | 2604.03552 | ⭐⭐⭐⭐⭐ Sim2Real数据生成 |
+| 3 | C02 | **DEX-Mouse: Force Feedback Interface for Dexterous Hands** | 2026 | 2604.15013 | ⭐⭐⭐⭐⭐ 数据采集关键硬件 |
+| 4 | P90 | **MoE-ACT: Sparse MoE for Bimanual Manipulation** | 2026 | 2603.15265 | ⭐⭐⭐⭐ 高效多任务策略 |
+| 5 | P91 | **Bi-HIL: Bilateral Control Hierarchical IL** | 2026 | 2603.13315 | ⭐⭐⭐⭐ 接触丰富任务 |
+| 6 | C07 | **World Action Verifier: Self-Improving World Models** | 2026 | 2604.01985 | ⭐⭐⭐⭐ 成功检测 |
+| 7 | C08 | **ProgressVLA: Progress-Guided Diffusion Policy** | 2026 | 2603.27670 | ⭐⭐⭐⭐ VLA+扩散 |
+
+### 推荐优先级
+
+**第一梯队（本周深入）**：P85, P86, C02
+- BiCoord：双臂协调核心benchmark，微装配长期任务可直接参考
+- CRAFT：视频扩散数据生成，解决Sim2Real数据稀缺
+- DEX-Mouse：力反馈遥操作接口，解决精细操作数据采集
+
+**第二梯队**：P90, P91, C07, C08
+- MoE-ACT：高效多任务学习
+- Bi-HIL：双边控制分层IL
+- World Action Verifier：世界模型自改进
+- ProgressVLA：VLA+扩散策略
+
+---
+
+## 📊 搜索与去重统计
+
+| 维度 | 数量 |
+|------|------|
+| 总候选 | 31 篇 |
+| 已知论文（去重） | 6 篇 |
+| 全新论文 | 25 篇 |
+| DEEP_READ | 7 篇 |
+| SKIM_ONLY | 13 篇 |
+| REJECT | 5 篇 |
+
+---
+
+## ⚠️ 去重确认（6 篇，已在资产中）
+
+| ID | 标题 | arXiv ID |
+|----|------|----------|
+| P88 | SoftMimicGen | 2603.25725 |
+| P95 | Cutting the Cord | 2603.09051 |
+| P97 | EquiBim | 2603.08541 |
+| P100 | RoTri-Diff | 2603.07165 |
+| P101 | Foundational World Models | 2603.06987 |
+| P102 | Unified Learning | 2603.06538 |
+
+---
+
+## 🔧 网络受限说明
+
+由于网络问题，以下服务无法访问：
+- arxiv.org
+- Google Scholar
+- Semantic Scholar  
+- Google AI Studio (gemini.google.com)
+
+替代方案：
+- 使用 SearXNG 本地搜索引擎搜索
+- 复用历史搜索日志中的论文数据
+- 使用本地 filter_known_papers.py 脚本进行去重
+
+---
+
+## 知识图谱更新
+
+- **状态**：待执行
+- **计划**：今日 07:00-07:30 执行增量更新
+- **待添加**：7 个论文节点 + ~15 个方法/数据集节点

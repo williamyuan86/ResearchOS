@@ -1,0 +1,1850 @@
+[
+  {
+    "title": "Vocal Sandbox: Continual Learning and Adaptation for Situated Human-Robot Collaboration",
+    "authors": "Jennifer Grannen, Siddharth Karamcheti, Suvir Mirchandani, Percy Liang, Dorsa Sadigh",
+    "openreview_id": "ypaYtV1CoG",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "OCCAM: Online Continuous Controller Adaptation with Meta-Learned Models",
+    "authors": "Hersh Sanghvi, Spencer Folk, Camillo Jose Taylor",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Equivariant Diffusion Policy",
+    "authors": "Dian Wang, Stephen Hart, David Surovik, Tarik Kelestemur, Haojie Huang, Haibo Zhao, Mark Yeatman, Jiuguang Wang, Robin Walters, Robert Platt",
+    "openreview_id": "xeFKtSXPMd",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RT-Sketch: Goal-Conditioned Imitation Learning from Hand-Drawn Sketches",
+    "authors": "Priya Sundaresan, Quan Vuong, Jiayuan Gu, Peng Xu, Ted Xiao, Sean Kirmani, Tianhe Yu, Michael Stark, Ajinkya Jain, Karol Hausman, Dorsa Sadigh, Jeannette Bohg, Stefan Schaal",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SELFI: Autonomous Self-Improvement with RL for Vision-Based Navigation around People",
+    "authors": "Noriaki Hirose, Dhruv Shah, Kyle Stachowicz, Ajay Sridhar, Sergey Levine",
+    "openreview_id": "wD2kUVLT1g",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Differentiable Robot Rendering",
+    "authors": "Ruoshi Liu, Alper Canberk, Shuran Song, Carl Vondrick",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Surgical Robot Transformer (SRT): Imitation Learning for Surgical Tasks",
+    "authors": "Ji Woong Kim, Tony Z. Zhao, Samuel Schmidgall, Anton Deguet, Marin Kobilarov, Chelsea Finn, Axel Krieger",
+    "openreview_id": "ty1cqzTtUv",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ReMix: Optimizing Data Mixtures for Large Scale Imitation Learning",
+    "authors": "Joey Hejna, Chethan Anand Bhateja, Yichen Jiang, Karl Pertsch, Dorsa Sadigh",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Robot Soccer from Egocentric Vision with Deep Reinforcement Learning",
+    "authors": "Dhruva Tirumala, Markus Wulfmeier, Ben Moran, Sandy Huang, Jan Humplik, Guy Lever, Tuomas Haarnoja, Leonard Hasenclever, Arunkumar Byravan, Nathan Batchelor, Neil sreendra, Kushal Patel, Marlon Gwira, Francesco Nori, Martin Riedmiller, Nicolas Heess",
+    "openreview_id": "rRpmVq6yHv",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Reinforcement Learning with Foundation Priors: Let Embodied Agent Efficiently Learn on Its Own",
+    "authors": "Weirui Ye, Yunsheng Zhang, Haoyang Weng, Xianfan Gu, Shengjie Wang, Tong Zhang, Mengchen Wang, Pieter Abbeel, Yang Gao",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RoVi-Aug: Robot and Viewpoint Augmentation for Cross-Embodiment Robot Learning",
+    "authors": "Lawrence Yunliang Chen, Chenfeng Xu, Karthik Dharmarajan, Richard Cheng, Kurt Keutzer, Masayoshi Tomizuka, Quan Vuong, Ken Goldberg",
+    "openreview_id": "lt0Yf8Wh5O",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Visual Whole-Body Control for Legged Loco-Manipulation",
+    "authors": "Minghuan Liu, Zixuan Chen, Xuxin Cheng, Yandong Ji, Ri-Zhao Qiu, Ruihan Yang, Xiaolong Wang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Quadruped Locomotion Using Differentiable Simulation",
+    "authors": "Yunlong Song, Sang bae Kim, Davide Scaramuzza",
+    "openreview_id": "fNBbEgcfwO",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "D$^3$Fields: Dynamic 3D Descriptor Fields for Zero-Shot Generalizable Rearrangement",
+    "authors": "Yixuan Wang, Mingtong Zhang, Zhuoran Li, Tarik Kelestemur, Katherine Rose Driggs-Campbell, Jiajun Wu, Li Fei-Fei, Yunzhu Li",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation",
+    "authors": "Jinhan Li, Yifeng Zhu, Yuqi Xie, Zhenyu Jiang, Mingyo Seo, Georgios Pavlakos, Yuke Zhu",
+    "openreview_id": "fIj88Tn3fc",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "TieBot: Learning to Knot a Tie from Visual Demonstration through a Real-to-Sim-to-Real Approach",
+    "authors": "Weikun Peng, Jun Lv, Yuwei Zeng, Haonan Chen, Siheng Zhao, Jichen Sun, Cewu Lu, Lin Shao",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Play to the Score: Stage-Guided Dynamic Multi-Sensory Fusion for Robotic Manipulation",
+    "authors": "Ruoxuan Feng, Di Hu, Wenke Ma, Xuelong Li",
+    "openreview_id": "fC0wWeXsVm",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Uncertainty-Aware Decision Transformer for Stochastic Driving Environments",
+    "authors": "Zenan Li, Fan Nie, Qiao Sun, Fang Da, Hang Zhao",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Gameplay Filters: Robust Zero-Shot Safety through Adversarial Imagination",
+    "authors": "Duy Phuong Nguyen, Kai-Chieh Hsu, Wenhao Yu, Jie Tan, Jaime Fernández Fisac",
+    "openreview_id": "dsxmR6lYlg",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "PoliFormer: Scaling On-Policy RL with Transformers Results in Masterful Navigators",
+    "authors": "Kuo-Hao Zeng, Zichen Zhang, Kiana Ehsani, Rose Hendrix, Jordi Salvador, Alvaro Herrasti, Ross Girshick, Aniruddha Kembhavi, Luca Weihs",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Environment Curriculum Generation via Large Language Models",
+    "authors": "William Liang, Sam Wang, Hung-Ju Wang, Osbert Bastani, Dinesh Jayaraman, Yecheng Jason Ma",
+    "openreview_id": "ctzBccpolr",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "WoCoCo: Learning Whole-Body Humanoid Control with Sequential Contacts",
+    "authors": "Chong Zhang, Wenli Xiao, Tairan He, Guanya Shi",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Bridging the Sim-to-Real Gap from the Information Bottleneck Perspective",
+    "authors": "Haoran He, Peilin Wu, Chenjia Bai, Hang Lai, Lingxiao Wang, Ling Pan, Xiaolin Hu, Weinan Zhang",
+    "openreview_id": "cT2N3p1AcE",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Scaling Cross-Embodied Learning: One Policy for Manipulation, Navigation, Locomotion and Aviation",
+    "authors": "Ria Doshi, Homer Rich Walke, Oier Mees, Sudeep Dasari, Sergey Levine",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Physically Embodied Gaussian Splatting: A Visually Learnt and Physically Grounded 3D Representation for Robotics",
+    "authors": "Jad Abou-Chakra, Krishan Rana, Feras Dayoub, Niko Suenderhauf",
+    "openreview_id": "XopATjibyz",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Guided Reinforcement Learning for Robust Multi-Contact Loco-Manipulation",
+    "authors": "Jean Pierre Sleiman, Mayank Mittal, Marco Hutter",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RAM: Retrieval-Based Affordance Transfer for Generalizable Zero-Shot Robotic Manipulation",
+    "authors": "Yuxuan Kuang, Junjie Ye, Haoran Geng, Jiageng Mao, Congyue Deng, Leonidas Guibas, He Wang, Yue Wang",
+    "openreview_id": "Uaaj4MaVIQ",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "FREA: Feasibility-Guided Generation of Safety-Critical Scenarios with Reasonable Adversariality",
+    "authors": "Keyu Chen, Yuheng Lei, Hao Cheng, Haoran Wu, Wenchao Sun, Sifa Zheng",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Robot See Robot Do: Imitating Articulated Object Manipulation with Monocular 4D Reconstruction",
+    "authors": "Justin Kerr, Chung Min Kim, Mingxuan Wu, Brent Yi, Qianqian Wang, Ken Goldberg, Angjoo Kanazawa",
+    "openreview_id": "URj5TQTAXM",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "One Model to Drift Them All: Physics-Informed Conditional Diffusion Model for Driving at the Limits",
+    "authors": "Franck Djeumou, Thomas Jonathan Lew, NAN DING, Michael Thompson, Makoto Suminaka, Marcus Greiff, John Subosits",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Gentle Manipulation of Tree Branches: A Contact-Aware Policy Learning Approach",
+    "authors": "Jay Jacob, Shizhe Cai, Paulo Vinicius Koerich Borges, Tirthankar Bandyopadhyay, Fabio Ramos",
+    "openreview_id": "Si2krRESZb",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Sparse Diffusion Policy: A Sparse, Reusable, and Flexible Policy for Robot Learning",
+    "authors": "Yixiao Wang, Yifei Zhang, Mingxiao Huo, Thomas Tian, Xiang Zhang, Yichen Xie, Chenfeng Xu, Pengliang Ji, Wei Zhan, Mingyu Ding, Masayoshi Tomizuka",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "LeLaN: Learning A Language-Conditioned Navigation Policy from In-the-Wild Video",
+    "authors": "Noriaki Hirose, Catherine Glossop, Ajay Sridhar, Oier Mees, Sergey Levine",
+    "openreview_id": "N5IS6DzBmL",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Unpacking Failure Modes of Generative Policies: Runtime Monitoring of Consistency and Progress",
+    "authors": "Christopher Agia, Rohan Sinha, Jingyun Yang, Ziang Cao, Rika Antonova, Marco Pavone, Jeannette Bohg",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Theia: Distilling Diverse Vision Foundation Models for Robot Learning",
+    "authors": "Jinghuan Shang, Karl Schmeckpeper, Brandon B. May, Maria Vittoria Minniti, Tarik Kelestemur, David Watkins, Laura Herlant",
+    "openreview_id": "LiwdXkMsDv",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Language-guided Manipulator Motion Planning with Bounded Task Space",
+    "authors": "Thies Oelerich, Christian Hartl-Nesic, Andreas Kugi",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Gaitor: Learning a Unified Representation Across Gaits for Real-World Quadruped Locomotion",
+    "authors": "Alexander Luis Mitchell, Wolfgang Merkt, Aristotelis Papatheodorou, Ioannis Havoutis, Ingmar Posner",
+    "openreview_id": "Ke5xrnBFAR",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Robust Manipulation Primitive Learning via Domain Contraction",
+    "authors": "Teng Xue, Amirreza Razmjoo, Suhan Shetty, Sylvain Calinon",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "MILES: Making Imitation Learning Easy with Self-Supervision",
+    "authors": "Georgios Papagiannis, Edward Johns",
+    "openreview_id": "KdVLK0Wo5z",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Discovering Robotic Interaction Modes with Discrete Representation Learning",
+    "authors": "Liquan Wang, Ankit Goyal, Haoping Xu, Animesh Garg",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Adaptive Diffusion Terrain Generator for Autonomous Uneven Terrain Navigation",
+    "authors": "Youwei Yu, Junhong Xu, Lantao Liu",
+    "openreview_id": "F0rWEID2gb",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Sparsh: Self-supervised touch representations for vision-based tactile sensing",
+    "authors": "Carolina Higuera, Akash Sharma, Chaithanya Krishna Bodduluri, Taosha Fan, Patrick Lancaster, Mrinal Kalakrishnan, Michael Kaess, Byron Boots, Mike Lambeta, Tingfan Wu, Mustafa Mukadam",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RobotKeyframing: Learning Locomotion with High-Level Objectives via Mixture of Dense and Sparse Rewards",
+    "authors": "Fatemeh Zargarbashi, Jin Cheng, Dongho Kang, Robert Sumner, Stelian Coros",
+    "openreview_id": "Czs2xH9114",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "HiRT: Enhancing Robotic Control with Hierarchical Robot Transformers",
+    "authors": "Jianke Zhang, Yanjiang Guo, Xiaoyu Chen, Yen-Jen Wang, Yucheng Hu, Chengming Shi, Jianyu Chen",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data",
+    "authors": "Zeyi Liu, Cheng Chi, Eric Cousineau, Naveen Kuppuswamy, Benjamin Burchfiel, Shuran Song",
+    "openreview_id": "Bq4XOaU4sV",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Bi-Level Motion Imitation for Humanoid Robots",
+    "authors": "Wenshuai Zhao, Yi Zhao, Joni Pajarinen, Michael Muehlebach",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Robotic Manipulation Policies from Point Clouds with Conditional Flow Matching",
+    "authors": "Eugenio Chisari, Nick Heppert, Max Argus, Tim Welschehold, Thomas Brox, Abhinav Valada",
+    "openreview_id": "AuJnXGq3AL",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Jacta: A Versatile Planner for Learning Dexterous and Whole-body Manipulation",
+    "authors": "Jan Bruedigam, Ali Adeeb Abbas, Maks Sorokin, Kuan Fang, Brandon Hung, Maya Guru, Stefan Georg Sosnowski, Jiuguang Wang, Sandra Hirche, Simon Le Cleac’h",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Decentralized Multi-Biped Control for Payload Transport",
+    "authors": "Bikram Pandit, Ashutosh Gupta, Mohitvishnu S. Gadde, Addison Johnson, Aayam Kumar Shrestha, Helei Duan, Jeremy Dao, Alan Fern",
+    "openreview_id": "AEq0onGrN2",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Lifelong Autonomous Improvement of Navigation Foundation Models in the Wild",
+    "authors": "Kyle Stachowicz, Lydia Ignatova, Sergey Levine",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "EquiBot: SIM(3)-Equivariant Diffusion Policy for Generalizable and Data Efficient Learning",
+    "authors": "Jingyun Yang, Ziang Cao, Congyue Deng, Rika Antonova, Shuran Song, Jeannette Bohg",
+    "openreview_id": "9aZ4ehSTRc",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Gaussian Splatting to Real World Flight Navigation Transfer with Liquid Networks",
+    "authors": "Alex Quach, Makram Chahine, Alexander Amini, Ramin Hasani, Daniela Rus",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning H-Infinity Locomotion Control",
+    "authors": "Junfeng Long, Wenye Yu, Quanyi Li, ZiRui Wang, Dahua Lin, Jiangmiao Pang",
+    "openreview_id": "8LPXeGhhbH",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Real-to-Sim Grasp: Rethinking the Gap between Simulation and Real World in Grasp Detection",
+    "authors": "Jia-Feng Cai, Zibo Chen, Xiao-Ming Wu, Jian-Jian Jiang, Yi-Lin Wei, Wei-Shi Zheng",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "A Dual Approach to Imitation Learning from Observations with Offline Datasets",
+    "authors": "Harshit Sikchi, Caleb Chuck, Amy Zhang, Scott Niekum",
+    "openreview_id": "3bcujpPikC",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "EXTRACT: Efficient Policy Learning by Extracting Transferable Robot Skills from Offline Data",
+    "authors": "Jesse Zhang, Minho Heo, Zuxin Liu, Erdem Biyik, Joseph J Lim, Yao Liu, Rasool Fakoor",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "View-Invariant Policy Learning via Zero-Shot Novel View Synthesis",
+    "authors": "Stephen Tian, Blake Wulfe, Kyle Sargent, Katherine Liu, Sergey Zakharov, Vitor Campagnolo Guizilini, Jiajun Wu",
+    "openreview_id": "2LLu3gavF1",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "PianoMime: Learning a Generalist, Dexterous Piano Player from Internet Demonstrations",
+    "authors": "Cheng Qian, Julen Urain, Kevin Zakka, Jan Peters",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Exploring Under Constraints with Model-Based Actor-Critic and Safety Filters",
+    "authors": "Ahmed Agha, Baris Kayalibay, Atanas Mirchev, Patrick van der Smagt, Justin Bayer",
+    "openreview_id": "0gDbaEtVrd",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Generalizing End-To-End Autonomous Driving In Real-World Environments Using Zero-Shot LLMs",
+    "authors": "Zeyu Dong, Yimin Zhu, Yansong Li, Kevin Mahon, Yu Sun",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Text2Interaction: Establishing Safe and Preferable Human-Robot Interaction",
+    "authors": "Jakob Thumm, Christopher Agia, Marco Pavone, Matthias Althoff",
+    "openreview_id": "zr2GPi3DSb",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Non-rigid Relative Placement through 3D Dense Diffusion",
+    "authors": "Eric Cai, Octavian Donca, Ben Eisner, David Held",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "DeliGrasp: Inferring Object Properties with LLMs for Adaptive Grasp Policies",
+    "authors": "William Xie, Maria Valentini, Jensen Lavering, Nikolaus Correll",
+    "openreview_id": "zeYaLS2tw5",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "NOD-TAMP: Generalizable Long-Horizon Planning with Neural Object Descriptors",
+    "authors": "Shuo Cheng, Caelan Reed Garrett, Ajay Mandlekar, Danfei Xu",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Toward General Object-level Mapping from Sparse Views with 3D Diffusion Priors",
+    "authors": "Ziwei Liao, Binbin Xu, Steven L. Waslander",
+    "openreview_id": "zIWu9Kmlqk",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Trust the PRoC3S: Solving Long-Horizon Robotics Problems with LLMs and Constraint Satisfaction",
+    "authors": "Aidan Curtis, Nishanth Kumar, Jing Cao, Tomás Lozano-Pérez, Leslie Pack Kaelbling",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Control with Patterns: A D-learning Method",
+    "authors": "Quan Quan, Kai-Yuan Cai, Chenyu Wang",
+    "openreview_id": "yqLFb0RnDW",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Policy Adaptation via Language Optimization: Decomposing Tasks for Few-Shot Imitation",
+    "authors": "Vivek Myers, Chunyuan Zheng, Oier Mees, Kuan Fang, Sergey Levine",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Modeling the Real World with High-Density Visual Particle Dynamics",
+    "authors": "William F Whitney, Jake Varley, Deepali Jain, Krzysztof Marcin Choromanski, Sumeet Singh, Vikas Sindhwani",
+    "openreview_id": "ylZHvlwUcI",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "GraspSplats: Efficient Manipulation with 3D Feature Splatting",
+    "authors": "Mazeyu Ji, Ri-Zhao Qiu, Xueyan Zou, Xiaolong Wang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Generative Factor Chaining: Coordinated Manipulation with Diffusion-based Factor Graph",
+    "authors": "Utkarsh Aashu Mishra, Yongxin Chen, Danfei Xu",
+    "openreview_id": "yYujuPxjDK",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SoftManiSim: A Fast Simulation Framework for Multi-Segment Continuum Manipulators Tailored for Robot Learning",
+    "authors": "Mohammadreza Kasaei, Hamidreza Kasaei, Mohsen Khadem",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Visuotactile Estimation and Control for Non-prehensile Manipulation under Occlusions",
+    "authors": "Juan Del Aguila Ferrandis, Joao Moura, Sethu Vijayakumar",
+    "openreview_id": "ySI0tBYxpz",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
+    "authors": "Tairan He, Zhengyi Luo, Xialin He, Wenli Xiao, Chong Zhang, Weinan Zhang, Kris M. Kitani, Changliu Liu, Guanya Shi",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "General Flow as Foundation Affordance for Scalable Robot Learning",
+    "authors": "Chengbo Yuan, Chuan Wen, Tong Zhang, Yang Gao",
+    "openreview_id": "yNQu9zqx6X",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "DiffuseLoco: Real-Time Legged Locomotion Control with Diffusion from Offline Datasets",
+    "authors": "Xiaoyu Huang, Yufeng Chi, Ruofeng Wang, Zhongyu Li, Xue Bin Peng, Sophia Shao, Borivoje Nikolic, Koushil Sreenath",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "APRICOT: Active Preference Learning and Constraint-Aware Task Planning with LLMs",
+    "authors": "Huaxiaoyue Wang, Nathaniel Chin, Gonzalo Gonzalez-Pumariega, Xiangwan Sun, Neha Sunkara, Maximus Adrian Pace, Jeannette Bohg, Sanjiban Choudhury",
+    "openreview_id": "y8XkuQIrvI",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "HYPERmotion: Learning Hybrid Behavior Planning for Autonomous Loco-manipulation",
+    "authors": "Jin Wang, Rui Dai, Weijie Wang, Luca Rossini, Francesco Ruscelli, Nikos Tsagarakis",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "A3VLM: Actionable Articulation-Aware Vision Language Model",
+    "authors": "Siyuan Huang, Haonan Chang, Yuhan Liu, Yimeng Zhu, Hao Dong, Abdeslam Boularias, Peng Gao, Hongsheng Li",
+    "openreview_id": "xcBH8Jhmbi",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "TRANSIC: Sim-to-Real Policy Transfer by Learning from Online Correction",
+    "authors": "Yunfan Jiang, Chen Wang, Ruohan Zhang, Jiajun Wu, Li Fei-Fei",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "InterACT: Inter-dependency Aware Action Chunking with Hierarchical Attention Transformers for Bimanual Manipulation",
+    "authors": "Andrew Choong-Won Lee, Ian Chuang, Ling-Yuan Chen, Iman Soltani",
+    "openreview_id": "xYleTh2QhS",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Goal-Reaching Policy Learning from Non-Expert Observations via Effective Subgoal Guidance",
+    "authors": "RenMing Huang, Shaochong Liu, Yunqiang Pei, Peng Wang, Guoqing Wang, Yang Yang, Heng Tao Shen",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Q-SLAM: Quadric Representations for Monocular SLAM",
+    "authors": "Chensheng Peng, Chenfeng Xu, Yue Wang, Mingyu Ding, Heng Yang, Masayoshi Tomizuka, Kurt Keutzer, Marco Pavone, Wei Zhan",
+    "openreview_id": "xYJn2e1uu8",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ClutterGen: A Cluttered Scene Generator for Robot Learning",
+    "authors": "Yinsen Jia, Boyuan Chen",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Verification of Neural Control Barrier Functions with Symbolic Derivative Bounds Propagation",
+    "authors": "Hanjiang Hu, Yujie Yang, Tianhao Wei, Changliu Liu",
+    "openreview_id": "wcbrhPnOei",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning to Manipulate Anywhere: A Visual Generalizable Framework For Reinforcement Learning",
+    "authors": "Zhecheng Yuan, Tianming Wei, Shuiqi Cheng, Gu Zhang, Yuanpei Chen, Huazhe Xu",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Region-aware Grasp Framework with Normalized Grasp Space for Efficient 6-DoF Grasping",
+    "authors": "Siang Chen, Pengwei Xie, Wei Tang, Dingchang Hu, Yixiang Dai, Guijin Wang",
+    "openreview_id": "wTKJge0PTq",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Dynamic 3D Gaussian Tracking for Graph-Based Neural Dynamics Modeling",
+    "authors": "Mingtong Zhang, Kaifeng Zhang, Yunzhu Li",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "I Can Tell What I am Doing: Toward Real-World Natural Language Grounding of Robot Experiences",
+    "authors": "Zihan Wang, Brian Liang, Varad Dhat, Zander Brumbaugh, Nick Walker, Ranjay Krishna, Maya Cakmak",
+    "openreview_id": "wSWMsjuMTI",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Task-Oriented Hierarchical Object Decomposition for Visuomotor Control",
+    "authors": "Jianing Qian, Yunshuang Li, Bernadette Bucher, Dinesh Jayaraman",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ALOHA Unleashed: A Simple Recipe for Robot Dexterity",
+    "authors": "Tony Z. Zhao, Jonathan Tompson, Danny Driess, Pete Florence, Seyed Kamyar Seyed Ghasemipour, Chelsea Finn, Ayzaan Wahid",
+    "openreview_id": "wH7Wv0nAm8",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Avoid Everything: Model-Free Collision Avoidance with Expert-Guided Fine-Tuning",
+    "authors": "Adam Fishman, Aaron Walsman, Mohak Bhardwaj, Wentao Yuan, Balakumar Sundaralingam, Byron Boots, Dieter Fox",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "3D Diffuser Actor: Policy Diffusion with 3D Scene Representations",
+    "authors": "Tsung-Wei Ke, Nikolaos Gkanatsios, Katerina Fragkiadaki",
+    "openreview_id": "vtEn8NJWlz",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Humanoid Parkour Learning",
+    "authors": "Ziwen Zhuang, Shenzhe Yao, Hang Zhao",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Compositional Behaviors from Demonstration and Language",
+    "authors": "Weiyu Liu, Neil Nie, Ruohan Zhang, Jiayuan Mao, Jiajun Wu",
+    "openreview_id": "vobaOY0qDl",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "VIRL: Self-Supervised Visual Graph Inverse Reinforcement Learning",
+    "authors": "Lei Huang, Weijia Cai, Zihan Zhu, Chen Feng, Helge Rhodin, Zhengbo Zou",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "InstructNav: Zero-shot System for Generic Instruction Navigation in Unexplored Environment",
+    "authors": "Yuxing Long, Wenzhe Cai, Hongcheng Wang, Guanqi Zhan, Hao Dong",
+    "openreview_id": "vhGkyWgctu",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning to Walk from Three Minutes of Real-World Data with Semi-structured Dynamics Models",
+    "authors": "Jacob Levy, Tyler Westenbroek, David Fridovich-Keil",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Shelf-Supervised Cross-Modal Pre-Training for 3D Object Detection",
+    "authors": "Mehar Khurana, Neehar Peri, James Hays, Deva Ramanan",
+    "openreview_id": "vBj5oC60Lk",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Large Scale Mapping of Indoor Magnetic Field by Local and Sparse Gaussian Processes",
+    "authors": "Iad ABDUL-RAOUF, Vincent Gay-Bellile, Cyril JOLY, Steve Bourgeois, Alexis Paljic",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Tag Map: A Text-Based Map for Spatial Reasoning and Navigation with Large Language Models",
+    "authors": "Mike Zhang, Kaixian Qu, Vaishakh Patil, Cesar Cadena, Marco Hutter",
+    "openreview_id": "ueBmGhLOXP",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Solving Offline Reinforcement Learning with Decision Tree Regression",
+    "authors": "Prajwal Koirala, Cody Fleming",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RiEMann: Near Real-Time SE(3)-Equivariant Robot Manipulation without Point Cloud Segmentation",
+    "authors": "Chongkai Gao, Zhengrong Xue, Shuying Deng, Tianhai Liang, Siqi Yang, Lin Shao, Huazhe Xu",
+    "openreview_id": "ubq7Co6Cbv",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "TLDR: Unsupervised Goal-Conditioned RL via Temporal Distance-Aware Representations",
+    "authors": "Junik Bae, Kwanyoung Park, Youngwoon Lee",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Contrast Sets for Evaluating Language-Guided Robot Policies",
+    "authors": "Abrar Anwar, Rohan Gupta, Jesse Thomason",
+    "openreview_id": "uMZ2jnZUDX",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "MOSAIC: Modular Foundation Models for Assistive and Interactive Cooking",
+    "authors": "Huaxiaoyue Wang, Kushal Kedia, Juntao Ren, Rahma Abdullah, Atiksh Bhardwaj, Angela Chao, Kelly Y Chen, Nathaniel Chin, Prithwish Dan, Xinyi Fan, Gonzalo Gonzalez-Pumariega, Aditya Kompella, Maximus Adrian Pace, Yash Sharma, Xiangwan Sun, Neha Sunkara, Sanjiban Choudhury",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Meta-Control: Automatic Model-based Control Synthesis for Heterogeneous Robot Skills",
+    "authors": "Tianhao Wei, Liqian Ma, Rui Chen, Weiye Zhao, Changliu Liu",
+    "openreview_id": "uJBMZ6S02T",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SPIRE: Synergistic Planning, Imitation, and Reinforcement Learning for Long-Horizon Manipulation",
+    "authors": "Zihan Zhou, Animesh Garg, Dieter Fox, Caelan Reed Garrett, Ajay Mandlekar",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "OPEN TEACH: A Versatile Teleoperation System for Robotic Manipulation",
+    "authors": "Aadhithya Iyer, Zhuoran Peng, Yinlong Dai, Irmak Guzey, Siddhant Haldar, Soumith Chintala, Lerrel Pinto",
+    "openreview_id": "uHdVI3QMr6",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Pre-emptive Action Revision by Environmental Feedback for Embodied Instruction Following Agents",
+    "authors": "Jinyeon Kim, Cheolhong Min, Byeonghwi Kim, Jonghyun Choi",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Generative Image as Action Models",
+    "authors": "Mohit Shridhar, Yat Long Lo, Stephen James",
+    "openreview_id": "uEbJXWobif",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "OrbitGrasp: SE(3)-Equivariant Grasp Learning",
+    "authors": "Boce Hu, Xupeng Zhu, Dian Wang, Zihao Dong, Haojie Huang, Chenghao Wang, Robin Walters, Robert Platt",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Flow as the Cross-domain Manipulation Interface",
+    "authors": "Mengda Xu, Zhenjia Xu, Yinghao Xu, Cheng Chi, Gordon Wetzstein, Manuela Veloso, Shuran Song",
+    "openreview_id": "tqsQGrmVEu",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Visual Parkour from Generated Images",
+    "authors": "Alan Yu, Ge Yang, Ran Choi, Yajvan Ravan, John Leonard, Phillip Isola",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Perceive With Confidence: Statistical Safety Assurances for Navigation with Learning-Based Perception",
+    "authors": "Anushri Dixit, Zhiting Mei, Meghan Booker, Mariko Storey-Matsutani, Allen Z. Ren, Anirudha Majumdar",
+    "openreview_id": "t0LkF9JnVb",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Bootstrapping Reinforcement Learning with Imitation for Vision-Based Agile Flight",
+    "authors": "Jiaxu Xing, Angel Romero, Leonard Bauersfeld, Davide Scaramuzza",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "3D-ViTac: Learning Fine-Grained Manipulation with Visuo-Tactile Sensing",
+    "authors": "Binghao Huang, Yixuan Wang, Xinyi Yang, Yiyue Luo, Yunzhu Li",
+    "openreview_id": "s31IWg2kN5",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Rate-Informed Discovery via Bayesian Adaptive Multifidelity Sampling",
+    "authors": "Aman Sinha, Payam Nikdel, Supratik Paul, Shimon Whiteson",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Dreaming to Assist: Learning to Align with Human Objectives for Shared Control in High-Speed Racing",
+    "authors": "Jonathan DeCastro, Andrew Silva, Deepak Gopinath, Emily Sumner, Thomas Matrai Balch, Laporsha Dees, Guy Rosman",
+    "openreview_id": "s0vHSq5QEv",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Conformal Prediction for Semantically-Aware Autonomous Perception in Urban Environments",
+    "authors": "Achref Doula, Tobias Güdelhöfer, Max Mühlhäuser, Alejandro Sanchez Guinea",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Bridging the gap between Learning-to-plan, Motion Primitives and Safe Reinforcement Learning",
+    "authors": "Piotr Kicki, Davide Tateo, Puze Liu, Jonas Günster, Jan Peters, Krzysztof Walas",
+    "openreview_id": "s0VNSnPeoA",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, Ted Xiao, Ashwin Balakrishna, Suraj Nair, Rafael Rafailov, Ethan P Foster, Pannag R Sanketi, Quan Vuong, Thomas Kollar, Benjamin Burchfiel, Russ Tedrake, Dorsa Sadigh, Sergey Levine, Percy Liang, Chelsea Finn",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Scaling Manipulation Learning with Visual Kinematic Chain Prediction",
+    "authors": "Xinyu Zhang, Yuhan Liu, Haonan Chang, Abdeslam Boularias",
+    "openreview_id": "rvKWXxIvj0",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Open-TeleVision: Teleoperation with Immersive Active Visual Feedback",
+    "authors": "Xuxin Cheng, Jialong Li, Shiqi Yang, Ge Yang, Xiaolong Wang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SkillMimicGen: Automated Demonstration Generation for Efficient Skill Learning and Deployment",
+    "authors": "Caelan Reed Garrett, Ajay Mandlekar, Bowen Wen, Dieter Fox",
+    "openreview_id": "rY5T2aIjPZ",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "So You Think You Can Scale Up Autonomous Robot Data Collection?",
+    "authors": "Suvir Mirchandani, Suneel Belkhale, Joey Hejna, Evelyn Choi, Md Sazzad Islam, Dorsa Sadigh",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Multi-Transmotion: Pre-trained Model for Human Motion Prediction",
+    "authors": "Yang Gao, Po-Chien Luan, Alexandre Alahi",
+    "openreview_id": "rThtgkXuvZ",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "HumanPlus: Humanoid Shadowing and Imitation from Humans",
+    "authors": "Zipeng Fu, Qingqing Zhao, Qi Wu, Gordon Wetzstein, Chelsea Finn",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Cloth-Splatting: 3D Cloth State Estimation from RGB Supervision",
+    "authors": "Alberta Longhini, Marcel Büsching, Bardienus Pieter Duisterhof, Jens Lundell, Jeffrey Ichnowski, Mårten Björkman, Danica Kragic",
+    "openreview_id": "rEteJcq61j",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Continuous Control with Coarse-to-fine Reinforcement Learning",
+    "authors": "Younggyo Seo, Jafar Uruç, Stephen James",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Let Occ Flow: Self-Supervised 3D Occupancy Flow Prediction",
+    "authors": "Yili Liu, Linzhan Mou, Xuan Yu, Chenrui Han, Sitong Mao, Rong Xiong, Yue Wang",
+    "openreview_id": "r6ZhiVYriY",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning to Open and Traverse Doors with a Legged Manipulator",
+    "authors": "Mike Zhang, Yuntao Ma, Takahiro Miki, Marco Hutter",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Legolas: Deep Leg-Inertial Odometry",
+    "authors": "Justin Wasserman, Ananye Agarwal, Rishabh Jangir, Girish Chowdhary, Deepak Pathak, Abhinav Gupta",
+    "openreview_id": "qoebyrnF36",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Implicit Grasp Diffusion: Bridging the Gap between Dense Prediction and Sampling-based Grasping",
+    "authors": "Pinhao Song, Pengteng Li, Renaud Detry",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "DexCatch: Learning to Catch Arbitrary Objects with Dexterous Hands",
+    "authors": "Fengbo Lan, Shengjie Wang, Yunzhe Zhang, Haotian Xu, Oluwatosin OluwaPelumi Oseni, Ziye Zhang, Yang Gao, Tao Zhang",
+    "openreview_id": "qUSa3F79am",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Sim-to-Real Transfer via 3D Feature Fields for Vision-and-Language Navigation",
+    "authors": "Zihan Wang, Xiangyang Li, Jiahao Yang, Yeqi Liu, Shuqiang Jiang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Differentiable Discrete Elastic Rods for Real-Time Modeling of Deformable Linear Objects",
+    "authors": "Yizhou Chen, Yiting Zhang, Zachary Brei, Tiancheng Zhang, Yuzhen Chen, Julie Wu, Ram Vasudevan",
+    "openreview_id": "pcPSGZFaCH",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Harmon: Whole-Body Motion Generation of Humanoid Robots from Language Descriptions",
+    "authors": "Zhenyu Jiang, Yuqi Xie, Jinhan Li, Ye Yuan, Yifeng Zhu, Yuke Zhu",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RoboEXP: Action-Conditioned Scene Graph via Interactive Exploration for Robotic Manipulation",
+    "authors": "Hanxiao Jiang, Binghao Huang, Ruihai Wu, Zhuoran Li, Shubham Garg, Hooshang Nayyeri, Shenlong Wang, Yunzhu Li",
+    "openreview_id": "pPhTsonbXq",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "FetchBench: A Simulation Benchmark for Robot Fetching",
+    "authors": "Beining Han, Meenal Parakh, Derek Geng, Jack A Defay, Gan Luyang, Jia Deng",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Structured Bayesian Meta-Learning for Data-Efficient Visual-Tactile Model Estimation",
+    "authors": "Shaoxiong Yao, Yifan Zhu, Kris Hauser",
+    "openreview_id": "p6Wq6TjjHH",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "An Open-Source Soft Robotic Platform for Autonomous Aerial Manipulation in the Wild",
+    "authors": "Erik Bauer, Marc Blöchlinger, Pascal Strauch, Arman Raayatsanati, Cavelti Curdin, Robert K. Katzschmann",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "JA-TN: Pick-and-Place Towel Shaping from Crumpled States based on TransporterNet with Joint-Probability Action Inference",
+    "authors": "Halid Abdulrahim Kadi, Kasim Terzić",
+    "openreview_id": "ovjxugn9Q2",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Lessons from Learning to Spin “Pens”",
+    "authors": "Jun Wang, Ying Yuan, Haichuan Che, Haozhi Qi, Yi Ma, Jitendra Malik, Xiaolong Wang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Autonomous Interactive Correction MLLM for Robust Robotic Manipulation",
+    "authors": "Chuyan Xiong, Chengyu Shen, Xiaoqi Li, Kaichen Zhou, Jiaming Liu, Ruiping Wang, Hao Dong",
+    "openreview_id": "oSU7M7MK6B",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Robotic Control via Embodied Chain-of-Thought Reasoning",
+    "authors": "Michał Zawalski, William Chen, Karl Pertsch, Oier Mees, Chelsea Finn, Sergey Levine",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "DextrAH-G: Pixels-to-Action Dexterous Arm-Hand Grasping with Geometric Fabrics",
+    "authors": "Tyler Ga Wei Lum, Martin Matak, Viktor Makoviychuk, Ankur Handa, Arthur Allshire, Tucker Hermans, Nathan D. Ratliff, Karl Van Wyk",
+    "openreview_id": "oL1WEZQal8",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SLR: Learning Quadruped Locomotion without Privileged Information",
+    "authors": "Shiyi Chen, Zeyu Wan, Shiyang Yan, Chun Zhang, Weiyi Zhang, Qiang Li, Debing Zhang, Fasih Ud Din Farrukh",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Granular Media Avalanche Behavior for Indirectly Manipulating Obstacles on a Granular Slope",
+    "authors": "Haodi Hu, Feifei Qian, Daniel Seita",
+    "openreview_id": "nmEt0ci8hi",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Task Success Prediction for Open-Vocabulary Manipulation Based on Multi-Level Aligned Representations",
+    "authors": "Miyu Goko, Motonari Kambara, Daichi Saito, Seitaro Otsuki, Komei Sugiura",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Leveraging Locality to Boost Sample Efficiency in Robotic Manipulation",
+    "authors": "Tong Zhang, Yingdong Hu, Jiacheng You, Yang Gao",
+    "openreview_id": "nVJm2RdPDu",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Progressive Multi-Modal Fusion for Robust 3D Object Detection",
+    "authors": "Rohit Mohan, Daniele Cattaneo, Florian Drews, Abhinav Valada",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Towards Open-World Grasping with Large Vision-Language Models",
+    "authors": "Georgios Tziafas, Hamidreza Kasaei",
+    "openreview_id": "nQslM6f7dW",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "LLARVA: Vision-Action Instruction Tuning Enhances Robot Learning",
+    "authors": "Dantong Niu, Yuvan Sharma, Giscard Biamby, Jerome Quenum, Yutong Bai, Baifeng Shi, Trevor Darrell, Roei Herzig",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "One Policy to Run Them All: an End-to-end Learning Approach to Multi-Embodiment Locomotion",
+    "authors": "Nico Bohlinger, Grzegorz Czechmanowski, Maciej Piotr Krupka, Piotr Kicki, Krzysztof Walas, Jan Peters, Davide Tateo",
+    "openreview_id": "ma7McOiCZY",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ScissorBot: Learning Generalizable Scissor Skill for Paper Cutting via Simulation, Imitation, and Sim2Real",
+    "authors": "Jiangran Lyu, Yuxing Chen, Tao Du, Feng Zhu, Huiquan Liu, Yizhou Wang, He Wang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "JointMotion: Joint Self-Supervision for Joint Motion Prediction",
+    "authors": "Royden Wagner, Omer Sahin Tas, Marvin Klemp, Carlos Fernandez",
+    "openreview_id": "lyhS75loxe",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Body Transformer: Leveraging Robot Embodiment for Policy Learning",
+    "authors": "Carmelo Sferrazza, Dun-Ming Huang, Fangchen Liu, Jongmin Lee, Pieter Abbeel",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Adaptive Language-Guided Abstraction from Contrastive Explanations",
+    "authors": "Andi Peng, Belinda Z. Li, Ilia Sucholutsky, Nishanth Kumar, Julie Shah, Jacob Andreas, Andreea Bobu",
+    "openreview_id": "lpjPft4RQT",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Adapting Humanoid Locomotion over Challenging Terrain via Two-Phase Training",
+    "authors": "Wenhao Cui, Shengtao Li, Huaxing Huang, Bangyu Qin, Tianchu Zhang, hanjincha hanjinchao, Liang Zheng, Ziyang Tang, Chenxu Hu, NING Yan, Jiahao Chen, Zheyuan Jiang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "TOP-Nav: Legged Navigation Integrating Terrain, Obstacle and Proprioception Estimation",
+    "authors": "Junli Ren, Yikai Liu, Yingru Dai, Junfeng Long, Guijin Wang",
+    "openreview_id": "lKGRPJFPCM",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RoboKoop: Efficient Control Conditioned Representations from Visual Input in Robotics using Koopman Operator",
+    "authors": "Hemant Kumawat, Biswadeep Chakraborty, Saibal Mukhopadhyay",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning a Distributed Hierarchical Locomotion Controller for Embodied Cooperation",
+    "authors": "Chuye Hong, Kangyao Huang, Huaping Liu",
+    "openreview_id": "kEZXeaMrkD",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Scaling Safe Multi-Agent Control for Signal Temporal Logic Specifications",
+    "authors": "Joe Eappen, Zikang Xiong, Dipam Patel, Aniket Bera, Suresh Jagannathan",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SHADOW: Leveraging Segmentation Masks for Cross-Embodiment Policy Transfer",
+    "authors": "Marion Lepert, Ria Doshi, Jeannette Bohg",
+    "openreview_id": "k4Nnxqcwt8",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Modeling Drivers’ Situational Awareness from Eye Gaze for Driving Assistance",
+    "authors": "Abhijat Biswas, Pranay Gupta, Shreeya Khurana, David Held, Henny Admoni",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ThinkGrasp: A Vision-Language System for Strategic Part Grasping in Clutter",
+    "authors": "Yaoyao Qian, Xupeng Zhu, Ondrej Biza, Shuo Jiang, Linfeng Zhao, Haojie Huang, Yu Qi, Robert Platt",
+    "openreview_id": "k0ogr4dnhG",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "LiDARGrid: Self-supervised 3D Opacity Grid from LiDAR for Scene Forecasting",
+    "authors": "Chuanyu Pan, Aolin Xu",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "CtRL-Sim: Reactive and Controllable Driving Agents with Offline Reinforcement Learning",
+    "authors": "Luke Rowe, Roger Girgis, Anthony Gosselin, Bruno Carrez, Florian Golemo, Felix Heide, Liam Paull, Christopher Pal",
+    "openreview_id": "jnubz7wB2w",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "T$^2$SQNet: A Recognition Model for Manipulating Partially Observed Transparent Tableware Objects",
+    "authors": "Young Hun Kim, Seungyeon Kim, Yonghyeon Lee, Frank C. Park",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Tokenize the World into Object-level Knowledge to Address Long-tail Events in Autonomous Driving",
+    "authors": "Thomas Tian, Boyi Li, Xinshuo Weng, Yuxiao Chen, Edward Schmerling, Yue Wang, Boris Ivanovic, Marco Pavone",
+    "openreview_id": "jart4nhCQr",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "A Planar-Symmetric SO(3) Representation for Learning Grasp Detection",
+    "authors": "Tianyi Ko, Takuya Ikeda, Hiroya Sato, Koichi Nishiwaki",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "MBC: Multi-Brain Collaborative Control for Quadruped Robots",
+    "authors": "Hang Liu, Yi Cheng, Rankun Li, Xiaowen Hu, Linqi Ye, Houde Liu",
+    "openreview_id": "jPkOFAiOzf",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+    "authors": "Xuanlin Li, Kyle Hsu, Jiayuan Gu, Oier Mees, Karl Pertsch, Homer Rich Walke, Chuyuan Fu, Ishikaa Lunawat, Isabel Sieh, Sean Kirmani, Sergey Levine, Jiajun Wu, Chelsea Finn, Hao Su, Quan Vuong, Ted Xiao",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "TidyBot++: An Open-Source Holonomic Mobile Manipulator for Robot Learning",
+    "authors": "Jimmy Wu, William Chong, Robert Holmberg, Aaditya Prasad, Yihuai Gao, Oussama Khatib, Shuran Song, Szymon Rusinkiewicz, Jeannette Bohg",
+    "openreview_id": "itKJ5uu1gW",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Hint-AD: Holistically Aligned Interpretability in End-to-End Autonomous Driving",
+    "authors": "Kairui Ding, Boyuan Chen, Yuchen Su, Huan-ang Gao, Bu Jin, Chonghao Sima, Xiaohui Li, Wuqiang Zhang, Paul Barsch, Hongyang Li, Hao Zhao",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Transferable Tactile Transformers for Representation Learning Across Diverse Sensors and Tasks",
+    "authors": "Jialiang Zhao, Yuxiang Ma, Lirui Wang, Edward Adelson",
+    "openreview_id": "iZF0FRPgfq",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "CoViS-Net: A Cooperative Visual Spatial Foundation Model for Multi-Robot Applications",
+    "authors": "Jan Blumenkamp, Steven Morad, Jennifer Gielis, Amanda Prorok",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Reasoning Grasping via Multimodal Large Language Model",
+    "authors": "Shiyu Jin, JINXUAN XU, Yutian Lei, Liangjun Zhang",
+    "openreview_id": "hV97HJm7Ag",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Object-Centric Dexterous Manipulation from Human Motion Data",
+    "authors": "Yuanpei Chen, Chen Wang, Yaodong Yang, Karen Liu",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "KOI: Accelerating Online Imitation Learning via Hybrid Key-state Guidance",
+    "authors": "Jingxian Lu, Wenke Xia, Dong Wang, Zhigang Wang, Bin Zhao, Di Hu, Xuelong Li",
+    "openreview_id": "gvdXE7ikHI",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Mobility VLA: Multimodal Instruction Navigation with Long-Context VLMs and Topological Graphs",
+    "authors": "Zhuo Xu, Hao-Tien Lewis Chiang, Zipeng Fu, Mithun George Jacob, Tingnan Zhang, Tsang-Wei Edward Lee, Wenhao Yu, Connor Schenck, David Rendleman, Dhruv Shah, Fei Xia, Jasmine Hsu, Jonathan Hoech, Pete Florence, Sean Kirmani, Sumeet Singh, Vikas Sindhwani, Carolina Parada, Chelsea Finn, Peng Xu, Sergey Levine, Jie Tan",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "MaIL: Improving Imitation Learning with Selective State Space Models",
+    "authors": "Xiaogang Jia, Qian Wang, Atalay Donat, Bowen Xing, Ge Li, Hongyi Zhou, Onur Celik, Denis Blessing, Rudolf Lioutikov, Gerhard Neumann",
+    "openreview_id": "gqFIybpsLX",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Multi-Strategy Deployment-Time Learning and Adaptation for Navigation under Uncertainty",
+    "authors": "Abhishek Paudel, Xuesu Xiao, Gregory J. Stein",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ANAVI: Audio Noise Awareness using Visual of Indoor environments for NAVIgation",
+    "authors": "Vidhi Jain, Rishi Veerapaneni, Yonatan Bisk",
+    "openreview_id": "gqCQxObVz2",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Dreamitate: Real-World Visuomotor Policy Learning via Video Generation",
+    "authors": "Junbang Liang, Ruoshi Liu, Ege Ozguroglu, Sruthi Sudhakar, Achal Dave, Pavel Tokmakov, Shuran Song, Carl Vondrick",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "VLM-Grounder: A VLM Agent for Zero-Shot 3D Visual Grounding",
+    "authors": "Runsen Xu, Zhiwei Huang, Tai Wang, Yilun Chen, Jiangmiao Pang, Dahua Lin",
+    "openreview_id": "fs7ia3FqUM",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Detect Everything with Few Examples",
+    "authors": "Xinyu Zhang, Yuhan Liu, Yuting Wang, Abdeslam Boularias",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RoboPoint: A Vision-Language Model for Spatial Affordance Prediction in Robotics",
+    "authors": "Wentao Yuan, Jiafei Duan, Valts Blukis, Wilbert Pumacay, Ranjay Krishna, Adithyavairavan Murali, Arsalan Mousavian, Dieter Fox",
+    "openreview_id": "fR1rCXjCQX",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Action Space Design in Reinforcement Learning for Robot Motor Skills",
+    "authors": "Julian Eßer, Gabriel B. Margolis, Oliver Urbann, Sören Kerner, Pulkit Agrawal",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Teaching Robots with Show and Tell: Using Foundation Models to Synthesize Robot Policies from Language and Visual Demonstration",
+    "authors": "Michael Murray, Abhishek Gupta, Maya Cakmak",
+    "openreview_id": "fDRO4NHEwZ",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Not All Errors Are Made Equal: A Regret Metric for Detecting System-level Trajectory Prediction Failures",
+    "authors": "Kensuke Nakamura, Thomas Tian, Andrea Bajcsy",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Mobile ALOHA: Learning Bimanual Mobile Manipulation using Low-Cost Whole-Body Teleoperation",
+    "authors": "Zipeng Fu, Tony Z. Zhao, Chelsea Finn",
+    "openreview_id": "fCDOfpTCzZ",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "FlowRetrieval: Flow-Guided Data Retrieval for Few-Shot Imitation Learning",
+    "authors": "Li-Heng Lin, Yuchen Cui, Amber Xie, Tianyu Hua, Dorsa Sadigh",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Event3DGS: Event-Based 3D Gaussian Splatting for High-Speed Robot Egomotion",
+    "authors": "Tianyi Xiong, Jiayi Wu, Botao He, Cornelia Fermuller, Yiannis Aloimonos, Heng Huang, Christopher Metzler",
+    "openreview_id": "evCXwlCMIi",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "TaMMa: Target-driven Multi-subscene Mobile Manipulation",
+    "authors": "Jiawei Hou, Tianyu Wang, Tongying Pan, Shouyan Wang, Xiangyang Xue, Yanwei Fu",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "What Matters in Range View 3D Object Detection",
+    "authors": "Benjamin Wilson, Nicholas Autio Mitchell, Jhony Kaesemodel Pontes, James Hays",
+    "openreview_id": "eeoX7tCoK2",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Scaling Robot Policy Learning via Zero-Shot Labeling with Foundation Models",
+    "authors": "Nils Blank, Moritz Reuss, Marcel Rühle, Ömer Erdinç Yağmurlu, Fabian Wenzel, Oier Mees, Rudolf Lioutikov",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ViPER: Visibility-based Pursuit-Evasion via Reinforcement Learning",
+    "authors": "Yizhuo Wang, Yuhong Cao, Jimmy Chiun, Subhadeep Koley, Mandy Pham, Guillaume Adrien Sartoretti",
+    "openreview_id": "edP2dmingV",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "BiGym: A Demo-Driven Mobile Bi-Manual Manipulation Benchmark",
+    "authors": "Nikita Chernyadev, Nicholas Backshall, Xiao Ma, Yunfan Lu, Younggyo Seo, Stephen James",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Visual Manipulation with Legs",
+    "authors": "Xialin He, Chengjing Yuan, Wenxuan Zhou, Ruihan Yang, David Held, Xiaolong Wang",
+    "openreview_id": "eU5E0oTtpS",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Long-Horizon Action Dependencies in Sampling-Based Bilevel Planning",
+    "authors": "Bartłomiej Cieślar, Leslie Pack Kaelbling, Tomás Lozano-Pérez, Jorge Mendez-Mendez",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Context-Aware Replanning with Pre-Explored Semantic Map for Object Navigation",
+    "authors": "Po-Chen Ko, Hung-Ting Su, CY Chen, Jia-Fong Yeh, Min Sun, Winston H. Hsu",
+    "openreview_id": "eTRncsYYdv",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SoloParkour: Constrained Reinforcement Learning for Visual Locomotion from Privileged Experience",
+    "authors": "Elliot Chane-Sane, Joseph Amigo, Thomas Flayols, Ludovic Righetti, Nicolas Mansard",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Multi-Task Interactive Robot Fleet Learning with Visual World Models",
+    "authors": "Huihan Liu, Yu Zhang, Vaarij Betala, Evan Zhang, James Liu, Crystal Ding, Yuke Zhu",
+    "openreview_id": "eJHy0AF5TO",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Enhancing Visual Domain Robustness in Behaviour Cloning via Saliency-Guided Augmentation",
+    "authors": "Zheyu Zhuang, RUIYU WANG, Nils Ingelhag, Ville Kyrki, Danica Kragic",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "SonicSense: Object Perception from In-Hand Acoustic Vibration",
+    "authors": "Jiaxun Liu, Boyuan Chen",
+    "openreview_id": "deywgeWmL5",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "VoxAct-B: Voxel-Based Acting and Stabilizing Policy for Bimanual Manipulation",
+    "authors": "I-Chun Arthur Liu, Sicheng He, Daniel Seita, Gaurav S. Sukhatme",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Neural Inverse Source Problem",
+    "authors": "Youngsun Wi, Jayjun Lee, Miquel Oller, Nima Fazeli",
+    "openreview_id": "dXSGw7Cy55",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "DiffusionSeeder: Seeding Motion Optimization with Diffusion for Rapid Motion Planning",
+    "authors": "Huang Huang, Balakumar Sundaralingam, Arsalan Mousavian, Adithyavairavan Murali, Ken Goldberg, Dieter Fox",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ResPilot: Teleoperated Finger Gaiting via Gaussian Process Residual Learning",
+    "authors": "Patrick Naughton, Jinda Cui, Karankumar Patel, Soshi Iba",
+    "openreview_id": "dUo6j3YURS",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning to Look: Seeking Information for Decision Making via Policy Factorization",
+    "authors": "Shivin Dass, Jiaheng Hu, Ben Abbatematteo, Peter Stone, Roberto Martín-Martín",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Dynamics-Guided Diffusion Model for Sensor-less Robot Manipulator Design",
+    "authors": "Xiaomeng Xu, Huy Ha, Shuran Song",
+    "openreview_id": "cvVEkS5yij",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Simple Masked Training Strategies Yield Control Policies That Are Robust to Sensor Failure",
+    "authors": "Skand Skand, Bikram Pandit, Chanho Kim, Li Fuxin, Stefan Lee",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Velociraptor: Leveraging Visual Foundation Models for Label-Free, Risk-Aware Off-Road Navigation",
+    "authors": "Samuel Triest, Matthew Sivaprakasam, Shubhra Aich, David Fan, Wenshan Wang, Sebastian Scherer",
+    "openreview_id": "cvUXoou8iz",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Neural Attention Field: Emerging Point Relevance in 3D Scenes for One-Shot Dexterous Grasping",
+    "authors": "Qianxu Wang, Congyue Deng, Tyler Ga Wei Lum, Yuanpei Chen, Yaodong Yang, Jeannette Bohg, Yixin Zhu, Leonidas Guibas",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "KOROL: Learning Visualizable Object Feature with Koopman Operator Rollout for Manipulation",
+    "authors": "Hongyi Chen, ABULIKEMU ABUDUWEILI, Aviral Agrawal, Yunhai Han, Harish Ravichandar, Changliu Liu, Jeffrey Ichnowski",
+    "openreview_id": "cvAIaS6V2I",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "What Makes Pre-Trained Visual Representations Successful for Robust Manipulation?",
+    "authors": "Kaylee Burns, Zach Witzel, Jubayer Ibn Hamid, Tianhe Yu, Chelsea Finn, Karol Hausman",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Leveraging Mutual Information for Asymmetric Learning under Partial Observability",
+    "authors": "Hai Huu Nguyen, Long Dinh Van The, Christopher Amato, Robert Platt",
+    "openreview_id": "cq2uB30uBM",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation",
+    "authors": "Wenlong Huang, Chen Wang, Yunzhu Li, Ruohan Zhang, Li Fei-Fei",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Fleet Supervisor Allocation: A Submodular Maximization Approach",
+    "authors": "Oguzhan Akcin, Ahmet Ege Tanriverdi, Kaan Kale, Sandeep P. Chinchali",
+    "openreview_id": "cocHfT7CEs",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Generalized Animal Imitator: Agile Locomotion with Versatile Motion Prior",
+    "authors": "Ruihan Yang, Zhuoqun Chen, Jianhan Ma, Chongyi Zheng, Yiyu Chen, Quan Nguyen, Xiaolong Wang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Contrastive Imitation Learning for Language-guided Multi-Task Robotic Manipulation",
+    "authors": "Teli Ma, Jiaming Zhou, Zifan Wang, Ronghe Qiu, Junwei Liang",
+    "openreview_id": "clqzoCrulY",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Handling Long-Term Safety and Uncertainty in Safe Reinforcement Learning",
+    "authors": "Jonas Günster, Puze Liu, Jan Peters, Davide Tateo",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "DriveVLM: The Convergence of Autonomous Driving and Large Vision-Language Models",
+    "authors": "Xiaoyu Tian, Junru Gu, Bailin Li, Yicheng Liu, Yang Wang, Zhiyong Zhao, Kun Zhan, Peng Jia, XianPeng Lang, Hang Zhao",
+    "openreview_id": "cNI0ZkK1yC",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "AnyRotate: Gravity-Invariant In-Hand Object Rotation with Sim-to-Real Touch",
+    "authors": "Max Yang, chenghua lu, Alex Church, Yijiong Lin, Christopher J. Ford, Haoran Li, Efi Psomopoulou, David A.W. Barton, Nathan F. Lepora",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Splat-MOVER: Multi-Stage, Open-Vocabulary Robotic Manipulation via Editable Gaussian Splatting",
+    "authors": "Olaolu Shorinwa, Johnathan Tucker, Aliyah Smith, Aiden Swann, Timothy Chen, Roya Firoozi, Monroe David Kennedy, Mac Schwager",
+    "openreview_id": "cGswIOxHcN",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Safe Bayesian Optimization for the Control of High-Dimensional Embodied Systems",
+    "authors": "Yunyue Wei, Zeji Yi, Hongda Li, Saraswati Soedarmadji, Yanan Sui",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Performance-oriented Control Barrier Functions Under Complex Safety Constraints and Limited Actuation",
+    "authors": "Lakshmideepakreddy Manda, Shaoru Chen, Mahyar Fazlyab",
+    "openreview_id": "cDXnnOhNrF",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Autonomous Improvement of Instruction Following Skills via Foundation Models",
+    "authors": "Zhiyuan Zhou, Pranav Atreya, Abraham Lee, Homer Rich Walke, Oier Mees, Sergey Levine",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Monocular Event-Based Vision for Obstacle Avoidance with a Quadrotor",
+    "authors": "Anish Bhattacharya, Marco Cannici, Nishanth Rao, Yuezhan Tao, Vijay Kumar, Nikolai Matni, Davide Scaramuzza",
+    "openreview_id": "bt0PX0e4rE",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "MimicTouch: Leveraging Multi-modal Human Tactile Demonstrations for Contact-rich Manipulation",
+    "authors": "Kelin Yu, Yunhai Han, Qixian Wang, Vaibhav Saxena, Danfei Xu, Ye Zhao",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "GenDP: 3D Semantic Fields for Category-Level Generalizable Diffusion Policy",
+    "authors": "Yixuan Wang, Guang Yin, Binghao Huang, Tarik Kelestemur, Jiuguang Wang, Yunzhu Li",
+    "openreview_id": "bk28WlkqZn",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "UBSoft: A Simulation Platform for Robotic Skill Learning in Unbounded Soft Environments",
+    "authors": "Chunru Lin, Jugang Fan, Yian Wang, Zeyuan Yang, Zhehuan Chen, Lixing Fang, Tsun-Hsuan Wang, Zhou Xian, Chuang Gan",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "ACE: A Cross-platform and visual-Exoskeletons System for Low-Cost Dexterous Teleoperation",
+    "authors": "Shiqi Yang, Minghuan Liu, Yuzhe Qin, Runyu Ding, Jialong Li, Xuxin Cheng, Ruihan Yang, Sha Yi, Xiaolong Wang",
+    "openreview_id": "bftFwjSJxk",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Automated Creation of Digital Cousins for Robust Policy Learning",
+    "authors": "Tianyuan Dai, Josiah Wong, Yunfan Jiang, Chen Wang, Cem Gokmen, Ruohan Zhang, Jiajun Wu, Li Fei-Fei",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "D$^3$RoMa: Disparity Diffusion-based Depth Sensing for Material-Agnostic Robotic Manipulation",
+    "authors": "Songlin Wei, Haoran Geng, Jiayi Chen, Congyue Deng, Cui Wenbo, Chengyang Zhao, Xiaomeng Fang, Leonidas Guibas, He Wang",
+    "openreview_id": "adf3pO9baG",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Distribution Discrepancy and Feature Heterogeneity for Active 3D Object Detection",
+    "authors": "Huang-Yu Chen, Jia-Fong Yeh, Jiawe Jiawei, Pin-Hsuan Peng, Winston H. Hsu",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Online Transfer and Adaptation of Tactile Skill: A Teleoperation Framework",
+    "authors": "Xiao Chen, Tianle Ni, Kübra Karacan, Hamid Sadeghian, Sami Haddadin",
+    "openreview_id": "aaY5fVFMVf",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance",
+    "authors": "Mitsuhiko Nakamoto, Oier Mees, Aviral Kumar, Sergey Levine",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "In-Flight Attitude Control of a Quadruped using Deep Reinforcement Learning",
+    "authors": "Tarek El-Agroudi, Finn Gross Maurer, Jørgen Anker Olsen, Kostas Alexis",
+    "openreview_id": "ZdgaF8fOc0",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "GenSim2: Scaling Robot Data Generation with Multi-modal and Reasoning LLMs",
+    "authors": "Pu Hua, Minghuan Liu, Annabella Macaluso, Yunfeng Lin, Weinan Zhang, Huazhe Xu, Lirui Wang",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "EquiGraspFlow: SE(3)-Equivariant 6-DoF Grasp Pose Generative Flows",
+    "authors": "Byeongdo Lim, Jongmin Kim, Jihwan Kim, Yonghyeon Lee, Frank C. Park",
+    "openreview_id": "ZMnD6QZAE6",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Promptable Closed-loop Traffic Simulation",
+    "authors": "Shuhan Tan, Boris Ivanovic, Yuxiao Chen, Boyi Li, Xinshuo Weng, Yulong Cao, Philipp Kraehenbuehl, Marco Pavone",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "DexGraspNet 2.0: Learning Generative Dexterous Grasping in Large-scale Synthetic Cluttered Scenes",
+    "authors": "Jialiang Zhang, Haoran Liu, Danshi Li, XinQiang Yu, Haoran Geng, Yufei Ding, Jiayi Chen, He Wang",
+    "openreview_id": "Yw5QGNBkEN",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Differentiable Tensegrity Dynamics using Graph Neural Networks",
+    "authors": "Nelson Chen, Kun Wang, William R. Johson III, Rebecca Kramer-Bottiglio, Kostas Bekris, Mridul Aanjaneya",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "IMAGINATION POLICY: Using Generative Point Cloud Models for Learning Manipulation Policies",
+    "authors": "Haojie Huang, Karl Schmeckpeper, Dian Wang, Ondrej Biza, Yaoyao Qian, Haotian Liu, Mingxi Jia, Robert Platt, Robin Walters",
+    "openreview_id": "Yce2jeILGt",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Bimanual Dexterity for Complex Tasks",
+    "authors": "Kenneth Shaw, Yulong Li, Jiahui Yang, Mohan Kumar Srirama, Ray Liu, Haoyu Xiong, Russell Mendonca, Deepak Pathak",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "RP1M: A Large-Scale Motion Dataset for Piano Playing with Bi-Manual Dexterous Robot Hands",
+    "authors": "Yi Zhao, Le Chen, Jan Schneider, Quankai Gao, Juho Kannala, Bernhard Schölkopf, Joni Pajarinen, Dieter Büchler",
+    "openreview_id": "YOFrRTDC6d",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Continuously Improving Mobile Manipulation with Autonomous Real-World RL",
+    "authors": "Russell Mendonca, Emmanuel Panov, Bernadette Bucher, Jiuguang Wang, Deepak Pathak",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Twisting Lids Off with Two Hands",
+    "authors": "Toru Lin, Zhao-Heng Yin, Haozhi Qi, Pieter Abbeel, Jitendra Malik",
+    "openreview_id": "XrxLGzF0lJ",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "PointPatchRL - Masked Reconstruction Improves Reinforcement Learning on Point Clouds",
+    "authors": "Balazs Gyenes, Nikolai Franke, Philipp Becker, Gerhard Neumann",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "UMI-on-Legs: Making Manipulation Policies Mobile with Manipulation-Centric Whole-body Controllers",
+    "authors": "Huy Ha, Yihuai Gao, Zipeng Fu, Jie Tan, Shuran Song",
+    "openreview_id": "X3OfR3axX4",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "FlowBotHD: History-Aware Diffuser Handling Ambiguities in Articulated Objects Manipulation",
+    "authors": "Yishu Li, Wen Hui Leng, Yiming Fang, Ben Eisner, David Held",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Accelerating Visual Sparse-Reward Learning with Latent Nearest-Demonstration-Guided Explorations",
+    "authors": "Ruihan Zhao, ufuk topcu, Sandeep P. Chinchali, Mariano Phielipp",
+    "openreview_id": "WnSl42M9Z4",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Transparent Reward Models via Unsupervised Feature Selection",
+    "authors": "Daulet Baimukashev, Gokhan Alcan, Kevin Sebastian Luck, Ville Kyrki",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Manipulate-Anything: Automating Real-World Robots using Vision-Language Models",
+    "authors": "Jiafei Duan, Wentao Yuan, Wilbert Pumacay, Yi Ru Wang, Kiana Ehsani, Dieter Fox, Ranjay Krishna",
+    "openreview_id": "WmWbswjTsi",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Genetic Algorithm for Curriculum Design in Multi-Agent Reinforcement Learning",
+    "authors": "Yeeho Song, Jeff Schneider",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Multi-agent Reinforcement Learning with Hybrid Action Space for Free Gait Motion Planning of Hexapod Robots",
+    "authors": "Huiqiao Fu, Kaiqiang Tang, Peng Li, Guizhou Deng, Chunlin Chen",
+    "openreview_id": "WjDR48cL3O",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Trajectory Improvement and Reward Learning from Comparative Language Feedback",
+    "authors": "Zhaojing Yang, Miru Jun, Jeremy Tien, Stuart Russell, Anca Dragan, Erdem Biyik",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Get a Grip: Multi-Finger Grasp Evaluation at Scale Enables Robust Sim-to-Real Transfer",
+    "authors": "Tyler Ga Wei Lum, Albert H. Li, Preston Culbertson, Krishnan Srinivasan, Aaron Ames, Mac Schwager, Jeannette Bohg",
+    "openreview_id": "WLOTZHmmO6",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Learning Robotic Locomotion Affordances and Photorealistic Simulators from Human-Captured Data",
+    "authors": "Alejandro Escontrela, Justin Kerr, Kyle Stachowicz, Pieter Abbeel",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "EscIRL: Evolving Self-Contrastive IRL for Trajectory Prediction in Autonomous Driving",
+    "authors": "Siyue Wang, Zhaorun Chen, Zhuokai Zhao, Chaoli Mao, Yiyang Zhou, Jiayu He, Albert Sibo Hu",
+    "openreview_id": "VoC3wF6fbh",
+    "venue": "CoRL 2025",
+    "year": 2025
+  },
+  {
+    "title": "Provably Safe Online Multi-Agent Navigation in Unknown Environments",
+    "authors": "Zhan Gao, Guang Yang, Jasmine Bayrooti, Amanda Prorok",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025
+  }
+]

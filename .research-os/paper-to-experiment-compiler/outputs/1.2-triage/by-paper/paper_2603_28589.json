@@ -1,0 +1,40 @@
+{
+  "paper_id": "2603.28589",
+  "title": "Towards a Medical AI Scientist",
+  "arxiv_id": "2603.28589",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "method_snapshot": {
+    "core_problem": "Existing AI Scientists are domain-agnostic, limiting their applicability to clinical medicine which requires grounding in medical evidence with specialized data modalities.",
+    "problem_solved": "First autonomous research framework tailored to clinical medicine with evidence-grounded ideation and manuscript drafting.",
+    "importance": "Shows domain-specific AI Scientist architecture; includes a 'paper-based reproduction' mode relevant to our project.",
+    "method_overview": "Medical AI Scientist operates in 3 modes: paper-based reproduction, literature-inspired innovation, task-driven exploration. Uses clinician-engineer co-reasoning, structured medical compositional conventions for drafting.",
+    "key_components": [
+      {
+        "name": "Paper-Based Reproduction Mode",
+        "function": "Reproduces published medical research papers automatically",
+        "coordination": "Lowest autonomy mode; basis for higher modes"
+      },
+      {
+        "name": "Clinician-Engineer Co-Reasoning",
+        "function": "Transforms literature into actionable clinical evidence",
+        "coordination": "Improves traceability and clinical grounding of generated research"
+      }
+    ],
+    "innovations": {
+      "method": "First domain-specific AI Scientist with multi-tier autonomy levels",
+      "system": "Paper-based reproduction as a distinct operational mode within larger system"
+    },
+    "core_difference_vs_sota": "Domain-specific (clinical medicine) vs generic AI Scientist; includes paper reproduction as explicit mode.",
+    "experiment_takeaway": "Tested on 171 cases, 19 clinical tasks, 6 modalities; manuscripts approach MICCAI quality.",
+    "limitations_and_future_work": "Medical domain specific; reproduction mode likely not the focus but contextual.",
+    "one_line_summary": "Medical AI Scientist is the first domain-specific autonomous research system with a built-in paper reproduction mode."
+  }
+}

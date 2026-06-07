@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "paper_id": "paper_arxiv_2605_30834",
+  "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "one_line_reason": "Directly targets localized VLA runtime failure signals, which maps almost exactly to Schema-grounded Ego Critic failure detection and critique generation.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1,
+    "total": 4
+  },
+  "method_snapshot": {
+    "core_problem": "VLA execution failures are often trajectory-local rather than episode-global, but existing monitors smear failure labels over all timesteps or require expensive action resampling/external models.",
+    "problem_solved": "Discover localized failure signals inside trajectories for runtime monitoring of VLA models.",
+    "importance": "Self-Coached VLA needs a critic that turns ego execution traces into step-level failure_mode, reward, and critique. This paper is one of the closest matches to the critic/monitoring part of the project.",
+    "method_overview": "The paper appears to formulate VLA runtime monitoring as discovering hidden/localized failure evidence inside action-observation trajectories, rather than treating a whole failed episode as uniformly negative. This is directly reusable for separating failed step evidence from successful substeps in critique-conditioned replay.",
+    "key_components": [
+      {
+        "name": "localized failure-signal discovery",
+        "function": "identifies failure-relevant segments/timesteps",
+        "coordination": "feeds runtime monitor and replay filtering"
+      },
+      {
+        "name": "VLA runtime monitor",
+        "function": "predicts impending/current execution failure",
+        "coordination": "can become Ego Critic failure detector"
+      },
+      {
+        "name": "trajectory-level to timestep-level attribution",
+        "function": "avoids smearing failure labels over all timesteps",
+        "coordination": "supports clean hindsight replay labels"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Likely trains a failure monitor/attributor from weak trajectory labels; PDF deep read needed for exact objective."
+    },
+    "innovations": {
+      "method": "Localizes hidden failure signals in VLA trajectories.",
+      "theory": "No theory claim visible from metadata.",
+      "system": "Runtime monitoring module for VLA deployment.",
+      "experiment": "Likely evaluates on VLA manipulation failures; needs deep read."
+    },
+    "core_difference_vs_sota": "Moves beyond episode-level failure labels or external-model checks toward localized failure attribution inside VLA trajectories.",
+    "experiment_takeaway": "Metadata suggests strong practical relevance; verify benchmarks and false-positive behavior in deep read.",
+    "limitations_and_future_work": "May detect failures without producing natural-language corrective critique; needs mapping to closed failure taxonomy and reward calibration.",
+    "one_line_summary": "A strong critic-side paper for extracting localized VLA failure evidence from execution trajectories."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

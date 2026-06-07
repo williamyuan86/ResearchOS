@@ -1,0 +1,190 @@
+Results for "causal structural intervention language robot manipulation"
+
+  Non-Stationary Structural Causal Bandits
+Yeahoon Kwon, Yesong Choe, Soungmin Park, Neil Dhir, Sanghack Lee
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+Non-Stationary Structural Causal Bandits
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  Structural Causal Bandits under Markov Equivalence
+Min Woo Park, Andy Arditi, Elias Bareinboim, Sanghack Lee
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+Structural Causal Bandits under Markov Equivalence
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  Robust Egocentric Referring Video Object Segmentation via Dual-Modal Causal Intervention
+Haijing Liu, Zhiyuan Song, Hefeng Wu, Tao Pu, Keze Wang, Liang Lin
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+Robust Egocentric Referring Video Object Segmentation via Dual-Modal Causal Intervention
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  Causality Meets the Table: Debiasing LLMs for Faithful TableQA via Front-Door Intervention
+Zhen Yang, Ziwei Du, Minghan Zhang, Wei Du, Jie Chen, Fulan Qian, Shu Zhao
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+Causality Meets the Table: Debiasing LLMs for Faithful TableQA via Front-Door Intervention
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  Exponential objects in causal inference
+Universal Causal Inference in a Topos
+NeurIPS 2025 Conference Submission17909 Authors
+04 Aug 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission17909 Official CommentReaders:  Everyone
+
+Exponential objects in causal inference
+
+  04 Aug 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission17909 Official Comment
+  Readers:  Everyone
+  Faster Generic Identification in Tree-Shaped Structural Causal Models
+Yasmine Briefs, Markus Bläser
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+Faster Generic Identification in Tree-Shaped Structural Causal Models
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  Official Comment by Authors
+Non-Stationary Structural Causal Bandits
+NeurIPS 2025 Conference Submission27658 Authors
+07 Aug 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission27658 Official CommentReaders:  Everyone
+
+Official Comment by Authors
+
+  07 Aug 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission27658 Official Comment
+  Readers:  Everyone
+  Paper Decision
+Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in Robotics
+NeurIPS 2025 Conference Program Chairs
+17 Sept 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission27919 DecisionReaders:  Everyone
+
+Paper Decision
+
+  17 Sept 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission27919 Decision
+  Readers:  Everyone
+  Official Comment by Authors
+Non-Stationary Structural Causal Bandits
+NeurIPS 2025 Conference Submission27658 Authors
+06 Aug 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission27658 Official CommentReaders:  Everyone
+
+Official Comment by Authors
+
+  06 Aug 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission27658 Official Comment
+  Readers:  Everyone
+  Motivation and Comparison with Context-Dependent Causal Discovery
+Curious Causality-Seeking Agents in Open-ended Worlds
+NeurIPS 2025 Conference Submission20694 Authors
+05 Aug 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission20694 Official CommentReaders:  Everyone
+
+Motivation and Comparison with Context-Dependent Causal Discovery
+
+  05 Aug 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission20694 Official Comment
+  Readers:  Everyone
+  Paper Decision
+Causally Reliable Concept Bottleneck Models
+NeurIPS 2025 Conference Program Chairs
+17 Sept 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission23581 DecisionReaders:  Everyone
+
+Paper Decision
+
+  17 Sept 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission23581 Decision
+  Readers:  Everyone
+  Compliant Residual DAgger: Improving Real-World Contact-Rich Manipulation with Human Corrections
+Xiaomeng Xu, Yifan Hou, Zeyi Liu, Shuran Song
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+Compliant Residual DAgger: Improving Real-World Contact-Rich Manipulation with Human Corrections
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  UniDomain: Pretraining a Unified PDDL Domain from Real-World Demonstrations for Generalizable Robot Task Planning
+Haoming Ye, Yunxiao Xiao, Cewu Lu, Panpan Cai
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+UniDomain: Pretraining a Unified PDDL Domain from Real-World Demonstrations for Generalizable Robot Task Planning
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning
+Anjie Liu, Jianhong Wang, Samuel Kaski, Jun Wang, Mengyue Yang
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  DexGarmentLab: Dexterous Garment Manipulation Environment with Generalizable Policy
+Yuran Wang, Ruihai Wu, Yue Chen, Jiarui Wang, Jiaqi Liang, Ziyu Zhu, Haoran Geng, Jitendra Malik, Pieter Abbeel, Hao Dong
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 spotlightReaders:  Everyone
+
+DexGarmentLab: Dexterous Garment Manipulation Environment with Generalizable Policy
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 spotlight
+  Readers:  Everyone
+  VideoVLA: Video Generators Can Be Generalizable Robot Manipulators
+Yichao Shen, Fangyun Wei, Zhiying Du, Yaobo Liang, Yan Lu, Jiaolong Yang, Nanning Zheng, Baining Guo
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+VideoVLA: Video Generators Can Be Generalizable Robot Manipulators
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  Estimating Interventional Distributions with Uncertain Causal Graphs through Meta-Learning
+Anish Dhir, Cristiana Diaconu, Valentinian Mihai Lungu, James Requeima, Richard E. Turner, Mark van der Wilk
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+Estimating Interventional Distributions with Uncertain Causal Graphs through Meta-Learning
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  When Causal Dynamics Matter: Adapting Causal Strategies through Meta-Aware Interventions
+Moritz Willig, Tim Tobiasch, Devendra Singh Dhami, Kristian Kersting
+Published: 19 Sept 2025, Last Modified: 21 Apr 2026NeurIPS 2025 posterReaders:  Everyone
+
+When Causal Dynamics Matter: Adapting Causal Strategies through Meta-Aware Interventions
+
+  Published: 19 Sept 2025, Last Modified: 21 Apr 2026
+  NeurIPS 2025 poster
+  Readers:  Everyone
+  Official Review of Submission27658 by Reviewer EXe2
+Non-Stationary Structural Causal Bandits
+NeurIPS 2025 Conference Submission27658 Reviewer EXe2
+04 Jul 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission27658 Official ReviewReaders:  Everyone
+
+Official Review of Submission27658 by Reviewer EXe2
+
+  04 Jul 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission27658 Official Review
+  Readers:  Everyone
+  Official Comment by Authors
+CVGL: Causal Learning and Geometric Topology
+NeurIPS 2025 Conference Submission29010 Authors
+09 Aug 2025 (modified: 29 Oct 2025)NeurIPS 2025 Conference Submission29010 Official CommentReaders:  Everyone
+
+Official Comment by Authors
+
+  09 Aug 2025 (modified: 29 Oct 2025)
+  NeurIPS 2025 Conference Submission29010 Official Comment
+  Readers:  Everyone

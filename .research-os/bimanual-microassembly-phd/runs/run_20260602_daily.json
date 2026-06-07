@@ -1,0 +1,22 @@
+{
+  "run_id": "run_20260602_daily",
+  "project": "bimanual-microassembly-phd",
+  "created": "2026-06-02T06:00:00+08:00",
+  "steps_completed": [
+    "paper-discovery",
+    "paper-triage",
+    "knowledge-graph-builder",
+    "filter_known_papers.py"
+  ],
+  "search_log": "/home/wyuan/.openclaw/workspace/.research-memory/searches/2026-06-02/search_20260602_bimanual_daily.csv",
+  "project_search_log": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/searches/search_20260602_bimanual_daily.csv",
+  "filter_input": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/daily/2026-06-02/filter-input.json",
+  "filter_result": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/daily/2026-06-02/filter-result.json",
+  "kg_json": "/home/wyuan/.openclaw/workspace/.research-os/bimanual-microassembly-phd/outputs/knowledge-graph/global-graph.json",
+  "kg_export": "/home/wyuan/.openclaw/workspace/.research-memory/graphs/exports/bimanual-microassembly-phd-graph-20260602.json",
+  "new_assets": [
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2503_02881.json",
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2502_20382.json",
+    "/home/wyuan/.openclaw/workspace/.research-memory/papers/by-id/paper_arxiv_2410_24164.json"
+  ]
+}

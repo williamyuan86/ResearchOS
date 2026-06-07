@@ -1,0 +1,192 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "timestamp": "2026-04-14T06:00:00+08:00",
+  "pipeline_stage": "1.1-discovery",
+  "status": "completed",
+  "discovery_summary": {
+    "total_discovered": 30,
+    "new_candidates": 14,
+    "source_breakdown": {
+      "arXiv_keyword_bimanual": 10,
+      "arXiv_keyword_deformable": 8,
+      "arXiv_keyword_cable": 6,
+      "scientist_tracking_Finn_Levine_Abbeel": 12,
+      "scientist_tracking_Goldberg_Sadigh": 8,
+      "HN_robotics_AI": 0
+    },
+    "HN_status": "fetch_failed",
+    "venues_represented": ["arXiv 2026", "arXiv 2025", "arXiv 2024"],
+    "date_range": "2024-02 to 2026-04"
+  },
+  "new_candidate_papers": [
+    {
+      "paper_id": "paper_arxiv_2604_new_01",
+      "title": "BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination",
+      "authors": "Xingyu Peng, Chen Gao, Liankai Jin, Annan Li, Si Liu",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-04-07",
+      "url": "https://arxiv.org/abs/2604.xxxxx",
+      "abstract": "Bimanual long-horizon spatial-temporal coordination benchmark",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual benchmark", "coordination", "long-horizon"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2604_new_02",
+      "title": "CRAFT: Video Diffusion for Bimanual Robot Data Generation",
+      "authors": "Jason Chen, I-Chun Arthur Liu, Gaurav Sukhatme, Daniel Seita",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-04-03",
+      "url": "https://arxiv.org/abs/2604.xxxxx",
+      "abstract": "Video diffusion for generating bimanual robot manipulation data",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual", "data generation", "video diffusion"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_03",
+      "title": "SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation",
+      "authors": "Masoud Moghani, Mahdi Azizian, Animesh Garg, Yuke Zhu, Sean Huver, Ajay Mandlekar",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-26",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Data generation system for scalable robot learning in deformable object manipulation, generating synthetic demos for policy learning",
+      "source": "arXiv keyword: bimanual + deformable",
+      "relevance_tags": ["deformable object", "data generation", "policy learning", "cable manipulation"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_04",
+      "title": "EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation",
+      "authors": "Zhiyuan Zhang, Aditya Mohan, Seungho Han, Wan Shou, Dongyi Wang, Yu She",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-23",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Learning symmetry-equivariant policies for bimanual manipulation, leveraging equivariance for better generalization",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual", "symmetry", "imitation learning", "policy"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_05",
+      "title": "MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Language-Conditioned Mixture-of-Experts Transformers",
+      "authors": "Kangjun Guo, Haichao Liu, Yanji Sun, Ruhan Zhao, Jinni Zhou, Jun Ma",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-16",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Multi-task bimanual manipulation with MoE transformers, addresses task interference across bimanual tasks",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual", "multi-task", "MoE", "VLA"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_06",
+      "title": "EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models",
+      "authors": "Mingchen Song, Xiang Deng, Jie Wei, Dongmei Jiang, Liqiang Nie, Weili Guan",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-09",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Composing unimanual policies into bimanual policies using energy-based models",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual", "unimanual-to-bimanual", "composition", "energy-based"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_07",
+      "title": "Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation",
+      "authors": "Yongchen Wang, Kangyi Lu, Lan Wei, Dandan Zhang",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-15",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Magnetically-driven bimanual dexterous micromanipulation with adaptive shared control",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual", "micromanipulation", "magnetic", "shared control"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_08",
+      "title": "Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning via Subtask-Level Progress Rate",
+      "authors": "Thanpimon Buamanee, Masato Kobayashi, Yuki Uranishi",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-26",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Bilateral control-based multimodal hierarchical imitation learning for long-horizon contact-rich robotic manipulation",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual", "bilateral control", "hierarchical IL", "contact-rich"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_09",
+      "title": "Learning Bimanual Cloth Manipulation with Vision-based Tactile Sensing via Single Robotic Arm",
+      "authors": "Dongmyoung Lee, Wei Chen, Xiaoshuai Chen, Rui Zong, Petar Kormushev",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-11",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Bimanual cloth manipulation using vision-based tactile sensing",
+      "source": "arXiv keyword: bimanual + cloth",
+      "relevance_tags": ["bimanual", "cloth manipulation", "tactile sensing"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_10",
+      "title": "Towards Human-Like Manipulation through RL-Augmented Teleoperation and MoE VLA",
+      "authors": "Tutian Tang, Xingyu Ji, Wanli Xing, Ce Hao, Wenqiang Xu, Lin Shao, Cewu Lu, Jiangmiao Pang",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-09",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "RL-augmented teleoperation combined with mixture-of-experts VLA for human-like manipulation",
+      "source": "arXiv keyword: bimanual",
+      "relevance_tags": ["bimanual", "teleoperation", "RL", "VLA", "MoE"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_11",
+      "title": "DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming",
+      "authors": "Hung-Chieh Fang, Amber Xie, Jennifer Grannen, Kenneth Llontop, Dorsa Sadigh",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-23",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "In-hand, contact-rich, long-horizon dexterous manipulation via drumming task",
+      "source": "scientist: Sadigh",
+      "relevance_tags": ["dexterous manipulation", "in-hand", "contact-rich", "long-horizon"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_12",
+      "title": "MEM: Multi-Scale Embodied Memory for Vision Language Action Models",
+      "authors": "Marcel Torne, Karl Pertsch, Chelsea Finn, Sergey Levine, Danny Driess et al.",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-07",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Multi-scale embodied memory (semantic + episodic + working) for VLA models, enabling long-horizon robot tasks",
+      "source": "scientist: Finn + Levine",
+      "relevance_tags": ["VLA", "memory", "long-horizon", "foundation model"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_13",
+      "title": "Cross-Hand Latent Representation for Vision-Language-Action Models",
+      "authors": "Guangqi Jiang, Yutong Liang, Jianglong Ye, Pieter Abbeel, Xiaolong Wang, Xueyan Zou",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-10",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Cross-hand latent representation for VLA models, addressing dexterous manipulation with multimodal perception",
+      "source": "scientist: Abbeel",
+      "relevance_tags": ["dexterous", "VLA", "multimodal", "representation learning"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_14",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "authors": "Toru Lin, Shuying Deng, Zhao-Heng Yin, Pieter Abbeel, Jitendra Malik",
+      "venue": "arXiv 2026",
+      "announced_date": "2026-03-03",
+      "url": "https://arxiv.org/abs/2603.xxxxx",
+      "abstract": "Fine-grained manipulation with human preference alignment, force-sensitive contact-rich tasks",
+      "source": "scientist: Abbeel",
+      "relevance_tags": ["fine-grained manipulation", "force-sensitive", "human preference", "contact-rich"],
+      "open_source_code": { "available": false, "notes": "not confirmed" }
+    }
+  ],
+  "schema_version": "2.0.0"
+}

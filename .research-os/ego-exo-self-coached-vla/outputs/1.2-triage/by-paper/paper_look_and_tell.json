@@ -1,0 +1,60 @@
+{
+  "paper_id": "paper_arxiv_2510_22672",
+  "arxiv_id": "2510.22672",
+  "title": "Look and Tell: A Dataset for Multimodal Grounding Across Egocentric and Exocentric Views",
+  "verdict": "SKIM_ONLY",
+  "item_status": "terminal",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-24T06:30:00+08:00",
+  "method_snapshot": {
+    "core_problem": "Lack of benchmark datasets for studying how referential communication and multimodal grounding differ between egocentric and exocentric perspectives in real-world manipulation contexts.",
+    "problem_solved": "Look and Tell provides synchronized ego-exo video, gaze, speech, and 3D scene data for 25 participants performing referential communication tasks in a kitchen, enabling systematic study of cross-view grounding.",
+    "importance": "Understanding how spatial representations differ between ego and exo views is foundational for building embodied agents that can learn from third-person demonstrations and apply knowledge in first-person execution — the core premise of the ego-exo skill schema paradigm.",
+    "method_overview": "Participants wore Meta Project Aria smart glasses (ego video + gaze tracking) while instructing a partner to identify kitchen ingredients. Stationary cameras captured exocentric views. 3D scene reconstructions provide spatial grounding. The dataset contains 3.67 hours, 2,707 annotated referential expressions with both 2D and 3D annotations.",
+    "key_components": [
+      {
+        "name": "Ego-Exo Synchronized Recording",
+        "function": "Simultaneous ego (Project Aria glasses) and exo (stationary cameras) capture of the same manipulation scene.",
+        "coordination": "Provides the paired cross-view data needed to study how spatial references differ between perspectives."
+      },
+      {
+        "name": "Gaze + Speech + Video Multimodal Streams",
+        "function": "Synchronized eye tracking, spoken instructions, and video from both perspectives.",
+        "coordination": "The combination of modalities allows studying how referring expressions relate to visual attention in different viewpoints."
+      },
+      {
+        "name": "3D Scene Reconstruction",
+        "function": "Reconstructed 3D scenes mapping all objects, participant positions, and camera locations.",
+        "coordination": "Provides ground truth spatial geometry for evaluating 2D vs 3D, ego vs exo grounding differences."
+      },
+      {
+        "name": "Annotated Referential Expressions",
+        "function": "2,707 expressions annotated with the referent object and the spatial reference strategy used.",
+        "coordination": "Enables quantitative analysis of how perspective affects reference strategy selection and grounding accuracy."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A (dataset paper)"
+    },
+    "innovations": {
+      "method": "First dataset with synchronized ego-exo video, gaze, speech, and 3D scene in a naturalistic manipulation task.",
+      "theory": "Enables empirical study of how perspective (ego vs exo) affects spatial referring expressions, gaze patterns, and grounding strategies.",
+      "system": "End-to-end capture setup combining Aria glasses, stationary cameras, and 3D reconstruction; data available on HuggingFace.",
+      "experiment": "N/A (dataset paper, accepted to NeurIPS 2025 Workshop on SPACE)"
+    },
+    "core_difference_vs_sota": "Existing cross-view datasets either lack natural language (Ego-Exo4D, EPIC-KITCHENS) or lack synchronized ego-exo pairings (ReferIt, RefCOCO). Look and Tell uniquely combines all elements: ego+exo video, gaze, speech, and 3D scene geometry in a single dataset.",
+    "experiment_takeaway": "N/A (dataset paper) — the dataset itself is the contribution. Quantitative analysis of reference strategy distribution across ego vs exo views is included.",
+    "limitations_and_future_work": "Small scale: 3.67 hours, 25 participants. Single task domain (kitchen ingredient identification). Workshop paper, not archival. No downstream task evaluation of how the dataset improves embodied agent performance.",
+    "one_line_summary": "Look and Tell is a dataset of people describing kitchen ingredients from first and third-person views — with synchronized video, gaze tracking, speech, and 3D scene data."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 0,
+    "baseline_fair": 0,
+    "extensible": 1
+  },
+  "relevance_notes": "Medium relevance. While the ego-exo framing aligns with our project theme, this is a small-scale workshop dataset focused on referential communication (describing object locations), not on action understanding or skill learning. Worth skimming when designing the ego-to-exo alignment component of our Skill Schema, particularly for how spatial references differ between perspectives. The gaze tracking data could inform attention-based schema extraction."
+}

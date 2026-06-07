@@ -1,0 +1,10 @@
+{
+  "paper_id": "paper_arxiv_2502_16932",
+  "title": "DemoGen: Synthetic Demonstration Generation for Data-Efficient Visuomotor Policy Learning",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "合成演示生成用于数据高效的视觉运动策略学习，与SoftMimicGen有一定重叠（都是数据生成），但DemoGen更通用，无特定双臂/柔性体重点。方法可参考但非本项目直接相关。"
+}

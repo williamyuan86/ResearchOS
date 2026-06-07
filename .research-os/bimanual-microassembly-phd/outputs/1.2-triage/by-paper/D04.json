@@ -1,0 +1,31 @@
+{
+  "paper_id": "D04",
+  "title": "Benchmarking Generalizable Bimanual Manipulation: RoboTwin Dual-Arm Collaboration Challenge",
+  "arxiv_id": "2506.23351",
+  "year": 2025,
+  "venue": "CVPR 2025 Workshop (MEIS)",
+  "verdict": "DEEP_READ",
+  "method_snapshot": {
+    "core_problem": "双臂操作策略缺乏泛化性评估标准，学术界缺少系统化 benchmark",
+    "problem_solved": "提出 RoboTwin 双臂协作挑战赛，覆盖刚体、可变形体、触觉传感等17类任务",
+    "importance": "首个专门针对双臂协作泛化性的竞赛 benchmark；吸引了64支全球队伍",
+    "method_overview": "比赛要求参赛者在仿真+真实环境中完成17个双臂操作任务，评估策略的泛化能力。提供了标准化的评估协议、基线方法(RoboTwin+SEM+AnchorDP3)和数据收集规范",
+    "key_components": [
+      {"name": "RoboTwin数据集", "function": "双臂协作遥操作数据集，包含多样化任务场景", "coordination": "支持仿真和真实环境"},
+      {"name": "标准化评测协议", "function": "统一评估双臂策略的泛化性指标", "coordination": "覆盖仿真→真实的迁移评估"},
+      {"name": "Top解决方案(SEM/AnchorDP3)", "function": "比赛产生的优秀方法", "coordination": "为后续研究提供基线"}
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "任务成功率 + 泛化到未见物体的能力"
+    },
+    "innovations": {
+      "experiment": "首个双臂协作 challenge benchmark；400+参与者；系统分析了失败模式",
+      "method": "提出了双臂协作泛化性的系统化评估维度（刚体/可变形/触觉）"
+    },
+    "core_difference_vs_sota": "不是单一方法评测，而是系统化评估双臂协作泛化能力的竞赛框架",
+    "experiment_takeaway": "发现双臂协作的泛化瓶颈主要在物体姿态和几何多样性；仿真→真实迁移仍存在 gap",
+    "limitations_and_future_work": "真实环境样本量有限；未来将扩展到更精细操作任务",
+    "one_line_summary": "RoboTwin 双臂协作挑战赛——首个专门评估双臂操作策略泛化能力的 benchmark"
+  }
+}

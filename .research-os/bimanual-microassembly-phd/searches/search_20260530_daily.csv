@@ -1,0 +1,8 @@
+search_run_id,search_run_id_display,query,source,raw_count,after_dedup_count,new_papers_count,reused_from_library_count
+search_20260530_001,search_20260530_001,site:openreview.net "bimanual" OR "dual-arm" OR "dexterous manipulation" NeurIPS OR ICML OR ICLR OR ICRA OR IROS 2023..2026,google_browser,15,12,3,9
+search_20260530_002,search_20260530_002,site:openreview.net/forum?id= Yann LeCun OR Sergey Levine OR Chelsea Finn OR "Pieter Abbeel" robotics manipulation 2024..2026,google_browser,12,10,2,8
+search_20260530_003,search_20260530_003,Hacker News robotics AI ML papers new submissions,ycombinator_direct,8,6,1,5
+search_20260530_004,search_20260530_004,RDT-1B diffusion bimanual manipulation arXiv ID search,google_browser,3,3,0,3
+search_20260530_005,search_20260530_005,arXiv BiDexHD bimanual dexterous site:arxiv.org,arxiv_direct,1,1,1,0
+search_20260530_006,search_20260530_006,arXiv DexMachina functional retargeting site:arxiv.org,arxiv_direct,1,1,1,0
+search_20260530_007,search_20260530_007,arXiv Bidex bimanual dexterous site:arxiv.org,arxiv_direct,1,1,1,0

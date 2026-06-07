@@ -1,0 +1,75 @@
+{
+  "paper_id": "2603.18336",
+  "title": "ManiDreams: An Open-Source Library for Robust Object Manipulation via Uncertainty-aware Task-specific Intuitive Physics",
+  "authors": [
+    "Gaotian Wang",
+    "Kejia Ren",
+    "Andrew S. Morgan",
+    "Kaiyu Hang"
+  ],
+  "venue": "arXiv",
+  "year": 2026,
+  "arxiv_id": "2603.18336",
+  "institutions": [
+    "Rice University",
+    "Robotics and AI Institute, Cambridge"
+  ],
+  "official_code": "https://github.com/Rice-RobotPI-Lab/ManiDreams",
+  "core_contribution": "提出模块化开源框架ManiDreams，统一表示、传播和约束三种不确定性(感知、参数、结构)，通过采样-预测-约束循环在不重新训练的情况下为任意策略增加鲁棒性",
+  "relevance_score": 8,
+  "method_analysis": {
+    "core_methods": [
+      "Domain-Randomized Instance Set (DRIS): 分布式状态表示，将多个具有随机物理参数的目标物体实例叠加到统一状态中",
+      "Task-Specific Intuitive Physics (TSIP): 前向动力学预测接口，支持模拟后端和学习后端(扩散模型)",
+      "Caging Constraints: 边界约束，限制DRIS不确定性增长，提供安全性保证",
+      "Solver: 结合采样器和优化器，实现sample-predict-constrain循环"
+    ],
+    "action_dependent_pomdp_connection": [
+      "显式处理三种不确定性源，直接对应POMDP中的信念状态建模",
+      "DRIS本质上是POMDP中信念状态的分布式表示 b(s)",
+      "采样-预测-约束循环类似于贝叶斯信念更新过程",
+      "Caging约束类似于POMDP中的价值函数或约束条件"
+    ],
+    "migration_to_welding": [
+      "DRIS可用于建模焊接中的参数不确定性(材料特性、接触热阻等)",
+      "TSIP后端可扩展支持焊接过程动力学模型",
+      "Caging约束可用于焊接安全边界设定",
+      "框架支持sim-to-real迁移，可用于焊接仿真到实际"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": [
+      "ManiSkill3基准任务: PushCube, PickCube, PushT",
+      "真实机器人: Franka Panda臂 + Finray软夹爪",
+      "YCB物体数据集"
+    ],
+    "baselines": [
+      "PPO (直接执行，不带不确定性处理)"
+    ],
+    "evaluation_metrics": [
+      "成功率 (Success Rate)",
+      "观测噪声鲁棒性",
+      "观测延迟鲁棒性",
+      "物理参数扰动鲁棒性"
+    ]
+  },
+  "implications": {
+    "借鉴点": [
+      "分布式状态表示(DRIS)显式建模状态不确定性",
+      "模块化设计：后端无关的动力学预测接口",
+      "采样-预测-约束循环无需重新训练即可增强策略",
+      "caging约束提供安全性保证"
+    ],
+    "需改进或避免的点": [
+      "当前主要针对桌面操作任务，焊接的高温极端环境需要适配",
+      "依赖ManiSkill3仿真环境，焊接仿真环境需另行集成",
+      "计算开销随DRIS实例数和采样数增加而增长"
+    ],
+    "three_paper_framework_mapping": {
+      "paper1_related_work": "视觉触觉感知与P(o_t|s_t,a_t)建模",
+      "paper2_related_work": "不确定性建模与信念更新，与本框架直接对应",
+      "paper3_connection": "提供完整的不确定性处理pipeline，可作为系统架构参考"
+    }
+  },
+  "timestamp": "2026-03-22T09:42:00Z"
+}

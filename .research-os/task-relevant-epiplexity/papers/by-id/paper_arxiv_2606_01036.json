@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_01036",
+  "title": "Position: Good Embodied Reward Models Need Bad Behavior Data",
+  "authors": "Ran Tian et al.",
+  "year": 2026,
+  "venue": "ICML 2026 Position Track Spotlight / arXiv cs.RO",
+  "arxiv_id": "2606.01036",
+  "abstract": "Argues embodied reward models need failed/suboptimal/hazardous behaviors; successful-only data causes false positives, modest bad behavior data improves preference alignment.",
+  "source": "arXiv cs.RO supplement; comment says ICML 2026 position spotlight",
+  "tre_verdict": "SKIM_ONLY",
+  "triage_reason": "Relevant to data composition and failure information value, but position paper and reward-model focus make it secondary for TRE core.",
+  "added_date": "2026-06-03"
+}

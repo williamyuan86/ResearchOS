@@ -1,0 +1,34 @@
+{
+  "paper_id": "paper_arxiv_2505_24853",
+  "title": "DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "source": "openreview_iclr",
+  "method_snapshot": {
+    "core_problem": "Functional retargeting from human hand-object demos to bimanual dex robots suffers from embodiment gap and spatiotemporal discontinuities",
+    "problem_solved": "How to retarget human manipulation skills to bimanual dex hands via curriculum learning with decaying virtual object guidance",
+    "importance": "Addresses the key bottleneck of embodiment gap in dex manipulation transfer — directly relevant to learning from human demonstrations for microassembly",
+    "method_overview": "DexMachina uses virtual object controllers with decaying strength: initially the controller drives the object to target states, and the policy gradually takes over under motion/contact guidance. This curriculum bridges the embodiment gap by giving the policy structured assistance that smoothly withdraws.",
+    "key_components": [
+      {"name": "Virtual Object Controller", "function": "Automatically drives object toward target states during early curriculum stages", "coordination": "Provides structured guidance that compensates for embodiment gap"},
+      {"name": "Decaying Strength Curriculum", "function": "Gradually reduces controller strength as policy learns to handle motion and contact", "coordination": "Smooth transition from assisted to autonomous manipulation"},
+      {"name": "Simulation Benchmark", "function": "Diverse set of bimanual dex tasks with articulated objects for systematic evaluation", "coordination": "Enables functional comparison across hardware designs"},
+      {"name": "Functional Retargeting Loss", "function": "Match object states rather than end-effector poses — key for assembly/manipulation tasks", "coordination": "Focus on task outcomes rather than trajectory mimicry"}
+    ],
+    "math_summary": {
+      "important_formulas": ["Virtual controller: F_vc = k(t) * (x_target - x_current)", "Decay schedule: k(t+1) = decay_rate * k(t)", "Policy loss: L = ||x_object_pred - x_object_target|| + λ * L_contact"],
+      "optimization_target": "Minimize object state error while maximizing contact stability"
+    },
+    "innovations": {
+      "method": "Virtual object controller curriculum for dex manipulation retargeting; decaying guidance for smooth autonomy transition",
+      "theory": "Structured assistance as curriculum — embodiment gap reduction via progressive challenge",
+      "system": "DexMachina algorithm + simulation benchmark with articulated objects",
+      "experiment": "Significantly outperforms baselines on long-horizon bimanual tasks with articulated objects"
+    },
+    "core_difference_vs_sota": "Most retargeting work focuses on pose matching; DexMachina focuses on functional object state tracking — more appropriate for assembly/microassembly where task success depends on object outcome.",
+    "experiment_takeaway": "Virtual controller curriculum enables reliable retargeting from human demos to dex hands for articulated object tasks",
+    "limitations_and_future_work": "Real-world hardware validation; generalization to novel object categories; sim-to-real transfer",
+    "one_line_summary": "Virtual object controller curriculum bridges human-to-robot embodiment gap for bimanual dex manipulation of articulated objects."
+  }
+}

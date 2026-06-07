@@ -1,0 +1,35 @@
+{
+  "paper_id": "D08",
+  "title": "DexMimicGen: Automated Data Generation for Bimanual Dexterous Robot Manipulation",
+  "arxiv_id": "2410.24185",
+  "year": 2024,
+  "venue": "arXiv cs.RO",
+  "verdict": "DEEP_READ",
+  "method_snapshot": {
+    "core_problem": "灵巧双手双臂操作数据收集成本极高，限制了模仿学习的大规模应用",
+    "problem_solved": "提出自动化数据生成系统，模拟人类演示来生成大量双臂灵巧操作数据",
+    "importance": "专门针对人形机器人（灵巧手+双臂）的自动化数据生成pipeline",
+    "method_overview": "DexMimicGen 使用人类视频作为输入，通过逆向运动学和姿态对齐，自动生成大量符合机器人运动学约束的演示数据。系统包含：人体姿态估计→机器人姿态映射→物理可行性验证→数据增广的完整流程。重点解决了从第三人称视频到机器人双臂数据的 domain gap",
+    "key_components": [
+      {"name": "人体姿态估计器", "function": "从视频中提取人体姿态序列", "coordination": "输出3D人体关键点"},
+      {"name": "双臂逆向运动学", "function": "将人体姿态映射到机器人双臂+灵巧手", "coordination": "考虑运动学约束和物理可行性"},
+      {"name": "物理可行性验证", "function": "过滤不满足物理约束的姿态序列", "coordination": "保证生成数据可执行"},
+      {"name": "数据增广模块", "function": "自动生成多样化姿态变体", "coordination": "扩展数据覆盖范围"}
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "q_robot = IK(q_human, K)", "meaning": "通过逆运动学将人体姿态映射为机器人关节角，K为运动学约束"}
+      ],
+      "optimization_target": "姿态映射保真度 + 物理可行性损失"
+    },
+    "innovations": {
+      "method": "首个从人类视频自动化生成人形双臂灵巧操作数据的系统",
+      "experiment": "生成了超过10万条有效演示，覆盖多个任务类型",
+      "system": "提供了完整的从视频到机器人可直接使用数据的pipeline"
+    },
+    "core_difference_vs_sota": "相比 DexMimic（单手），DexMimicGen 专门针对人形双臂+灵巧手设计，且是自动化生成而非人工标注",
+    "experiment_takeaway": "生成数据训练的策略在真实机器人上成功率接近人类演示数据",
+    "limitations_and_future_work": "依赖高质量人体姿态估计精度；不规则物体泛化性有限",
+    "one_line_summary": "从人类视频自动化生成人形双臂灵巧操作数据的大规模pipeline"
+  }
+}

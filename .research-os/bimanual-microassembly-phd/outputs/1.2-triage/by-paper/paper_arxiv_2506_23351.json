@@ -1,0 +1,17 @@
+{
+  "paper_id": "paper_arxiv_2506_23351",
+  "title": "RoboTwin: Benchmarking Generalizable Bimanual Manipulation: RoboTwin Dual-Arm Collaboration Challenge at CVPR 2025 MEIS Workshop",
+  "year": 2025,
+  "venue": "CVPR 2025 MEIS Workshop",
+  "arxiv_id": "2506.23351",
+  "citation_count": 0,
+  "source": "arxiv_keyword",
+  "discovered_date": "2026-05-11",
+  "verdict": "SKIM_ONLY",
+  "triage_source": "local_llm",
+  "relevance_score": 72,
+  "open_source_code": {
+    "available": false
+  },
+  "notes": "RoboTwin benchmark from CVPR 2025 MEIS Workshop; dual-arm collaboration; benchmark focus; generalizable manipulation"
+}

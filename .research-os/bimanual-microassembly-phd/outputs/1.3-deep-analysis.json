@@ -1,0 +1,80 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "timestamp": "2026-03-19T09:55:00+08:00",
+  "papers_analyzed": 9,
+  "analyses": [
+    {
+      "paper_id": "paper_arxiv_2603_06987",
+      "title": "Foundational World Models Accurately Detect Bimanual Manipulator Failures",
+      "direction": "Paper C - 异常检测",
+      "core_contribution": "利用 Cosmos Tokenizer 潜在空间训练概率世界模型 + Conformal Prediction",
+      "key_numbers": "600K参数, +3.8%检测率, >99Hz",
+      "research_opportunity": "焊接场景弧光干扰检测，多模态潜在空间"
+    },
+    {
+      "paper_id": "paper_arxiv_2506_16685",
+      "title": "Compliant Residual DAgger",
+      "direction": "Paper B - 残差策略",
+      "core_contribution": "柔性干预接口 + 残差策略 + 力反馈",
+      "key_numbers": "64%成功率提升, 4个任务",
+      "research_opportunity": "自动异常恢复，无人干预残差学习"
+    },
+    {
+      "paper_id": "paper_arxiv_2303_08975",
+      "title": "HANDLOOM",
+      "direction": "Paper A - 状态估计",
+      "core_contribution": "神经状态估计 + 自回归追踪 + 穿越分类",
+      "key_numbers": "80%打结, 64%解缆, 85%新材料泛化",
+      "research_opportunity": "三维自由空间，触觉增强"
+    },
+    {
+      "paper_id": "paper_arxiv_2510_19268",
+      "title": "Hierarchical DLO Routing",
+      "direction": "分层规划",
+      "core_contribution": "VLM高层推理 + RL低层技能 + 失败恢复",
+      "key_numbers": "92.5%成功率",
+      "research_opportunity": "VLM+状态估计结合"
+    },
+    {
+      "paper_id": "paper_arxiv_2410_13126",
+      "title": "ALOHA Unleashed",
+      "direction": "扩散策略",
+      "core_contribution": "ALOHA 2平台 + 大规模数据 + 扩散策略",
+      "key_numbers": "5真实+3模拟任务",
+      "research_opportunity": "数据高效微调，层次化结构"
+    },
+    {
+      "paper_id": "paper_arxiv_2307_08927",
+      "title": "Multi-Stage Cable Routing (T-RO)",
+      "direction": "Paper A baseline",
+      "core_contribution": "分层模仿学习 + 失败恢复",
+      "key_numbers": "T-RO 2024",
+      "research_opportunity": "结合HANDLOOM状态估计"
+    },
+    {
+      "paper_id": "paper_arxiv_2509_13731",
+      "title": "RL for FFC Insertion",
+      "direction": "工业应用",
+      "core_contribution": "SAM2 + VLM 零样本 sim-to-real",
+      "key_numbers": "sub-mm精度, 零样本部署",
+      "research_opportunity": "扩展到其他柔性体"
+    },
+    {
+      "paper_id": "paper_arxiv_2503_23271",
+      "title": "Coordinated Bimanual Policies",
+      "direction": "双臂协调",
+      "core_contribution": "State Diffusion + Inverse Dynamics",
+      "key_numbers": "ICRA 2025",
+      "research_opportunity": "力觉闭环，长期预测"
+    },
+    {
+      "paper_id": "paper_arxiv_2508_14542",
+      "title": "VR Teleoperation (WBCD)",
+      "direction": "竞赛方案",
+      "core_contribution": "VR遥操作 + ACT策略",
+      "key_numbers": "ICRA 2025 WBCD Champion",
+      "research_opportunity": "便捷数据收集"
+    }
+  ],
+  "schema_version": "2.0.0"
+}

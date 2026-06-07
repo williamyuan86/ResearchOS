@@ -1,0 +1,73 @@
+# 执行摘要 — 2026-05-04 每日论文更新
+
+**项目：** bimanual-microassembly-phd  
+**执行时间：** 2026-05-04 06:00 (Asia/Shanghai)  
+**执行状态：** ✅ 完成
+
+---
+
+## 执行步骤回顾
+
+### Step 1: Paper Discovery
+- **来源：** 搜索日志 `~/.research-memory/searches/2026-05-02/search_20260502_bimanual_daily.csv`（30篇）+ 今日 Google Scholar 新发现（1篇 BiCICLe: 2604.20348）
+- **候选总数：** 31篇
+
+### Step 2: 资产预过滤
+- 通过比对 `graph-store.json` 中已知 arXiv ID，预先排除 14 篇已入库论文
+- **有效 triage 范围：** 17 篇新候选
+
+### Step 3: Paper Triage（本地模型执行）
+- **DEEP_READ（6篇）：** D03, D04, D10, D13, D15, D17
+- **SKIM_ONLY（7篇）：** D01, D02, D05, D07, D11, D14, D16
+- **REJECT（4篇）：** D06, D08, D09, D12
+
+### Step 4: 知识图谱构建
+- 对 6 篇 DEEP_READ 论文执行实体+关系抽取
+- 增量写入 `graph-store.json`
+
+### Step 5: 资产去重（filter_known_papers.py）
+- 输入：6 篇 DEEP_READ 论文（含 arXiv ID）
+- 索引资产：37 arXiv IDs, 37 titles
+- **结果：**
+  - Already Known（4篇）：D03 SoftMimicGen, D10 EquiBim, D13 RoTri-Diff, D15 Unified Learning
+  - Genuinely New（2篇）：D04 DexDrummer (2603.22263), D17 PhysGraph (2603.01436)
+
+### Step 6: 图谱增量 Merge
+- 将 D04、D17 写入 `graph-store.json`
+- 生成快照 `bimanual-microassembly-phd-graph-20260504.json`
+- 图谱论文总数：68篇
+
+### Step 7: 飞书报告发送
+- 已发送至飞书频道（announce 机制，target: ou_cdedda5ab29ef5a425e228126d8836d9）
+- Message ID: om_x100b5048cfaba8a8c3fec2bd319adcc
+
+---
+
+## 资产文件变更
+
+| 文件 | 操作 |
+|------|------|
+| `.research-memory/graphs/exports/graph-store.json` | 增量 merge（+2 papers） |
+| `.research-memory/graphs/exports/bimanual-microassembly-phd-graph-20260504.json` | 新建快照 |
+| `.research-os/bimanual-microassembly-phd/daily/daily-2026-05-04-discovery-triage.md` | 新建 |
+| `.research-os/bimanual-microassembly-phd/daily/triage-2026-05-04-results.json` | 新建 |
+| `.research-os/bimanual-microassembly-phd/daily/REPORT_2026_05_04.md` | 新建 |
+
+---
+
+## DEEP_READ 论文方法快照
+
+### D04 — DexDrummer (2603.22263)
+- **核心问题：** 灵巧手长时间内操作任务（敲鼓）的精细力控制
+- **方法：** 接触丰富的长程任务规划 + 力/位置混合控制
+- **创新点：** 接触力学建模、长程任务序列、力矩控制
+- **局限性：** 单一任务泛化能力待验证
+
+### D17 — PhysGraph (2603.01436)
+- **核心问题：** 灵巧手使用工具进行双臂操作时的物理建模
+- **方法：** 物理约束图Transformer，建模机器人-手-工具-物体关系
+- **创新点：** 物理感知图神经网络、力/力矩特征聚合、工具使用泛化
+- **局限性：** 仿真到真实迁移需额外适配
+
+---
+_由 Hinton (Research OS) 自动执行_

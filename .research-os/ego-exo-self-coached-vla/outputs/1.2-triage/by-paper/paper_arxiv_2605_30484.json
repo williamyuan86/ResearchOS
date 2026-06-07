@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "paper_id": "paper_arxiv_2605_30484",
+  "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "one_line_reason": "Future robot keypoint tracks and embodiment-centric 4D supervision are useful for executable schema evidence and ego verification, but not directly language-HER.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 1,
+    "total": 3
+  },
+  "method_snapshot": {
+    "core_problem": "Many VLA policies regress current actions reactively without explicitly modeling future dynamics, making them brittle under OOD perturbations.",
+    "problem_solved": "Adds embodiment-centric 4D/future keypoint supervision to VLA policies via plug-and-play adaptation.",
+    "importance": "Executable Skill Schema needs physically grounded ego evidence, e.g., wrist/keypoint trajectories and object-state transitions. ELAN4D offers a candidate representation for the required_ego_verification side.",
+    "method_overview": "The method derives 3D displacement/future robot keypoint tracks from proprioceptive/kinematic information and uses them as spatio-temporal supervision for VLA adaptation. This could help schema grounding by making future action dynamics explicit.",
+    "key_components": [
+      {
+        "name": "future keypoint track supervision",
+        "function": "predicts embodiment-centric dynamics",
+        "coordination": "augments VLA policy training"
+      },
+      {
+        "name": "4D-aware representation",
+        "function": "adds temporal/spatial structure",
+        "coordination": "supports physical evidence extraction"
+      },
+      {
+        "name": "plug-and-play adaptation",
+        "function": "integrates into existing VLA policies",
+        "coordination": "potentially usable with OpenVLA/Octo baselines"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Action prediction plus future keypoint / 4D supervision; exact loss requires PDF deep read."
+    },
+    "innovations": {
+      "method": "Embodiment-centric 4D supervision for VLA.",
+      "theory": "No theory claim visible.",
+      "system": "Plug-and-play VLA adaptation module.",
+      "experiment": "Needs verification."
+    },
+    "core_difference_vs_sota": "Explicitly supervises future embodied dynamics instead of purely reactive visual-action mapping.",
+    "experiment_takeaway": "Useful if it improves robustness under perturbations; verify tasks/baselines in deep read.",
+    "limitations_and_future_work": "Not ego-exo transfer by itself and not a critic/replay method.",
+    "one_line_summary": "A useful representation/training reference for making Skill Schema ego-verification physically grounded."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

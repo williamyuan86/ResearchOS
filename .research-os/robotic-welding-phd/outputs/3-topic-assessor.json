@@ -1,0 +1,149 @@
+{
+  "skill": "topic-assessor",
+  "version": "1.0.0",
+  "timestamp": "2026-03-16T17:15:00+08:00",
+  "language": "zh",
+  "project": "robotic-welding-phd",
+  "phase": "3",
+  "output": {
+    "topic_assessment": {
+      "input": {
+        "topic": "面向中大型结构件智能焊接工作站的不确定性管理全流程系统",
+        "description": "整合多模态隐空间融合 + 任务驱动表示 + 质量约束控制 + 风险感知规划 + 共享自治，构建感知-决策-执行全流程不确定性管理的智能焊接系统",
+        "source": "research-gap-finder - GAP-001 + GAP-002 + GAP-003 整合"
+      },
+      "survival_quick_check": {
+        "still_important_in_1_year": "Yes",
+        "problem_clear_and_reproducible": "Yes",
+        "mature_benchmarks_exist": "Partial",
+        "quick_check_result": "PASS",
+        "notes": "焊接是工业刚需，不确定性管理是核心痛点。Benchmarks正在建立中（仿真+实际数据），非完全成熟但有可行路径。"
+      },
+      "detailed_checks": [
+        {
+          "check_id": 1,
+          "check_name": "导师兼容性 (Advisor Compatibility)",
+          "verdict": "mainline",
+          "notes": "该方向横跨机器人感知+控制+人机协作，符合自动化/智能制造导师的研究轨迹。可自然拆分为多篇论文（感知1篇、控制1篇、共享自治1篇），每篇都有独立的创新点和审稿价值。"
+        },
+        {
+          "check_id": 2,
+          "check_name": "创新可复制性 (Innovation Reproducibility)",
+          "verdict": "strong",
+          "notes": "核心创新是'跨层组合'而非单点突破。组合框架一旦建立，其中的各个模块（M002概率融合、M003任务驱动、M004质量约束）都可复用。数据上可利用实验室已有焊接数据+公开仿真环境，不完全依赖特定作者资源。"
+        },
+        {
+          "check_id": 3,
+          "check_name": "竞争节奏评估 (Competition Pace)",
+          "verdict": "smart-wins",
+          "notes": "该方向处于早期上升期（6个方法家族趋势为上升/新兴），竞争者主要是学术团队而非大厂。大厂的算力优势在垂直领域（焊接）不构成决定性威胁，核心竞争在于'谁先做出系统集成'。"
+        },
+        {
+          "check_id": 4,
+          "check_name": "学生友好度 (Student-Friendliness)",
+          "verdict": "medium-friction",
+          "notes": "实现复杂度中等——涉及多模块集成，但每模块有开源代码可参考。风险：6个月内可能只有负反馈（模块调试期），需要心理准备。建议：优先实现单模块(GAP-007任务驱动表示)快速出成果，建立信心。"
+        },
+        {
+          "check_id": 5,
+          "check_name": "失败可论文化 (Failure-as-Paper)",
+          "verdict": "high",
+          "notes": "即使核心假设失败（如跨层集成效果不佳），每个子方向（GAP-007/GAP-002）都可独立成篇。即使全系统失败，也可写成'智能焊接中的不确定性管理：现状、挑战与机遇'类型的综述/展望论文。"
+        },
+        {
+          "check_id": 6,
+          "check_name": "论文切片潜力 (Paper Slicing Potential)",
+          "verdict": "multi-paper",
+          "notes": "天然形成梯度：Workshop(单模块) -> Conference(双模块集成) -> Journal(全系统)。可切片为：①任务驱动焊接表示(RA-L) ②质量-风险联合控制(ICRA) ③共享自治状态机(T-RO) ④整合系统(IJRR)。"
+        },
+        {
+          "check_id": 7,
+          "check_name": "学术身份构建 (Academic Identity)",
+          "verdict": "high",
+          "notes": "3年后可形成的标签：'不确定性感知机器人'、'智能制造中的共享自治'。方向聚焦（智能焊接）但不过窄（方法论可迁移到其他工业场景），具备明确的方法论立场。"
+        }
+      ],
+      "final_decision": {
+        "mainline_recommendation": "pass",
+        "main_risk": "模块集成复杂度高，首年可能无明确正向反馈，需要心理承受能力",
+        "biggest_upside": "做成后将成为该方向的'定义者'——首个全流程不确定性管理的智能焊接系统，具备领域开创性",
+        "decision": "conditionally-would",
+        "conditional_notes": "建议从GAP-007(任务驱动焊接表示)入手，3-6个月快速验证可行性后再扩展到全系统",
+        "year_2_no_acceptance_answer": "会继续。原因：①该方向是工业刚需，即使无顶会也有工程价值 ②单模块可拆分成多个中等水平论文 ③即使最终系统集成失败，积累的方法论和代码资产也可用于后续研究"
+      },
+      "pivot_directions": [],
+      "alternative_paths": [
+        {
+          "path": "A - 保守路径",
+          "description": "只做GAP-007(任务驱动焊接表示)，不发顶会则硕士毕业",
+          "survival_rate": "高",
+          "reuse": "100% - 完全独立"
+        },
+        {
+          "path": "B - 激进路径",
+          "description": "直接做GAP-003(共享自治状态机)，冲击T-RO/IJRR",
+          "survival_rate": "中",
+          "reuse": "60% - 需重新积累控制背景"
+        }
+      ],
+      "executive_summary": {
+        "verdict": "RECOMMENDED WITH CONDITIONS",
+        "confidence": "80%",
+        "rationale": "方向本身具备高创新性和差异化，但执行路径需要拆解。建议从易到难：GAP-007(3-6月) → GAP-002(6-12月) → GAP-001(12-18月) → GAP-003(18-24月)。每一步都有独立论文产出，形成正向反馈循环。"
+      }
+    },
+    "phase3_survival_matrix": {
+      "dimensions": [
+        {"dimension": "问题价值", "score": 9, "notes": "焊接是工业4.0核心场景"},
+        {"dimension": "创新空间", "score": 9, "notes": "跨层整合是蓝海"},
+        {"dimension": "竞争烈度", "score": 7, "notes": "学术团队为主"},
+        {"dimension": "可行性", "score": 7, "notes": "模块化降低风险"},
+        {"dimension": "可论文性", "score": 8, "notes": "天然多篇潜力"},
+        {"dimension": "身份构建", "score": 8, "notes": "明确技术标签"}
+      ],
+      "overall_score": 8.0,
+      "rating": "HIGH VIABILITY"
+    },
+    "actionable_recommendations": [
+      {
+        "priority": 1,
+        "action": "立即启动GAP-007",
+        "rationale": "3-6个月可完成，快速建立信心和论文储备",
+        "expected_output": "1篇RA-L/ICRA Workshop论文"
+      },
+      {
+        "priority": 2,
+        "action": "并行推进GAP-002",
+        "rationale": "与GAP-007有协同效应，质量-风险联合优化可复用焊接数据",
+        "expected_output": "1篇ICRA/IROS论文"
+      },
+      {
+        "priority": 3,
+        "action": "整合GAP-001",
+        "rationale": "在单模块验证后进行，形成感知层完整方案",
+        "expected_output": "1篇ICRA/IROS论文"
+      },
+      {
+        "priority": 4,
+        "action": "冲刺GAP-003",
+        "rationale": "全系统集成，冲击T-RO/IJRR",
+        "expected_output": "1篇T-RO/IJRR论文"
+      }
+    ]
+  },
+  "context_block": {
+    "assessment_scope": "博士课题整体方向评估",
+    "key_strengths": [
+      "领域刚需：智能焊接是工业4.0核心",
+      "差异化强：全流程不确定性管理是蓝海",
+      "可拆分：每个模块独立成篇",
+      "身份明确：形成'不确定性机器人'技术标签"
+    ],
+    "key_weaknesses": [
+      "集成复杂度高",
+      "首年可能无正向反馈",
+      "需要多学科背景（感知+控制+HRI）"
+    ],
+    "next_suggested_skill": "experiment-planner"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "paper_id": "paper_arxiv_2605_31286",
+  "title": "DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation",
+  "arxiv_id": "2605.31286",
+  "checked_date": "2026-06-02",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

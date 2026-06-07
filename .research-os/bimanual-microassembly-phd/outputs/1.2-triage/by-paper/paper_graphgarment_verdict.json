@@ -1,0 +1,36 @@
+{
+  "paper_id": "paper_arxiv_2503_05817",
+  "title": "GraphGarment: Learning Garment Dynamics for Bimanual Cloth Manipulation Tasks",
+  "verdict": "DEEP_READ",
+  "triage_score": 2,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "GNN学习布动态模型用于双臂布操作。Dongmyoung Lee团队的延续工作（接续G.O.G.）。隐式动态建模+双臂协调对柔性体任务规划有价值。与本项目柔性体双臂微操作有方法论共鸣。",
+  "key_memory_point": "GNN动态建模 + 布操作双臂协调，学习布料的图结构表示",
+  "method_snapshot": {
+    "core_problem": "布操作中精确建模布料的拓扑结构和动态变化困难",
+    "problem_solved": "用图神经网络学习布料动态，支持双臂操作规划",
+    "importance": "提供了一种可学习的布料动态建模方法",
+    "method_overview": "GraphGarment提出用图神经网络学习布料的动态模型。图节点代表布料的局部区域，图边建模节点间物理约束。通过学习的动态模型支持双臂布操作任务规划，如展开、折叠等。",
+    "key_components": [
+      {
+        "name": "图神经网络动态模型",
+        "function": "建模布料的拓扑结构和物理约束",
+        "coordination": "为双臂协调操作提供预测基础"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "布料动态预测准确率"
+    },
+    "innovations": {
+      "method": "GNN用于布料动态学习（方法创新）",
+      "experiment": "双臂布操作任务验证"
+    },
+    "core_difference_vs_sota": "不同于显式物理模型；用数据驱动GNN学习隐式动态",
+    "experiment_takeaway": "展示了GNN在布料动态建模上的可行性",
+    "limitations_and_future_work": "泛化到其他柔性体（电缆）的效果未知",
+    "one_line_summary": "用图神经网络学习布料动态，支持双臂操作规划"
+  }
+}

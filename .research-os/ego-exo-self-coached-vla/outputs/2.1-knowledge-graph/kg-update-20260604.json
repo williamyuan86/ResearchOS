@@ -1,0 +1,184 @@
+{
+  "graph_id": "proj_ego_exo_self_coached_vla",
+  "update_id": "kg_update_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "source_inputs": [
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/triage-batch-20260604.json",
+    ".research-os/ego-exo-self-coached-vla/searches/search_20260604_venue_first_browser.json"
+  ],
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "nodes": [
+    {
+      "id": "paper_82ec9913",
+      "type": "paper",
+      "name": "paper_arxiv_2602_21198",
+      "properties": {
+        "title": "Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs",
+        "verdict": "DEEP_READ",
+        "score": 3
+      }
+    },
+    {
+      "id": "method_08a9797e",
+      "type": "method",
+      "name": "reflective_test_time_planning",
+      "properties": {}
+    },
+    {
+      "id": "paper_d6037b80",
+      "type": "paper",
+      "name": "paper_arxiv_2312_09394",
+      "properties": {
+        "title": "HiER: Highlight Experience Replay for Boosting Off-Policy Reinforcement Learning Agents",
+        "verdict": "SKIM_ONLY",
+        "score": 2
+      }
+    },
+    {
+      "id": "method_c148d898",
+      "type": "method",
+      "name": "highlight_experience_replay",
+      "properties": {}
+    },
+    {
+      "id": "paper_6ff3dcbf",
+      "type": "paper",
+      "name": "paper_arxiv_2603_28760",
+      "properties": {
+        "title": "SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild",
+        "verdict": "SKIM_ONLY",
+        "score": 2
+      }
+    },
+    {
+      "id": "method_a385c81b",
+      "type": "method",
+      "name": "in_the_wild_3d_hand_object_capture",
+      "properties": {}
+    },
+    {
+      "id": "paper_8a195f86",
+      "type": "paper",
+      "name": "paper_arxiv_2506_03605",
+      "properties": {
+        "title": "Generating 6DoF Object Manipulation Trajectories from Action Description in Egocentric Vision",
+        "verdict": "DEEP_READ",
+        "score": 3
+      }
+    },
+    {
+      "id": "method_0b52e382",
+      "type": "method",
+      "name": "language_conditioned_6dof_trajectory_generation",
+      "properties": {}
+    },
+    {
+      "id": "paper_c5bc4911",
+      "type": "paper",
+      "name": "paper_arxiv_2407_00614",
+      "properties": {
+        "title": "Learning Granularity-Aware Affordances from Human-Object Interaction for Tool-Based Functional Dexterous Grasping",
+        "verdict": "SKIM_ONLY",
+        "score": 2
+      }
+    },
+    {
+      "id": "method_824e56ef",
+      "type": "method",
+      "name": "granularity_aware_affordance_learning",
+      "properties": {}
+    },
+    {
+      "id": "paper_1d53ea92",
+      "type": "paper",
+      "name": "paper_arxiv_2401_00789",
+      "properties": {
+        "title": "Retrieval-Augmented Egocentric Video Captioning",
+        "verdict": "DEEP_READ",
+        "score": 3
+      }
+    },
+    {
+      "id": "method_1b76de45",
+      "type": "method",
+      "name": "retrieval_augmented_egocentric_captioning",
+      "properties": {}
+    }
+  ],
+  "edges": [
+    {
+      "source": "paper_arxiv_2602_21198",
+      "relation": "proposes_or_uses",
+      "target": "reflective_test_time_planning"
+    },
+    {
+      "source": "reflective_test_time_planning",
+      "relation": "supports_project_component",
+      "target": "Self-Coached VLA / Exo-to-Schema or Critique-conditioned Replay"
+    },
+    {
+      "source": "paper_arxiv_2312_09394",
+      "relation": "proposes_or_uses",
+      "target": "highlight_experience_replay"
+    },
+    {
+      "source": "highlight_experience_replay",
+      "relation": "background_for",
+      "target": "Self-Coached VLA / supporting perception or replay design"
+    },
+    {
+      "source": "paper_arxiv_2603_28760",
+      "relation": "proposes_or_uses",
+      "target": "in_the_wild_3d_hand_object_capture"
+    },
+    {
+      "source": "in_the_wild_3d_hand_object_capture",
+      "relation": "background_for",
+      "target": "Self-Coached VLA / supporting perception or replay design"
+    },
+    {
+      "source": "paper_arxiv_2506_03605",
+      "relation": "proposes_or_uses",
+      "target": "language_conditioned_6dof_trajectory_generation"
+    },
+    {
+      "source": "language_conditioned_6dof_trajectory_generation",
+      "relation": "supports_project_component",
+      "target": "Self-Coached VLA / Exo-to-Schema or Critique-conditioned Replay"
+    },
+    {
+      "source": "paper_arxiv_2407_00614",
+      "relation": "proposes_or_uses",
+      "target": "granularity_aware_affordance_learning"
+    },
+    {
+      "source": "granularity_aware_affordance_learning",
+      "relation": "background_for",
+      "target": "Self-Coached VLA / supporting perception or replay design"
+    },
+    {
+      "source": "paper_arxiv_2401_00789",
+      "relation": "proposes_or_uses",
+      "target": "retrieval_augmented_egocentric_captioning"
+    },
+    {
+      "source": "retrieval_augmented_egocentric_captioning",
+      "relation": "supports_project_component",
+      "target": "Self-Coached VLA / Exo-to-Schema or Critique-conditioned Replay"
+    }
+  ],
+  "summary": {
+    "paper_nodes_added": 6,
+    "method_nodes_added": 6,
+    "edges_added": 12,
+    "deep_read_nodes_prioritized": [
+      "paper_arxiv_2602_21198",
+      "paper_arxiv_2506_03605",
+      "paper_arxiv_2401_00789"
+    ]
+  }
+}

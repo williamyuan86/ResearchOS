@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "paper_id": "paper_arxiv_2506_03605",
+  "title": "Generating 6DoF Object Manipulation Trajectories from Action Description in Egocentric Vision",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "one_line_reason": "Directly bridges egocentric video, action description, and 6DoF manipulation trajectories — highly relevant to executable Skill Schema and ego verification.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 1,
+    "total": 3
+  },
+  "method_snapshot": {
+    "core_problem": "Robots need detailed manipulation trajectories from human egocentric demonstrations and natural action descriptions.",
+    "problem_solved": "Generate 6DoF object manipulation trajectories conditioned on action descriptions in egocentric vision.",
+    "importance": "This maps almost exactly to the “schema becomes executable” bottleneck: from video/action text to robot-relevant pose/trajectory evidence.",
+    "method_overview": "The paper appears to learn a model that takes egocentric visual context plus action description and produces 6DoF object manipulation trajectories. For Self-Coached VLA, this is valuable because Skill Schema needs required_ego_verification and object-state transitions, not just language steps. A deep read should extract how descriptions are grounded to trajectories, how object pose is represented, and whether generated trajectories can serve as pseudo-labels or subgoal constraints.",
+    "key_components": [
+      {
+        "name": "egocentric visual grounding",
+        "function": "observes human-object interaction from first-person view",
+        "coordination": "anchors action descriptions in scene evidence"
+      },
+      {
+        "name": "action-description conditioning",
+        "function": "specifies intended manipulation semantics",
+        "coordination": "links language step to trajectory"
+      },
+      {
+        "name": "6DoF trajectory generation",
+        "function": "outputs object pose/action path",
+        "coordination": "can be converted into schema verification targets"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Likely trajectory reconstruction/generation loss conditioned on visual-language inputs; exact objective needs PDF."
+    },
+    "innovations": {
+      "method": "Language-conditioned 6DoF trajectory generation from egocentric vision.",
+      "theory": "No theory visible.",
+      "system": "Potentially useful trajectory-label generation pipeline.",
+      "experiment": "Need verify baselines and task diversity."
+    },
+    "core_difference_vs_sota": "Focuses on object manipulation trajectory generation rather than captioning or pure recognition.",
+    "experiment_takeaway": "If baselines are fair, this can become a key reference for executable schema grounding.",
+    "limitations_and_future_work": "May be human-object rather than robot-gripper compatible; needs calibration for CALVIN/open-drawer robot tasks.",
+    "one_line_summary": "A direct candidate for turning egocentric action descriptions into executable object-pose constraints."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

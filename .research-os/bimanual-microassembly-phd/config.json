@@ -1,0 +1,61 @@
+{
+  "project_name": "bimanual-microassembly-phd",
+  "cron_id": "878910b3-f928-45ad-a4d3-c6bc6cf968e6",
+  "created": "2026-05-28T00:00:00+08:00",
+  "search_strategy": {
+    "line_1_top_venue_high_citation": [
+      "bimanual robot manipulation learning",
+      "dual arm manipulation assembly imitation learning",
+      "deformable object bimanual manipulation robot"
+    ],
+    "line_2_author_lab_tracking": [
+      "Sergey Levine bimanual robot manipulation",
+      "Pieter Abbeel dual arm robot learning",
+      "Chelsea Finn robot manipulation imitation learning",
+      "NVIDIA Robotics bimanual manipulation"
+    ],
+    "line_3_community_signal": [
+      "Hacker News robotics paper manipulation learning",
+      "AI robotics manipulation paper GitHub"
+    ]
+  },
+  "discovery_source_policy": {
+    "source_priority": [
+      "OpenReview / official proceedings",
+      "conference_or_journal_page",
+      "project_or_code_page",
+      "arXiv"
+    ],
+    "required_browser_site_queries_per_core_line": [
+      "site:openreview.net <query>",
+      "site:openreview.net/forum?id= <query>",
+      "site:papers.nips.cc <query>",
+      "site:proceedings.mlr.press <query>",
+      "site:roboticsconference.org <query>",
+      "site:corl.org <query>",
+      "site:ieee-ras.org <query>",
+      "site:ras.papercept.net <query>"
+    ],
+    "minimum_required_categories_per_line": 2,
+    "arxiv_role": "supplement_only_for_new_preprints_pdf_ids_and_deduplication",
+    "reporting_requirement": "daily report/search log must list actual OpenReview/official proceedings queries and mark arXiv-only fallback as source_coverage_warning"
+  },
+  "browser_resource_policy": {
+    "reuse_existing_tabs": true,
+    "max_total_tabs": 6,
+    "max_tabs_per_domain": 2,
+    "max_search_tabs": 1,
+    "close_transient_pages_after_extraction": true,
+    "final_cleanup_commands": [
+      "python3 /home/wyuan/.openclaw/workspace/skills/web-pilot/scripts/browser_session.py cleanup || true",
+      "python3 /home/wyuan/.openclaw/workspace/skills/web-pilot/scripts/browser_session.py close || true"
+    ],
+    "final_report_required_fields": [
+      "browser_resource_report.cleanup_status",
+      "browser_resource_report.tabs_closed",
+      "browser_resource_report.tabs_after",
+      "browser_resource_report.reused_existing_tabs",
+      "browser_resource_report.leaked_tabs_detected"
+    ]
+  }
+}

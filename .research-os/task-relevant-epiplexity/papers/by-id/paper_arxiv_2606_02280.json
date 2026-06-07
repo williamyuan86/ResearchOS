@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_02280",
+  "title": "Dynamics Are Learned, Not Told: Semi-Supervised Discovery of Latent Dynamics Geometries For Zero-Shot Policy Adaptation",
+  "authors": "Zhiming Xu",
+  "year": 2026,
+  "venue": "ICML 2026 / arXiv cs.RO",
+  "arxiv_id": "2606.02280",
+  "abstract": "Learns outcome-centric latent dynamics geometry via contrastive learning; controls encoder Lipschitz constant to improve zero-shot adaptation under unmodeled/time-varying dynamics shifts.",
+  "source": "arXiv cs.RO supplement; comment says ICML 2026",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Direct TRE proxy analogue: task-relevant latent geometry is tied to regret and OOD robustness without privileged parameters.",
+  "added_date": "2026-06-03"
+}

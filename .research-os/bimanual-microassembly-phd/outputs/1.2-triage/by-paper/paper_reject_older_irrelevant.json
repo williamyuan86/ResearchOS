@@ -1,0 +1,10 @@
+{
+  "paper_id": "paper_reject_older_irrelevant",
+  "title": "Older papers (2022-2024): Bimanual Scooping CoRL 2022, Robot Cooking RA-L 2022, Keypoint-Based DLO Shaping 2021",
+  "verdict": "REJECT",
+  "triage_score": 0,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "发表时间较早（2021-2022），且非双臂微装配核心方向，与本项目研究主题（微型装配+柔性体+长程可靠）匹配度低。已有新工作覆盖其核心贡献。"
+}

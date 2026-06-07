@@ -1,0 +1,130 @@
+{
+  "project_name": "language-induced-structural-intervention-policy",
+  "cron_id": "c92f0ba7-079b-4d99-9162-7207557ced12",
+  "created": "2026-05-07T23:28:00+08:00",
+  "core_research_question": "如何让step-level语言在policy内部充当结构控制变量，生成并执行LanguageCausalGraph，对object-token attention拓扑和edge-level communication mask进行可审计的干预？",
+  "research_abstraction": "不是把语言喂给policy当condition，而是让step-level语言在policy内部充当结构控制变量，生成可执行的LanguageCausalGraph，并对object-token attention拓扑、edge-level communication mask、以及step-level mechanism进行明确干预。",
+  "novelty_window": "2019-2026已检索工作中，没有把语言提升为显式structural variable，没有在policy图结构内部执行语言诱导的边级干预。",
+  "most_dangerous_competitor": "CIVIL — 语言用作saliency supervision (marker + 语言→图像masking→feature encoder)，不是structural variable。审稿人会把语言→软mask的工作归到CIVIL一脉。",
+  "must_show_experiments": [
+    "same vision, different language → attention topology可审计地改变",
+    "wrong graph → 性能崩溃",
+    "oracle graph → 性能最优",
+    "counterfactual language / imperfect grounding → 结构性可审计的行为差异",
+    "OOD distractor / background / camera shift → 结构性泛化提升"
+  ],
+  "level1_competitors": [
+    {
+      "name": "CIVIL",
+      "short": "Causal Intervention for Visual Imitation Learning",
+      "danger": "语言→saliency mask，不→结构变量。审稿人会把你们视为CIVIL的自然延伸",
+      "lang_role": "saliency supervision (marker + language → image masking → feature encoder)",
+      "graph": "无显式causal graph，无edge-level干预，无mechanism switching"
+    },
+    {
+      "name": "AutoFocus-IL",
+      "short": "VLM-based temporal saliency for IL",
+      "danger": "VLM生成saliency map监督CNN policy中间层，不在policy内部做结构控制",
+      "lang_role": "saliency supervision via VLM",
+      "graph": "无language-induced causal graph"
+    },
+    {
+      "name": "OREO",
+      "short": "Object-aware dropout for OOD generalization",
+      "danger": "随机drop对象，无法表达结构语义（第t步语言让cup↔target保持连边）",
+      "lang_role": "无语言，无结构干预",
+      "graph": "无causal graph，纯对象级regularization"
+    },
+    {
+      "name": "CAGE",
+      "short": "Causal attention for manipulation generalization",
+      "danger": "名字最像但机制不同；causal是时间方向token dependency constraint，不是语言诱导的结构变量",
+      "lang_role": "无语言，无自然语言结构",
+      "graph": "无language graph"
+    }
+  ],
+  "level2_competitors": [
+    {
+      "name": "RT-2",
+      "lang_role": "feature/context (prompt)",
+      "note": "语言调制视觉特征，不是结构变量"
+    },
+    {
+      "name": "OpenVLA",
+      "lang_role": "feature/context",
+      "note": "foundation policy，不是structural controller"
+    },
+    {
+      "name": "Octo",
+      "lang_role": "feature/context",
+      "note": "foundation policy，不是structural controller"
+    },
+    {
+      "name": "VIMA",
+      "lang_role": "multimodal prompt",
+      "note": "统一token space，不是step-level结构控制"
+    }
+  ],
+  "backbone_baselines": [
+    "ACT (chunked action + CVAE) — 首选，强而不过度复杂",
+    "Diffusion Policy — 必须对比，证明结构干预不只对transformer chunking有效",
+    "OpenVLA/Octo — stretch baseline，证明可插拔到foundation policy"
+  ],
+  "search_strategy": {
+    "line_1_causal_confusion": [
+      "causal confusion imitation learning robot language",
+      "object-aware deconfounding imitation learning natural language",
+      "language as structural variable robot manipulation",
+      "causal attention robot manipulation generalization",
+      "CIVIL AutoFocus-IL OREO causal imitation learning"
+    ],
+    "line_2_venue_tracking": [
+      "language induced causal graph robot",
+      "structural intervention policy language",
+      "causal confusion visual imitation learning 2019-2026",
+      "object-level attention robot language 2023-2026"
+    ],
+    "line_3_author_tracking": [
+      "Chelsea Finn Sergey Levine Yuke Zhu Haoyu Wu language robot manipulation"
+    ]
+  },
+  "discovery_source_policy": {
+    "source_priority": [
+      "OpenReview / official proceedings",
+      "conference_or_journal_page",
+      "project_or_code_page",
+      "arXiv"
+    ],
+    "required_browser_site_queries_per_core_line": [
+      "site:openreview.net <query>",
+      "site:openreview.net/forum?id= <query>",
+      "site:papers.nips.cc <query>",
+      "site:proceedings.mlr.press <query>",
+      "site:roboticsconference.org <query>",
+      "site:corl.org <query>",
+      "site:ieee-ras.org <query>",
+      "site:ras.papercept.net <query>"
+    ],
+    "minimum_required_categories_per_line": 2,
+    "arxiv_role": "supplement_only_for_new_preprints_pdf_ids_and_deduplication",
+    "reporting_requirement": "daily report/search log must list actual OpenReview/official proceedings queries and mark arXiv-only fallback as source_coverage_warning"
+  },
+  "browser_resource_policy": {
+    "reuse_existing_tabs": true,
+    "max_total_tabs": 6,
+    "max_tabs_per_domain": 2,
+    "max_search_tabs": 1,
+    "close_transient_pages_after_extraction": true,
+    "final_cleanup_commands": [
+      "python3 /home/wyuan/.openclaw/workspace/skills/web-pilot/scripts/browser_session.py cleanup || true",
+      "python3 /home/wyuan/.openclaw/workspace/skills/web-pilot/scripts/browser_session.py close || true"
+    ],
+    "final_report_required_fields": [
+      "browser_resource_report.cleanup_status",
+      "browser_resource_report.tabs_closed",
+      "browser_resource_report.tabs_after",
+      "browser_resource_report.reused_existing_tabs",
+      "browser_resource_report.leaked_tabs_detected"
+    ]
+  }
+}

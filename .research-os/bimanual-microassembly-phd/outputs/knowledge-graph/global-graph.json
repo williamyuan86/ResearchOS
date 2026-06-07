@@ -1,0 +1,1669 @@
+{
+  "graph_metadata": {
+    "project": "bimanual-microassembly-phd",
+    "created": "2026-05-30T06:00:00+08:00",
+    "version": "1.0",
+    "description": "Knowledge graph for bimanual microassembly research. Nodes: papers, methods, datasets, tasks, metrics, robots, authors. Edges: relationships between entities.",
+    "updated": "2026-06-06T06:30:00+08:00",
+    "latest_daily_update": "2026-06-06"
+  },
+  "nodes": [
+    {
+      "id": "paper_2410_02477",
+      "type": "Paper",
+      "label": "BiDexHD",
+      "year": 2024,
+      "venue": "arXiv/ICLR2026",
+      "arxiv_id": "2410.02477",
+      "openreview_id": "8yEoTBceap",
+      "verdict": "DEEP_READ",
+      "citations": 26,
+      "properties": {
+        "method": "Teacher-Student Distillation",
+        "task_categories": 6,
+        "total_tasks": 141,
+        "success_trained": 74.59,
+        "success_zeroshot": 51.07,
+        "dataset": "TACO"
+      }
+    },
+    {
+      "id": "paper_2505_24853",
+      "type": "Paper",
+      "label": "DexMachina",
+      "year": 2025,
+      "venue": "arXiv/ICLR2026",
+      "arxiv_id": "2505.24853",
+      "openreview_id": "3c6bnSJwDg",
+      "verdict": "DEEP_READ",
+      "citations": 21,
+      "properties": {
+        "method": "Virtual Object Controller Curriculum",
+        "key_idea": "Decaying virtual controller guides policy from human to robot embodiment",
+        "benchmark": "Simulation benchmark with articulated objects"
+      }
+    },
+    {
+      "id": "paper_2411_13677",
+      "type": "Paper",
+      "label": "Bidex",
+      "year": 2024,
+      "venue": "CoRL 2024",
+      "arxiv_id": "2411.13677",
+      "openreview_id": "55tYfHvanf",
+      "verdict": "DEEP_READ",
+      "citations": 56,
+      "properties": {
+        "method": "Mocap Glove + Teacher Arm Teleoperation",
+        "total_dof": 50,
+        "system_cost_usd": 23000,
+        "latency_ms": 50,
+        "hands_cost_usd": 5000,
+        "teleop_cost_usd": 7000,
+        "arms": "2x xArm 7-DoF",
+        "hands": "2x 16-DoF dexterous"
+      }
+    },
+    {
+      "id": "method_teacher_student",
+      "type": "Method",
+      "label": "Teacher-Student Distillation",
+      "description": "State-based teacher policy distilled into vision-based student policy for deployment"
+    },
+    {
+      "id": "method_curriculum_learning",
+      "type": "Method",
+      "label": "Curriculum Learning",
+      "description": "Virtual object controller with decaying strength as curriculum for skill acquisition"
+    },
+    {
+      "id": "method_teleoperation",
+      "type": "Method",
+      "label": "Motion Capture Teleoperation",
+      "description": "Mocap gloves + teacher arms for bimanual dex teleoperation data collection"
+    },
+    {
+      "id": "dataset_TACO",
+      "type": "Dataset",
+      "label": "TACO",
+      "description": "Bimanual manipulation benchmark with 141 tasks across 6 categories"
+    },
+    {
+      "id": "task_bimanual_dexterous",
+      "type": "Task",
+      "label": "Bimanual Dexterous Manipulation",
+      "description": "Coordinated dual-arm manipulation with multi-fingered dexterous hands"
+    },
+    {
+      "id": "task_functional_retargeting",
+      "type": "Task",
+      "label": "Functional Retargeting",
+      "description": "Transferring manipulation skills from human demonstrations to robot platforms"
+    },
+    {
+      "id": "task_demonstration_synthesis",
+      "type": "Task",
+      "label": "Demonstration Synthesis",
+      "description": "Generating diverse manipulation demonstrations from limited examples"
+    },
+    {
+      "id": "author_zhou",
+      "type": "Author",
+      "label": "Bohan Zhou"
+    },
+    {
+      "id": "author_mandi",
+      "type": "Author",
+      "label": "Zhao Mandi"
+    },
+    {
+      "id": "author_shaw",
+      "type": "Author",
+      "label": "Kenneth Shaw"
+    },
+    {
+      "id": "author_pathak",
+      "type": "Author",
+      "label": "Deepak Pathak"
+    },
+    {
+      "id": "paper_arxiv_2503_02881",
+      "type": "Paper",
+      "label": "Reactive Diffusion Policy",
+      "year": 2025,
+      "venue": "RSS 2025",
+      "arxiv_id": "2503.02881",
+      "verdict": "DEEP_READ",
+      "citations": 129,
+      "properties": {
+        "source_url": "https://roboticsconference.org/program/papers/52/",
+        "pdf_url": "https://www.roboticsproceedings.org/rss21/p052.pdf",
+        "key_reason": "高引 RSS 2025 接触丰富操作论文；慢-快视觉触觉层级正好对应微装配中动作分块策略缺乏快速接触反馈的问题。",
+        "abstract_short": "Introduces TactAR and Reactive Diffusion Policy (RDP), a slow-fast visual-tactile imitation learning algorithm for contact-rich manipulation. RDP combines a slow latent diffusion policy for high-level action chunks with a fast asymmetric tokenizer for closed-loop tactile feedback control at high frequency, improving response to external changes and adaptive "
+      }
+    },
+    {
+      "id": "method_rdp_slow_fast_visual_tactile",
+      "type": "Method",
+      "label": "Reactive Diffusion Policy / Slow-Fast Visual-Tactile Hierarchy",
+      "description": "Slow latent diffusion predicts action chunks while fast tactile tokenizer provides high-frequency closed-loop feedback."
+    },
+    {
+      "id": "method_tactar",
+      "type": "Method",
+      "label": "TactAR AR tactile teleoperation",
+      "description": "Low-cost AR teleoperation system that provides real-time tactile feedback."
+    },
+    {
+      "id": "task_contact_rich_microassembly",
+      "type": "Task",
+      "label": "Contact-rich fine manipulation / microassembly",
+      "description": "Fine contact tasks requiring fast visual-tactile feedback and force adaptation."
+    },
+    {
+      "id": "metric_task_success_contact",
+      "type": "Metric",
+      "label": "Contact-rich task success",
+      "description": "Success rate across challenging contact-rich tasks under tactile feedback."
+    },
+    {
+      "id": "paper_arxiv_2502_20382",
+      "type": "Paper",
+      "label": "PhysicsGen",
+      "year": 2025,
+      "venue": "RSS 2025",
+      "arxiv_id": "2502.20382",
+      "verdict": "DEEP_READ",
+      "citations": 25,
+      "properties": {
+        "source_url": "https://roboticsconference.org/program/papers/53/",
+        "pdf_url": "https://www.roboticsproceedings.org/rss21/p053.pdf",
+        "key_reason": "官方 RSS 2025 接触丰富数据生成；显式覆盖 bimanual iiwa arms，对双臂微装配的数据稀缺、跨本体复用和接触物理一致性很有价值。",
+        "abstract_short": "Presents a low-cost data generation pipeline integrating physics-based simulation, human demonstrations, and model-based planning. It refines embodiment-flexible VR demonstrations via kinematic retargeting and trajectory optimization to generate diverse, physically consistent, contact-rich datasets across embodiments and physical parameters, including zero-s"
+      }
+    },
+    {
+      "id": "method_physics_driven_data_generation",
+      "type": "Method",
+      "label": "Physics-driven contact-rich data generation",
+      "description": "Combines VR demos, kinematic retargeting, trajectory optimization, and simulation to generate physically consistent manipulation data."
+    },
+    {
+      "id": "method_cross_embodiment_retargeting",
+      "type": "Method",
+      "label": "Cross-embodiment kinematic retargeting",
+      "description": "Adapts demonstrations across robot embodiments and physical parameters."
+    },
+    {
+      "id": "task_bimanual_contact_rich_transfer",
+      "type": "Task",
+      "label": "Bimanual contact-rich cross-embodiment transfer",
+      "description": "Training policies from generated data and deploying on bimanual arms."
+    },
+    {
+      "id": "dataset_physicsgen_contact_rich",
+      "type": "Dataset",
+      "label": "PhysicsGen contact-rich generated dataset",
+      "description": "Large-scale generated contact-rich trajectories from small VR demonstration seed set."
+    },
+    {
+      "id": "metric_zero_shot_hardware_success",
+      "type": "Metric",
+      "label": "Zero-shot bimanual hardware success",
+      "description": "Success rate on bimanual iiwa hardware without extra human data."
+    },
+    {
+      "id": "paper_arxiv_2410_24164",
+      "type": "Paper",
+      "label": "pi0",
+      "year": 2024,
+      "venue": "RSS 2025",
+      "arxiv_id": "2410.24164",
+      "verdict": "DEEP_READ",
+      "citations": 1976,
+      "properties": {
+        "source_url": "https://roboticsconference.org/program/papers/10/",
+        "pdf_url": "https://www.roboticsproceedings.org/rss21/p010.pdf",
+        "key_reason": "Levine/Finn/Google DeepMind 高引 RSS 2025 VLA 基线；虽然不是微装配专用，但含 dual-arm 与 assembly，是后续所有 VLA 双臂策略比较绕不开的核心基线。",
+        "abstract_short": "Proposes a generalist robot policy / robot foundation model using a flow matching architecture on top of a pretrained VLM. Trained on large diverse datasets across single-arm robots, dual-arm robots, and mobile manipulators, and evaluated on direct prompting, language instruction following, high-level VLM policy integration, and fine-tuning, including tasks "
+      }
+    },
+    {
+      "id": "method_vla_flow_matching_pi0",
+      "type": "Method",
+      "label": "VLA flow matching policy",
+      "description": "Flow matching action head built on pretrained VLM for general robot control."
+    },
+    {
+      "id": "method_generalist_robot_policy",
+      "type": "Method",
+      "label": "Generalist robot foundation policy",
+      "description": "Single model trained across heterogeneous robots, including dual-arm platforms."
+    },
+    {
+      "id": "task_general_robot_control_dual_arm",
+      "type": "Task",
+      "label": "General robot control including dual-arm manipulation",
+      "description": "Language-conditioned robot control across diverse embodiments and tasks."
+    },
+    {
+      "id": "task_box_assembly",
+      "type": "Task",
+      "label": "Box assembly",
+      "description": "Assembly-style manipulation task used in evaluation."
+    },
+    {
+      "id": "dataset_large_diverse_robot_data",
+      "type": "Dataset",
+      "label": "Large heterogeneous robot dataset",
+      "description": "Multi-platform robot data including single-arm, dual-arm, and mobile manipulation data."
+    },
+    {
+      "id": "metric_zero_shot_and_finetune_success",
+      "type": "Metric",
+      "label": "Zero-shot and fine-tuning task success",
+      "description": "Evaluates direct prompting, instruction following, and fine-tuning success."
+    },
+    {
+      "id": "paper_2510_14930",
+      "type": "Paper",
+      "label": "VT-Refine",
+      "year": 2025,
+      "venue": "CoRL 2025 Poster",
+      "arxiv_id": "2510.14930",
+      "openreview_id": "bOVF8Rj33i",
+      "verdict": "DEEP_READ",
+      "citations": 13,
+      "properties": {
+        "method": "Visuo-Tactile Diffusion Policy + RL Fine-Tuning in GPU-Accelerated Tactile Sim",
+        "task": "Bimanual Assembly (contact-rich)",
+        "sensors": "Vision + piezoresistive tactile (Digit/DIGIT-360 style)",
+        "sim": "Isaac Sim (GPU-accelerated tactile)",
+        "code": "github.com/NVlabs/vt-refine"
+      }
+    },
+    {
+      "id": "paper_2511_00091",
+      "type": "Paper",
+      "label": "PLD (Probe, Learn, Distill)",
+      "year": 2025,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2511.00091",
+      "openreview_id": "eUGoqrZ6Ea",
+      "verdict": "DEEP_READ",
+      "citations": 19,
+      "properties": {
+        "method": "Residual RL for VLA self-improvement via distribution-aware data curation",
+        "task": "Bimanual GPU Assembly (4-stage insertion loop, 1+ hour autonomous)",
+        "base_vla": "π0 (Physical Intelligence)",
+        "success_libero": 99.0,
+        "framework": "Cal-QL warm-start + residual MLP + SFT distillation"
+      }
+    },
+    {
+      "id": "paper_2506_14754",
+      "type": "Paper",
+      "label": "Tactile Beyond Pixels (Sparsh-X)",
+      "year": 2025,
+      "venue": "CoRL 2025 / NeurIPS 2025",
+      "arxiv_id": "2506.14754",
+      "verdict": "DEEP_READ",
+      "citations": 6,
+      "properties": {
+        "method": "Multisensory tactile pretraining (MAE + contrastive + cross-modal)",
+        "task": "18 downstream manipulation tasks across 4 embodiments",
+        "sensors": "Digit 360, DIGIT, GelSight, 9DTact",
+        "dataset_size": "500K+ tactile images / 50+ hours",
+        "senior_author": "Sergey Levine"
+      }
+    },
+    {
+      "id": "method_visuo_tactile_diffusion_rl",
+      "type": "Method",
+      "label": "Visuo-Tactile Diffusion Policy + RL Fine-Tuning",
+      "year": 2025,
+      "properties": {
+        "category": "diffusion policy + RL post-training",
+        "sensors": "vision + high-resolution piezoresistive tactile",
+        "key_innovation": "GPU-accelerated parallel tactile simulation for large-scale RL",
+        "touched_by": [
+          "paper_2510_14930"
+        ]
+      }
+    },
+    {
+      "id": "method_residual_rl_vla_posttrain",
+      "type": "Method",
+      "label": "Residual RL for VLA Self-Improvement (PLD)",
+      "year": 2025,
+      "properties": {
+        "category": "VLA post-training",
+        "key_innovation": "Lightweight residual actor + Cal-QL warm-start + distribution-aware hybrid rollout + SFT distillation",
+        "touched_by": [
+          "paper_2511_00091"
+        ]
+      }
+    },
+    {
+      "id": "method_multisensory_tactile_pretrain",
+      "type": "Method",
+      "label": "Multisensory Tactile Pretraining (Sparsh-X)",
+      "year": 2025,
+      "properties": {
+        "category": "self-supervised representation",
+        "objectives": [
+          "MAE",
+          "tactile contrastive",
+          "cross-modal alignment"
+        ],
+        "touched_by": [
+          "paper_2506_14754"
+        ]
+      }
+    },
+    {
+      "id": "task_bimanual_gpu_assembly",
+      "type": "Task",
+      "label": "Bimanual GPU Assembly (4-stage insertion loop)",
+      "year": 2025,
+      "properties": {
+        "stages": [
+          "pick from table → insert slot 1",
+          "move slot 1 → slot 3",
+          "firm-insert slot 3",
+          "unplug and replace"
+        ],
+        "robots": "YAM bimanual arms",
+        "duration_target": "1+ hour autonomous",
+        "touched_by": [
+          "paper_2511_00091"
+        ]
+      }
+    },
+    {
+      "id": "dataset_sparsh_x",
+      "type": "Dataset",
+      "label": "Sparsh-X Tactile Pretraining Set",
+      "year": 2025,
+      "properties": {
+        "size": "500K+ tactile images / 50+ hours",
+        "sensors": "Digit 360 (primary)",
+        "touched_by": [
+          "paper_2506_14754"
+        ]
+      }
+    },
+    {
+      "id": "author_binghao_huang",
+      "type": "Author",
+      "label": "Binghao Huang (Columbia / NVIDIA intern)",
+      "properties": {
+        "papers": [
+          "paper_2510_14930"
+        ]
+      }
+    },
+    {
+      "id": "author_dieter_fox",
+      "type": "Author",
+      "label": "Dieter Fox (NVIDIA / UW)",
+      "properties": {
+        "papers": [
+          "paper_2510_14930"
+        ]
+      }
+    },
+    {
+      "id": "author_yunzhu_li",
+      "type": "Author",
+      "label": "Yunzhu Li (Columbia / UIUC)",
+      "properties": {
+        "papers": [
+          "paper_2510_14930"
+        ]
+      }
+    },
+    {
+      "id": "author_wenli_xiao",
+      "type": "Author",
+      "label": "Wenli Xiao (CMU)",
+      "properties": {
+        "papers": [
+          "paper_2511_00091"
+        ]
+      }
+    },
+    {
+      "id": "author_yuke_zhu",
+      "type": "Author",
+      "label": "Yuke Zhu (UC Berkeley / NVIDIA)",
+      "properties": {
+        "papers": [
+          "paper_2511_00091"
+        ]
+      }
+    },
+    {
+      "id": "author_sergey_levine",
+      "type": "Author",
+      "label": "Sergey Levine (UC Berkeley / Physical Intelligence)",
+      "properties": {
+        "papers": [
+          "paper_2506_14754"
+        ]
+      }
+    },
+    {
+      "id": "paper_arxiv_2507_17520",
+      "type": "Paper",
+      "label": "InstructVLA",
+      "year": 2026,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2507.17520",
+      "openreview_id": "tsxwloasw5",
+      "verdict": "DEEP_READ",
+      "citations": 0,
+      "properties": {
+        "key_reason": "上海 AI Lab 出品的 VLA Instruction Tuning 范式；ICLR 2026 Poster。",
+        "method": "Mixture-of-Experts VLM+VLA with VLA-IT 训练",
+        "primary_authors": [
+          "Shuai Yang",
+          "Jiangmiao Pang"
+        ]
+      }
+    },
+    {
+      "id": "method_vla_it",
+      "type": "Method",
+      "label": "VLA Instruction Tuning (VLA-IT)",
+      "year": 2026,
+      "description": "Vision-Language-Action Instruction Tuning: multimodal training with MoE to jointly optimize embodied reasoning and action generation on VLM corpora + 650K VLA-IT samples."
+    },
+    {
+      "id": "method_moe_vla",
+      "type": "Method",
+      "label": "Mixture-of-Experts VLA",
+      "year": 2026,
+      "description": "VLM-MoE backbone that routes reasoning vs. action generation while sharing visual representation."
+    },
+    {
+      "id": "task_long_horizon_instruction",
+      "type": "Task",
+      "label": "Long-horizon closed-loop instruction following",
+      "year": 2026,
+      "description": "High-level language instructions decomposed into multi-step closed-loop bimanual actions."
+    },
+    {
+      "id": "dataset_simplerenv_instruct",
+      "type": "Dataset",
+      "label": "SimplerEnv-Instruct (80 tasks)",
+      "year": 2026,
+      "description": "New 80-task benchmark requiring closed-loop control + high-level instruction understanding for VLA evaluation."
+    },
+    {
+      "id": "dataset_vla_it_650k",
+      "type": "Dataset",
+      "label": "VLA-IT 650K samples",
+      "year": 2026,
+      "description": "Curated 650K-sample multimodal corpus coupling language reasoning with action."
+    },
+    {
+      "id": "metric_vla_instruction_success",
+      "type": "Metric",
+      "label": "VLA instruction-following success on SimplerEnv-Instruct",
+      "year": 2026,
+      "description": "Closed-loop success rate under high-level instructions."
+    },
+    {
+      "id": "author_jiangmiao_pang",
+      "type": "Author",
+      "label": "Jiangmiao Pang (Shanghai AI Lab)",
+      "properties": {
+        "papers": [
+          "paper_arxiv_2507_17520"
+        ]
+      }
+    },
+    {
+      "id": "author_shuai_yang",
+      "type": "Author",
+      "label": "Shuai Yang (Shanghai AI Lab)",
+      "properties": {
+        "papers": [
+          "paper_arxiv_2507_17520"
+        ]
+      }
+    },
+    {
+      "id": "paper_openreview_H4SyKHjd4c",
+      "type": "Paper",
+      "label": "Sim2Real VLA",
+      "year": 2026,
+      "venue": "ICLR 2026 Poster",
+      "openreview_id": "H4SyKHjd4c",
+      "verdict": "DEEP_READ",
+      "citations": 0,
+      "properties": {
+        "key_reason": "Kui Jia 实验室（CUHK-SZ）双系统 VLA；ICLR 2026 Poster。",
+        "method": "Dual-system (chain-of-affordances planner + tokenized action actor)",
+        "primary_authors": [
+          "Runyi Zhao",
+          "Guiliang Liu",
+          "Kui Jia"
+        ]
+      }
+    },
+    {
+      "id": "method_dual_system_vla",
+      "type": "Method",
+      "label": "Dual-System VLA (chain-of-affordances + tokenized action)",
+      "year": 2026,
+      "description": "High-level planner infers object-centered chain-of-affordances; low-level actor executes and validates via tokenized action space, filtering manipulation-irrelevant features for Sim2Real transfer."
+    },
+    {
+      "id": "method_auto_data_synthesis",
+      "type": "Method",
+      "label": "Automated manipulation data generation (DexScale-style)",
+      "year": 2026,
+      "description": "Pipeline that integrates with VLA training, eliminating manual fine-tuning."
+    },
+    {
+      "id": "task_zero_shot_sim2real",
+      "type": "Task",
+      "label": "Zero-shot sim2real bimanual/dexterous manipulation",
+      "year": 2026,
+      "description": "Policies trained purely on synthetic data and deployed on real-world bimanual/dexterous/long-horizon tasks."
+    },
+    {
+      "id": "task_bimanual_pouring",
+      "type": "Task",
+      "label": "Bimanual pouring / long-horizon assembly",
+      "year": 2026,
+      "description": "Coordinated dual-arm tasks with tool/object handoff and long-horizon structure."
+    },
+    {
+      "id": "metric_zero_shot_bimanual_realworld",
+      "type": "Metric",
+      "label": "Zero-shot real-world bimanual success under domain shift",
+      "year": 2026,
+      "description": "Success rate when transferring synthetic-only training to real-world bimanual/dexterous settings."
+    },
+    {
+      "id": "author_kui_jia",
+      "type": "Author",
+      "label": "Kui Jia (CUHK-SZ)",
+      "properties": {
+        "papers": [
+          "paper_openreview_H4SyKHjd4c",
+          "paper_openreview_BOENl7Bk49",
+          "paper_openreview_4jcnded6fA"
+        ]
+      }
+    },
+    {
+      "id": "author_guiliang_liu",
+      "type": "Author",
+      "label": "Guiliang Liu (CUHK-SZ)",
+      "properties": {
+        "papers": [
+          "paper_openreview_H4SyKHjd4c"
+        ]
+      }
+    },
+    {
+      "id": "paper_arxiv_2510_18316",
+      "type": "Paper",
+      "label": "MoMaGen",
+      "year": 2025,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2510.18316",
+      "openreview_id": "bGPDviEtZ1",
+      "verdict": "DEEP_READ",
+      "citations": 0,
+      "properties": {
+        "key_reason": "李飞飞实验室 (Stanford) 受约束优化 bimanual mobile 数据生成；ICLR 2026 Poster。",
+        "method": "Constrained-optimization data generation (hard reachability + soft visibility)",
+        "primary_authors": [
+          "Chengshu Li",
+          "Roberto Martín-Martín",
+          "Li Fei-Fei"
+        ]
+      }
+    },
+    {
+      "id": "method_constrained_opt_data_gen",
+      "type": "Method",
+      "label": "Constrained-optimization data generation (reachability + visibility)",
+      "year": 2025,
+      "description": "Extends X-Gen paradigm: data generation formulated as constrained optimization with hard (reachability) and soft (visibility) constraints."
+    },
+    {
+      "id": "task_bimanual_mobile_manipulation",
+      "type": "Task",
+      "label": "Multi-step bimanual mobile manipulation",
+      "year": 2025,
+      "description": "Coordinated base + 2 high-DoF arms + active camera for multi-step tasks."
+    },
+    {
+      "id": "task_single_source_demo_il",
+      "type": "Task",
+      "label": "Single-source-demo imitation learning",
+      "year": 2025,
+      "description": "IL policies trained on synthetic data generated from a single real-world demo."
+    },
+    {
+      "id": "dataset_momagen",
+      "type": "Dataset",
+      "label": "MoMaGen synthetic dataset (4 multi-step tasks)",
+      "year": 2025,
+      "description": "Synthetic dataset for multi-step bimanual mobile manipulation generated via constrained optimization."
+    },
+    {
+      "id": "metric_diversity_datasets",
+      "type": "Metric",
+      "label": "Demonstration dataset diversity (MoMaGen vs prior X-Gen)",
+      "year": 2025,
+      "description": "Diversity score of generated datasets relative to X-Gen baselines."
+    },
+    {
+      "id": "metric_few_demo_realworld_success",
+      "type": "Metric",
+      "label": "Real-world success with 40-demos fine-tuning",
+      "year": 2025,
+      "description": "Real-robot success after 40-demo fine-tune on top of single-source synthetic pretraining."
+    },
+    {
+      "id": "author_li_feifei",
+      "type": "Author",
+      "label": "Li Fei-Fei (Stanford)",
+      "properties": {
+        "papers": [
+          "paper_arxiv_2510_18316"
+        ]
+      }
+    },
+    {
+      "id": "author_roberto_martin",
+      "type": "Author",
+      "label": "Roberto Martín-Martín (Stanford)",
+      "properties": {
+        "papers": [
+          "paper_arxiv_2510_18316"
+        ]
+      }
+    },
+    {
+      "id": "paper_openreview_BOENl7Bk49",
+      "type": "Paper",
+      "label": "BiDemoSyn",
+      "year": 2026,
+      "venue": "Submitted ICLR 2026 Rejected",
+      "openreview_id": "BOENl7Bk49",
+      "verdict": "DEEP_READ",
+      "citations": 0,
+      "properties": {
+        "key_reason": "Kui Jia 实验室（与 BiNoMaP 同组）单次真实示例 → 数千个 dual-arm 演示；ICLR 2026 Rejected。",
+        "method": "Invariant/variant coordination block decomposition + VFM alignment + trajectory optimization",
+        "primary_authors": [
+          "Huayi Zhou",
+          "Kui Jia"
+        ]
+      }
+    },
+    {
+      "id": "method_coordination_block_decomp",
+      "type": "Method",
+      "label": "Invariant/variant coordination block decomposition",
+      "year": 2026,
+      "description": "Decompose bimanual tasks into invariant coordination blocks and variable, object-dependent adjustments, then adapt via vision-guided alignment + lightweight trajectory optimization."
+    },
+    {
+      "id": "method_vfm_alignment",
+      "type": "Method",
+      "label": "VFM + second-moment visual alignment",
+      "year": 2026,
+      "description": "Vision Foundation Model-based alignment for real-to-real synthesis, robust to mask noise and clutter."
+    },
+    {
+      "id": "task_oneshot_demonstration_synthesis",
+      "type": "Task",
+      "label": "One-shot real-world bimanual demonstration synthesis",
+      "year": 2026,
+      "description": "Generate thousands of physically feasible bimanual demonstrations from a single real-world example, without teleop or sim."
+    },
+    {
+      "id": "task_cluttered_bimanual",
+      "type": "Task",
+      "label": "Cluttered-scene bimanual manipulation",
+      "year": 2026,
+      "description": "Dual-arm manipulation with distractors; VFM-based object anchoring remains effective."
+    },
+    {
+      "id": "dataset_bidemosyn_dual_arm",
+      "type": "Dataset",
+      "label": "BiDemoSyn 6 dual-arm + 2 long-horizon tasks",
+      "year": 2026,
+      "description": "6 dual-arm tasks + 2 long-horizon extensions (reorient+unscrew, unscrew+pouring), each with 1000+ synthesized demos."
+    },
+    {
+      "id": "metric_synthesis_efficiency",
+      "type": "Metric",
+      "label": "Demonstration synthesis efficiency (s/sample)",
+      "year": 2026,
+      "description": "Real-world resets 2-3s per sample; thousands of demos in several hours."
+    },
+    {
+      "id": "metric_dual_arm_ood_generalization",
+      "type": "Metric",
+      "label": "Dual-arm OOD generalization to novel poses/shapes",
+      "year": 2026,
+      "description": "Success rate on novel object poses/shapes after training on BiDemoSyn data."
+    },
+    {
+      "id": "author_huayi_zhou",
+      "type": "Author",
+      "label": "Huayi Zhou (CUHK-SZ)",
+      "properties": {
+        "papers": [
+          "paper_openreview_BOENl7Bk49",
+          "paper_openreview_4jcnded6fA"
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "paper_2410_02477",
+      "to": "method_teacher_student",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2410_02477",
+      "to": "dataset_TACO",
+      "relation": "evaluates_on",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2410_02477",
+      "to": "task_bimanual_dexterous",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2505_24853",
+      "to": "method_curriculum_learning",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2505_24853",
+      "to": "task_functional_retargeting",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2411_13677",
+      "to": "method_teleoperation",
+      "relation": "proposes",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2411_13677",
+      "to": "task_demonstration_synthesis",
+      "relation": "enables",
+      "weight": 0.8,
+      "note": ""
+    },
+    {
+      "from": "paper_2411_13677",
+      "to": "task_bimanual_dexterous",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "method_teacher_student",
+      "to": "task_bimanual_dexterous",
+      "relation": "applied_to",
+      "weight": 0.9,
+      "note": ""
+    },
+    {
+      "from": "method_curriculum_learning",
+      "to": "task_functional_retargeting",
+      "relation": "applied_to",
+      "weight": 0.9,
+      "note": ""
+    },
+    {
+      "from": "method_teleoperation",
+      "to": "task_demonstration_synthesis",
+      "relation": "enables",
+      "weight": 0.9,
+      "note": ""
+    },
+    {
+      "from": "paper_2410_02477",
+      "to": "author_zhou",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2505_24853",
+      "to": "author_mandi",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2411_13677",
+      "to": "author_shaw",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2411_13677",
+      "to": "author_pathak",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2503_02881",
+      "to": "method_rdp_slow_fast_visual_tactile",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2503_02881",
+      "to": "method_tactar",
+      "relation": "proposes",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2503_02881",
+      "to": "task_contact_rich_microassembly",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2503_02881",
+      "to": "metric_task_success_contact",
+      "relation": "measured_by",
+      "weight": 0.8,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2502_20382",
+      "to": "method_physics_driven_data_generation",
+      "relation": "proposes",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2502_20382",
+      "to": "method_cross_embodiment_retargeting",
+      "relation": "proposes",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2502_20382",
+      "to": "task_bimanual_contact_rich_transfer",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2502_20382",
+      "to": "dataset_physicsgen_contact_rich",
+      "relation": "evaluates_on",
+      "weight": 0.9,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2502_20382",
+      "to": "metric_zero_shot_hardware_success",
+      "relation": "measured_by",
+      "weight": 0.8,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2410_24164",
+      "to": "method_vla_flow_matching_pi0",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2410_24164",
+      "to": "method_generalist_robot_policy",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2410_24164",
+      "to": "task_general_robot_control_dual_arm",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2410_24164",
+      "to": "task_box_assembly",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2410_24164",
+      "to": "dataset_large_diverse_robot_data",
+      "relation": "evaluates_on",
+      "weight": 0.9,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2410_24164",
+      "to": "metric_zero_shot_and_finetune_success",
+      "relation": "measured_by",
+      "weight": 0.8,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2503_02881",
+      "to": "task_contact_rich_microassembly",
+      "relation": "supports",
+      "weight": 0.9,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2502_20382",
+      "to": "task_bimanual_contact_rich_transfer",
+      "relation": "supports",
+      "weight": 0.9,
+      "note": ""
+    },
+    {
+      "from": "paper_arxiv_2410_24164",
+      "to": "task_bimanual_dexterous",
+      "relation": "related_to",
+      "weight": 0.7,
+      "note": ""
+    },
+    {
+      "from": "paper_2510_14930",
+      "to": "method_visuo_tactile_diffusion_rl",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2510_14930",
+      "to": "task_bimanual_assembly",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2511_00091",
+      "to": "method_residual_rl_vla_posttrain",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2511_00091",
+      "to": "task_bimanual_gpu_assembly",
+      "relation": "addresses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2506_14754",
+      "to": "method_multisensory_tactile_pretrain",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2506_14754",
+      "to": "dataset_sparsh_x",
+      "relation": "uses",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2510_14930",
+      "to": "author_binghao_huang",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2510_14930",
+      "to": "author_dieter_fox",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2510_14930",
+      "to": "author_yunzhu_li",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2511_00091",
+      "to": "author_wenli_xiao",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2511_00091",
+      "to": "author_yuke_zhu",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2506_14754",
+      "to": "author_sergey_levine",
+      "relation": "authored_by",
+      "weight": 1.0,
+      "note": ""
+    },
+    {
+      "from": "paper_2511_00091",
+      "to": "paper_2510_14930",
+      "relation": "related_work",
+      "weight": 1.0,
+      "note": "Both target bimanual contact-rich assembly via different routes (RL fine-tuning vs residual RL data flywheel)"
+    },
+    {
+      "from": "paper_2510_14930",
+      "to": "paper_2506_14754",
+      "relation": "related_work",
+      "weight": 1.0,
+      "note": "Both push tactile sensing into contact-rich manipulation; different layers (low-level sim vs representation)"
+    },
+    {
+      "from": "paper_2511_00091",
+      "to": "paper_2506_14754",
+      "relation": "related_work",
+      "weight": 1.0,
+      "note": "PLD solves data flywheel; Sparsh-X solves representation; together improve VLA for contact-rich"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "method_vla_it",
+      "relation": "proposes",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "method_moe_vla",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "task_long_horizon_instruction",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "task_bimanual_dexterous",
+      "relation": "evaluates_on",
+      "weight": 0.7
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "dataset_simplerenv_instruct",
+      "relation": "evaluates_on",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "dataset_vla_it_650k",
+      "relation": "trained_on",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "metric_vla_instruction_success",
+      "relation": "measured_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "author_jiangmiao_pang",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "author_shuai_yang",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "method_vla_it",
+      "to": "method_moe_vla",
+      "relation": "uses",
+      "weight": 0.9
+    },
+    {
+      "from": "method_vla_it",
+      "to": "task_long_horizon_instruction",
+      "relation": "applied_to",
+      "weight": 0.9
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "method_dual_system_vla",
+      "relation": "proposes",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "method_auto_data_synthesis",
+      "relation": "uses",
+      "weight": 0.9
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "task_zero_shot_sim2real",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "task_bimanual_pouring",
+      "relation": "evaluates_on",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "metric_zero_shot_bimanual_realworld",
+      "relation": "measured_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "author_kui_jia",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "author_guiliang_liu",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "method_dual_system_vla",
+      "to": "task_zero_shot_sim2real",
+      "relation": "applied_to",
+      "weight": 0.9
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "method_constrained_opt_data_gen",
+      "relation": "proposes",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "task_bimanual_mobile_manipulation",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "task_single_source_demo_il",
+      "relation": "enables",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "dataset_momagen",
+      "relation": "produces",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "metric_diversity_datasets",
+      "relation": "measured_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "metric_few_demo_realworld_success",
+      "relation": "measured_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "author_li_feifei",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "author_roberto_martin",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "method_constrained_opt_data_gen",
+      "to": "task_bimanual_mobile_manipulation",
+      "relation": "applied_to",
+      "weight": 0.9
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "method_coordination_block_decomp",
+      "relation": "proposes",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "method_vfm_alignment",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_oneshot_demonstration_synthesis",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_cluttered_bimanual",
+      "relation": "evaluates_on",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_demonstration_synthesis",
+      "relation": "extends",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_bimanual_contact_rich_transfer",
+      "relation": "addresses",
+      "weight": 0.8
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "dataset_bidemosyn_dual_arm",
+      "relation": "produces",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "metric_synthesis_efficiency",
+      "relation": "measured_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "metric_dual_arm_ood_generalization",
+      "relation": "measured_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "author_huayi_zhou",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "author_kui_jia",
+      "relation": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "from": "method_coordination_block_decomp",
+      "to": "task_oneshot_demonstration_synthesis",
+      "relation": "applied_to",
+      "weight": 1.0
+    },
+    {
+      "from": "method_constrained_opt_data_gen",
+      "to": "task_demonstration_synthesis",
+      "relation": "applied_to",
+      "weight": 0.9
+    },
+    {
+      "from": "method_auto_data_synthesis",
+      "to": "task_demonstration_synthesis",
+      "relation": "applied_to",
+      "weight": 0.9
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "method_vla_flow_matching_pi0",
+      "relation": "compares_against",
+      "weight": 0.7
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "paper_arxiv_2410_24164",
+      "relation": "compares_against",
+      "weight": 0.7
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "method_physics_driven_data_generation",
+      "relation": "contrasts_with",
+      "weight": 0.8
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "method_physics_driven_data_generation",
+      "relation": "contrasts_with",
+      "weight": 0.7
+    }
+  ],
+  "stats": {
+    "total_nodes": 81,
+    "total_edges": 94,
+    "papers_count": 6,
+    "methods_count": 9,
+    "datasets_count": 3,
+    "tasks_count": 7,
+    "authors_count": 4,
+    "metrics_count": 3,
+    "deep_read_papers": 13
+  },
+  "updated_at": "2026-06-06T06:30:00+08:00",
+  "added_nodes": [
+    "paper_arxiv_2507_17520",
+    "method_vla_it",
+    "method_moe_vla",
+    "task_long_horizon_instruction",
+    "dataset_simplerenv_instruct",
+    "dataset_vla_it_650k",
+    "metric_vla_instruction_success",
+    "author_jiangmiao_pang",
+    "author_shuai_yang",
+    "paper_openreview_H4SyKHjd4c",
+    "method_dual_system_vla",
+    "method_auto_data_synthesis",
+    "task_zero_shot_sim2real",
+    "task_bimanual_pouring",
+    "metric_zero_shot_bimanual_realworld",
+    "author_kui_jia",
+    "author_guiliang_liu",
+    "paper_arxiv_2510_18316",
+    "method_constrained_opt_data_gen",
+    "task_bimanual_mobile_manipulation",
+    "task_single_source_demo_il",
+    "dataset_momagen",
+    "metric_diversity_datasets",
+    "metric_few_demo_realworld_success",
+    "author_li_feifei",
+    "author_roberto_martin",
+    "paper_openreview_BOENl7Bk49",
+    "method_coordination_block_decomp",
+    "method_vfm_alignment",
+    "task_oneshot_demonstration_synthesis",
+    "task_cluttered_bimanual",
+    "dataset_bidemosyn_dual_arm",
+    "metric_synthesis_efficiency",
+    "metric_dual_arm_ood_generalization",
+    "author_huayi_zhou"
+  ],
+  "added_edges": [
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "method_vla_it",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "method_moe_vla",
+      "relation": "uses"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "task_long_horizon_instruction",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "task_bimanual_dexterous",
+      "relation": "evaluates_on"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "dataset_simplerenv_instruct",
+      "relation": "evaluates_on"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "dataset_vla_it_650k",
+      "relation": "trained_on"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "metric_vla_instruction_success",
+      "relation": "measured_by"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "author_jiangmiao_pang",
+      "relation": "authored_by"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "author_shuai_yang",
+      "relation": "authored_by"
+    },
+    {
+      "from": "method_vla_it",
+      "to": "method_moe_vla",
+      "relation": "uses"
+    },
+    {
+      "from": "method_vla_it",
+      "to": "task_long_horizon_instruction",
+      "relation": "applied_to"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "method_dual_system_vla",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "method_auto_data_synthesis",
+      "relation": "uses"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "task_zero_shot_sim2real",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "task_bimanual_pouring",
+      "relation": "evaluates_on"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "metric_zero_shot_bimanual_realworld",
+      "relation": "measured_by"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "author_kui_jia",
+      "relation": "authored_by"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "author_guiliang_liu",
+      "relation": "authored_by"
+    },
+    {
+      "from": "method_dual_system_vla",
+      "to": "task_zero_shot_sim2real",
+      "relation": "applied_to"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "method_constrained_opt_data_gen",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "task_bimanual_mobile_manipulation",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "task_single_source_demo_il",
+      "relation": "enables"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "dataset_momagen",
+      "relation": "produces"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "metric_diversity_datasets",
+      "relation": "measured_by"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "metric_few_demo_realworld_success",
+      "relation": "measured_by"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "author_li_feifei",
+      "relation": "authored_by"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "author_roberto_martin",
+      "relation": "authored_by"
+    },
+    {
+      "from": "method_constrained_opt_data_gen",
+      "to": "task_bimanual_mobile_manipulation",
+      "relation": "applied_to"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "method_coordination_block_decomp",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "method_vfm_alignment",
+      "relation": "uses"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_oneshot_demonstration_synthesis",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_cluttered_bimanual",
+      "relation": "evaluates_on"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_demonstration_synthesis",
+      "relation": "extends"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "task_bimanual_contact_rich_transfer",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "dataset_bidemosyn_dual_arm",
+      "relation": "produces"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "metric_synthesis_efficiency",
+      "relation": "measured_by"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "metric_dual_arm_ood_generalization",
+      "relation": "measured_by"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "author_huayi_zhou",
+      "relation": "authored_by"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "author_kui_jia",
+      "relation": "authored_by"
+    },
+    {
+      "from": "method_coordination_block_decomp",
+      "to": "task_oneshot_demonstration_synthesis",
+      "relation": "applied_to"
+    },
+    {
+      "from": "method_constrained_opt_data_gen",
+      "to": "task_demonstration_synthesis",
+      "relation": "applied_to"
+    },
+    {
+      "from": "method_auto_data_synthesis",
+      "to": "task_demonstration_synthesis",
+      "relation": "applied_to"
+    },
+    {
+      "from": "paper_arxiv_2507_17520",
+      "to": "method_vla_flow_matching_pi0",
+      "relation": "compares_against"
+    },
+    {
+      "from": "paper_openreview_H4SyKHjd4c",
+      "to": "paper_arxiv_2410_24164",
+      "relation": "compares_against"
+    },
+    {
+      "from": "paper_openreview_BOENl7Bk49",
+      "to": "method_physics_driven_data_generation",
+      "relation": "contrasts_with"
+    },
+    {
+      "from": "paper_arxiv_2510_18316",
+      "to": "method_physics_driven_data_generation",
+      "relation": "contrasts_with"
+    }
+  ]
+}

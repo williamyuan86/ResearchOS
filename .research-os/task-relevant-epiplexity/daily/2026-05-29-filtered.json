@@ -1,0 +1,35 @@
+{
+  "total": 4,
+  "already_known_count": 1,
+  "genuinely_new_count": 3,
+  "already_known": [
+    {
+      "id": "N03",
+      "arxiv_id": "2605.28726",
+      "reason": "already in asset index (paper_arxiv_2605_28726.json)"
+    }
+  ],
+  "genuinely_new": [
+    {
+      "id": "N01",
+      "title": "Learning Reusable Motion Primitives for Efficient and Generalizable Robotic Manipulation",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28634"
+    },
+    {
+      "id": "N02",
+      "title": "What Frozen VLAs Already Know About Success: A Probing Study of Value-Like Structure in Foundation Robot Policies",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28527"
+    },
+    {
+      "id": "N04",
+      "title": "Learning a Kinodynamic Trajectory Manifold for Impact-Aware Compliant Catching of Fast-Moving Objects",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28462"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "date": "2026-05-12",
+  "run_id": "tre-daily-triage-2026-05-12",
+  "project": "task-relevant-epiplexity",
+  "total_candidates": 14,
+  "triage_results": [
+    {
+      "arxiv_id": "2605.07794",
+      "title": "NoiseGate: Learning Per-Latent Timestep Schedules as Information Gating in World Action Models",
+      "triage_decision": "DEEP_READ",
+      "rationale": "将 per-latent timestep schedule 表征为可学习的信息门控策略，直接对应 TRE 核心机制：'在固定算力下，模型从轨迹中提取任务相关结构的选择性能力'。NoiseGate 的核心洞察（不同 latent 对动作生成的可靠性贡献不同）本质上就是在做 Task-Relevant Information Gating，与 TRE 的 task-relevant 思想高度共鸣。"
+    },
+    {
+      "arxiv_id": "2605.07381",
+      "title": "Escaping the Diversity Trap in Robotic Manipulation via Anchor-Centric Adaptation",
+      "triage_decision": "DEEP_READ",
+      "rationale": "Diversity Trap 的发现直接挑战'数据量=样本效率'假设。Coverage–Density Trade-off 形式化与 TRE 的核心主张（数据中任务相关结构密度，而非原始字节数，决定效率）高度共鸣。Anchor-Centric Adaptation 的两阶段框架（先密度后覆盖）与 TRE 数据选择策略有直接的方法论共鸣。"
+    },
+    {
+      "arxiv_id": "2605.07560",
+      "title": "How to utilize failure demo data? Effective data selection for imitation learning using distribution differences in attention mechanism",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "将 failure data 利用问题转化为注意力机制中的分布差异度量 — 与 TRE 数据选择思路有方法论共鸣，但核心在注意力机制而非信息论度量。"
+    },
+    {
+      "arxiv_id": "2605.07308",
+      "title": "AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "VLA 架构层面的选择性注入优化 — 与 TRE 计算受限场景有共鸣但方法在架构。"
+    },
+    {
+      "arxiv_id": "2605.06175",
+      "title": "VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "参数高效微调方法 — 与算力受限主题有共鸣但方法在 PEFT 而非数据选择。"
+    },
+    {
+      "arxiv_id": "2605.07306",
+      "title": "BioProVLA-Agent: An Affordable, Protocol-Driven, Vision-Enhanced VLA-Enabled Embodied Multi-Agent System",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "AugSmolVLA 证明数据增强对 VLA 鲁棒性的影响 — 与数据效率有共鸣但非 TRE 核心方向。"
+    },
+    {
+      "arxiv_id": "2605.06247",
+      "title": "CKT-WAM: Parameter-Efficient Context Knowledge Transfer Between World Action Models",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "WAM 间的知识迁移 — 关心固定算力约束下的效率但方法在跨模型蒸馏而非数据选择。"
+    },
+    {
+      "arxiv_id": "2605.07687",
+      "title": "PhySPRING: Structure-Preserving Reduction of Physics-Informed Twins via GNN",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "结构保留的模型简化证明 — 与 TRE 核心主张共鸣但聚焦物理动力学而非机器人数据。"
+    },
+    {
+      "arxiv_id": "2605.07943",
+      "title": "TAVIS: A Benchmark for Egocentric Active Vision and Anticipatory Gaze in Imitation Learning",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "Active vision 作为信息选择机制 — 与 TRE 信息选择性主题共鸣但核心在 benchmark/evaluation。"
+    },
+    {
+      "arxiv_id": "2605.04470",
+      "title": "CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "密集监督信号 + 交互事件校正 — 与 TRE 数据效率优化方向共鸣但专注驾驶领域。"
+    },
+    {
+      "arxiv_id": "2605.05126",
+      "title": "ConsisVLA-4D: Advancing Spatiotemporal Consistency in 3D Perception and 4D Reasoning",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "时空一致性设计提升 VLA 效率 — 与 TRE 有弱共鸣但方法在架构层面。"
+    },
+    {
+      "arxiv_id": "2605.02757",
+      "title": "Seeing Realism from Simulation: Efficient Video Transfer for Vision-Language-Action Data Augmentation",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "数据增强策略提升 sim-to-real 迁移效率 — 与 TRE 数据效率主题共鸣但核心在视觉迁移。"
+    },
+    {
+      "arxiv_id": "2605.02037",
+      "title": "VILAS: A VLA-Integrated Low-cost Architecture with Soft Grasping for Robotic Manipulation",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "低成本硬件上的 VLA 部署 — 与 TRE 低算力场景有微弱共鸣但核心在硬件系统。"
+    },
+    {
+      "arxiv_id": "2605.01948",
+      "title": "Phone2Act: A Low-Cost, Hardware-Agnostic Teleoperation System for Scalable VLA Data Collection",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "低成本数据采集系统 — 与样本效率有弱共鸣但核心在遥操作硬件。"
+    }
+  ],
+  "decision_counts": {
+    "deep_read": 2,
+    "skim_only": 12,
+    "reject": 0
+  },
+  "new_papers_today": [
+    "2605.07794", "2605.07381", "2605.07560", "2605.07308",
+    "2605.06175", "2605.07306", "2605.06247", "2605.07687",
+    "2605.07943", "2605.04470", "2605.05126", "2605.02757",
+    "2605.02037", "2605.01948"
+  ],
+  "competitive_analysis": {
+    "note": "今日候选中无 ADO (2410.11820) 或 Self-Play Learnable Info Gain (2603.02218) 的直接 follow-up。WM-DAgger (2604.11351, from 2026-05-11) 仍是最高相关的竞品对照论文。"
+  },
+  "deep_read_priority_order": [
+    {
+      "priority": 1,
+      "arxiv_id": "2605.07794",
+      "title": "NoiseGate: Learning Per-Latent Timestep Schedules as Information Gating in World Action Models",
+      "why_first": "信息门控机制与 TRE 核心机制最接近，且来自 WAM（最前沿的机器人策略学习范式之一）"
+    },
+    {
+      "priority": 2,
+      "arxiv_id": "2605.07381",
+      "title": "Escaping the Diversity Trap in Robotic Manipulation via Anchor-Centric Adaptation",
+      "why_second": "直接挑战数据量假设，Diversity Trap 概念可整合进 TRE 的 framing 中作为 motivation"
+    }
+  ]
+}

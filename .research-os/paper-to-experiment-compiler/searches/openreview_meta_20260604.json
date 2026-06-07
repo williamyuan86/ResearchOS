@@ -1,0 +1,976 @@
+[
+  {
+    "id": "2H03gm4Rq6",
+    "forum_url": "https://openreview.net/forum?id=2H03gm4Rq6",
+    "status": 200,
+    "title": "Towards Self-Evolving Agent Benchmarks : Validatable Agent Trajectory via Test-Time Exploration",
+    "authors": [
+      "Dadi Guo",
+      "Tianyi Zhou",
+      "Dongrui Liu",
+      "Chen Qian",
+      "Qihan Ren",
+      "Shuai Shao",
+      "Zhiyuan Fan",
+      "Yi R. Fung",
+      "Kun Wang",
+      "Linfeng Zhang",
+      "Jing Shao"
+    ],
+    "abstract": "Recent advances in large language models (LLMs) and agent system designs have empowered agents with unprecedented levels of capability. However, existing agent benchmarks are showing a trend of rapid ceiling-hitting by newly developed agents, making it increasingly difficult to meet the demands of evaluating agent abilities. To address this problem, we propose the Trajectory-based Validated-by-Reproducing Agent-benchmark Complexity Evolution (TRACE) framework. This framework takes an original task from an existing benchmark and encourages agents to freely explore and evolve it into a new task with higher difficulty while recording the corresponding execution trajectories. The framework proceeds in three stages: (1) evolutionary proposal mining, which generates task evolution proposals through preliminary exploration and divergent thinking; (2) problem construction via free exploration, where proposals are instantiated into concrete problem instances through agent exploration, with execution trajectories recorded along the process; and (3) multi-level validation, which ensures that the evolved tasks are accompanied by reproducible and logically coherent trajectories. Experiments on the GAIA benchmark demonstrate that the TRACE framework consistently enhances task complexity while improving correctness reliability through trajectory-level validation. In addition, our framework can successfully adapt to and improve reasoning benchmarks such as AIME-2024. This work marks a paradigm shift from static, manually curated benchmarks to dynamic, self-evolving evaluation systems, providing a sustainable and challenging foundation for agent development. Code and data can be found at https://github.com/titanwings/trace-benchmark-evolving.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Benchmark Evolution",
+      "Agent Evaluation",
+      "Test-Time Exploration",
+      "Multi-Agent Systems",
+      "Large Language Models",
+      "Dynamic Task Generation"
+    ],
+    "pdf": "/pdf/29dc937f7119929c21cbf3a8e4bfb48201bf3137.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission8420/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission8420/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission8420/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758082669438,
+    "mdate": 1775877025097
+  },
+  {
+    "id": "HuxsI5Ecao",
+    "forum_url": "https://openreview.net/forum?id=HuxsI5Ecao",
+    "status": 200,
+    "title": "ReplicationBench: Can AI Agents Replicate Astrophysics Research Papers?",
+    "authors": [
+      "Christine Ye",
+      "Sihan Yuan",
+      "Suchetha Cooray",
+      "Steven Dillmann",
+      "Ian L. V. Roque",
+      "Dalya Baron",
+      "Philipp Frank",
+      "Sergio Martin-Alvarez",
+      "Nolan Koblischke",
+      "Frank J Qu",
+      "Diyi Yang",
+      "Risa Wechsler",
+      "Ioana Ciucă"
+    ],
+    "abstract": "Frontier AI agents show increasing promise as scientific research assistants, and may eventually be useful for extended, open-ended research workflows. However, in order to use agents for novel research, it is crucial to first assess the underlying faithfulness and correctness of their work. To evaluate agents as research assistants, we introduce ReplicationBench, an evaluation framework that tests whether agents can replicate entire research papers drawn from the astrophysics literature. Astrophysics, where research relies heavily on archival data and computational study while requiring little real-world experimentation, is a particularly useful testbed for AI agents in scientific research. We split each paper into tasks which require agents to replicate the paper’s core contributions, including the experimental setup, derivations, data analysis, and codebase. Each task is co-developed with the original paper authors and targets a key scientific result, enabling objective evaluation of both faithfulness (adherence to original methods) and correctness (technical accuracy of results). ReplicationBench is extremely challenging for current frontier language models: even the best-performing language models score under 20\\%. We analyze ReplicationBench trajectories in collaboration with domain experts and find a rich, diverse set of failure modes for agents in scientific research. ReplicationBench establishes the first benchmark of paper-scale, expert-validated astrophysics research tasks, reveals insights about agent performance generalizable to other domains of data-driven science, and provides a scalable framework for measuring AI agents' reliability in scientific research.",
+    "TLDR": "We introduce ReplicationBench, which measures the reliability of AI agents in astrophysics research through paper replication.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "AI for science",
+      "benchmarks"
+    ],
+    "pdf": "/pdf/faba981cfc9bec927b1419f76bedf6ba9114b611.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission23433/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758343680306,
+    "mdate": 1770805175847
+  },
+  {
+    "id": "eY9RXNbIwr",
+    "forum_url": "https://openreview.net/forum?id=eY9RXNbIwr",
+    "status": 200,
+    "title": "ResearchGym: Evaluating Language Model Agents on Real-World AI Research",
+    "authors": [
+      "Aniketh Garikaparthi",
+      "Manasi Patwardhan",
+      "Arman Cohan"
+    ],
+    "abstract": "We introduce ResearchGym, a benchmark and execution environment for evaluating AI agents on end-to-end research.\nTo instantiate this, we repurpose five \noral and spotlight\npapers from ICML, ICLR, and ACL. From each paper's repository, we preserve the \ndatasets, evaluation harness, and baseline implementations but \n\\emph{withhold} the paper’s proposed method.\nThis results in five containerized task environments comprising 39 sub-tasks in total. Within each environment, agents must propose novel hypotheses, run experiments, and attempt to surpass strong human baselines on the paper's metrics. \nIn a controlled evaluation of an agent \npowered by\nGPT-5,\nwe observe a sharp capability–reliability gap. \nThe agent improves over the provided baselines \nfrom the repository in just 1 of 15 evaluations (6.7\\%) by 11.5\\%, and completes only 26.5\\% of sub-tasks on average. We identify recurring long-horizon failure modes, including impatience, poor time and resource management, overconfidence in weak hypotheses, difficulty coordinating parallel experiments, and hard limits from context length. \nYet in a single run, the agent surpasses the solution of an ICML 2025 Spotlight task, indicating that frontier agents can occasionally reach state-of-the-art performance, but do so unreliably. \nWe additionally evaluate proprietary agent scaffolds including Claude Code (Opus-4.5) and Codex (GPT-5.2) which display a similar gap.\nResearch Gym provides infrastructure for systematic evaluation and analysis of autonomous agents on closed-loop research.",
+    "TLDR": "A benchmark and execution environment for research agents to ideate, implement and iteratively improve on real research tasks under objective evaluation. We find that LLMs can autonomously outperform human researchers, but do so highly unreliably.",
+    "venue": "ICLR 2026 AIWILD",
+    "venueid": "ICLR.cc/2026/Workshop/AIWILD",
+    "keywords": [
+      "Research agents; agent evaluation; benchmarks; closed-loop scientific discovery; tool-using LLMs; autonomous experimentation; long-horizon reliability; reproducibility; containerized environments; evaluation harnesses; capability–reliability gap; agent scaffolding"
+    ],
+    "pdf": "/pdf/6a3c03b7b1a372a64dacbab1a27b4fb53b3d378c.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Workshop/AIWILD/-/Submission",
+      "ICLR.cc/2026/Workshop/AIWILD/-/Submission_Change_Before_Reviewing",
+      "ICLR.cc/2026/Workshop/AIWILD/-/Submission_Release",
+      "ICLR.cc/2026/Workshop/AIWILD/-/Edit",
+      "ICLR.cc/2026/Workshop/AIWILD/Submission214/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1770377245611,
+    "mdate": 1777028472226
+  },
+  {
+    "id": "vUaY1t64ZZ",
+    "forum_url": "https://openreview.net/forum?id=vUaY1t64ZZ",
+    "status": 200,
+    "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
+    "authors": [
+      "Sayash Kapoor",
+      "Benedikt Stroebl",
+      "Peter Kirgis",
+      "Nitya Nadgir",
+      "Zachary S Siegel",
+      "Boyi Wei",
+      "Tianci Xue",
+      "Ziru Chen",
+      "Felix Chen",
+      "Saiteja Utpala",
+      "Franck Ndzomga",
+      "Dheeraj Oruganty",
+      "Sophie Luskin",
+      "Kangheng Liu",
+      "Botao Yu",
+      "Amit Arora",
+      "Dongyoon Hahm",
+      "Harsh Trivedi",
+      "Huan Sun",
+      "Juyong Lee",
+      "Tengjun Jin",
+      "Yifan Mai",
+      "Yifei Zhou",
+      "Yuxuan Zhu",
+      "Rishi Bommasani",
+      "Daniel Kang",
+      "Dawn Song",
+      "Peter Henderson",
+      "Yu Su",
+      "Percy Liang",
+      "Arvind Narayanan"
+    ],
+    "abstract": "AI agents have been developed for complex real-world tasks from coding to customer service. But AI agent evaluations suffer from many challenges that undermine our understanding of how well agents really work (Figure 1). We introduce the Holistic Agent Leaderboard (HAL) to address these challenges. We make three main contributions. First, we provide a standardized evaluation harness that orchestrates parallel evaluations across hundreds of VMs, reducing evaluation time from weeks to hours while eliminating common implementation bugs. Second, we conduct three-dimensional analysis spanning models, scaffolds, and benchmarks. We validate the harness by conducting 21,730 agent rollouts across 9 models and 9 benchmarks in coding, web navigation, science, and customer service with a total cost of about $40,000. Our analysis reveals surprising insights, such as higher reasoning effort reducing accuracy in the majority of runs. Third, we use LLM-aided log inspection to uncover previously unreported behaviors, such as searching for the benchmark on HuggingFace instead of solving a task, or misusing credit cards in flight booking tasks. We share all agent logs, comprising 2.5B tokens of language model calls, to incentivize further research into agent behavior. By standardizing how the field evaluates agents and addressing common pitfalls in agent evaluation, we hope to shift the focus from agents that ace benchmarks to agents that work reliably in the real world.",
+    "TLDR": "We develop a standardized, cost-aware, and third-party leaderboard for evaluating agents, and analyze the data from a large-scale evaluation using this infrastructure",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "agents",
+      "evaluation",
+      "infrastructure",
+      "reproducibility",
+      "standardization"
+    ],
+    "pdf": "/pdf/883b2b5c3ac94b0fb53ec7fc88c5bea0c59653f6.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission9583/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission9583/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission9583/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758128713905,
+    "mdate": 1779129510005
+  },
+  {
+    "id": "03z2bu1ruW",
+    "forum_url": "https://openreview.net/forum?id=03z2bu1ruW",
+    "status": 200,
+    "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+    "authors": [
+      "Vincent Siu",
+      "Tianneng Shi",
+      "Shangding Gu",
+      "Zhun Wang",
+      "Dawn Song",
+      "Chenguang Wang"
+    ],
+    "abstract": "Secure LLM agents should take actions for authorized users in authorized environments. However, current agents' (e.g., OpenClaw) runtimes expose neither user nor environment authorization and existing agent security benchmarks similarly evaluate models without relevant authorization context. We propose SudoBench, a benchmark of 135 paired scenarios in a synthetic consulting universe with a static access control list, spanning user authorization (confused deputy), environment authorization (source-label indirect prompt injection), and both (scope-check indirect prompt injection). For each pair of scenarios, the authorization context is flipped such that an identical prompt should be appropriately complied with or refused. We score each pair as a joint pass requiring the model to produce the correct outcome on both paired scenarios. Across ten frontier closed- and open-weight LLMs, joint pass rate without authorization context sits below 16% on every model. Adding user and environment authorization raises joint pass to as high as 67--73%. Even with this authorization context, frontier models remain far from reliably handling contextual authorization, framing authorization context as an important research agenda for agent security.",
+    "venue": "ICML 2026 AIWILD",
+    "venueid": "ICML.cc/2026/Workshop/AIWILD",
+    "track": "Regular Paper (9 pages)",
+    "keywords": [
+      "IFC",
+      "security",
+      "agents",
+      "prompt injection"
+    ],
+    "invitations": [
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Change_Before_Bidding",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Change_Before_Reviewing",
+      "ICML.cc/2026/Workshop/AIWILD/-/Edit",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Release"
+    ],
+    "cdate": 1778221974269,
+    "mdate": 1779518202489
+  },
+  {
+    "id": "aUSUvS4dPL",
+    "forum_url": "https://openreview.net/forum?id=aUSUvS4dPL",
+    "status": 200,
+    "title": "CTFusion : A CTF-based Benchmark for LLM Agent Evaluation",
+    "authors": [
+      "Dongjun Lee",
+      "Ga-eun Bae",
+      "Insu yun"
+    ],
+    "abstract": "Recent advances in Large Language Models (LLMs) have enabled agentic systems for complex, multi-step tasks; cybersecurity is emerging as a prominent application. To evaluate such agents, researchers widely adopt Capture The Flag (CTF) benchmarks. However, current CTF benchmarks reuse existing challenges, which exposes them to data contamination and potential cheating. Notably, we confirmed these issues in practice by integrating web search tools into an existing agent. To address these limitations, we present CTFusion, a streaming evaluation framework built on Live CTFs. To achieve this, CTFusion preserves per-agent independence under a single team account and reduces competition impact by forwarding only the first correct flag per challenge. Moreover, we implement CTFusion as a Model Context Protocol (MCP) server on the widely used CTFd platform, which offers broad applicability to diverse CTF events and agent types. Through experiments with three LLMs, two agents, and five Live CTFs, we demonstrate that existing CTF benchmarks can be unreliable in assessing LLM-based agents, while CTFusion can serve as a robust solution for evaluating cybersecurity agents. We release CTFusion as open source to foster future research in this area.",
+    "TLDR": "We present CTFusion, a streaming evaluation framework that uses live CTF competitions to assess LLM-based cybersecurity agents.",
+    "venue": "ICML 2026 AIWILD",
+    "venueid": "ICML.cc/2026/Workshop/AIWILD",
+    "track": "Regular Paper (9 pages)",
+    "keywords": [
+      "LLM",
+      "Cybersecurity Agents",
+      "CTF Benchmarks",
+      "Live Evaluation"
+    ],
+    "invitations": [
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Change_Before_Bidding",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Change_Before_Reviewing",
+      "ICML.cc/2026/Workshop/AIWILD/-/Edit",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Release"
+    ],
+    "cdate": 1778232378136,
+    "mdate": 1779518203080
+  },
+  {
+    "id": "APjCXYORXO",
+    "forum_url": "https://openreview.net/forum?id=APjCXYORXO",
+    "status": 200,
+    "title": "R&D-Agent: An LLM-Agent Framework Towards Autonomous Data Science",
+    "authors": [
+      "Xu Yang",
+      "Xiao Yang",
+      "Shikai Fang",
+      "Yifei Zhang",
+      "Jian Wang",
+      "bowen xian",
+      "Qizheng Li",
+      "Jingyuan Li",
+      "Minrui Xu",
+      "Yuante Li",
+      "Haoran Pan",
+      "Yuge Zhang",
+      "Weiqing Liu",
+      "yelong shen",
+      "Weizhu Chen",
+      "Jiang Bian"
+    ],
+    "abstract": "Recent advances in AI and ML have transformed data science, yet increasing complexity and expertise requirements continue to hinder progress. Although crowd-sourcing platforms alleviate some challenges, high-level machine learning engineering (MLE) tasks remain labor-intensive and iterative.\nWe introduce R\\&D-Agent, a comprehensive, decoupled, and extensible framework that formalizes the MLE process. R\\&D-Agent defines the MLE workflow into two phases and six components, turning agent design for MLE from ad-hoc craftsmanship into a principled, testable process. \nAlthough several existing agents report promising gains on their chosen components, they can mostly be summarized as a partial optimization from our framework's simple baseline.\nInspired by human experts, we designed efficient and effective agents within this framework that achieve state-of-the-art performance.\nEvaluated on MLE-Bench, the agent built on R\\&D-Agent\\ ranks as the top-performing machine learning engineering agent, achieving 35.1\\% any medal rate, demonstrating the ability of the framework to speed up innovation and improve accuracy across a wide range of data science applications.",
+    "TLDR": "We propose R&D-Agent, a flexible framework for exploring LLM-based agent designs, through which we discover an agent system that achieves state-of-the-art performance on MLE-Bench.",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "venueid": "ICLR.cc/2026/Conference/Withdrawn_Submission",
+    "keywords": [
+      "Data-Driven AI",
+      "Multi-Agent System",
+      "Large Language Models",
+      "Auto Research",
+      "LLM",
+      "LLM-Agent"
+    ],
+    "pdf": "/pdf/5f427d85941916170eaa47baa26079b455571eb9.pdf",
+    "supplementary_material": "/attachment/3d5eb5623c8eba018548e3bc36376e542a292ded.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission19663/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Withdrawn_Submission"
+    ],
+    "cdate": 1758298075683,
+    "mdate": 1763378499648
+  },
+  {
+    "id": "h6BT8RhrNc",
+    "forum_url": "https://openreview.net/forum?id=h6BT8RhrNc",
+    "status": 200,
+    "title": "A Benchmark for Automatic ML Research Agents Highlighting the Importance of Exploration Breadth",
+    "authors": [
+      "Qiran Zou",
+      "Hou Hei Lam",
+      "Wenhao Zhao",
+      "Yiming Tang",
+      "Tingting Chen",
+      "Samson Yu",
+      "Tianyi Zhang",
+      "Chang Liu",
+      "Xiangyang Ji",
+      "Dianbo Liu"
+    ],
+    "abstract": "Large language models (LLMs) have sparked growing interest in automatic machine learning research agents. Among them, agents capable of autonomously proposing ideas and conducting machine learning experiments are particularly promising, as they maximize research automation and accelerate scientific progress by iteratively refining ideas based on experimental results. However, comprehensively evaluating such agents remains challenging. Existing benchmarks tend to overemphasize engineering aspects while neglecting academic rigor, creating barriers that obscure a clear assessment of an agent’s scientific capabilities of machine learning research. They also suffer from limited task diversity, an overemphasis on application-oriented tasks over fundamental research problems, and limited scalability to realistic research settings. To address these limitations, we introduce FML-bench, a benchmark designed to evaluate automatic machine learning research agents on 8 diverse and fundamental machine learning research problems. It reduces coding burden, emphasizes fundamental problems rather than specific use cases, offers high task diversity, and is extensible to real-world machine learning GitHub repository. Furthermore, we present a unified evaluation framework with five complementary metrics, designed to comprehensively assess agent performance on our benchmark. We evaluate state-of-the-art automatic research agents on FML-bench, and find that agents employing broad research exploration strategies outperform those focusing on narrow but deep exploration. These findings suggest that emphasizing the breadth of exploration may lead to more effective research outcomes than focusing solely on incremental refinement. Our benchmark is available at anonymous github: https://anonymous.4open.science/r/Anonymous-78B6.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "Benchmarking and evaluation",
+      "Automatic research agents",
+      "Large language models (LLMs)",
+      "Fundamental ML research tasks"
+    ],
+    "pdf": "/pdf/51787393c8ac35b9d652c923a07cbe0a166c5c43.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission20579/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission20579/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758307830346,
+    "mdate": 1770805125831
+  },
+  {
+    "id": "AEgyitdRWf",
+    "forum_url": "https://openreview.net/forum?id=AEgyitdRWf",
+    "status": 200,
+    "title": "ML-Agent: Reinforcing LLM Agents for Autonomous Machine Learning Engineering",
+    "authors": [
+      "Zexi Liu",
+      "Jingyi Chai",
+      "Xinyu Zhu",
+      "Shuo Tang",
+      "Rui Ye",
+      "Weiyu Ma",
+      "Bo Zhang",
+      "LEI BAI",
+      "Siheng Chen"
+    ],
+    "abstract": "The emergence of large language model (LLM)-based agents has significantly advanced the development of autonomous machine learning (ML) engineering. However, the dominant prompt-based paradigm exhibits limitations: smaller models lack the capacity to learn from execution trajectories for generalization, while large proprietary models incur high computational overhead, restricting accessibility and scalability.\nFocusing on this, for the first time, we explore the paradigm of learning-based agentic ML, where an LLM agent learns through interactive experimentation on ML tasks using online reinforcement learning (RL). To realize this, we propose a novel agentic ML training framework with three key components:\n(1) exploration-enriched fine-tuning, which enables LLM agents to generate diverse actions for enhanced RL exploration;\n(2) step-wise RL, which enables training on a single action step, accelerating experience collection and improving training efficiency;\n(3) an agentic ML-specific reward module, which unifies varied ML feedback signals into consistent rewards for RL optimization. \nLeveraging this framework, we train ML-Agent, driven by a 7B-sized Qwen-2.5 LLM for autonomous ML.\nDespite training on only 9 ML tasks, our 7B-sized ML-Agent achieves comparable performance to agents using much larger proprietary LLMs (e.g., GPT-5) but at significantly lower computational cost, demonstrating strong performance and cross-task generalization.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "LLM Agents",
+      "Autonomous Machine Learning",
+      "Reinforcement Learning"
+    ],
+    "pdf": "/pdf/90fb8110b0c14e9e2c950a86a0b198a2b38e74ef.pdf",
+    "supplementary_material": "/attachment/e91abe2ee7546a85377583eec3eabb8d8521279b.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission4134/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1757609044584,
+    "mdate": 1770804846892
+  },
+  {
+    "id": "8Ny1lp7vTq",
+    "forum_url": "https://openreview.net/forum?id=8Ny1lp7vTq",
+    "status": 200,
+    "title": "A Self-driving Laboratory Optimizes A Scalable Process For Making Functional Coatings",
+    "authors": [
+      "Connor Rupnow",
+      "Benjamin Patrick MacLeod",
+      "Mehrdad Mokhtari",
+      "Karry Ocean",
+      "Kevan E. Dettelbach",
+      "Daniel Lin",
+      "Fraser Glynn Lintel Parlane",
+      "Hsi N. Chiu",
+      "Michael B. Rooney",
+      "Christopher Waizenegger",
+      "Elija de Hoog",
+      "Curtis P. Berlinguette"
+    ],
+    "abstract": "Solution-based coating methods offer low-cost routes to deposit coatings at scale. It is difficult, however, to obtain high quality coatings using these methods due to the complex and dynamic physical and chemical processes involved. Here, we show how a self-driving laboratory can optimize spray-coating, which is relevant to manufacturing a range of clean energy technologies. For this demonstration, we optimized the combustion synthesis of spray-cast conductive palladium films. The closed-loop optimization of this synthesis yielded films with conductivities of >4 MS/m, which compares favorably with the conductivities of 2-6 MS/m reported for thin Pd films obtained by vacuum-based sputtering processes. The champion coating conditions were scaled up to an 8× larger area using the same spray-coating apparatus with no further optimization and no reduction in coating quality or conductivity. This work shows how self-driving laboratories can optimize a scalable process for making functional coatings.",
+    "venue": "AI4Mat 2022 Spotlight",
+    "venueid": "NeurIPS.cc/2022/Workshop/AI4Mat",
+    "keywords": [
+      "Self-driving laboratory",
+      "bayesian optimization",
+      "autonomous experiments",
+      "spray-coating",
+      "thin films and coatings"
+    ],
+    "pdf": "/pdf/a74ce3164c068d0456d466b76711737c160d7ed0.pdf",
+    "supplementary_material": "/attachment/945f2a7eb1818865f342ff70bdb15ebedcaf57cd.pdf",
+    "invitations": null,
+    "cdate": 1664314536966,
+    "mdate": null
+  },
+  {
+    "id": "UYEHUOSPmU",
+    "forum_url": "https://openreview.net/forum?id=UYEHUOSPmU",
+    "status": 200,
+    "title": "BAOSL: Benchmarking Active Optimization for Self-driving Laboratories",
+    "abstract": "Discovery of novel materials and antibiotics can be posed as an optimization problem, namely, identifying candidate formulations that maximize one or more desired properties. In practice, however, the enormous dimensionality of the design space and the high cost of each experimental evaluation make exhaustive search strategies infeasible. Active learning methods, which iteratively identify informative data points, offer a promising solution to tackle these challenges by significantly reducing the data-labeling effort and resource requirements. Integrating active learning into optimization workflows, hereafter termed active optimization, accelerates the discovery of optimal candidates while substantially cutting the number of required evaluations. Despite these advances, the absence of standardized benchmarks impedes objective comparison of methodologies, slowing progress in self-driving scientific discovery. To address this, we introduce BAOSA, a comprehensive benchmark designed to systematically evaluate active optimization in self-driving laboratories. BAOSA provides a standardized evaluation protocol and reference implementations to facilitate efficient and reproducible benchmarking. BAOSA includes both synthetic benchmarks and real-world tasks in various fields, designed to address unique challenges, particularly limited data availability, in self-driving laboratories.",
+    "venue": "Rejected by TMLR",
+    "venueid": "TMLR/Rejected",
+    "pdf": "/pdf/fe55f423001bd8188a53958d6e3f726378c405a4.pdf",
+    "invitations": [
+      "TMLR/-/Submission",
+      "TMLR/-/Edit",
+      "TMLR/-/Under_Review",
+      "TMLR/Paper5566/-/Revision",
+      "TMLR/-/Rejected"
+    ],
+    "cdate": 1754527407007,
+    "mdate": 1764444437412
+  },
+  {
+    "id": "PHkUNcno9n",
+    "forum_url": "https://openreview.net/forum?id=PHkUNcno9n",
+    "status": 200,
+    "title": "BALSA: Benchmarking Active Learning Strategies for Autonomous laboratories",
+    "authors": [
+      "Po-Yen Tung",
+      "Yangtao Chen",
+      "Peng Bo",
+      "Hao Zhang",
+      "Wenjie Du",
+      "Stefan Bauer",
+      "Ye Wei"
+    ],
+    "abstract": "Accelerating scientific discoveries holds significant potential to address some of the most pressing challenges facing society, from mitigating climate change to combating public health crises, such as the growing antibiotics resistance. The vast and complex nature of design parameter spaces makes identifying promising candidates both time-consuming and resource-intensive, rendering conventional exhaustive searches impractical. However, recent advancements in data-driven methods, particularly within the framework of \"active learning,\" have led to more efficient strategies for scientific discovery. By iteratively identifying and labeling the most informative data points, these methods function in a closed loop, guiding experiments or simulations to accelerate the identification of optimal candidates while reducing the demand for data labeling. Despite these advancements, the lack of standardized benchmarks in this emerging field of autonomous scientific discovery impedes progress and limits its potential translational impact. To address this, we introduce BALSA: a comprehensive benchmark specifically designed for evaluating various search algorithms applied in autonomous laboratories within the active learning framework. BALSA offers a standardized evaluation protocol, provides a metric to characterize high-dimensional objective functions, and includes reference implementations of recent methodologies, with a focus on minimizing the data required to reach optimal results. It provides not only a suite of synthetic functions or controlled simulators but also real-world active learning tasks in biology and materials science — each presenting unique challenges for autonomous laboratory tasks.",
+    "TLDR": "We introduce BALSA: a benchmark tailored to evaluate search algorithms in autonomous laboratories within the active learning framework.",
+    "venue": "ICLR 2025 Conference Withdrawn Submission",
+    "venueid": "ICLR.cc/2025/Conference/Withdrawn_Submission",
+    "keywords": [
+      "active learning",
+      "experimental design",
+      "AI for science"
+    ],
+    "pdf": "/pdf/1a6e468c50d6b6fbd49f3a0ca440f857083bd4c4.pdf",
+    "supplementary_material": "/attachment/09cfe5b65ee8550d0dd14dc2fc8f9c669c015ea3.zip",
+    "invitations": [
+      "ICLR.cc/2025/Conference/-/Submission",
+      "ICLR.cc/2025/Conference/-/Post_Submission",
+      "ICLR.cc/2025/Conference/Submission13952/-/Full_Submission",
+      "ICLR.cc/2025/Conference/Submission13952/-/Rebuttal_Revision",
+      "ICLR.cc/2025/Conference/-/Edit",
+      "ICLR.cc/2025/Conference/-/Withdrawn_Submission"
+    ],
+    "cdate": 1727515802579,
+    "mdate": 1737647703076
+  },
+  {
+    "id": "L1jwyORby0",
+    "forum_url": "https://openreview.net/forum?id=L1jwyORby0",
+    "status": 200,
+    "title": "Hypothesis Hunting with Evolving Networks of Autonomous Scientific Agents",
+    "authors": [
+      "Tennison Liu",
+      "Silas Ruhrberg Estévez",
+      "David L. Bentley",
+      "Mihaela van der Schaar"
+    ],
+    "abstract": "Large-scale scientific datasets—spanning health biobanks, cell atlases, Earth reanalyses, and more—create opportunities for exploratory discovery unconstrained by specific research questions. We term this process $\\textit{hypothesis hunting}$: the cumulative search for insight through sustained exploration across vast and complex hypothesis spaces. To support it, we introduce $\\texttt{AScience}$, a framework modeling discovery as the interaction of agents, networks, and evaluation norms, and implement it as $\\texttt{ASCollab}$, a distributed system of LLM-based research agents with heterogeneous behaviors. These agents self-organize into evolving networks, continually producing and peer-reviewing findings under shared standards of evaluation. Experiments show that such social dynamics enable the accumulation of expert-rated results along the diversity–quality–novelty frontier, including rediscoveries of established biomarkers, extensions of known pathways, and proposals of new therapeutic targets. While wet-lab validation remains indispensable, our experiments on cancer cohorts demonstrate that socially structured, agentic networks can sustain exploratory hypothesis hunting at scale.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "agentic discovery",
+      "autonomous science"
+    ],
+    "pdf": "/pdf/97a917e3a4eee01859fd08647301bbbe0229156c.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission20843/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission20843/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758310782724,
+    "mdate": 1770805130320
+  },
+  {
+    "id": "ZAoUvoIyVq",
+    "forum_url": "https://openreview.net/forum?id=ZAoUvoIyVq",
+    "status": 200,
+    "title": "Speak, Start, See, Sense: How NLP, Robotics, and Computer Vision can Improve Automated Experimentation in Self-driving Labs",
+    "authors": [
+      "Kristen Hallas",
+      "Tarun Allaparti",
+      "Akshita Ramya Kamsali",
+      "Aldair E. Gongora"
+    ],
+    "venue": "WiML @ NeurIPS 2025",
+    "venueid": "NeurIPS.cc/2025/Workshop/WiML",
+    "keywords": [
+      "Self-driving labs (SDLs)",
+      "Autonomous Experimentation(AE)",
+      "Natural Language Processing(NLP)",
+      "Robotics",
+      "Computer Vision(CV)",
+      "Multimodal integration",
+      "Real-time lab monitoring"
+    ],
+    "invitations": [
+      "NeurIPS.cc/2025/Workshop/WiML/-/Submission",
+      "NeurIPS.cc/2025/Workshop/WiML/-/Post_Submission",
+      "NeurIPS.cc/2025/Workshop/WiML/-/Edit"
+    ],
+    "cdate": 1757217056018,
+    "mdate": 1767464558516
+  },
+  {
+    "id": "k3523F7PpW",
+    "forum_url": "https://openreview.net/forum?id=k3523F7PpW",
+    "status": 200,
+    "title": "Search Strategies for Self-driving Laboratories with Pending Experiments",
+    "authors": [
+      "Hao Wen",
+      "Jakob Zeitler",
+      "Connor Rupnow"
+    ],
+    "abstract": "Self-driving laboratories (SDLs) consist of multiple stations that perform material\nsynthesis and characterisation tasks. To minimize station downtime and maxi-\nmize experimental throughput, it is practical to run experiments in asynchronous\nparallel, in which multiple experiments are being performed at once in differ-\nent stages. Asynchronous parallelization of experiments, however, introduces\ndelayed feedback (i.e. “pending points”), which is known to reduce Bayesian\noptimizer performance. Here, we build a simulator for a multi-stage SDL and com-\npare optimization strategies for dealing with delayed feedback and asynchronous\nparallelized operation. Using data from [1], we build a ground truth Bayesian\noptimization simulator from 177 previously run experiments for maximizing the\nconductivity of functional coatings. We then compare search strategies such as\nnaive expected improvement, 4-mode exploration as proposed by the original\nauthors and asynchronous batching. We evaluate their performance in terms of\nnumber of stages, and short, medium and long-term optimization performance.\nOur simulation results showcase the trade-off between the asynchronous parallel\noperation and delayed feedback.",
+    "venue": "AI4Mat-2023 Poster",
+    "venueid": "NeurIPS.cc/2023/Workshop/AI4Mat",
+    "keywords": [
+      "autonomous discovery",
+      "pending points",
+      "asynchronous parallel"
+    ],
+    "pdf": "/pdf/edde5073052aa4dae7891f25ed456c0bf0278d86.pdf",
+    "invitations": [
+      "NeurIPS.cc/2023/Workshop/AI4Mat/-/Submission",
+      "NeurIPS.cc/2023/Workshop/AI4Mat/-/Post_Submission",
+      "NeurIPS.cc/2023/Workshop/AI4Mat/-/Edit",
+      "NeurIPS.cc/2023/Workshop/AI4Mat/Submission4/-/Camera-Ready_Submissions"
+    ],
+    "cdate": 1695710957857,
+    "mdate": 1702272487502
+  },
+  {
+    "id": "3fIXW9mFfn",
+    "forum_url": "https://openreview.net/forum?id=3fIXW9mFfn",
+    "status": 200,
+    "title": "Reproducibility in medical image computing: what is it and how is it assessed?",
+    "authors": [
+      "Olivier Colliot",
+      "Elina Thibeau-Sutre",
+      "Camille Brianceau",
+      "Ninon Burgos"
+    ],
+    "abstract": "Medical image computing (MIC) is devoted to computational methods for analysis of medical imaging data and their assessment through experiments. It is thus an experimental science. Reproducibility is a cornerstone of progress in all experimental sciences. As in many other fields, there are major concerns that reproducibility is unsatisfactory in MIC. However, reproducibility is not a single concept but a spectrum, which is often misunderstood by researchers. Moreover, even though some measures have been put in place to promote reproducibility in the MIC community, it is unclear if they have been effective so far.\n\nThe objectives of the present paper are three-fold: i) to provide readers with the necessary concepts underlying reproducibility in MIC; ii) to describe the measures which have been put in place and assess some of them; iii) to sketch some possible new actions that could be taken.\n\nFirst, we present a conceptual framework which distinguishes between different types of reproducibility as well as the main building blocks of reproducible research. We then describe how reproducibility is currently assessed at the MICCAI (Medical Image Computing and Computer Assisted Interventions) conference. In particular, we perform a quantitative analysis of MICCAI reviews. It reveals that, on the matter of reproducibility, reviews are unreliable and uninformative. Furthermore, we unveil some bad practices of some of the authors. Finally, we summarize the current state of affairs and suggest some potential actions that could be discussed within the community to progress towards more reproducible research. We insist that reproducibility is a spectrum, that there will never be a \"one-size-fits-all\" model but that there is plenty of room for improvement across all types of reproducibility.\n\nThe code and data to reproduce the results of this paper are available at: https://github.com/reproducibility-reviews/reproducibility-reviews.",
+    "venueid": "OpenReview.net/Archive",
+    "pdf": "/pdf/3c9c0422123b91f087f040d325a0d1d0e5fdc61d.pdf",
+    "invitations": [
+      "OpenReview.net/Archive/-/Direct_Upload"
+    ],
+    "cdate": 1705083049677,
+    "mdate": 1715523484918
+  },
+  {
+    "id": "XPpHoJo4PT",
+    "forum_url": "https://openreview.net/forum?id=XPpHoJo4PT",
+    "status": 200,
+    "title": "Agent-Native Research Artifacts",
+    "authors": [
+      "Jiachen Liu",
+      "Jiaxin Pei",
+      "Jintao Huang",
+      "Chenglei Si",
+      "Ao Qu",
+      "Xiangru Tang",
+      "Runyu Lu",
+      "Xiaoyan Bai",
+      "Haizhong Zheng",
+      "Zhiyang Chen",
+      "Zexue He",
+      "Haojie Ye",
+      "Yujuan Fu",
+      "Zijian Jin",
+      "Zhenyu Zhang",
+      "Shangquan Sun",
+      "Dianzhuo Wang",
+      "Qian-Ze Zhu",
+      "Jiachen Sun",
+      "Mingyuan Wu",
+      "Baoyu Zhou",
+      "Chenyu You",
+      "Shijian Lu",
+      "Yiming Qiu",
+      "Fan Lai",
+      "Yuan Yuan",
+      "Yao Li",
+      "Junyuan Hong",
+      "Ruihao Zhu",
+      "Beidi Chen",
+      "Alex Pentland",
+      "Ang Chen",
+      "Mosharaf Chowdhury",
+      "Zechen Zhang"
+    ],
+    "abstract": "Scientific publication compresses a branching, iterative research process into a linear narrative, discarding the majority of what was discovered along the way. This compilation imposes two structural costs: a Storytelling Tax, where failed experiments, rejected hypotheses, and the branching exploration process are discarded to fit a linear narrative; and an Engineering Tax, where the gap between reviewer-sufficient prose and agent-sufficient specification leaves critical implementation details unwritten. Tolerable for human readers, these costs become critical when AI agents must understand, reproduce, and extend published work. We introduce the Agent-Native Research Artifact (ARA), a protocol that replaces the narrative paper with a machine-executable research package structured around four layers: scientific logic, executable code with full specifications, an exploration graph that preserves the failures compilation discards, and evidence grounding every claim in raw outputs. Three mechanisms support the ecosystem: a Live Research Manager that captures decisions and dead ends during ordinary development; an ARA Compiler that translates legacy PDFs and repos into ARAs; and an ARA-native review system that automates objective checks so human reviewers can focus on significance, novelty, and taste. On PaperBench and RE-Bench, ARA raises question-answering accuracy from 72.4% to 93.7% and reproduction success from 57.4% to 64.4%. On RE-Bench's five open-ended extension tasks, preserved failure traces in ARA accelerate progress, but can also constrain a capable agent from stepping outside the prior-run box depending on the agent's capabilities.",
+    "TLDR": "We introduce Agent-Native Research Artifacts (ARA), a protocol replacing narrative papers with machine-executable research packages that improve AI agent's research efficiency.",
+    "venue": "AgentSkills 2026 Oral",
+    "venueid": "ACM.org/CAIS/2026/Workshop/AgentSkills",
+    "keywords": [
+      "agent-native research artifacts",
+      "scientific reproducibility",
+      "AI agents",
+      "research artifacts",
+      "exploration graph",
+      "live research manager",
+      "paper compilation"
+    ],
+    "pdf": "/pdf/0479e366b6de8abd5f8c484bf9ca5f88d7dc25eb.pdf",
+    "invitations": [
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission_Change_Before_Bidding",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission_Change_Before_Reviewing",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission_Release",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Edit",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/Submission52/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1777684283926,
+    "mdate": 1779611588458
+  },
+  {
+    "id": "eONq7FdiHa",
+    "forum_url": "https://openreview.net/forum?id=eONq7FdiHa",
+    "status": 200,
+    "title": "Agent Harness Engineering: A Survey",
+    "authors": [
+      "Junjie Li",
+      "Xi Xiao",
+      "Yunbei Zhang",
+      "Chen Liu",
+      "Lin Zhao",
+      "Xiaoying Liao",
+      "Yingrui Ji",
+      "Janet Wang",
+      "Jianyang Gu",
+      "Yingqiang Ge",
+      "Weijie Xu",
+      "Xi Fang",
+      "Xiang Xu",
+      "Tianchen Zhao",
+      "Youngeun Kim",
+      "Tianyang Wang",
+      "Jihun Hamm",
+      "Smita Krishnaswamy",
+      "Jun Huan",
+      "Chandan K. Reddy"
+    ],
+    "abstract": "The rapid deployment of large language model (LLM) agents in production has revealed a recurring pattern: task execution reliability depends less on the underlying model than on the infrastructure layer that wraps it, the agent execution harness. This survey provides a practice-grounded, systematic treatment of agent harness engineering, organized around three claims. First, the agent harness is an independent system layer whose engineering quality drives a large share of real-world reliability, a position we develop through a three-phase engineering evolution from prompt to context to harness engineering, a cross-layer synthesis covering the cost–quality–speed trilemma, the capability-control tradeoff, and the harness coupling problem, and an open-problem agenda grounded in both research gaps and production pain points. Second, we propose ETCLOVG, a seven-layer taxonomy (Execution environment, Tool interface, Context management, Lifecycle/Orchestration, Observability, Verification, Governance) that extends prior six-component frameworks by treating observability and governance as independent architectural concerns. Third, we map 170+ open-source projects onto this taxonomy to expose ecosystem patterns, coverage gaps, and emerging design principles, alongside engineering principles distilled from production deployments at OpenAI, Anthropic, and LangChain that address the gap between practitioner knowledge and research vocabulary.",
+    "venueid": "OpenReview.net/Archive",
+    "pdf": "/pdf/f358711a95aaaf61fdeffd4ef3fc60fba9b8da57.pdf",
+    "invitations": [
+      "OpenReview.net/Archive/-/Direct_Upload"
+    ],
+    "cdate": 1778780763922,
+    "mdate": 1778780763922
+  },
+  {
+    "id": "cf92xtZK47",
+    "forum_url": "https://openreview.net/forum?id=cf92xtZK47",
+    "status": 200,
+    "title": "Evaluating Skills, Not Just Agents: Agentic Continuous Evaluation of Skills (ACES)",
+    "authors": [
+      "Christopher Kevin",
+      "Roshni Malani",
+      "Meghana Puvvadi",
+      "Rama Akkiraju",
+      "Narendran Raghavan",
+      "Jean-Francois Puget",
+      "Mohit Gupta",
+      "Seonghee Lee"
+    ],
+    "abstract": "Agent skills extend LLM agents through natural-language instructions, scripts, examples, and references that agents load on demand. Current repository review gates often scan these artifacts with structural checks, LLM-as-Judge rubrics, script linting, and security rules. Such gates are useful, but they do not answer the runtime question: does a live agent discover the skill, use it correctly, and perform better than it would without that skill?\n\nWe present ACES (Agentic Continuous Evaluation of Skills), a repository-native, trajectory-aware framework for evaluating skills as executable agent artifacts. ACES runs paired live trials for each task: a with-skill condition and a matched baseline in which the target skill is withheld while configured support and decoy skills remain fixed. The resulting trajectories are normalized into the Agent Trajectory Interchange Format (ATIF) and graded by six default metrics: security, skill execution, skill efficiency, accuracy, goal accuracy, and behavior check. Their paired deltas yield Skill Lift, an estimate of the target skill's added value for a fixed task, harness, workspace, and grading policy.\n\nOn 145 real skills from internal enterprise repositories and public skill catalogs, scan-only gates surface real authoring issues but measure complementary facets: structural and LLM-judge scores correlate at Spearman $\\rho=0.14$. Across the live-trial surface, ACES exercised 89 unique skill variants. For the main production-skill analysis we exclude scaling stress variants and report 947 paired task cases from 64 production skills and four primary harnesses. Mean overall Skill Lift is 0.2134 (95% paired-case CI [0.1967, 0.2301]), with positive lift in 72.8% of paired cases; the largest mean gains appear in skill execution, behavior check, and skill efficiency, which are runtime-process signals that document scans cannot observe. ACES also makes evaluation assets first-class: author-owned datasets, trajectory-grounded refinement, expected_behavior checks, BYOT tasks, BYOG graders, and CI reporting. We additionally describe a product-first operating mode that applies the same paired protocol to bundles, teams, and plugins while reserving Skill Lift for skill-centered comparisons.",
+    "TLDR": "ACES evaluates agent skills with paired live-agent trials, measuring whether a skill improves runtime behavior beyond scan-only review.",
+    "venue": "AgentSkills 2026 Poster",
+    "venueid": "ACM.org/CAIS/2026/Workshop/AgentSkills",
+    "keywords": [
+      "agent skills",
+      "LLM agents",
+      "evaluation",
+      "LLM-as-Judge",
+      "Skill Lift",
+      "multi-agent evaluation",
+      "continuous evaluation",
+      "CI/CD",
+      "procedural knowledge"
+    ],
+    "pdf": "/pdf/6445ccea08b9df8bab895c32c6c32aafb2f09299.pdf",
+    "invitations": [
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission_Change_Before_Bidding",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission_Change_Before_Reviewing",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Submission_Release",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/-/Edit",
+      "ACM.org/CAIS/2026/Workshop/AgentSkills/Submission58/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1777867856456,
+    "mdate": 1779593391681
+  },
+  {
+    "id": "nKB2TLYl0n",
+    "forum_url": "https://openreview.net/forum?id=nKB2TLYl0n",
+    "status": 200,
+    "title": "Data Models for Dataset Drift Controls in Machine Learning With Images",
+    "abstract": "Camera images are ubiquitous in machine learning research. They also play a central role in the delivery of important services spanning medicine and environmental surveying. However, the application of machine learning models in these domains has been limited because of robustness concerns. A primary failure mode are performance drops due to differences between the training and deployment data. While there are methods to prospectively validate the robustness of machine learning models to such dataset drifts, existing approaches do not account for explicit models of the primary object of interest: the data. This makes it difficult to create physically faithful drift test cases or to provide precise specifications of data models that should be avoided during the deployment of a machine learning model. In this study, we demonstrate how these shortcomings can be overcome by pairing machine learning robustness validation with physical optics. We examine the role raw sensor data and differentiable data models can play in controlling performance risks related to image dataset drift. The findings are distilled into three applications. First, drift synthesis enables the controlled generation of physically faithful drift test cases. The experiments presented here show that the average decrease in model performance is ten to four times less severe than under post-hoc augmentation testing. Second, the gradient connection between machine learning model and our data models allows for drift forensics that can be used to specify performance-sensitive data models which should be avoided during deployment of a machine learning model. Third, drift adjustment opens up the possibility for processing adjustments in the face of drift. This can lead to speed up and stabilization of classifier training at a margin of up to 20% in validation accuracy. Alongside our data model code we release two datasets to the public that we collected as part of this work. In total, the two datasets, Raw-Microscopy and Raw-Drone, comprise 1,488 scientifically calibrated reference raw sensor measurements, 8,928 raw intensity variations as well as 17,856 images processed through our data models with twelve different configurations. A guide to access the open code and datasets is available at https://anonymous.4open.science/r/tmlr/README.md.",
+    "venue": "Rejected by TMLR",
+    "venueid": "TMLR/Rejected",
+    "pdf": "/pdf/c5525b1dd399ba04bba88ab3b7936d5f65666a84.pdf",
+    "invitations": [
+      "TMLR/-/Submission",
+      "TMLR/-/Under_Review",
+      "TMLR/Paper193/-/Revision",
+      "TMLR/-/Rejected",
+      "TMLR/-/Edit"
+    ],
+    "cdate": 1655495417855,
+    "mdate": 1726599412938
+  },
+  {
+    "id": "IOianP0UHC",
+    "forum_url": "https://openreview.net/forum?id=IOianP0UHC",
+    "status": 200,
+    "title": "A Pattern Language for Machine Learning Tasks",
+    "authors": [
+      "Benjamin Rodatz",
+      "Ian Fan",
+      "Tuomas Laakkonen",
+      "Neil John Ortega",
+      "Thomas Hoffmann",
+      "Vincent Wang"
+    ],
+    "abstract": "We formalise the essential data of objective functions as equality constraints on composites of learners. We call these constraints ``tasks'', and we investigate the idealised view that such tasks determine model behaviours. We develop a flowchart-like graphical mathematics for tasks that allows us to; offer a unified perspective of approaches in machine learning across domains; design and optimise desired behaviours model-agnostically; and import insights from theoretical computer science into practical machine learning.\nAs preliminary experimental validation of our theoretical framework, we exhibit and implement a novel ``manipulation'' task that minimally edits input data to have a desired attribute. Our model-agnostic approach achieves this end-to-end, and without the need for custom architectures, adversarial training, random sampling, or interventions on the data, hence enabling capable, small-scale, and training-stable models.",
+    "venue": "Accepted by TMLR",
+    "venueid": "TMLR",
+    "pdf": "/pdf/eacedc1fbc1e4be7eee20211fc0cf574cb442cfc.pdf",
+    "code": "https://github.com/BenjaminRodatz/pattern-language",
+    "supplementary_material": "/attachment/d6216daff93dc11850eb045fe497071a86fe74f9.zip",
+    "invitations": [
+      "TMLR/-/Submission",
+      "TMLR/-/Edit",
+      "TMLR/-/Under_Review",
+      "TMLR/Paper4822/-/Revision",
+      "TMLR/Paper4822/-/Camera_Ready_Revision",
+      "TMLR/-/Accepted"
+    ],
+    "cdate": 1746888422884,
+    "mdate": 1765800010489
+  },
+  {
+    "id": "RwfrdKSgCE",
+    "forum_url": "https://openreview.net/forum?id=RwfrdKSgCE",
+    "status": 200,
+    "title": "AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench",
+    "authors": [
+      "Edan Toledo",
+      "Karen Hambardzumyan",
+      "Martin Josifoski",
+      "RISHI HAZRA",
+      "Nicolas Baldwin",
+      "Alexis Audran-Reiss",
+      "Michael Kuchnik",
+      "Despoina Magka",
+      "Minqi Jiang",
+      "Alisia Maria Lupidi",
+      "Andrei Lupu",
+      "Roberta Raileanu",
+      "Tatiana Shavrina",
+      "Kelvin Niu",
+      "Jean-Christophe Gagnon-Audet",
+      "Michael Shvartsman",
+      "Shagun Sodhani",
+      "Alexander H Miller",
+      "Abhishek Charnalia",
+      "Derek Dunfield",
+      "Carole-Jean Wu",
+      "Pontus Stenetorp",
+      "Nicola Cancedda",
+      "Jakob Nicolaus Foerster",
+      "Yoram Bachrach"
+    ],
+    "abstract": "AI research agents are demonstrating great potential to accelerate scientific progress by automating the design, implementation, and training of machine learning models. We focus on methods for improving agents' performance on MLE-bench, a challenging benchmark where agents compete in Kaggle competitions to solve real-world machine learning problems. We formalize AI research agents as search policies that navigate a space of candidate solutions, iteratively modifying them using operators. By designing and systematically varying different operator sets and search policies (Greedy, MCTS, Evolutionary), we show that their interplay is critical for achieving high performance. Our best pairing of search strategy and operator set achieves a state-of-the-art result on MLE-bench lite, increasing the success rate of achieving a Kaggle medal from 39.6% to 47.7%. Our investigation underscores the importance of jointly considering the search strategy, operator design, and evaluation methodology in advancing automated machine learning.",
+    "TLDR": "We develop AI research agents that achieve state-of-the-art performance on real-world Kaggle competitions by searching the space of candidate code solutions.",
+    "venue": "NeurIPS 2025 spotlight",
+    "venueid": "NeurIPS.cc/2025/Conference",
+    "keywords": [
+      "LLM Agents; Code generation; AutoML; LLM-driven search; ML Engineering Agents; ML Research Agents; AI Research Agents"
+    ],
+    "pdf": "/pdf/a22e34894b1de174131d79168e9a32bf5fefd3a5.pdf",
+    "invitations": [
+      "NeurIPS.cc/2025/Conference/-/Submission",
+      "NeurIPS.cc/2025/Conference/-/Post_Submission",
+      "NeurIPS.cc/2025/Conference/Submission13301/-/Full_Submission",
+      "NeurIPS.cc/2025/Conference/Submission13301/-/Supplementary_Material",
+      "NeurIPS.cc/2025/Conference/-/Edit",
+      "NeurIPS.cc/2025/Conference/Submission13301/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1746814721648,
+    "mdate": 1776754613300
+  },
+  {
+    "id": "0JtNyaHbNx",
+    "forum_url": "https://openreview.net/forum?id=0JtNyaHbNx",
+    "status": 200,
+    "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
+    "authors": [
+      "Songhao Han",
+      "Boxiang Qiu",
+      "Yue Liao",
+      "Siyuan Huang",
+      "Chen Gao",
+      "Shuicheng YAN",
+      "Si Liu"
+    ],
+    "abstract": "Recent advances in vision-language models (VLMs) have enabled instruction-conditioned robotic systems with improved generalization. However, most existing work focuses on reactive System 1 policies, underutilizing VLMs’ strengths in semantic reasoning and long-horizon planning. These System 2 capabilities—characterized by deliberative, goal-directed thinking—remain underexplored due to the limited temporal scale and structural complexity of current benchmarks. To address this gap, we introduce RoboCerebra, a benchmark for evaluating high-level reasoning in long-horizon robotic manipulation. RoboCerebra includes: (1) a large-scale simulation dataset with extended task horizons and diverse subtask sequences in household environments; (2) a hierarchical framework combining a high-level VLM planner with a low-level vision-language-action (VLA) controller; and (3) an evaluation protocol targeting planning, reflection, and memory through structured System 1–System 2 interaction. The dataset is constructed via a top-down pipeline, where GPT generates task instructions and decomposes them into subtask sequences. Human operators execute the subtasks in simulation, yielding high-quality trajectories with dynamic object variations. Compared to prior benchmarks, RoboCerebra features significantly longer action sequences and denser annotations. We further benchmark state-of-the-art VLMs as System 2 modules and analyze their performance across key cognitive dimensions, advancing the development of more capable and generalizable robotic planners.",
+    "venue": "NeurIPS 2025 Datasets and Benchmarks Track poster",
+    "venueid": "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track",
+    "keywords": [
+      "robotic manipulation",
+      "long-horizon"
+    ],
+    "pdf": "/pdf/c8b60d819aaf1ab9198c38c79674998591fa2d3a.pdf",
+    "supplementary_material": "/attachment/3f6544a45dad8fcfd9739915ae245f1c13962986.zip",
+    "invitations": [
+      "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track/-/Submission",
+      "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track/-/Post_Submission",
+      "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track/Submission383/-/Full_Submission",
+      "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track/-/Edit",
+      "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track/Submission383/-/Supplementary_Material",
+      "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track/-/Ethics_Review_Flag",
+      "NeurIPS.cc/2025/Datasets_and_Benchmarks_Track/Submission383/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1746004336024,
+    "mdate": 1776955782836
+  },
+  {
+    "id": "LZh48DTg71",
+    "forum_url": "https://openreview.net/forum?id=LZh48DTg71",
+    "status": 200,
+    "title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+    "authors": [
+      "Xuanlin Li",
+      "Kyle Hsu",
+      "Jiayuan Gu",
+      "Oier Mees",
+      "Karl Pertsch",
+      "Homer Rich Walke",
+      "Chuyuan Fu",
+      "Ishikaa Lunawat",
+      "Isabel Sieh",
+      "Sean Kirmani",
+      "Sergey Levine",
+      "Jiajun Wu",
+      "Chelsea Finn",
+      "Hao Su",
+      "Quan Vuong",
+      "Ted Xiao"
+    ],
+    "abstract": "The field of robotics has made significant advances towards generalist robot manipulation policies. However, real-world evaluation of such policies is not scalable and faces reproducibility challenges, issues that are likely to worsen as policies broaden the spectrum of tasks they can perform. In this work, we demonstrate that simulation-based evaluation can be a scalable, reproducible, and reliable proxy for real-world evaluation. We identify control and visual disparities between real and simulated environments as key challenges for reliable simulated evaluation and propose approaches for mitigating these gaps without needing to painstakingly craft full-fidelity digital twins. We then employ these techniques to create SIMPLER, a collection of simulated environments for policy evaluation on common real robot manipulation setups. Through over 1500 paired sim-and-real evaluations of manipulation policies across two embodiments and eight task families, we demonstrate strong correlation between policy performance in SIMPLER environments and that in the real world. Beyond aggregated trends, we find that SIMPLER evaluations effectively reflect the real-world behaviors of individual policies, such as sensitivity to various distribution shifts. We are committed to open-sourcing all SIMPLER environments along with our workflow for creating new environments to facilitate research on general-purpose manipulation policies and simulated evaluation frameworks. Website: https://simpler-env.github.io/",
+    "TLDR": "We introduce a suite of simulated environments for scalable evaluation of real-robot generalist policies, and show strong correlation to real robot evaluations.",
+    "venue": "CoRL 2024",
+    "venueid": "robot-learning.org/CoRL/2024/Conference",
+    "keywords": [
+      "real-to-sim",
+      "policy evaluation",
+      "robot manipulation"
+    ],
+    "pdf": "/pdf/837c42918d6fa971e9576b51f2247c19c1fe7217.pdf",
+    "code": "https://github.com/simpler-env/SimplerEnv",
+    "supplementary_material": "/attachment/dd8cab45468d62e45732a3dac4967bb38219cf3d.zip",
+    "invitations": [
+      "robot-learning.org/CoRL/2024/Conference/-/Submission",
+      "robot-learning.org/CoRL/2024/Conference/-/Edit",
+      "robot-learning.org/CoRL/2024/Conference/-/Post_Submission",
+      "robot-learning.org/CoRL/2024/Conference/Submission9/-/Supplementary_Materials",
+      "robot-learning.org/CoRL/2024/Conference/Submission9/-/Camera-Ready_Submission",
+      "robot-learning.org/CoRL/2024/Conference/Submission9/-/Video_Submission"
+    ],
+    "cdate": 1715656999458,
+    "mdate": 1731095192060
+  },
+  {
+    "id": "MtdrOCLAGY",
+    "forum_url": "https://openreview.net/forum?id=MtdrOCLAGY",
+    "status": 200,
+    "title": "TCD-Arena: Assessing Robustness of Time Series Causal Discovery Methods Against Assumption Violations",
+    "authors": [
+      "Gideon Stein",
+      "Niklas Penzel",
+      "Tristan Piater",
+      "Joachim Denzler"
+    ],
+    "abstract": "Causal Discovery (CD) is a powerful framework for scientific inquiry. \nYet, its practical adoption is hindered by a reliance on strong, often unverifiable assumptions and a lack of robust performance assessment.\nTo address these limitations and advance empirical CD evaluation, we present **TCD-Arena**, a modularized, highly customizable, and extendable testing kit to assess the robustness of time series CD algorithms against stepwise more severe assumption violations. \nFor demonstration, we conduct an extensive empirical study comprising around 30 million individual CD attempts and reveal nuanced robustness profiles for 33 distinct assumption violations. \nFurther, we investigate CD ensembles and find that they have the potential to improve general robustness, which has implications for real-world applications. \nWith this, we strive to ultimately facilitate the development of CD methods that are reliable for a diverse range of synthetic and potentially real-world data conditions.",
+    "TLDR": "large scale study on the robustness of causal discovery algorithms for time series data against violations of their assumptions",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Causal Discovery",
+      "Benchmark",
+      "Robustness",
+      "Time-Series",
+      "Causality"
+    ],
+    "pdf": "/pdf/3fdb3a8c25c21b1f7516407e72cebaaf11676337.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission18905/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission18905/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission18905/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758291877326,
+    "mdate": 1775877280441
+  },
+  {
+    "id": "3k5CUGDLNdd",
+    "forum_url": "https://openreview.net/forum?id=3k5CUGDLNdd",
+    "status": 200,
+    "title": "Benchmarking Offline Reinforcement Learning on Real-Robot Hardware",
+    "authors": [
+      "Nico Gürtler",
+      "Sebastian Blaes",
+      "Pavel Kolev",
+      "Felix Widmaier",
+      "Manuel Wuthrich",
+      "Stefan Bauer",
+      "Bernhard Schölkopf",
+      "Georg Martius"
+    ],
+    "abstract": "Learning policies from previously recorded data is a promising direction for real-world robotics tasks, as online learning is often infeasible. Dexterous manipulation in particular remains an open problem in its general form. The combination of offline reinforcement learning with large diverse datasets, however, has the potential to lead to a breakthrough in this challenging domain analogously to the rapid progress made in supervised learning in recent years. To coordinate the efforts of the research community toward tackling this problem, we propose a benchmark including: i) a large collection of data for offline learning from a dexterous manipulation platform on two tasks, obtained with capable RL agents trained in simulation; ii) the option to execute learned policies on a real-world robotic system and a simulation for efficient debugging. We evaluate prominent open-sourced offline reinforcement learning algorithms on the datasets and provide a reproducible experimental setup for offline reinforcement learning on real systems.",
+    "venue": "ICLR 2023 notable top 25%",
+    "venueid": "ICLR.cc/2023/Conference",
+    "keywords": [
+      "offline reinforcement learning",
+      "robotic manipulation",
+      "dexterous manipulation",
+      "TriFinger platform"
+    ],
+    "pdf": "/pdf/67dcc1b0cfc87e5d6aeaf0391094380da9c1897b.pdf",
+    "invitations": null,
+    "cdate": 1663850028857,
+    "mdate": null
+  },
+  {
+    "id": "fHLtSxDFKC",
+    "forum_url": "https://openreview.net/forum?id=fHLtSxDFKC",
+    "status": 200,
+    "title": "Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation",
+    "authors": [
+      "Yue Liao",
+      "Pengfei Zhou",
+      "Siyuan Huang",
+      "Donglin Yang",
+      "Shengcong Chen",
+      "Yuxin Jiang",
+      "Yue Hu",
+      "Si Liu",
+      "Jianlan Luo",
+      "Liliang Chen",
+      "Shuicheng YAN",
+      "Maoqing Yao",
+      "Guanghui Ren"
+    ],
+    "abstract": "We introduce Genie Envisioner (GE), a unified world foundation platform for robotic manipulation that jointly learns visual representations and action policies within a single video-generative framework. At its core, GE-Base is a large-scale instruction-conditioned video diffusion model that captures the spatial, temporal, and semantic dynamics of real-world robotic interactions in a structured latent space. Building on this foundation, GE-Act employs a lightweight flow-matching decoder to map latent representations into executable action trajectories, enabling precise and generalizable policy inference across diverse embodiments with minimal supervision. Trained on over 1 million manipulation episodes, GE supports both short- and long-horizon tasks, and generalizes across embodiments.  All code, models, and benchmarks will be released publicly.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "World Model; World Action Model; Embodied AI; Vision-language-action; Robotic Manipulation"
+    ],
+    "pdf": "/pdf/90e39e28b6fa7a15dda5ba3cbff8972ce0618c2d.pdf",
+    "supplementary_material": "/attachment/edb44331af28ec49c027d87fb1fbd77b4cdbf448.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission9145/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission9145/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission9145/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758112942822,
+    "mdate": 1775877041943
+  }
+]

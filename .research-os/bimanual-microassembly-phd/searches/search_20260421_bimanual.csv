@@ -1,0 +1,46 @@
+paper_id,title,authors,date,url,search_line
+arxiv:2604.12509,Whole-Body Mobile Manipulation using Offline Reinforcement Learning on Sub-optimal Controllers,"Snehal Jauhri, Vignesh Prasad, Georgia Chalvatzaki",2026-04-14,https://arxiv.org/abs/2604.12509,1-顶会高引
+arxiv:2604.10409,IMPACT: A Dataset for Multi-Granularity Human Procedural Action Understanding in Industrial Assembly,Multiple authors (IMPACT dataset paper),2026-04-12,https://arxiv.org/abs/2604.10409,1-顶会高引
+arxiv:2604.08726,Task-Aware Bimanual Affordance Prediction via VLM-Guided Semantic-Geometric Reasoning,"Fabian Hahne, Vignesh Prasad, Georgia Chalvatzaki",2026-04-09,https://arxiv.org/abs/2604.08726,1-顶会高引
+arxiv:2604.07335,TAMEn: Tactile-Aware Manipulation Engine for Closed-Loop Data Collection in Contact-Rich Tasks,Multiple authors (TAMEn paper),2026-04-08,https://arxiv.org/abs/2604.07335,1-顶会高引
+arxiv:2604.05831,BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination,"Xingyu Peng, Chen Gao, Liankai Jin, Annan Li",2026-04-07,https://arxiv.org/abs/2604.05831,1-顶会高引
+arxiv:2604.03552,CRAFT: Video Diffusion for Bimanual Robot Data Generation,"Jason Chen, I-Chun Arthur Liu, Gaurav Sukhatme",2026-04-04,https://arxiv.org/abs/2604.03552,1-顶会高引
+arxiv:2603.15469,RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly Towards Industrial Automation,Multiple authors (RoCo Challenge),2026-03-16,https://arxiv.org/abs/2603.15469,1-顶会高引
+arxiv:2604.05498,JailWAM: Jailbreaking World Action Models in Robot Control,Multiple authors (JailWAM),2026-04-07,https://arxiv.org/abs/2604.05498,1-顶会高引
+arxiv:2604.04811,AnyUser: Translating Sketched User Intent into Domestic Robots,Multiple authors (AnyUser),2026-04-06,https://arxiv.org/abs/2604.04811,1-顶会高引
+arxiv:2604.03540,Drift-Based Policy Optimization: Native One-Step Policy Learning for Online Robot Control,Multiple authors,2026-04-04,https://arxiv.org/abs/2604.03540,1-顶会高引
+arxiv:2604.01517,MorphoGuard: A Morphology-Based Whole-Body Interactive Motion Controller,Multiple authors (MorphoGuard),2026-04-02,https://arxiv.org/abs/2604.01517,1-顶会高引
+arxiv:2603.27537,Learning Smooth and Robust Space Robotic Manipulation of Dynamic Target via Inter-frame Correlation,Multiple authors (Space Robotic),2026-03-29,https://arxiv.org/abs/2603.27537,1-顶会高引
+arxiv:2603.25418,Visualizing Impedance Control in Augmented Reality for Teleoperation: Design and User Evaluation,Multiple authors (AR Teleoperation),2026-03-26,https://arxiv.org/abs/2603.25418,1-顶会高引
+arxiv:2604.05320,ExpressMM: Expressive Mobile Manipulation Behaviors in Human-Robot Interactions,Multiple authors (ExpressMM),2026-04-07,https://arxiv.org/abs/2604.05320,1-顶会高引
+arxiv:2603.11461,CoViLLM: An Adaptive Human-Robot Collaborative Assembly Framework Using Large Language Models,Multiple authors (CoViLLM),2026-03-12,https://arxiv.org/abs/2603.11461,1-顶会高引
+arxiv:2603.10459,SUBTA: A Framework for Supported User-Guided Bimanual Teleoperation in Structured Assembly,Multiple authors (SUBTA),2026-03-11,https://arxiv.org/abs/2603.10459,1-顶会高引
+arxiv:2602.14551,Replanning Human-Robot Collaborative Tasks with Vision-Language Models via Semantic and Physical Dual-Correction,Multiple authors,2026-02-16,https://arxiv.org/abs/2602.14551,1-顶会高引
+arxiv:2601.21829,GAZELOAD A Multimodal Eye-Tracking Dataset for Mental Workload in Industrial Human-Robot Collaboration,Multiple authors (GAZELOAD),2026-01-29,https://arxiv.org/abs/2601.21829,1-顶会高引
+arxiv:2601.11076,A3D: Adaptive Affordance Assembly with Dual-Arm Manipulation,Multiple authors (A3D),2026-01-16,https://arxiv.org/abs/2601.11076,1-顶会高引
+arxiv:2601.00978,From Perception to Symbolic Task Planning: Vision-Language Guided Human-Robot Collaborative Structured Assembly,Multiple authors,2026-01-02,https://arxiv.org/abs/2601.00978,1-顶会高引
+arxiv:2602.06967,Leveraging Adaptive Group Negotiation for Heterogeneous Multi-Robot Collaboration with Large Language Models,Multiple authors (CLiMRS),2025-12-29,https://arxiv.org/abs/2602.06967,1-顶会高引
+arxiv:2603.03596,MEM: Multi-Scale Embodied Memory for Vision Language Action Models,Sergey Levine et al. (MEM),2026-03-04,https://arxiv.org/abs/2603.03596,2-科学家追踪
+arxiv:2602.13193,Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control,Sergey Levine et al.,2026-02-13,https://arxiv.org/abs/2602.13193,2-科学家追踪
+arxiv:2603.10158,Cross-Hand Latent Representation for Vision-Language-Action Models,Pieter Abbeel et al.,2026-03-10,https://arxiv.org/abs/2603.10158,2-科学家追踪
+arxiv:2603.03280,How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference,Pieter Abbeel et al.,2026-03-03,https://arxiv.org/abs/2603.03280,2-科学家追踪
+arxiv:2603.01151,D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping,Pieter Abbeel et al.,2026-03-01,https://arxiv.org/abs/2603.01151,2-科学家追踪
+arxiv:2602.15827,Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching,Pieter Abbeel et al.,2026-02-17,https://arxiv.org/abs/2602.15827,2-科学家追踪
+arxiv:2602.06949,DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos,Pieter Abbeel et al.,2026-02-06,https://arxiv.org/abs/2602.06949,2-科学家追踪
+arxiv:2604.11674,AffordSim: A Scalable Data Generator and Benchmark for Affordance-Aware Robotic Manipulation,NVIDIA Robotics,2026-04-13,https://arxiv.org/abs/2604.11674,2-NVIDIA
+arxiv:2603.22899,Agile-VLA: Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring,NVIDIA Robotics,2026-03-24,https://arxiv.org/abs/2603.22899,2-NVIDIA
+arxiv:2603.09051,"Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation",Multiple authors,2026-03-10,https://arxiv.org/abs/2603.09051,2-NVIDIA
+arxiv:2603.06987,Foundational World Models Accurately Detect Bimanual Manipulator Failures,Multiple authors,2026-03-07,https://arxiv.org/abs/2603.06987,2-NVIDIA
+arxiv:2604.15483,$π_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities,"Physical Intelligence (Chelsea Finn, Sergey Levine et al.)",2026-04-16,https://arxiv.org/abs/2604.15483,2-科学家追踪
+arxiv:2603.26660,Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning,"Xinqi Lucas Liu, Ruoxi Hu, Alejandro Ojeda Olarte",2026-03-27,https://arxiv.org/abs/2603.26660,1-顶会高引
+arxiv:2603.25725,SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation,Multiple authors,2026-03-26,https://arxiv.org/abs/2603.25725,1-顶会高引
+arxiv:2603.25544,Towards Embodied AI with MuscleMimic: Unlocking full-body musculoskeletal motor learning at scale,Multiple authors,2026-03-26,https://arxiv.org/abs/2603.25544,1-顶会高引
+arxiv:2603.22263,"DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming",Multiple authors,2026-03-23,https://arxiv.org/abs/2603.22263,1-顶会高引
+arxiv:2603.21679,BiPreManip: Learning Affordance-Based Bimanual Preparatory Manipulation through Anticipatory Collaboration,Multiple authors,2026-03-23,https://arxiv.org/abs/2603.21679,1-顶会高引
+arxiv:2603.15265,MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Language-Conditioned Mixture-of-Experts Transformers,Multiple authors,2026-03-16,https://arxiv.org/abs/2603.15265,1-顶会高引
+arxiv:2603.,"Push, Press, Slide: Mode-Aware Planar Contact Manipulation via Reduced-Order Models","Melih Özcan, Umut Orguner, Ozgur S. Oguz",2026-03-12,https://arxiv.org/abs/2603.,1-扩展搜索
+arxiv:2602.,Action-Geometry Prediction with 3D Geometric Prior for Bimanual Manipulation,"Chongyang Xu, Haipeng Li, Shen Cheng, Jingyu Hu",2026-02-27,https://arxiv.org/abs/2602.,1-扩展搜索
+arxiv:2507.,Behavioral Exploration: Learning to Explore via In-Context Adaptation,"Andrew Wagenmaker, Zhiyuan Zhou, Sergey Levine",2025-07-11,https://arxiv.org/abs/2507.,1-扩展搜索
+arxiv:2511.,Multistep Quasimetric Learning for Scalable Goal-conditioned Reinforcement Learning,"Bill Chunyuan Zheng, Vivek Myers, Benjamin Eysenbach, Sergey Levine",2025-11-11,https://arxiv.org/abs/2511.,1-扩展搜索
+arxiv:2504.,$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization,"Physical Intelligence, Kevin Black, Noah Brown, James Darpinian",2025-04-22,https://arxiv.org/abs/2504.,1-扩展搜索
+arxiv:2512.,Posterior Behavioral Cloning: Pretraining BC Policies for Efficient RL Finetuning,"Andrew Wagenmaker, Perry Dong, Raymond Tsao, Chelsea Finn",2025-12-18,https://arxiv.org/abs/2512.,1-扩展搜索

@@ -1,0 +1,25 @@
+{
+  "candidates": [
+    {"id": "D01", "title": "Rethinking Bimanual Robotic Manipulation: Learning with Decoupled Interaction Framework", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2503.09186"},
+    {"id": "D02", "title": "ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2509.19454"},
+    {"id": "D03", "title": "Bimanual Robot Manipulation via Multi-Agent In-Context Learning", "year": 2026, "venue": "arXiv cs.RO", "arxiv_id": "2604.20348"},
+    {"id": "D04", "title": "Benchmarking Generalizable Bimanual Manipulation: RoboTwin Dual-Arm Collaboration Challenge", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2506.23351"},
+    {"id": "D05", "title": "Generalist Bimanual Manipulation via Foundation Video Diffusion Models", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2507.12898"},
+    {"id": "D06", "title": "Learning Coordinated Bimanual Manipulation Policies", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2503.23271"},
+    {"id": "D07", "title": "Vidar: Embodied Video Diffusion Model for Generalist Bimanual Manipulation", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2507.12898"},
+    {"id": "D08", "title": "DexMimicGen: Automated Data Generation for Bimanual Dexterous Robot Manipulation", "year": 2024, "venue": "arXiv cs.RO", "arxiv_id": "2410.24185"},
+    {"id": "D09", "title": "Large Pre-Trained Models for Bimanual Manipulation in 3D", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2509.20579"},
+    {"id": "D10", "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2505.04860"},
+    {"id": "D11", "title": "UniBiDex: A Unified Teleoperation Framework for Robotic Bimanual Dexterous Manipulation", "year": 2026, "venue": "arXiv cs.RO", "arxiv_id": "2601.04629"},
+    {"id": "D12", "title": "Learning to Plan & Schedule with Reinforcement-Learned Bimanual Robot Manipulation", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2510.25634"},
+    {"id": "D13", "title": "TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2505.12748"},
+    {"id": "D14", "title": "You Only Teach Once: Learn One-Shot Bimanual Robotic Manipulation from Video Demonstrations", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2501.14208"},
+    {"id": "D15", "title": "EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation", "year": 2026, "venue": "arXiv cs.RO", "arxiv_id": "2603.08541"},
+    {"id": "D16", "title": "Stabilize to Act: Learning to Coordinate for Bimanual Manipulation", "year": 2023, "venue": "arXiv cs.RO", "arxiv_id": "2309.01087"},
+    {"id": "D17", "title": "Beyond Sight: Finetuning Generalist Robot Policies with Heterogeneous Sensors via Language Grounding", "year": 2025, "venue": "arXiv cs.RO", "arxiv_id": "2501.04693"},
+    {"id": "D18", "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference", "year": 2026, "venue": "arXiv cs.RO", "arxiv_id": "2603.03280"},
+    {"id": "D19", "title": "D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping", "year": 2026, "venue": "arXiv cs.RO", "arxiv_id": "2603.01151"},
+    {"id": "D20", "title": "Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching", "year": 2026, "venue": "arXiv cs.RO", "arxiv_id": "2602.15827"},
+    {"id": "D21", "title": "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos", "year": 2026, "venue": "arXiv cs.RO", "arxiv_id": "2602.06949"}
+  ]
+}

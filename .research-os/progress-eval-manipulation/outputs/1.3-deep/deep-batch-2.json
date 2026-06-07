@@ -1,0 +1,51 @@
+{
+  "batch_id": "deep-batch-2",
+  "papers": [
+    "arxiv_2507.00435",
+    "arxiv_2506.06677"
+  ],
+  "summary": {
+    "batch_overview": "Two manipulation evaluation benchmarks analyzed: RoboEval (arXiv, bimanual fine-grained evaluation) and RoboCerebra (NeurIPS 2025, long-horizon System 1-System 2 reasoning). Both address fundamental gaps in how robotic manipulation is evaluated.",
+    "cross_paper_synthesis": {
+      "complementary_niche": "RoboEval focuses on fine-grained diagnostic evaluation of bimanual manipulation execution quality; RoboCerebra focuses on high-level reasoning and planning in long-horizon manipulation. Together they cover the full spectrum from low-level coordination diagnostics to high-level task planning.",
+      "shared_core_insight": "Binary success is insufficient for evaluating manipulation policies — whether due to saturation (RoboEval) or insufficient temporal scale (RoboCerebra). Both papers independently converge on this conclusion.",
+      "divergence": "RoboEval is evaluation-only (diagnostic infrastructure); RoboCerebra includes a learning framework (HPE) attempting to improve System 2 reasoning. RoboEval targets policy comparison; RoboCerebra targets reasoning capability evaluation.",
+      "TCC_AUTCC_position": "TCC/AUTCC sits between these two: it uses progress signals (similar to RoboEval's diagnostic intent) to improve learning (similar to RoboCerebra's HPE intent). Both papers provide validation targets for TCC/AUTCC research."
+    },
+    "key_findings_by_theme": {
+      "evaluation_gap": {
+        "verdict": "Both papers confirm: evaluation infrastructure lags behind algorithm development. RoboEval documents binary success saturation; RoboCerebra documents insufficient temporal scale.",
+        "evidence": "RoboEval: 59.4% task-metric pairs show behavioral metrics correlating with success even when binary success saturates. RoboCerebra: avg 2972 steps (~6× existing benchmarks) yet VLMs still struggle."
+      },
+      "system_1_vs_system_2": {
+        "verdict": "RoboCerebra's System 1/System 2 framing is compelling but potentially overclaims. VLM as 'System 2 planner' is an analogy, not a rigorous cognitive model.",
+        "open_question": "Can progress-aware learning (TCC/AUTCC) achieve better System 2 performance than VLMs alone, without the architectural overhead of a separate planner?"
+      },
+      "hierarchical_decomposition": {
+        "verdict": "Both papers independently arrive at hierarchical task structures: RoboEval's skill-specific stages, RoboCerebra's subtask decomposition. TCC/AUTCC's Task Progression aligns with this architectural pattern.",
+        "opportunity": "No paper demonstrates a closed loop from fine-grained diagnostic evaluation → progress-aware learning → measurable improvement in execution quality on long-horizon bimanual tasks."
+      }
+    },
+    "opportunities_for_TCC_AUTCC": [
+      "Use RoboEval's behavioral metrics (Δz, Δv, jerk, slip) as Observable Events in the TCC state machine to create a richer progress signal than binary success",
+      "Apply TCC/AUTCC progress-aware training on RoboCerebra's long-horizon tasks and compare against their HPE baseline to demonstrate the value of learned progress signals vs rule-based VLM planning",
+      "Address RoboCerebra's VLM planner weakness (not physics-grounded) by using TCC/AUTCC's structured state transitions which encode physical feasibility constraints",
+      "Address RoboEval's 'no learning-from-metrics' gap by training policies that minimize coordination failure signals (e.g., Δz, Δv) directly",
+      "Closed-loop validation: use RoboEval's diagnostic metrics to verify that TCC/AUTCC progress-guided policies produce better coordination quality, not just higher binary success"
+    ]
+  },
+  "individual_paper_summaries": {
+    "arxiv_2507.00435": {
+      "title": "RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation",
+      "core_claim": "Binary success is insufficient for bimanual manipulation; fine-grained behavioral and coordination metrics reveal policy weaknesses that success rates conceal.",
+      "key_contribution": "Multi-dimensional metric taxonomy + tiered bimanual task suite + 3000+ human demonstrations",
+      "tension_with_TCC_AUTCC": "Complementary — RoboEval provides evaluation substrate; TCC/AUTCC provides learning mechanism. No current work closes the loop from diagnosis to improvement."
+    },
+    "arxiv_2506.06677": {
+      "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
+      "core_claim": "Current benchmarks lack temporal scale and structural complexity to evaluate VLM System 2 reasoning in long-horizon manipulation.",
+      "key_contribution": "NeurIPS-level benchmark with ~6× longer trajectories, System 1-System 2 hierarchical framework (HPE), multi-dimensional reasoning evaluation",
+      "tension_with_TCC_AUTCC": "Partial competition — both aim to improve long-horizon manipulation, but RoboCerebra uses VLMs as planners while TCC/AUTCC uses learned progress signals. Neither shows clear superiority; controlled comparison is needed."
+    }
+  }
+}

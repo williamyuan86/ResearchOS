@@ -1,0 +1,16 @@
+{
+  "paper_id": "paper_arxiv_2603_10609",
+  "title": "Learning Bimanual Cloth Manipulation with Vision-based Tactile Sensing via Single Robotic Arm",
+  "authors": "Dongmyoung Lee, Wei Chen, Xiaoshuai Chen, Rui Zong, Petar Kormushev",
+  "venue": "arXiv:2603.10609",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2603.10609",
+  "abstract": "Robotic cloth manipulation with dual-arm systems can mitigate occlusion issues but increase hardware complexity. Touch G.O.G. is a compact vision-based tactile gripper and perception/control framework for single-arm bimanual cloth manipulation. Combines: (1) novel gripper design for in-gripper cloth sliding, (2) Vision Foundation Model-backboned pipeline for cloth part classification and edge pose estimation, (3) encoder-decoder synthetic data generator reducing manual annotation. Achieves 96% accuracy in edge classification, sub-mm localization, 4.5 degree orientation error, reliable cloth unfolding from crumpled fabrics.",
+  "relevance_score": 88,
+  "source": "online",
+  "citation_count": 0,
+  "open_source_code": {
+    "available": false,
+    "reproducibility_status": "not_found"
+  }
+}

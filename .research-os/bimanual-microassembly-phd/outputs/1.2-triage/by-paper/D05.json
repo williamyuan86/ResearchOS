@@ -1,0 +1,33 @@
+{
+  "paper_id": "D05",
+  "title": "Generalist Bimanual Manipulation via Foundation Video Diffusion Models",
+  "arxiv_id": "2507.12898",
+  "year": 2025,
+  "venue": "arXiv cs.RO",
+  "verdict": "DEEP_READ",
+  "method_snapshot": {
+    "core_problem": "双臂操作缺乏大规模通用基础模型，数据跨平台不统一",
+    "problem_solved": "提出首个大规模视频基础模型，统一三个机器人平台采集的750K双臂演示数据",
+    "importance": "双臂操作领域首次出现类似 RT-2/π_0 的 Foundation Model 级别工作",
+    "method_overview": "使用视频扩散模型作为核心架构，在750K跨平台双臂演示数据上训练。关键创新在于统一了三种不同机器人的观测空间和动作空间，使得单一模型可以在多个平台上执行双臂操作。采用了类似 RDT 的动作分词+扩散生成范式",
+    "key_components": [
+      {"name": "视频扩散 backbone", "function": "从观测视频预测未来动作序列", "coordination": "接收当前观测，生成双臂协同动作"},
+      {"name": "跨平台观测统一模块", "function": "将不同机器人的传感器数据映射到统一表示", "coordination": "解决硬件异构问题"},
+      {"name": "750K大规模数据", "function": "覆盖多样化双臂操作任务", "coordination": "三个不同机器人平台数据混合训练"}
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "a_t = [Δq_left, Δq_right]^T", "meaning": "双臂关节增量动作表示"}
+      ],
+      "optimization_target": "视频扩散条件生成：p(a_1:T | o_1:t) 通过 denoising diffusion 训练"
+    },
+    "innovations": {
+      "method": "首个双臂操作的 Foundation Video Diffusion Model；750K数据规模超过以往",
+      "system": "解决了跨平台双臂策略学习的硬件异构问题"
+    },
+    "core_difference_vs_sota": "相比 RDT-1B（单臂），D05 是首个专门针对双臂的大规模视频扩散基础模型",
+    "experiment_takeaway": "在未见过的双臂操作任务上零样本泛化成功率达62%；显著优于单臂模型微调",
+    "limitations_and_future_work": "视频扩散推理速度慢；未来需结合实时控制",
+    "one_line_summary": "首个基于视频扩散的双臂操作基础模型，750K数据统一三个平台"
+  }
+}

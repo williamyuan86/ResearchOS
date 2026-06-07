@@ -1,0 +1,53 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "paper_id": "paper_arxiv_2605_16241",
+  "title": "VLA-AD: Offline Semantic Guidance for Efficient Vision-Language-Action Policy Distillation",
+  "arxiv_id": "2605.16241",
+  "timestamp": "2026-05-25T06:25:00+08:00",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "triage_details": {
+    "problem_clear": 0,
+    "idea_nontrivial": 0,
+    "baseline_fair": 1,
+    "extensible": 1
+  },
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "reason": "VLA distillation for efficient inference is relevant as an engineering concern (our deployed VLA will need to be efficient), but the core method (VLM as semantic teacher for distillation) is not directly related to self-coaching or self-improvement. The semantic guidance mechanism might be useful for our Exo-to-Schema pipeline (VLM extracting structured knowledge), but the paper's focus is on size reduction, not capability improvement. SKIM for the semantic guidance technique.",
+  "key_memory": "VLA-AD: VLM-based semantic distillation for compressing VLA policies. Not directly about self-improvement, but the semantic guidance technique may be useful for schema extraction from exocentric video.",
+  "method_snapshot": {
+    "core_problem": "Billion-parameter VLA policies have prohibitive inference costs for real-time closed-loop control.",
+    "problem_solved": "Distills large VLA policies into compact student policies using offline semantic guidance from a VLM.",
+    "importance": "Practical engineering contribution for deploying VLA models in real-time settings, but does not address the self-improvement or self-correction problem.",
+    "method_overview": "VLA-AD uses a frozen VLM as a 'semantic teacher' that provides offline guidance signals: the VLM analyzes task descriptions and visual observations to produce semantic labels (object locations, task progress, affordance maps). These labels serve as additional training targets for a compact student policy during distillation from the large VLA teacher. The student learns to predict both actions and the semantic labels, benefiting from the VLM's semantic understanding without needing to run the VLM or large VLA at inference time.",
+    "key_components": [
+      {
+        "name": "VLM Semantic Teacher",
+        "function": "Produces offline semantic labels (object positions, affordances, task state) from visual observations and task descriptions",
+        "coordination": "Runs once during data preparation; labels are used as auxiliary training targets for the student"
+      },
+      {
+        "name": "Multi-task Student Distillation",
+        "function": "Compact student policy trained to mimic large VLA teacher actions AND predict VLM-generated semantic labels",
+        "coordination": "Joint loss: action distillation loss + semantic label prediction loss; student runs inference with no additional overhead"
+      }
+    ],
+    "innovations": {
+      "method": "Using VLM-generated offline semantic labels as auxiliary supervision during VLA distillation",
+      "system": "Enables compact student policies to retain semantic understanding without running VLM at inference"
+    },
+    "core_difference_vs_sota": "Standard VLA distillation only transfers action-level knowledge; VLA-AD also transfers semantic understanding via VLM-generated targets",
+    "experiment_takeaway": "Evaluated on manipulation benchmarks with OpenVLA/Octo teachers. The distilled student matches or exceeds standard distillation baselines while being 5-10x smaller. Semantic guidance helps particularly on visually complex tasks.",
+    "limitations_and_future_work": "Improves efficiency but does not improve task-level performance over the teacher. Semantic labels depend on VLM quality. Not applicable to tasks where semantic understanding is not the bottleneck.",
+    "one_line_summary": "用大 VLM 给紧凑的学生 VLA 模型开小灶——先把知识提取成语义标签，再让学生学会这些标签的同时学会动作。",
+    "relevance_to_project": "间接相关。VLA-AD 的语义引导思路可以迁移到 Exo-to-Schema 步骤：用 VLM 从第三人称视频中提取语义结构化知识（步骤、关键帧、对象状态），作为训练信号注入。但论文本身解决的是效率问题，不是能力提升问题。SKIM 以了解语义蒸馏技术，可能用于 schema 提取模块的设计。"
+  }
+}

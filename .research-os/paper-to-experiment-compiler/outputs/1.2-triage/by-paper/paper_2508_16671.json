@@ -1,0 +1,54 @@
+{
+  "paper_id": "2508.16671",
+  "title": "Reflective Paper-to-Code Reproduction Enabled by Fine-Grained Verification",
+  "arxiv_id": "2508.16671",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 3,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "method_snapshot": {
+    "core_problem": "Paper-to-code reproduction agents fail to implement mathematical formulas and algorithmic logic correctly from ML papers.",
+    "problem_solved": "How to automatically extract verifiable criteria from a paper and use them as supervision in a reflective code generation loop.",
+    "importance": "Reproducibility is foundational to scientific progress, but automated reproduction remains unsolved despite progress in LLM agents.",
+    "method_overview": "RePro extracts a structured 'paper fingerprint' (atomic criteria) from the paper text, generates initial code, then iteratively verifies the code against the fingerprint and refines discrepancies in a closed loop.",
+    "key_components": [
+      {
+        "name": "Fingerprint Extractor",
+        "function": "Extracts atomic verifiable criteria from paper text as structured supervision signals",
+        "coordination": "Outputs fingerprint to Code Generator and Verifier"
+      },
+      {
+        "name": "Code Generator",
+        "function": "Generates initial reproduction code from paper content",
+        "coordination": "Uses fingerprint as reference; outputs to Verifier"
+      },
+      {
+        "name": "Verifier",
+        "function": "Systematically checks code against each fingerprint criterion",
+        "coordination": "Produces discrepancy reports fed to Refiner"
+      },
+      {
+        "name": "Refiner",
+        "function": "Generates targeted code revisions based on discrepancy reports",
+        "coordination": "Iterates with Verifier until all criteria satisfied"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Maximize accuracy of code implementation against paper-defined criteria"
+    },
+    "innovations": {
+      "method": "First paper-to-code reproduction framework using fine-grained automatic criterion extraction as supervision",
+      "system": "End-to-end pipeline from paper to verified code with structured verification signals"
+    },
+    "core_difference_vs_sota": "Existing methods rely on LLM self-reflection without structured verification signals; RePro injects extracted paper criteria as external ground truth in a generate-verify-refine loop.",
+    "experiment_takeaway": "PaperBench Code-Dev benchmark; +13% over baselines; effective on complex logical and mathematical criteria.",
+    "limitations_and_future_work": "Fingerprint extraction quality limits upper bound; only tested on PaperBench; code availability unknown.",
+    "one_line_summary": "RePro uses automatically extracted checklists from papers to verify and refine generated reproduction code."
+  }
+}

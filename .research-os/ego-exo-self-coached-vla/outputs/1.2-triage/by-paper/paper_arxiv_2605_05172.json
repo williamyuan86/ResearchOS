@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coated-vla",
+  "paper_id": "paper_arxiv_2605_05172",
+  "title": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+  "arxiv_id": "2605.05172",
+  "timestamp": "2026-05-25T06:23:00+08:00",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "triage_details": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 1
+  },
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "reason": "Highly relevant technique for our self-coached VLA: extracting Q-values from BC-trained policies provides a path to online RL improvement without explicit reward engineering. This directly supports our Critique-conditioned Hindsight Replay component — if we can extract Q-values from the schema-grounded VLA, we get a built-in reward signal for self-improvement. The technique is complementary and could be combined with our approach.",
+  "key_memory": "BC→Q extraction: deriving Q-values from VLA behavior cloning models enables reward-free online RL improvement. Directly applicable to our self-coaching loop's training signal generation.",
+  "method_snapshot": {
+    "core_problem": "Behavior Cloning for robotics lacks a self-guided online improvement mechanism, but existing offline-to-online methods often degrade performance by replacing good actions with worse ones during fine-tuning.",
+    "problem_solved": "Proposes a method to extract useful Q-values from any BC-trained policy, enabling on-robot RL fine-tuning without explicit reward engineering, human feedback, or additional data.",
+    "importance": "Removes the reward engineering bottleneck that prevents BC policies from being further improved through online interaction.",
+    "method_overview": "The key insight is that a BC policy trained with a log-likelihood objective implicitly defines a value function: the log-likelihood of an action under the BC model can be interpreted as a soft Q-value. The paper formalizes this connection and shows how to extract and normalize these implicit Q-values for use in standard RL algorithms (particularly advantage-weighted regression). The extracted Q-values are then used to weight the policy's own rollouts, favoring actions that the BC model deems more likely (i.e., higher quality) and thus providing a self-supervised improvement signal without external rewards.",
+    "key_components": [
+      {
+        "name": "Implicit Q-value Extraction from BC",
+        "function": "Derives Q-values from the BC policy's log-probability density; better actions under the BC model get higher Q-values",
+        "coordination": "Provides the reward signal for the downstream RL fine-tuning loop without any external reward"
+      },
+      {
+        "name": "Self-Supervised Policy Improvement",
+        "function": "Uses advantage-weighted regression with the extracted Q-values to fine-tune the policy on self-collected rollouts",
+        "coordination": "The policy acts, collects (state, action) tuples, scores them with the extracted Q-values, then updates to favor high-Q actions"
+      }
+    ],
+    "innovations": {
+      "method": "Formal connection between BC log-likelihood and Q-values, enabling reward-free online policy improvement"
+    },
+    "core_difference_vs_sota": "Standard offline-to-online RL requires either a reward function, a reward model, or human preference data; BC→Q requires none of these, only the BC policy itself",
+    "experiment_takeaway": "Evaluated on simulated manipulation tasks and real robot fine-tuning. The BC→Q approach improves over the original BC policy and matches or exceeds methods that use ground-truth rewards, without needing any reward signal at all. Ablations confirm the Q-value extraction mechanism is critical.",
+    "limitations_and_future_work": "The extracted Q-values reflect the BC model's beliefs, not objective task progress — if the BC model is confidently wrong, the Q-values will reinforce errors. Does not handle tasks where the optimal BC actions differ from the demonstration distribution. Relies on action-space density estimation which may be challenging for high-dimensional action spaces.",
+    "one_line_summary": "从模仿学习模型里挖出 Q 值——让机器人可以在不给奖励的情况下自己练得更好。",
+    "relevance_to_project": "直接相关！BC→Q 提供了一条有趣的替代路径：我们可以用 Skill Schema 给 VLA 提供结构化反馈作为 Q 值来源，而这篇的方法说明即使没有外部 reward，BC 模型自身也编码了可用的价值信息。在我们的 Critique-conditioned Hindsight Replay 中，可以用 BC→Q 作为 baseline 或互补信号。DEEP_READ 以评估是否可以整合到我们的自训练框架中。"
+  }
+}

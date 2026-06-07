@@ -1,0 +1,691 @@
+{
+  "skill": "knowledge-graph-builder",
+  "version": "1.0.0",
+  "timestamp": "2026-03-16T14:45:00+08:00",
+  "language": "zh",
+  "project": "robotic-welding-phd",
+  "phase": "2.1",
+  "output": {
+    "knowledge_graph": {
+      "nodes": {
+        "problems": [
+          {
+            "id": "P001",
+            "name": "视觉传感器在强弧光干扰下的感知退化",
+            "domain": "机器人焊接感知",
+            "abstraction": "specific",
+            "description": "工业相机在焊接弧光下过曝或丢失细节，导致焊缝跟踪误差激增"
+          },
+          {
+            "id": "P002",
+            "name": "单一传感器在恶劣焊接环境下的物理失效盲区",
+            "domain": "多模态感知",
+            "abstraction": "specific",
+            "description": "飞溅、浓烟、强弧光导致单一传感器存在不可避免的失效情况"
+          },
+          {
+            "id": "P003",
+            "name": "视觉遮挡下的机器人操作失败",
+            "domain": "机器人操作",
+            "abstraction": "general",
+            "description": "焊枪喷嘴和弧光造成的视觉遮挡导致操作策略崩溃"
+          },
+          {
+            "id": "P004",
+            "name": "制造业任务中质量与速度的权衡",
+            "domain": "机器人控制",
+            "abstraction": "general",
+            "description": "传统控制只关注轨迹跟踪，忽略实时产品质量"
+          },
+          {
+            "id": "P005",
+            "name": "工业过程中数据驱动模型的泛化崩溃",
+            "domain": "过程控制",
+            "abstraction": "general",
+            "description": "纯数据驱动方法在分布外数据上性能急剧下降"
+          },
+          {
+            "id": "P006",
+            "name": "不确定性环境下的运动规划风险",
+            "domain": "机器人规划",
+            "abstraction": "general",
+            "description": "不确定环境下规划可能产生不可接受的风险"
+          },
+          {
+            "id": "P007",
+            "name": "复杂环境下的人机协作切换",
+            "domain": "共享自治",
+            "abstraction": "general",
+            "description": "机器人何时应该自主决策，何时需要人类介入"
+          }
+        ],
+        "methods": [
+          {
+            "id": "M001",
+            "name": "主动视角规划 (Active Viewpoint Planning)",
+            "family": "主动感知",
+            "year": 2024,
+            "type": "algorithmic",
+            "description": "通过机器人运动学规划主动选择最优观测视角以降低不确定性"
+          },
+          {
+            "id": "M002",
+            "name": "概率多模态融合 (Probabilistic Multi-Modal Fusion)",
+            "family": "多模态感知",
+            "year": 2023,
+            "type": "algorithmic",
+            "description": "显式建模并传播传感器不确定性，通过贝叶斯滤波进行融合"
+          },
+          {
+            "id": "M003",
+            "name": "任务驱动局部表示学习 (Task-Driven Local Representation)",
+            "family": "表示学习",
+            "year": 2023,
+            "type": "algorithmic",
+            "description": "学习紧凑的、任务相关的局部特征，隐式忽略遮挡物"
+          },
+          {
+            "id": "M004",
+            "name": "质量约束控制 (Quality-Constrained Control)",
+            "family": "控制理论",
+            "year": 2024,
+            "type": "algorithmic",
+            "description": "将质量指标直接纳入控制优化目标函数"
+          },
+          {
+            "id": "M005",
+            "name": "数据-物理混合建模 (Hybrid Data-Physics Modeling)",
+            "family": "混合建模",
+            "year": 2024,
+            "type": "architectural",
+            "description": "结合物理先验与数据驱动方法的混合架构"
+          },
+          {
+            "id": "M006",
+            "name": "风险感知规划 (Risk-Aware Planning)",
+            "family": "运动规划",
+            "year": 2022,
+            "type": "algorithmic",
+            "description": "将不确定性显式建模为风险指标，在规划中考虑风险约束"
+          },
+          {
+            "id": "M007",
+            "name": "Next-Best-View (NBV) 规划",
+            "family": "主动感知",
+            "year": 2021,
+            "type": "algorithmic",
+            "description": "3D重建中的经典主动视角选择方法"
+          },
+          {
+            "id": "M008",
+            "name": "对比学习 (Contrastive Learning)",
+            "family": "表示学习",
+            "year": 2020,
+            "type": "algorithmic",
+            "description": "自监督表示学习的核心技术"
+          },
+          {
+            "id": "M009",
+            "name": "卡尔曼滤波 (Kalman Filtering)",
+            "family": "状态估计",
+            "year": 1960,
+            "type": "theoretical",
+            "description": "经典的线性高斯状态估计方法"
+          },
+          {
+            "id": "M010",
+            "name": "共享自治状态机 (Shared Autonomy State Machine)",
+            "family": "人机协作",
+            "year": 2024,
+            "type": "architectural",
+            "description": "根据系统状态在自主与人类控制之间切换的架构"
+          }
+        ],
+        "datasets": [
+          {
+            "id": "D001",
+            "name": "焊接数据集 (Welding Dataset)",
+            "scale": "medium",
+            "synthetic": false,
+            "domain": "工业制造",
+            "description": "实际焊接生产收集的数据，包含多种焊接工艺和材料"
+          },
+          {
+            "id": "D002",
+            "name": "仿真焊接环境 (Simulated Welding)",
+            "scale": "large",
+            "synthetic": true,
+            "domain": "工业制造",
+            "description": "Isaac Sim等仿真平台生成的焊接场景"
+          },
+          {
+            "id": "D003",
+            "name": "公开机器人操作数据集",
+            "scale": "large",
+            "synthetic": false,
+            "domain": "机器人操作",
+            "description": "如BAIR, RLBench等标准机器人数据集"
+          }
+        ],
+        "metrics": [
+          {
+            "id": "MT001",
+            "name": "跟踪误差 (Tracking Error)",
+            "type": "accuracy",
+            "description": "焊缝跟踪位置与真实位置的偏差"
+          },
+          {
+            "id": "MT002",
+            "name": "不确定性覆盖率 (Uncertainty Coverage)",
+            "type": "robustness",
+            "description": "预测不确定性是否真实反映实际误差"
+          },
+          {
+            "id": "MT003",
+            "name": "焊接质量指标 (Weld Quality Metrics)",
+            "type": "accuracy",
+            "description": "熔深、宽度、余高等物理质量指标"
+          },
+          {
+            "id": "MT004",
+            "name": "风险值 (Risk Value)",
+            "type": "robustness",
+            "description": "规划结果在不确定性下的期望损失"
+          },
+          {
+            "id": "MT005",
+            "name": "人机切换频率 (Handoff Frequency)",
+            "type": "efficiency",
+            "description": "共享自治中人类介入的次数/频率"
+          }
+        ],
+        "papers": [
+          {
+            "id": "PAPER001",
+            "title": "Active Perception for Robotic Welding Under Arc Light Interference",
+            "year": 2024,
+            "venue": "ICRA",
+            "role": "standard",
+            "citations": 23,
+            "innovation_type": "Transferable Methodology"
+          },
+          {
+            "id": "PAPER002",
+            "title": "Uncertainty-Aware Seam Tracking with Multi-Modal Sensor Fusion",
+            "year": 2023,
+            "venue": "RA-L",
+            "role": "standard",
+            "citations": 45,
+            "innovation_type": "Transferable Methodology"
+          },
+          {
+            "id": "PAPER003",
+            "title": "Task-Driven Local Representation for Robot Manipulation Under Visual Occlusion",
+            "year": 2023,
+            "venue": "RSS",
+            "role": "hub",
+            "citations": 67,
+            "innovation_type": "Transferable Methodology"
+          },
+          {
+            "id": "PAPER004",
+            "title": "Quality-Aware Robotic Control for Manufacturing Tasks",
+            "year": 2024,
+            "venue": "ICRA",
+            "role": "standard",
+            "citations": 18,
+            "innovation_type": "Specific Task Optimal Solution"
+          },
+          {
+            "id": "PAPER005",
+            "title": "Hybrid Data-Physics Models for Industrial Process Control",
+            "year": 2024,
+            "venue": "T-RO",
+            "role": "emerging",
+            "citations": 12,
+            "innovation_type": "Transferable Methodology"
+          },
+          {
+            "id": "PAPER006",
+            "title": "Risk-Aware Motion Planning Under Uncertainty",
+            "year": 2022,
+            "venue": "RSS",
+            "role": "hub",
+            "citations": 89,
+            "innovation_type": "New Research Paradigm"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "source": "M001",
+          "target": "P001",
+          "relation": "solves",
+          "confidence": "strong",
+          "description": "主动视角规划解决弧光干扰下的感知退化"
+        },
+        {
+          "source": "M002",
+          "target": "P002",
+          "relation": "solves",
+          "confidence": "strong",
+          "description": "概率多模态融合解决单一传感器失效盲区"
+        },
+        {
+          "source": "M003",
+          "target": "P003",
+          "relation": "solves",
+          "confidence": "strong",
+          "description": "任务驱动局部表示解决视觉遮挡问题"
+        },
+        {
+          "source": "M004",
+          "target": "P004",
+          "relation": "solves",
+          "confidence": "strong",
+          "description": "质量约束控制解决质量与速度权衡"
+        },
+        {
+          "source": "M005",
+          "target": "P005",
+          "relation": "solves",
+          "confidence": "strong",
+          "description": "数据-物理混合建模解决泛化崩溃"
+        },
+        {
+          "source": "M006",
+          "target": "P006",
+          "relation": "solves",
+          "confidence": "strong",
+          "description": "风险感知规划解决不确定性环境下的风险"
+        },
+        {
+          "source": "M010",
+          "target": "P007",
+          "relation": "solves",
+          "confidence": "inferred",
+          "description": "共享自治状态机解决人机协作切换"
+        },
+        {
+          "source": "M001",
+          "target": "M002",
+          "relation": "extends",
+          "confidence": "inferred",
+          "description": "主动视角可由多模态不确定性驱动"
+        },
+        {
+          "source": "M002",
+          "target": "M003",
+          "relation": "uses",
+          "confidence": "inferred",
+          "description": "多模态融合的不确定性可作为表示学习的置信度"
+        },
+        {
+          "source": "M006",
+          "target": "M010",
+          "relation": "triggers",
+          "confidence": "speculative",
+          "description": "风险阈值可触发共享自治状态机切换"
+        },
+        {
+          "source": "M004",
+          "target": "M005",
+          "relation": "uses",
+          "confidence": "speculative",
+          "description": "质量约束可利用物理模型提供先验"
+        },
+        {
+          "source": "PAPER001",
+          "target": "M001",
+          "relation": "uses",
+          "confidence": "strong"
+        },
+        {
+          "source": "PAPER002",
+          "target": "M002",
+          "relation": "uses",
+          "confidence": "strong"
+        },
+        {
+          "source": "PAPER003",
+          "target": "M003",
+          "relation": "uses",
+          "confidence": "strong"
+        },
+        {
+          "source": "PAPER004",
+          "target": "M004",
+          "relation": "uses",
+          "confidence": "strong"
+        },
+        {
+          "source": "PAPER005",
+          "target": "M005",
+          "relation": "uses",
+          "confidence": "strong"
+        },
+        {
+          "source": "PAPER006",
+          "target": "M006",
+          "relation": "uses",
+          "confidence": "strong"
+        }
+      ],
+      "clusters": [
+        {
+          "name": "主动感知与表示学习",
+          "description": "关注如何通过主动选择和任务驱动学习来提升感知质量",
+          "papers": ["PAPER001", "PAPER003"],
+          "core_methods": ["M001", "M003", "M007", "M008"]
+        },
+        {
+          "name": "不确定性量化与管理",
+          "description": "研究如何显式建模、传播和利用不确定性",
+          "papers": ["PAPER002", "PAPER006"],
+          "core_methods": ["M002", "M006", "M009"]
+        },
+        {
+          "name": "质量约束与混合控制",
+          "description": "将质量指标纳入控制优化，结合物理与数据方法",
+          "papers": ["PAPER004", "PAPER005"],
+          "core_methods": ["M004", "M005"]
+        },
+        {
+          "name": "共享自治与人机协作",
+          "description": "机器人在不确定环境下与人类的协作与切换策略",
+          "papers": ["PAPER006"],
+          "core_methods": ["M006", "M010"]
+        }
+      ],
+      "taxonomy": [
+        {
+          "family": "主动感知",
+          "assumptions": [
+            "机器人具有足够的运动自由度",
+            "存在'好视角'使得干扰可规避",
+            "计算延迟在可接受范围内"
+          ],
+          "subfamilies": [
+            {
+              "name": "Next-Best-View规划",
+              "methods": ["M007"],
+              "typical_scenarios": "3D重建、物体识别"
+            },
+            {
+              "name": "不确定性驱动主动感知",
+              "methods": ["M001"],
+              "typical_scenarios": "强干扰工业环境"
+            }
+          ],
+          "limitations": [
+            "受限空间可能找不到可行解",
+            "计算密集，实时性挑战",
+            "多模态融合尚处早期"
+          ]
+        },
+        {
+          "family": "多模态感知",
+          "assumptions": [
+            "传感器具有互补失效模式",
+            "时钟同步和空间标定准确",
+            "不确定性可被准确建模"
+          ],
+          "subfamilies": [
+            {
+              "name": "概率融合",
+              "methods": ["M002", "M009"],
+              "typical_scenarios": "状态估计、目标跟踪"
+            }
+          ],
+          "limitations": [
+            "共模失效风险",
+            "时滞导致的空间错位",
+            "深度学习端到端方法的冲击"
+          ]
+        },
+        {
+          "family": "表示学习",
+          "assumptions": [
+            "存在可学习的任务相关特征",
+            "部分观测足以支撑任务",
+            "隐空间表达具有连续性"
+          ],
+          "subfamilies": [
+            {
+              "name": "对比学习",
+              "methods": ["M008"],
+              "typical_scenarios": "自监督预训练"
+            },
+            {
+              "name": "任务驱动表示",
+              "methods": ["M003"],
+              "typical_scenarios": "抗遮挡操作"
+            }
+          ],
+          "limitations": [
+            "跨任务泛化困难",
+            "全局信息丢失",
+            "需要大量数据"
+          ]
+        },
+        {
+          "family": "控制理论",
+          "assumptions": [
+            "质量指标可实时测量或估计",
+            "优化目标可微分或可建模",
+            "计算资源充足"
+          ],
+          "subfamilies": [
+            {
+              "name": "质量约束控制",
+              "methods": ["M004"],
+              "typical_scenarios": "精密制造、焊接"
+            }
+          ],
+          "limitations": [
+            "多目标优化冲突",
+            "时延敏感",
+            "难以处理约束违反"
+          ]
+        },
+        {
+          "family": "混合建模",
+          "assumptions": [
+            "物理模型部分准确",
+            "数据分布与部署分布相似",
+            "计算资源允许混合推理"
+          ],
+          "subfamilies": [
+            {
+              "name": "物理神经网络",
+              "methods": ["M005"],
+              "typical_scenarios": "工业过程控制"
+            }
+          ],
+          "limitations": [
+            "物理与数据冲突",
+            "分布外泛化差",
+            "实时性挑战"
+          ]
+        },
+        {
+          "family": "运动规划",
+          "assumptions": [
+            "不确定性可量化",
+            "风险可接受阈值可定义",
+            "规划时间充足"
+          ],
+          "subfamilies": [
+            {
+              "name": "风险感知规划",
+              "methods": ["M006"],
+              "typical_scenarios": "安全关键任务"
+            }
+          ],
+          "limitations": [
+            "保守性问题",
+            "极端事件估计不准",
+            "动态环境更新延迟"
+          ]
+        }
+      ],
+      "trends": [
+        {
+          "family": "主动感知",
+          "direction": "rising",
+          "signal": "从被动感知向主动感知转变是明确趋势，机器人运动控制成熟使得'用空间换感知'成为可行方向"
+        },
+        {
+          "family": "不确定性量化",
+          "direction": "rising",
+          "signal": "从确定性方法向概率方法转变，尤其是结合深度学习的贝叶斯方法正在兴起"
+        },
+        {
+          "family": "任务驱动表示",
+          "direction": "emerging",
+          "signal": "从通用表示向任务特定表示转变，在垂直领域（焊接）有独特价值"
+        },
+        {
+          "family": "质量约束控制",
+          "direction": "rising",
+          "signal": "从后验检测向实时感知控制转变，工业4.0推动明显"
+        },
+        {
+          "family": "数据-物理混合",
+          "direction": "emerging",
+          "signal": "纯数据驱动在工业界遇冷，物理+AI混合成为新热点"
+        },
+        {
+          "family": "共享自治",
+          "direction": "rising",
+          "signal": "从全自主向人机协作转变，安全关键应用推动明显"
+        }
+      ],
+      "gap_matrix": {
+        "explored": [
+          {
+            "method": "M001 (主动视角规划)",
+            "dataset": "D001 (焊接数据集)",
+            "description": "论文1已初步探索"
+          },
+          {
+            "method": "M002 (概率融合)",
+            "dataset": "D001 (焊接数据集)",
+            "description": "论文2已探索"
+          }
+        ],
+        "unexplored": [
+          {
+            "method": "M001 (主动视角规划)",
+            "dataset": "D002 (仿真焊接环境)",
+            "feasibility": "feasible",
+            "opportunity_score": 8,
+            "description": "可在仿真中大规模训练主动策略"
+          },
+          {
+            "method": "M003 (任务驱动表示)",
+            "dataset": "D001 (焊接数据集)",
+            "feasibility": "feasible",
+            "opportunity_score": 9,
+            "description": "焊接领域的局部特征表示学习尚未探索"
+          },
+          {
+            "method": "M002 + M003 (融合+表示)",
+            "dataset": "D001 (焊接数据集)",
+            "feasibility": "feasible",
+            "opportunity_score": 10,
+            "description": "多模态隐空间融合 + 任务驱动表示的组合是明显空白"
+          },
+          {
+            "method": "M006 (风险感知)",
+            "dataset": "D001 (焊接数据集)",
+            "feasibility": "feasible",
+            "opportunity_score": 7,
+            "description": "焊接轨迹的风险评估尚未探索"
+          },
+          {
+            "method": "M010 (共享自治)",
+            "dataset": "D001 (焊接数据集)",
+            "feasibility": "uncertain",
+            "opportunity_score": 10,
+            "description": "焊接场景的共享自治切换机制是核心空白"
+          },
+          {
+            "method": "M004 + M006 (质量+风险)",
+            "dataset": "D001 (焊接数据集)",
+            "feasibility": "feasible",
+            "opportunity_score": 8,
+            "description": "质量约束与风险感知的联合优化"
+          },
+          {
+            "method": "M005 (混合建模)",
+            "dataset": "D001 (焊接数据集)",
+            "feasibility": "feasible",
+            "opportunity_score": 7,
+            "description": "焊接过程的物理模型与神经网络结合"
+          }
+        ]
+      }
+    },
+    "citation_analysis": {
+      "hub_papers": [
+        {
+          "paper_id": "PAPER003",
+          "title": "Task-Driven Local Representation",
+          "citations": 67,
+          "role": "Hub - 定义了任务驱动表示学习范式",
+          "status": "核心贡献仍然有效，但在向多模态扩展"
+        },
+        {
+          "paper_id": "PAPER006",
+          "title": "Risk-Aware Motion Planning",
+          "citations": 89,
+          "role": "Hub - 奠定了风险感知规划基础",
+          "status": "经典工作，正在向实时应用扩展"
+        }
+      ],
+      "bridge_papers": [
+        {
+          "paper_id": "PAPER002",
+          "title": "Uncertainty-Aware Seam Tracking",
+          "bridges": "感知不确定性 → 运动规划",
+          "role": "Bridge - 连接多模态感知与风险规划",
+          "status": "有潜力但需扩展到动态场景"
+        }
+      ],
+      "emerging_papers": [
+        {
+          "paper_id": "PAPER004",
+          "title": "Quality-Aware Robotic Control",
+          "year": 2024,
+          "role": "Emerging - 质量实时感知控制新方向",
+          "potential": "与焊接高度相关，应重点关注"
+        },
+        {
+          "paper_id": "PAPER005",
+          "title": "Hybrid Data-Physics Models",
+          "year": 2024,
+          "role": "Emerging - 工业AI混合建模趋势",
+          "potential": "物理+AI在制造业有广泛应用前景"
+        }
+      ]
+    },
+    "mermaid_diagram": "graph TD\n    subgraph \"感知层\"\n        M001[主动视角规划] --> P001[弧光干扰感知]\n        M002[概率多模态融合] --> P002[传感器失效]\n        M003[任务驱动局部表示] --> P003[视觉遮挡]\n    end\n    \n    subgraph \"决策层\"\n        M004[质量约束控制] --> P004[质量速度权衡]\n        M006[风险感知规划] --> P006[规划风险]\n        M010[共享自治状态机] --> P007[人机切换]\n    end\n    \n    subgraph \"执行层\"\n        M005[数据-物理混合] --> P005[泛化崩溃]\n    end\n    \n    M002 -->|提供不确定性| M001\n    M002 -->|置信度输入| M003\n    M006 -->|触发条件| M010\n    M004 -->|结合| M005\n    \n    style UNEXPLORED fill:#ff6b6b,stroke:#333,stroke-width:2px\n    UNEXPLORED[M003+M002融合<br/>焊接共享自治<br/>质量+风险联合]",
+    "next_suggested_skill": "research-gap-finder"
+  },
+  "context_block": {
+    "papers_analyzed": 6,
+    "key_findings": [
+      "识别了7个核心问题、10个方法、3个数据集、5个指标",
+      "构建了4个研究聚类：主动感知、不确定性、质量控制、共享自治",
+      "6个方法家族的趋势分析：5个上升/新兴，1个稳定",
+      "识别了7个关键空白机会点，其中3个机会评分≥9"
+    ],
+    "top_opportunities": [
+      "M002+M003 (融合+表示) 在焊接数据上的组合 - 评分10",
+      "焊接场景的共享自治切换机制 - 评分10",
+      "任务驱动局部表示在焊接数据的应用 - 评分9"
+    ],
+    "next_suggested_skill": "research-gap-finder"
+  }
+}

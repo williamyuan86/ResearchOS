@@ -1,0 +1,28 @@
+{
+  "stage_run_id": "run_daily_20260519",
+  "phase": "DAILY_DISCOVERY",
+  "skill": "paper-discovery + local-triage",
+  "date": "2026-05-19",
+  "expected_items_count": 15,
+  "terminal_items_count": 15,
+  "claimed_status": "completed",
+  "search_method": "arXiv cs.RO API (direct HTTP, DNS 8.8.8.8)",
+  "submission_date": "2026-05-15",
+  "total_candidates": 46,
+  "dedup_passed": 15,
+  "deep_read": 2,
+  "skim_only": 6,
+  "reject": 7,
+  "deep_read_papers": ["2605.15536", "2605.13757"],
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "tool_only"
+  },
+  "artifacts_created": [
+    "daily/2026-05-19-discovery.json",
+    "daily/2026-05-19-triage.json",
+    "feishu_report_20260519.md",
+    "graph-store updated (+7 nodes, +10 edges)"
+  ]
+}

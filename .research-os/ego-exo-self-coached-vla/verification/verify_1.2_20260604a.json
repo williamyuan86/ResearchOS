@@ -1,0 +1,13 @@
+{
+  "verification_id": "verify_1.2_20260604a",
+  "stage_run_id": "run_1.2_20260604a",
+  "phase": "1.2",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "verified_status": "verified_complete",
+  "completion_ratio": 1.0,
+  "expected_count": 6,
+  "terminal_item_count": 6,
+  "missing_items": [],
+  "invalid_items": [],
+  "notes": "All 6 selected triage items have terminal verdict, method_snapshot, and model_used."
+}

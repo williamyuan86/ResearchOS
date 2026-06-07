@@ -1,0 +1,167 @@
+{
+  "generated_at": "2026-06-06T23:32:00+08:00",
+  "engine": "google_browser_cdp_reused_single_tab",
+  "queries": [
+    {
+      "line": "line1_benchmarks",
+      "query_type": "openreview",
+      "query": "site:openreview.net KDD 2026 Datasets Benchmarks Track",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net+KDD+2026+Datasets+Benchmarks+Track&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net+KDD+2026+Datasets+Benchmarks+Track&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= paper reproduction benchmark agent 2026",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+paper+reproduction+benchmark+agent+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "proceedings",
+      "query": "site:proceedings.mlr.press research agent experiment evaluation 2026",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aproceedings.mlr.press+research+agent+experiment+evaluation+2026&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aproceedings.mlr.press+research+agent+experiment+evaluation+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "neurips",
+      "query": "site:papers.nips.cc AI research agent experiment evaluation 2025",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Apapers.nips.cc+AI+research+agent+experiment+evaluation+2025&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Apapers.nips.cc+AI+research+agent+experiment+evaluation+2025&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= AutoReproduce paper lineage reproduction",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+AutoReproduce+paper+lineage+reproduction&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "openaccess",
+      "query": "site:openaccess.thecvf.com ICML 2026 paper reproduction benchmark",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenaccess.thecvf.com+ICML+2026+paper+reproduction+benchmark&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenaccess.thecvf.com+ICML+2026+paper+reproduction+benchmark&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line2_autonomous_science",
+      "query_type": "openreview",
+      "query": "site:openreview.net scientific discovery agent LLM 2026 oral spotlight",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net+scientific+discovery+agent+LLM+2026+oral+spotlight&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net+scientific+discovery+agent+LLM+2026+oral+spotlight&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line2_autonomous_science",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= autonomous experimentation hypothesis generation 2026",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+autonomous+experimentation+hypothesis+generation+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line2_autonomous_science",
+      "query_type": "proceedings",
+      "query": "site:proceedings.mlr.press AI scientist autonomous end-to-end research 2026",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aproceedings.mlr.press+AI+scientist+autonomous+end-to-end+research+2026&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aproceedings.mlr.press+AI+scientist+autonomous+end-to-end+research+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line2_autonomous_science",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= DeepScientist scientific discovery 2026",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+DeepScientist+scientific+discovery+2026&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+DeepScientist+scientific+discovery+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line3_infrastructure",
+      "query_type": "openreview",
+      "query": "site:openreview.net RO-Crate research object computational reproducibility 2026",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net+RO-Crate+research+object+computational+reproducibility+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line3_infrastructure",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= experiment tracking provenance machine learning 2026",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+experiment+tracking+provenance+machine+learning+2026&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+experiment+tracking+provenance+machine+learning+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line3_infrastructure",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= Agent-Native Research Artifacts XPpHoJo4PT",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+Agent-Native+Research+Artifacts+XPpHoJo4PT&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+Agent-Native+Research+Artifacts+XPpHoJo4PT&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line3_infrastructure",
+      "query_type": "neurips",
+      "query": "site:papers.nips.cc experiment reproducibility infrastructure benchmark 2025",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Apapers.nips.cc+experiment+reproducibility+infrastructure+benchmark+2025&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line4_ontologies",
+      "query_type": "openreview",
+      "query": "site:openreview.net typed executable protocol experiment specification",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net+typed+executable+protocol+experiment+specification&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net+typed+executable+protocol+experiment+specification&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line4_ontologies",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= failure diagnosis ontology machine learning agent",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+failure+diagnosis+ontology+machine+learning+agent&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+failure+diagnosis+ontology+machine+learning+agent&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line4_ontologies",
+      "query_type": "proceedings",
+      "query": "site:proceedings.mlr.press structured experiment specification machine learning",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aproceedings.mlr.press+structured+experiment+specification+machine+learning&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line4_ontologies",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= executable DAG experiment pipeline agent",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+executable+DAG+experiment+pipeline+agent&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+executable+DAG+experiment+pipeline+agent&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "openreview",
+      "query": "site:openreview.net robot learning benchmark reproducible 2026 ICLR oral",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net+robot+learning+benchmark+reproducible+2026+ICLR+oral&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net+robot+learning+benchmark+reproducible+2026+ICLR+oral&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= causal discovery benchmark ICML NeurIPS 2026",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+causal+discovery+benchmark+ICML+NeurIPS+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "robotics",
+      "query": "site:roboticsconference.org CoRL 2026 paper benchmark reproducible learning",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aroboticsconference.org+CoRL+2026+paper+benchmark+reproducible+learning&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aroboticsconference.org+CoRL+2026+paper+benchmark+reproducible+learning&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "openreview",
+      "query": "site:openreview.net time series forecasting benchmark evaluation 2026",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.google.com/search?q=site%3Aopenreview.net+time+series+forecasting+benchmark+evaluation+2026&hl=en&num=10\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net+time+series+forecasting+benchmark+evaluation+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "openreview",
+      "query": "site:openreview.net vision benchmark reproducibility agent 2026",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.google.com/search?q=site%3Aopenreview.net+vision+benchmark+reproducibility+agent+2026&hl=en&num=10\", waiting until \"domcontentloaded\"\n",
+      "results": []
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "date": "2026-06-03",
+  "project": "task-relevant-epiplexity",
+  "triage_counts": {
+    "DEEP_READ": 10,
+    "SKIM_ONLY": 7,
+    "REJECT": 0
+  },
+  "candidates": [
+    {
+      "id": "D01",
+      "arxiv_id": "2606.02577",
+      "title": "RoboDream: Compositional World Models for Scalable Robot Data Synthesis",
+      "verdict": "DEEP_READ",
+      "reason": "Very close TRE test case: same motion/trajectory skeleton can be reborn into many contexts; directly probes whether task-relevant reusable structure rather than raw teleop volume drives sample efficiency."
+    },
+    {
+      "id": "D02",
+      "arxiv_id": "2606.02486",
+      "title": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation",
+      "verdict": "DEEP_READ",
+      "reason": "Strong low-compute structural adapter: small task-salient predictive module dramatically improves frozen VLA under dynamic/OOD timing stress."
+    },
+    {
+      "id": "D03",
+      "arxiv_id": "2606.02280",
+      "title": "Dynamics Are Learned, Not Told: Semi-Supervised Discovery of Latent Dynamics Geometries For Zero-Shot Policy Adaptation",
+      "verdict": "DEEP_READ",
+      "reason": "Direct TRE proxy analogue: task-relevant latent geometry is tied to regret and OOD robustness without privileged parameters."
+    },
+    {
+      "id": "D04",
+      "arxiv_id": "2606.02027",
+      "title": "World-Task Factorization for Robot Learning",
+      "verdict": "DEEP_READ",
+      "reason": "One of today’s best conceptual matches: formalizes reusable world structure vs compact task learning, close to TRE’s learnable task-relevant structure framing."
+    },
+    {
+      "id": "D05",
+      "arxiv_id": "2606.01865",
+      "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+      "verdict": "DEEP_READ",
+      "reason": "Negative/corrective chunks expose high-information failure structure; useful for TRE proxy design around learnable signal quality, not raw successful-demo count."
+    },
+    {
+      "id": "D06",
+      "arxiv_id": "2606.01047",
+      "title": "Learning Multi-Modal Trajectory Policies for Data-Efficient Robotic Manipulation",
+      "verdict": "DEEP_READ",
+      "reason": "Data scarcity + modality interference is a concrete compute/data-bounded setting; routing stability is a structural-efficiency mechanism worth comparing against TRE."
+    },
+    {
+      "id": "D07",
+      "arxiv_id": "2606.00664",
+      "title": "SKIP: Sparse Keyframe Interpolation Paradigm for Efficient Embodied World Models",
+      "verdict": "DEEP_READ",
+      "reason": "Directly names sparse task-relevant events and compute-efficient generation; this is near-perfect evidence for TRE-style event density over raw frame count."
+    },
+    {
+      "id": "D08",
+      "arxiv_id": "2606.00537",
+      "title": "PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking",
+      "verdict": "DEEP_READ",
+      "reason": "Phase-dependent kinematic structure extracted from predicted chunks is a compact task-relevant control signal; useful TRE feature family."
+    },
+    {
+      "id": "D09",
+      "arxiv_id": "2606.00253",
+      "title": "Per-Group Error, Not Total MSE: Fine-Tuning Vision-Language-Action Models for 11-DoF Mobile Manipulation",
+      "verdict": "DEEP_READ",
+      "reason": "Important TRE measurement warning: aggregate loss/data metrics can be misleading; task-relevant decomposed errors better predict robot success, especially for small VLA."
+    },
+    {
+      "id": "D10",
+      "arxiv_id": "2606.01036",
+      "title": "Position: Good Embodied Reward Models Need Bad Behavior Data",
+      "verdict": "SKIM_ONLY",
+      "reason": "Relevant to data composition and failure information value, but position paper and reward-model focus make it secondary for TRE core."
+    },
+    {
+      "id": "D11",
+      "arxiv_id": "2606.00985",
+      "title": "Make Your VLA More Robust Without More Data By Interleaving Motion Planning",
+      "verdict": "SKIM_ONLY",
+      "reason": "Strong no-more-data robustness baseline, but it solves execution/planning rather than estimating training data structure."
+    },
+    {
+      "id": "D12",
+      "arxiv_id": "2606.01238",
+      "title": "Training-Free Imitation Learning with Closed-Form Diffusion Policies",
+      "verdict": "SKIM_ONLY",
+      "reason": "Highly relevant to low-compute imitation learning, but less directly about task-relevant data valuation."
+    },
+    {
+      "id": "D13",
+      "arxiv_id": "2606.00252",
+      "title": "HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads",
+      "verdict": "SKIM_ONLY",
+      "reason": "Sample-efficient tuning baseline for humanoids, but not clearly a TRE/data-complexity method."
+    },
+    {
+      "id": "D14",
+      "arxiv_id": "2606.01095",
+      "title": "Beyond Task Success: Behavioral and Representational Diagnostics for WAM and VLA",
+      "verdict": "DEEP_READ",
+      "reason": "Useful instrumentation paper for TRE: goes beyond success to detect behaviorally actionable future-oriented structure and runtime cost."
+    },
+    {
+      "id": "D15",
+      "arxiv_id": "2606.02274",
+      "title": "Dexterity-BEV: Aligning 3D World and Actions for Generalizable Robot Policies Learning",
+      "verdict": "SKIM_ONLY",
+      "reason": "Good VLA generalization baseline via 3D alignment, but not central to compute-bounded data valuation."
+    },
+    {
+      "id": "D16",
+      "arxiv_id": "2606.01955",
+      "title": "WALL-WM: Carving World Action Modeling at the Event Joints",
+      "verdict": "SKIM_ONLY",
+      "reason": "Potentially relevant event-structured world model, but abstract extraction was incomplete today; keep as skim until full text verified."
+    },
+    {
+      "id": "D17",
+      "arxiv_id": "2606.00162",
+      "title": "Modeling Robotics Dataset Construction as an Artifact-Based Build Process",
+      "verdict": "SKIM_ONLY",
+      "reason": "Useful dataset pipeline infrastructure for compute budgets, but not a TRE proxy paper."
+    }
+  ]
+}

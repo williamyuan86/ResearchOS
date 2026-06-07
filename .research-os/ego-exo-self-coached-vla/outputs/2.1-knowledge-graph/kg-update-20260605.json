@@ -1,0 +1,100 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "kg_update_id": "kg_update_20260605",
+  "source_stage_run_id": "run_1.2_20260605a",
+  "source_inputs": [
+    "/home/wyuan/.openclaw/workspace/.research-os/ego-exo-self-coached-vla/outputs/1.2-triage/triage-batch-20260605.json"
+  ],
+  "paper_nodes_added": [
+    "paper_arxiv_2605_30834",
+    "paper_arxiv_2605_28726",
+    "paper_arxiv_2603_02115",
+    "paper_arxiv_2605_30484",
+    "paper_arxiv_2603_21669",
+    "paper_arxiv_2605_00159",
+    "paper_arxiv_2605_30671"
+  ],
+  "method_nodes_added": [
+    "localized_vla_failure_signal_discovery",
+    "black_box_vla_action_failure_signatures",
+    "trajectory_comparison_robot_reward_model",
+    "embodiment_centric_4d_vla_supervision",
+    "dense_robotic_process_judge",
+    "experience_aware_dt_sampling",
+    "wrist_camera_kinematic_coupling"
+  ],
+  "edges_added": [
+    {
+      "src": "paper_arxiv_2605_30834",
+      "rel": "supports",
+      "tgt": "schema_grounded_ego_critic"
+    },
+    {
+      "src": "localized_vla_failure_signal_discovery",
+      "rel": "detects",
+      "tgt": "step_level_failure_modes"
+    },
+    {
+      "src": "paper_arxiv_2605_28726",
+      "rel": "supports",
+      "tgt": "failure_mode_taxonomy"
+    },
+    {
+      "src": "black_box_vla_action_failure_signatures",
+      "rel": "provides_evidence_for",
+      "tgt": "ego_critic_result"
+    },
+    {
+      "src": "paper_arxiv_2603_02115",
+      "rel": "supports",
+      "tgt": "structured_reward_generation"
+    },
+    {
+      "src": "trajectory_comparison_robot_reward_model",
+      "rel": "improves",
+      "tgt": "reward_weighted_replay"
+    },
+    {
+      "src": "paper_arxiv_2605_30484",
+      "rel": "supports",
+      "tgt": "required_ego_verification"
+    },
+    {
+      "src": "embodiment_centric_4d_vla_supervision",
+      "rel": "grounds",
+      "tgt": "executable_skill_schema"
+    },
+    {
+      "src": "paper_arxiv_2603_21669",
+      "rel": "supports",
+      "tgt": "dense_step_auditing"
+    },
+    {
+      "src": "dense_robotic_process_judge",
+      "rel": "produces",
+      "tgt": "step_progress_reward"
+    },
+    {
+      "src": "paper_arxiv_2605_00159",
+      "rel": "background_for",
+      "tgt": "critique_conditioned_hindsight_replay"
+    },
+    {
+      "src": "paper_arxiv_2605_30671",
+      "rel": "background_for",
+      "tgt": "egocentric_video_evidence_extraction"
+    }
+  ],
+  "graph_merge_summary": {
+    "paper_nodes_added": 7,
+    "method_nodes_added": 7,
+    "edges_added": 12,
+    "new_deep_read_graph_priority_nodes": 5
+  },
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  }
+}

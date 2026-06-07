@@ -1,0 +1,60 @@
+{
+  "paper_id": "paper_arxiv_2605_11114",
+  "arxiv_id": "2605.11114",
+  "title": "SEVO: Semantic-Enhanced Virtual Observation for Robust VLA Manipulation via Active Illumination and Data-Centric Collection",
+  "verdict": "SKIM_ONLY",
+  "item_status": "terminal",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-24T06:30:00+08:00",
+  "method_snapshot": {
+    "core_problem": "VLA and imitation learning policies trained on low-cost hardware fail when deployed outside the training environment due to visual domain gaps (lighting, backgrounds, distractor objects).",
+    "problem_solved": "SEVO combines body-fixed cameras, active red-spectrum illumination, real-time YOLO segmentation overlay, and systematic data diversity to make low-cost VLA policies robust to environmental changes — without any model architecture modification.",
+    "importance": "Practical deployment of VLA policies on low-cost hardware faces severe visual distribution shift that renders otherwise successful policies useless. A data-centric solution that works without model changes is valuable for real-world deployment.",
+    "method_overview": "SEVO is a completely hardware/observation-side solution. Instead of modifying the policy architecture or training procedure, it redesigns the observation stream: (1) multiple body-fixed cameras cover the full workspace, (2) active red-spectrum illumination normalizes object appearance across environments, (3) a real-time YOLO segmentation overlay provides background-invariant semantic cues. Combined with systematic data diversity (varying lighting, backgrounds, distractors during teleoperation collection), this achieves robust transfer.",
+    "key_components": [
+      {
+        "name": "Body-Fixed Multi-Camera Array",
+        "function": "Fixed cameras on the robot body providing comprehensive, reproducible views of the manipulation workspace regardless of deployment environment.",
+        "coordination": "Combined with the other observation transforms to produce a standardized input representation; replaces environment-dependent camera setups."
+      },
+      {
+        "name": "Active Red-Spectrum Illumination",
+        "function": "Physical normalization of object appearance through controlled lighting, reducing sensitivity to ambient lighting variation.",
+        "coordination": "Works with the fixed camera position to create physically standardized observations; particularly effective for transparent/reflective objects."
+      },
+      {
+        "name": "Real-Time YOLO Segmentation Overlay",
+        "function": "Overlays a binary segmentation mask from YOLO on top of the RGB image, providing a background-invariant semantic cue that guides the policy to attend to the object regardless of background.",
+        "coordination": "Provides the invariance signal at the observation level; complements active illumination to create a visually robust input representation."
+      },
+      {
+        "name": "Diversified Data Collection Protocol",
+        "function": "Systematically varies lighting conditions, backgrounds, and distractor objects during teleoperation data collection.",
+        "coordination": "The single most important factor for generalization — even more important than the observation engineering components."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "No model-level optimization; the approach is purely data-centric and observation-engineering."
+    },
+    "innovations": {
+      "method": "Demonstrates that principled observation design (body-fixed cameras + active illumination + semantic overlay) can achieve robust transfer without any policy architecture changes.",
+      "theory": "Challenges the assumption that model scaling is the primary path to VLA robustness — shows data-centric and hardware-level solutions can match or exceed the impact of model-level improvements.",
+      "system": "Full end-to-end pipeline from hardware (camera mount, active illumination) to data collection protocol to observation transformation; demonstrated on real robots.",
+      "experiment": "Hundreds of controlled real-robot trials across two mobile platforms, with transparent water bottles as hard case."
+    },
+    "core_difference_vs_sota": "While most VLA robustness research focuses on model-level improvements (augmentation, domain randomization, architectural changes), SEVO achieves comparable robustness gains purely through observation design and data collection protocol — a complementary approach that requires zero model changes.",
+    "experiment_takeaway": "95% grasp success with ACT and 83% with SmolVLA in training environment; transfers to novel environments at 85% and 75%. Without SEVO, policies collapse to 30-35% in novel environments. Data diversity during collection is the single most important factor.",
+    "limitations_and_future_work": "Evaluated only on simple pick-and-place tasks; unclear if segmentation overlay and active illumination help on more complex tasks requiring fine-grained visual reasoning. Body-fixed cameras may limit workspace size. YOLO overlay adds a dependency on an additional perception model.",
+    "one_line_summary": "SEVO makes VLA policies robust to new environments by redesigning the camera stream, not the policy — body-fixed cameras, red lights, segmentation overlays, and diverse training data do the job."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 0,
+    "baseline_fair": 1,
+    "extensible": 0
+  },
+  "relevance_notes": "Low direct relevance to the ego-exo self-coached VLA core loop. The data diversity insight is useful general knowledge but SEVO's hardware-and-observation engineering approach is orthogonal to our skill-schema and critic-based learning paradigm. Worth skimming for the data diversity protocol as a deployment best practice."
+}

@@ -1,0 +1,42 @@
+{
+  "paper_id": "paper_arxiv_2510_21571",
+  "title": "Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "VLA预训练从人类手部视频入手，有大规模数据（1M episodes）但聚焦于单手/灵巧手，未专门处理双臂协调。零样本泛化能力有参考价值，但具体到双臂微装配需进一步工程化。",
+  "key_memory_point": "大规模人类手部视频用于VLA预训练；零样本泛化；双臂应用需额外建模",
+  "method_snapshot": {
+    "core_problem": "VLA模型训练依赖昂贵的机器人示教数据",
+    "problem_solved": "从人类手部视频中免费获取大规模训练数据",
+    "importance": "为VLA训练提供低成本数据源",
+    "method_overview": "VITRA将人类egocentric视频转换为VLA训练数据：(1) 全自动人类活动分析，生成原子级动作段和语言描述；(2) 逐帧3D手部运动和相机运动估计；(3) 构建1M episodes/26M帧数据集。模型在未见过的真实场景上展示零样本能力。",
+    "key_components": [
+      {
+        "name": "全自动人类活动分析",
+        "function": "从野外视频提取动作段+语言标注",
+        "coordination": "无需人工标注"
+      },
+      {
+        "name": "3D手部/相机运动估计",
+        "function": "提供逐帧运动信息",
+        "coordination": "支撑动作表示"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "零样本任务成功率"
+    },
+    "innovations": {
+      "method": "将人手视频迁移为机器人VLA训练数据（新数据范式）",
+      "system": "VITRA流水线",
+      "experiment": "零样本和微调实验"
+    },
+    "core_difference_vs_sota": "不同于依赖机器人数据的VLA；利用人类视频的scale和多样性",
+    "experiment_takeaway": "大规模预训练+小量机器人微调显著提升泛化",
+    "limitations_and_future_work": "聚焦人手/灵巧手；双臂协调动作的迁移需要额外建模",
+    "one_line_summary": "用YouTube人类手部视频预训练VLA，大幅降低机器人数据需求"
+  }
+}

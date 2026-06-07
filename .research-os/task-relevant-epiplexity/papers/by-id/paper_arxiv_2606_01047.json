@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_01047",
+  "title": "Learning Multi-Modal Trajectory Policies for Data-Efficient Robotic Manipulation",
+  "authors": "Zijia Chen, Yuenan Hou, Xinhua Jiang, Yu Li, Weijie Li, Li Liu",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.01047",
+  "abstract": "MATE uses multi-modal MoE and cross-modal cosine routing to reduce modality interference under scarce demonstrations; improves LIBERO success and real ping-pong trajectory guidance.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Data scarcity + modality interference is a concrete compute/data-bounded setting; routing stability is a structural-efficiency mechanism worth comparing against TRE.",
+  "added_date": "2026-06-03"
+}

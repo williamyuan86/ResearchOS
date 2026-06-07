@@ -1,0 +1,30 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260523a",
+  "verdicts": [
+    {
+      "paper_id": "paper_procvlm",
+      "title": "ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_exo2ego",
+      "title": "Exocentric Knowledge Guided MLLM for Egocentric Video Understanding",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_egoexogen",
+      "title": "Ego-centric Video Prediction by Watching Exo-centric Videos",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm"
+    }
+  ]
+}

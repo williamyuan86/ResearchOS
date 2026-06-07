@@ -1,0 +1,114 @@
+{
+  "date": "2026-06-05",
+  "search_lines": {
+    "line1_causal_confusion": [
+      {
+        "kind": "duckduckgo_html",
+        "query": "structural intervention policy language robot manipulation 2026",
+        "results_count": 10,
+        "engine_status": "DDG returned top results including VLA-in-the-Loop, LingBot-VA, Hand-in-the-Loop; no new direct LSIP work"
+      },
+      {
+        "kind": "duckduckgo_html",
+        "query": "language as structural variable robot manipulation attention",
+        "results_count": 0,
+        "engine_status": "DDG empty result"
+      },
+      {
+        "kind": "duckduckgo_html",
+        "query": "causal confusion imitation learning language conditioned object",
+        "results_count": 0,
+        "engine_status": "DDG empty result"
+      },
+      {
+        "kind": "duckduckgo_html",
+        "query": "VLA causal structural intervention 2026",
+        "results_count": 10,
+        "engine_status": "DDG returned ChainFlow-VLA, CausalDyn-VLA, mbreuss ICLR 2026 VLA survey blog"
+      },
+      {
+        "kind": "duckduckgo_html",
+        "query": "site:openreview.net language induced causal graph robot 2026",
+        "results_count": 10,
+        "engine_status": "DDG returned ICLR 2026 conference page, LLM-causal-discovery papers, no direct LSIP work"
+      }
+    ],
+    "line2_venue_tracking": [
+      {
+        "kind": "openreview_api",
+        "query": "causal+structural+intervention+language+robot @ ICLR.cc/2026/Conference",
+        "results_count": 50,
+        "engine_status": "OpenReview API returned 50 ICLR 2026 notes; most are LLM-causal-discovery; no direct LSIP"
+      },
+      {
+        "kind": "openreview_api",
+        "query": "VLA+robot+language @ ICLR.cc/2026/Conference",
+        "results_count": 30,
+        "engine_status": "OpenReview API returned 30 ICLR 2026 VLA papers; key: CAI (Caption-Sensitive Attention Intervention), Sim2Real VLA, SP-VLA"
+      },
+      {
+        "kind": "openreview_api",
+        "query": "language+structural+policy @ ICLR.cc/2026/Conference",
+        "results_count": 30,
+        "engine_status": "OpenReview API returned 30 ICLR 2026 policy-language papers; key: Natural Language Actor-Critic, StructLens"
+      },
+      {
+        "kind": "openreview_api",
+        "query": "causal+structural+intervention+VLA @ NeurIPS.cc/2025/Conference",
+        "results_count": 30,
+        "engine_status": "OpenReview API returned 30 NeurIPS 2025 notes; key: SoFar (spotlight), Object-centric 3D Motion Field (spotlight), ForceVLA"
+      },
+      {
+        "kind": "openreview_api",
+        "query": "causal+language+graph+manipulation @ NeurIPS.cc/2025/Conference",
+        "results_count": 30,
+        "engine_status": "OpenReview API returned 30 NeurIPS 2025 notes; key: HP-KG, CoDA, Spatial-Aware Manipulation Ordering"
+      },
+      {
+        "kind": "openreview_api",
+        "query": "causal+language+graph+manipulation @ CoRL.2025/Conference",
+        "results_count": 0,
+        "engine_status": "CoRL 2025 OpenReview search returns 0 direct hits for this query"
+      },
+      {
+        "kind": "arxiv_listing",
+        "query": "https://arxiv.org/list/cs.RO/2026-06 + cs.AI/2026-06 + cs.LG/2026-06 + cs.CV/2026-06",
+        "results_count": 2197,
+        "engine_status": "Full arXiv June 2026 listing crawled: 243 cs.RO + 1065 cs.AI + 1003 cs.LG + 630 cs.CV (deduped). 21 LSIP-related in cs.RO; 215 strong-keyword across all categories"
+      }
+    ],
+    "line3_author_tracking": [
+      {
+        "kind": "third_party_blog",
+        "query": "mbreuss.github.io/blog_post_iclr_26_vla.html (Moritz Reuss ICLR 2026 VLA analysis)",
+        "results_count": 1,
+        "engine_status": "Useful analysis of 164 VLA submissions at ICLR 2026; 18x growth from ICLR 2025; 99% LIBERO saturation; discrete diffusion VLAs rising"
+      }
+    ]
+  },
+  "arxiv_supplement": {
+    "kind": "arxiv_listing",
+    "queries": [
+      "https://arxiv.org/list/cs.RO/2026-06 (243 papers)",
+      "https://arxiv.org/list/cs.AI/2026-06 (1065 papers)",
+      "https://arxiv.org/list/cs.LG/2026-06 (1003 papers)",
+      "https://arxiv.org/list/cs.CV/2026-06 (630 papers)"
+    ],
+    "filtered_lsip_robot": 21,
+    "abstracts_fetched": 25,
+    "source_coverage_warning": "Primary search engines (Google, DuckDuckGo) return partial / rate-limited; relied on OpenReview API + arXiv listings + mbreuss blog"
+  },
+  "dedup": {
+    "script": "../bimanual-microassembly-phd/code/filter_known_papers.py",
+    "input": "daily/2026-06-05-candidates.json (47 candidates)",
+    "output": "daily/2026-06-05-dedup.json",
+    "result": "2 already_known (2606.00095 已在 bimanual-microassembly-phd 资产索引; X-VLA 已在 LSIP graph), 45 genuinely_new (18 DEEP_READ + 27 SKIM_ONLY)"
+  },
+  "browser_resource_usage": {
+    "engine": "web-pilot google_search.py (duckduckgo fallback) + arXiv listing curl + OpenReview API + Moritz Reuss blog (mbreuss.github.io)",
+    "tabs_opened": 0,
+    "tabs_reused": 0,
+    "transient_pages_opened": 0,
+    "note": "Used direct HTTP / API for all queries; no Playwright/headless browser tabs opened"
+  }
+}

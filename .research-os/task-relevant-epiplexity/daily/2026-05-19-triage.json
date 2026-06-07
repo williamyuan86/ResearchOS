@@ -1,0 +1,64 @@
+{
+  "date": "2026-05-19",
+  "run_id": "tre-daily-discovery-2026-05-19",
+  "project": "task-relevant-epiplexity",
+  "total_candidates": 15,
+  "deep_read": 2,
+  "skim_only": 6,
+  "reject": 7,
+  "triage_method": "local_llm (Brave API unavailable; arXiv cs.RO listing only)",
+  "notes": "2 DEEP_READ papers from 2026-05-15 arXiv submission: SkiP and FrameSkip, both using action-variation as task-relevance signal for frame/segment selection. This confirms the TRE proxy direction is gaining traction.",
+  "deep_read_papers": [
+    {
+      "arxiv_id": "2605.15536",
+      "title": "SkiP: When to Skip and When to Refine for Efficient Robot Manipulation",
+      "verdict": "DEEP_READ",
+      "score": "3/4",
+      "reason": "Direct action-variation scoring for task-relevant step identification; empirically validates not all trajectory steps are equal",
+      "method_snapshot": {
+        "core_problem": "Imitation learning wastes compute predicting actions at every timestep even during low-informative free-space traversal",
+        "problem_solved": "Selective prediction: skip low task-relevance segments, refine intensively at key steps",
+        "method_overview": "Scores trajectory frames by action variation; segments with low action variation = skip segments (policy outputs next key segment action); high variation segments = refine segments (dense prediction)",
+        "key_components": [
+          {"name": "Action Variation Scorer", "function": "Measures task-relevance of each timestep by variance of actions", "coordination": "Used to segment trajectory into skip/refine regions"},
+          {"name": "Action Relabeling", "function": "Replaces BC target at skip timesteps with action at next key segment entrance", "coordination": "Enables policy to leap over redundant steps"},
+          {"name": "Key Step Classifier", "function": "Identifies contacts, grasps, alignments as high task-relevance steps", "coordination": "Boundary detection for refine regions"}
+        ],
+        "innovations": {
+          "method": "Action-relabeling for selective prediction; empirical demonstration that dense supervision is suboptimal due to temporal imbalance"
+        },
+        "connection_to_TRE": "Action variation as TRE proxy; skip/refine segments as empirical structured data transformation"
+      }
+    },
+    {
+      "arxiv_id": "2605.13757",
+      "title": "FrameSkip: Learning from Fewer but More Informative Frames in VLA Training",
+      "verdict": "DEEP_READ",
+      "score": "3/4",
+      "reason": "Frame selection via action variation for VLA training; most direct TRE proxy application to frame selection in robot learning",
+      "method_snapshot": {
+        "core_problem": "VLA training treats every trajectory frame as equally useful supervision; dense sampling creates temporal supervision imbalance where manipulation-critical transitions appear sparsely",
+        "problem_solved": "Selective frame sampling based on task-relevance scoring",
+        "method_overview": "Scores trajectory frames using action variation + visual-action coherence; selects informative frames, de-weights low-change segments. Combines with visual-action consistency check to identify truly task-relevant frames vs visual distractions.",
+        "key_components": [
+          {"name": "Action Variation Score", "function": "Frames where action changes most = task-critical transitions", "coordination": "Primary scoring signal for frame selection"},
+          {"name": "Visual-Action Coherence", "function": "Ensures selected frames have consistent visual context for predicted action", "coordination": "Filters out visually misleading high-action-variation frames"},
+          {"name": "Temporal Supervision Balancer", "function": "Reweights loss to compensate for sparse critical transitions", "coordination": "Combines with selection for final frame subset"}
+        ],
+        "innovations": {
+          "method": "First frame-selection framework explicitly designed for VLA robot training; establishes action-variation as task-relevance proxy for trajectory data"
+        },
+        "connection_to_TRE": "Directly implements TRE proxy logic: scores frames by task-relevant information (action variation), selects high-TRE frames for training"
+      }
+    }
+  ],
+  "skim_only_papers": [
+    {"arxiv_id": "2605.15836", "title": "GAP: Geometric Anchor Pre-training", "verdict": "SKIM_ONLY"},
+    {"arxiv_id": "2605.16154", "title": "Learn Where Outcomes Diverge", "verdict": "SKIM_ONLY"},
+    {"arxiv_id": "2605.15944", "title": "FocalPolicy", "verdict": "SKIM_ONLY"},
+    {"arxiv_id": "2605.15705", "title": "Feedback World Model", "verdict": "SKIM_ONLY"},
+    {"arxiv_id": "2605.15725", "title": "DiLA: Disentangled Latent Action", "verdict": "SKIM_ONLY"},
+    {"arxiv_id": "2605.15971", "title": "OHP-RL", "verdict": "SKIM_ONLY"}
+  ],
+  "reject_papers": ["2605.15492","2605.15157","2605.15559","2605.13996","2605.13778","2605.14106","2605.15548"]
+}

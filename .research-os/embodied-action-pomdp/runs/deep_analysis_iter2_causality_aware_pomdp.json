@@ -1,0 +1,47 @@
+{
+  "paper_id": "2506.23068",
+  "title": "Curious Causality-Seeking Agents Learn Meta Causal World",
+  "authors": ["Zhiyu Zhao", " et al."],
+  "venue": "arXiv",
+  "year": 2025,
+  "arxiv_id": "2506.23068",
+  "note": "triage中标注为'Causality-Aware POMDP'，但实际内容为元因果图学习，用于建模不同潜在世界状态下的因果结构转换规则",
+  "core_contribution": "提出Meta-Causal Graph作为世界模型的多因果子图统一表示，每个子图由潜在世界状态触发，学习因果结构如何在不同潜在世界状态间转换，支持好奇心驱动的干预策略发现和迭代优化",
+  "relevance_score": 8,
+  "method_analysis": {
+    "core_methods": [
+      "Meta-Causal Graph元因果图",
+      "多因果子图表示",
+      "好奇心驱动干预策略",
+      "潜在世界状态识别",
+      "迭代因果图优化"
+    ],
+    "action_dependent_pomdp_connection": [
+      "Meta-Causal Graph提供了潜在世界状态(类似POMDP信念状态)与因果结构的关系建模",
+      "因果结构随潜在状态变化与POMDP中信度更新的类比",
+      "好奇心驱动的探索与POMDP探索-利用平衡的相关性"
+    ],
+    "migration_to_welding": [
+      "元因果图可用于建模不同焊接阶段的因果关系转换",
+      "好奇心驱动探索可用于发现新的焊接策略",
+      "因果结构泛化对不同焊接任务有意义"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["合成任务", "机械臂操作任务"],
+    "baselines": ["标准世界模型方法"],
+    "evaluation_metrics": ["因果动态捕捉", "泛化能力"]
+  },
+  "implications": {
+    "借鉴点": [
+      "Meta-Causal Graph提供因果结构随状态变化的建模思路",
+      "好奇心驱动干预策略可用于主动学习焊接策略",
+      "因果结构泛化是跨任务迁移的关键"
+    ],
+    "three_paper_framework_mapping": {
+      "paper2_causal_world_model": "相关工作 - 因果世界模型扩展"
+    }
+  },
+  "open_source": null,
+  "timestamp": "2026-03-22T13:45:00Z"
+}

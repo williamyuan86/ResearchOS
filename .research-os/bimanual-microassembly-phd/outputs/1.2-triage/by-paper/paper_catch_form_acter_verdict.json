@@ -1,0 +1,46 @@
+{
+  "paper_id": "paper_arxiv_2504_08232",
+  "title": "CATCH-FORM-ACTer: Compliance-Aware Tactile Control and Hybrid Deformation Regulation-Based Action Transformer for Viscoelastic Object Manipulation",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "触觉感知+柔顺控制处理粘弹性物体（与电缆有一定相似性），但整体工作针对医疗/粘弹性场景，与双臂微装配的直接关联度较弱。Action Transformer架构有参考价值。",
+  "key_memory_point": "触觉-柔顺控制用于粘弹性物体操作；可参考但非核心方向",
+  "method_snapshot": {
+    "core_problem": "粘弹性物体的接触丰富操作难以精确控制",
+    "problem_solved": "将触觉感知与柔顺控制结合调节粘弹性物体形变",
+    "importance": "对医疗机器人和软体操作有应用价值",
+    "method_overview": "CATCH-FORM-ACTer结合compliance-aware tactile control（柔顺触觉控制）和hybrid deformation regulation（混合形变调节）。使用Action Transformer建模接触丰富操作中的形变预测与控制。",
+    "key_components": [
+      {
+        "name": "Compliance-Aware Tactile Control",
+        "function": "触觉反馈驱动的柔顺控制",
+        "coordination": "适配粘弹性物体的物理特性"
+      },
+      {
+        "name": "Hybrid Deformation Regulation",
+        "function": "混合形变调节机制",
+        "coordination": "处理非线性形变"
+      },
+      {
+        "name": "Action Transformer",
+        "function": "序列动作预测",
+        "coordination": "建模时序控制"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "粘弹性物体操作精度和成功率"
+    },
+    "innovations": {
+      "method": "触觉-柔顺-形变联合建模",
+      "experiment": "粘弹性物体操作验证"
+    },
+    "core_difference_vs_sota": "不同于纯视觉方法；强调触觉和力觉的反馈控制",
+    "experiment_takeaway": "触觉感知与柔顺控制的结合对软体操作有效",
+    "limitations_and_future_work": "与双臂微装配场景差异较大；需要额外适配柔性线缆",
+    "one_line_summary": "触觉柔顺控制+Action Transformer用于粘弹性物体操作"
+  }
+}

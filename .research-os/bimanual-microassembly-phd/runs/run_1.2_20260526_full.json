@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.7.0",
+  "run_id": "run_1.2_20260526",
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260526",
+  "timestamp": "2026-05-26T06:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "MiniMax-M2.7",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": ["paper_arxiv_2605_16257","paper_arxiv_2605_16043","paper_arxiv_2605_15157","paper_arxiv_2605_13452","paper_arxiv_2605_12228","paper_arxiv_2605_11951","paper_arxiv_2605_09989","paper_arxiv_2604_26848","paper_arxiv_2604_20444","paper_arxiv_2604_20348","paper_arxiv_2604_19522","paper_arxiv_2604_12509","paper_arxiv_2604_05831","paper_arxiv_2604_03552","paper_arxiv_2603_20236","paper_arxiv_2603_15265","paper_arxiv_2603_13315","paper_arxiv_2603_12243","paper_arxiv_2603_10971","paper_arxiv_2603_10609"],
+  "completed_paper_ids": ["paper_arxiv_2605_16257","paper_arxiv_2605_16043","paper_arxiv_2605_15157","paper_arxiv_2605_13452","paper_arxiv_2605_12228","paper_arxiv_2605_11951","paper_arxiv_2605_09989","paper_arxiv_2604_26848","paper_arxiv_2604_20444","paper_arxiv_2604_20348","paper_arxiv_2604_19522","paper_arxiv_2604_12509","paper_arxiv_2604_05831","paper_arxiv_2604_03552","paper_arxiv_2603.20236","paper_arxiv_2603_15265","paper_arxiv_2603_13315","paper_arxiv_2603_12243","paper_arxiv_2603_10971","paper_arxiv_2603_10609"],
+  "missing_paper_ids": [],
+  "total_papers": 20,
+  "deep_read_count": 8,
+  "skim_only_count": 6,
+  "reject_count": 6,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 20
+  },
+  "de_dup_result": {
+    "total_deep_read": 8,
+    "genuinely_new": 5,
+    "already_known": 3
+  },
+  "genuinely_new_papers": [
+    {"arxiv_id":"2605.16043","title":"Learning Sim-Grounded Policies for Bimanual Rope Manipulation from Human Teleoperation Data","venue":"ICRA 2026 Workshop","year":2026},
+    {"arxiv_id":"2605.13452","title":"CUBic: Coordinated Unified Bimanual Perception and Control Framework","venue":"arXiv","year":2026},
+    {"arxiv_id":"2604.20444","title":"VTouch++: A Multimodal Dataset with Vision-Based Tactile Enhancement for Bimanual Manipulation","venue":"arXiv","year":2026},
+    {"arxiv_id":"2603.15265","title":"MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Language-Conditioned Mixture-of-Experts Transformers","venue":"arXiv","year":2026},
+    {"arxiv_id":"2603.13315","title":"Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning for Long-Horizon Contact-Rich Robotic Manipulation","venue":"arXiv","year":2026}
+  ],
+  "already_known_papers": [
+    {"arxiv_id":"2604.20348","title":"Bimanual Robot Manipulation via Multi-Agent In-Context Learning","asset_file":"paper_arxiv_2604_20348.json"},
+    {"arxiv_id":"2604.05831","title":"BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination","asset_file":"paper_arxiv_2604_05831.json"},
+    {"arxiv_id":"2604.03552","title":"CRAFT: Video Diffusion for Bimanual Robot Data Generation","asset_file":"paper_arxiv_2604_03552.json"}
+  ],
+  "sources": ["arxiv_keyword_search:bimanual robot manipulation", "arxiv_keyword_search:dexterous manipulation reinforcement learning"],
+  "search_date": "2026-05-25"
+}

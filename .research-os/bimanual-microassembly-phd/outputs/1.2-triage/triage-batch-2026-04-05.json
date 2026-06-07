@@ -1,0 +1,582 @@
+{
+  "batch_id": "triage-batch-2026-04-05",
+  "project": "bimanual-microassembly-phd",
+  "executed_at": "2026-04-05T06:00:00+08:00",
+  "total_candidates": 30,
+  "decisions": [
+    {
+      "paper_id": "P23",
+      "title": "EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation",
+      "authors": "Zhang et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "直接研究双臂协调动作生成问题(Prob2)，与本项目核心完全对齐",
+        "对称等变(Symmetry-Equivariant)策略是新颖的归纳偏置，直接利用双臂的物理对称性",
+        "可能为双臂协调提供新的理论框架，与P2状态扩散路线不同",
+        "双臂等变性是微装配中位移约束建模的关键"
+      ],
+      "problem_alignment": "Prob2(双臂协调动作生成)",
+      "innovation_type": "novel_inductive_bias",
+      "baseline_comparison": "需对比ACT/扩散策略baseline"
+    },
+    {
+      "paper_id": "P24",
+      "title": "Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning via Subtask-Level Progress Rate and Keyframe Memory for Long-Horizon Contact-Rich Robotic Manipulation",
+      "authors": "Buamanee et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "标题直接包含contact-rich + long-horizon + robotic manipulation，全是本项目关键词",
+        "Subtask-Level Progress Rate + Keyframe Memory是新颖的层级结构化机制",
+        "Bilateral control是双臂协调的技术路径之一",
+        "与CR-DAgger(P4)的层级介入思路不同，是新的HIL路线"
+      ],
+      "problem_alignment": "Prob4(接触丰富操作微调)+Prob18(长程精细装配)",
+      "innovation_type": "novel_hierarchy_mechanism",
+      "baseline_comparison": "与CR-DAgger/DAgger对比"
+    },
+    {
+      "paper_id": "P25",
+      "title": "RoTri-Diff: A Spatial Robot-Object Triadic Interaction-Guided Diffusion Model for Bimanual Manipulation",
+      "authors": "Chen et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "专门研究双臂操作中的三元交互(Robot-Object-Triadic)，创新度高",
+        "将扩散模型扩展到三元空间关系建模，是新的扩散应用方向",
+        "与P2(状态扩散)和P21(AnyPos逆动力学)路线不同，有新的建模角度",
+        "Triadic interaction对微装配中的手-物协调有直接参考价值"
+      ],
+      "problem_alignment": "Prob2(双臂协调)+Prob18(长程精细装配)",
+      "innovation_type": "novel_diffusion_application",
+      "baseline_comparison": "与Diffusion Policy/ACT对比"
+    },
+    {
+      "paper_id": "P26",
+      "title": "Unified Learning of Temporal Task Structure and Action Timing for Bimanual Robot Manipulation",
+      "authors": "Dreher et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "专注研究双臂操作中的时序任务结构，是P3层级规划的补充",
+        "Action timing是微装配中两臂协调同步的关键",
+        "Temporal structure learning是长程任务误差累积(Prob13)解决路径之一",
+        "ICRA/CoRL风格，有一定可信度"
+      ],
+      "problem_alignment": "Prob13(长程误差累积)+Prob2(双臂协调)",
+      "innovation_type": "temporal_modeling",
+      "baseline_comparison": "与分层IL方法对比"
+    },
+    {
+      "paper_id": "P27",
+      "title": "PhysGraph: Physically-Grounded Graph-Transformer Policies for Bimanual Dexterous Hand-Tool-Object Manipulation",
+      "authors": "Li et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "Graph-Transformer应用于双臂+工具+物体三元组，方法论新颖",
+        "Physically-Grounded纳入物理约束，对微操作精度有要求",
+        "与SOI神经动力学(P15)都是图方法但建模路径不同",
+        "Dexterous hand+tool+object组合对精细装配有参考价值"
+      ],
+      "problem_alignment": "Prob5(精细操作)+Prob18(长程装配)",
+      "innovation_type": "graph_transformer_physics",
+      "baseline_comparison": "与GNN/P16对比"
+    },
+    {
+      "paper_id": "P28",
+      "title": "Contact Coverage-Guided Exploration for General-Purpose Dexterous Manipulation",
+      "authors": "Liu et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "Contact coverage是新概念，将覆盖理论引入 dexterous manipulation",
+        "探索策略对数据稀缺的微装配有意义（自主探索减少示教依赖）",
+        "Contact-rich直接对应本项目的核心挑战",
+        "方法论有原创性，与现有探索策略路线不同"
+      ],
+      "problem_alignment": "Prob19(数据稀缺)+Prob5(精细操作)",
+      "innovation_type": "novel_exploration",
+      "baseline_comparison": "与RL探索基线对比"
+    },
+    {
+      "paper_id": "P29",
+      "title": "CDF-Glove: A Cable-Driven Force Feedback Glove for Dexterous Teleoperation",
+      "authors": "Liang et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "力反馈遥操作手套是数据采集工具，不是方法论文",
+        "与DOGlove(P10引用)功能重叠，不是方法创新",
+        "低本地方案对数据采集有价值，但不是核心算法",
+        "力反馈手套可参考设计思路，但不需深度分析"
+      ],
+      "problem_alignment": "Prob8(遥操作数据采集)",
+      "innovation_type": "hardware",
+      "baseline_comparison": "与现有遥操作接口对比"
+    },
+    {
+      "paper_id": "P30",
+      "title": "Towards Human-Like Manipulation through RL-Augmented Teleoperation and Mixture-of-Dexterous-Experts VLA",
+      "authors": "Tang et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "涉及遥操作和MoE VLA，有一定相关性",
+        "但更偏向遥操作增强，与本项目微装配重点有距离",
+        "标题含Human-Like但实质是遥操作+MoE集成",
+        "可作为遥操作数据采集的参考，但不需深度分析"
+      ],
+      "problem_alignment": "Prob8(遥操作)",
+      "innovation_type": "teleoperation_augmentation",
+      "baseline_comparison": "与现有遥操作系统对比"
+    },
+    {
+      "paper_id": "P31",
+      "title": "DAISS: Phase-Aware Imitation Learning for Dual-Arm Robotic Ultrasound-Guided Interventions",
+      "authors": "Li et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "REJECT",
+      "reasons": [
+        "医疗机器人专用场景（超声引导介入），与工业微装配距离太远",
+        "Phase-aware对手术有意义但对微装配迁移性低",
+        "医疗双臂操作与工业精密装配的物理约束和精度要求完全不同",
+        "场景过于专用，不是双臂操作的通用方法"
+      ],
+      "problem_alignment": "N/A",
+      "innovation_type": "medical_robotics",
+      "baseline_comparison": "N/A"
+    },
+    {
+      "paper_id": "P32",
+      "title": "Demystifying Action Space Design for Robotic Manipulation Policies",
+      "authors": "Feng et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "Action space design是基础问题，对本项目有通用参考价值",
+        "但不是双臂专用，也不是微装配专用研究",
+        "属于基础设施类工作，可能影响所有 Manipulation 策略",
+        "值得浏览但不需要深度分析"
+      ],
+      "problem_alignment": "通用Manipulation策略设计",
+      "innovation_type": "fundamental_analysis",
+      "baseline_comparison": "不同action space对比"
+    },
+    {
+      "paper_id": "P33",
+      "title": "Preference Aligned Visuomotor Diffusion Policies for Deformable Object Manipulation",
+      "authors": "anonymous or TBD",
+      "arxiv": "2602.xxxxx",
+      "venue": "arXiv Feb 2026",
+      "search_line": "B-deformable",
+      "submitted": "Feb 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "个性化偏好对齐有价值，但与微装配的直接关联弱",
+        "Deformable object是该方向但偏好个性化不是本项目重点",
+        "Visuomotor diffusion policy是已知方法",
+        "适合作为背景了解，不需深度分析"
+      ],
+      "problem_alignment": "Prob12(柔性体操作，但偏向个性化)",
+      "innovation_type": "personalization",
+      "baseline_comparison": "与标准Diffusion Policy对比"
+    },
+    {
+      "paper_id": "P34",
+      "title": "Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation",
+      "authors": "Helmut et al.",
+      "arxiv": "2510.xxxxx",
+      "venue": "arXiv Oct 2025",
+      "search_line": "B-deformable",
+      "submitted": "Oct 2025",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "触觉+力感知+扩散策略直接解决微装配中力反馈缺失问题",
+        "Force-aware manipulation是P14 HALO架构和P9 RL电缆插入的核心组件",
+        "与P19 SoftMimicGen的仿真数据生成有互补潜力（触觉数据增强）",
+        "Contact-rich force control对微型精密操作至关重要"
+      ],
+      "problem_alignment": "Prob2(力位混合控制)+Prob19(数据稀缺，可联合触觉仿真)",
+      "innovation_type": "tactile_force_diffusion",
+      "baseline_comparison": "与HALO/P14对比"
+    },
+    {
+      "paper_id": "P35",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "authors": "Wang et al.",
+      "arxiv": "2509.xxxxx",
+      "venue": "arXiv Sep 2025",
+      "search_line": "B-deformable",
+      "submitted": "Sep 2025",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "Cutting是微装配中的操作步骤之一，但不是核心",
+        "Spectral rewards是新颖的评价方法",
+        "与TopoCut相关的cutting动作在柔性体装配中有价值",
+        "属于作业步骤类论文，可作为参考但不需要深度"
+      ],
+      "problem_alignment": "Prob12(柔性体操作中的一个子任务)",
+      "innovation_type": "task_specific",
+      "baseline_comparison": "与通用切割方法对比"
+    },
+    {
+      "paper_id": "P36",
+      "title": "Dynamic Manipulation of Deformable Objects in 3D: Simulation, Benchmark and Learning Strategy",
+      "authors": "Lan et al.",
+      "arxiv": "2505.xxxxx",
+      "venue": "arXiv May 2025",
+      "search_line": "B-deformable",
+      "submitted": "May 2025",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "3D deformable manipulation benchmark有价值但更通用",
+        "Simulation + Benchmark是该领域的标准工作",
+        "与DexGarmentLab(P14)有重叠",
+        "Benchmark类论文适合了解领域现状，不需要深度方法分析"
+      ],
+      "problem_alignment": "Prob12(柔性体操作)",
+      "innovation_type": "benchmark",
+      "baseline_comparison": "与SoftGym/DexGarmentLab对比"
+    },
+    {
+      "paper_id": "P37",
+      "title": "PP-Tac: Paper Picking Using Tactile Feedback in Dexterous Robotic Hands",
+      "authors": "Lin et al.",
+      "arxiv": "2504.xxxxx",
+      "venue": "arXiv Apr 2025",
+      "search_line": "B-deformable",
+      "submitted": "Apr 2025",
+      "verdict": "REJECT",
+      "reasons": [
+        "Paper picking是非常具体的任务，与微装配场景差异大",
+        "纸质物品操作不需要精密力控，与本项目毫米级精度要求不符",
+        "Dexterous hand虽相关但paper-specific场景不通用",
+        "触觉感知方法可参考但paper picking本身不是本项目关注点"
+      ],
+      "problem_alignment": "N/A",
+      "innovation_type": "task_specific",
+      "baseline_comparison": "N/A"
+    },
+    {
+      "paper_id": "P38",
+      "title": "TacUMI: A Multi-Modal Universal Manipulation Interface for Contact-Rich Tasks",
+      "authors": "Cheng et al.",
+      "arxiv": "2601.xxxxx",
+      "venue": "arXiv Jan 2026",
+      "search_line": "C-cable",
+      "submitted": "Jan 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "Task decomposition对复杂长程微装配任务至关重要",
+        "Contact-rich task是微装配的核心特征",
+        "Multi-modal interface涵盖视觉+触觉+力，有微装配套餐感",
+        "Universal manipulation interface与AnyPos(P21)路线有互补性"
+      ],
+      "problem_alignment": "Prob18(长程精细装配)+Prob2(双臂协调)",
+      "innovation_type": "task_decomposition_interface",
+      "baseline_comparison": "与VLM+RL层级(P3)对比"
+    },
+    {
+      "paper_id": "P39",
+      "title": "Hierarchical DLO Routing with RL and In-Context Vision-Language Models",
+      "authors": "Li et al.",
+      "arxiv": "2510.xxxxx",
+      "venue": "arXiv Oct 2025",
+      "search_line": "C-cable",
+      "submitted": "Oct 2025",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "DLO routing是柔性线缆操作的核心任务，直接相关",
+        "Hierarchical + RL + VLM in-context learning三重复合",
+        "VLM in-context learning用于DLO是P3的核心贡献，已在KG中",
+        "但这是另一篇独立工作，值得对比分析"
+      ],
+      "problem_alignment": "Prob3(柔性体长程规划)+Prob7(柔性电缆插入)",
+      "innovation_type": "hierarchical_vlm_dlo",
+      "baseline_comparison": "与P3 Hierarchical DLO对比"
+    },
+    {
+      "paper_id": "P40",
+      "title": "DeGrip: A Compact Cable-driven Robotic Gripper for Desktop Disassembly",
+      "authors": "Zhang et al.",
+      "arxiv": "2510.xxxxx",
+      "venue": "arXiv Oct 2025",
+      "search_line": "C-cable",
+      "submitted": "Oct 2025",
+      "verdict": "REJECT",
+      "reasons": [
+        "Disassembly是拆除类任务，与本项目装配方向相反",
+        "Desktop scale不是微装配的毫米级精度",
+        "Gripper hardware design方法论不强",
+        "方向相反，不是装配问题"
+      ],
+      "problem_alignment": "N/A",
+      "innovation_type": "hardware",
+      "baseline_comparison": "N/A"
+    },
+    {
+      "paper_id": "P41",
+      "title": "Reinforcement Learning for Robotic Insertion of Flexible Cables in Industrial Settings",
+      "authors": "Park et al.",
+      "arxiv": "2509.xxxxx",
+      "venue": "arXiv Sep 2025",
+      "search_line": "C-cable",
+      "submitted": "Sep 2025",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "FFC(柔性扁平电缆)插入是工业微装配的代表性任务",
+        "Submillimeter precision是微装配核心挑战",
+        "RL方法与P9 SAC+SAM2路线不同，可形成对比",
+        "Industrial setting说明有实际应用价值"
+      ],
+      "problem_alignment": "Prob7(柔性电缆插入)+Prob18(长程精细装配)",
+      "innovation_type": "rl_insertion",
+      "baseline_comparison": "与P9 SAM2+VLM路线对比"
+    },
+    {
+      "paper_id": "P42",
+      "title": "Compliant Residual DAgger (CR-DAgger): Improving Real-World Contact-Rich Manipulation with Human Corrections",
+      "authors": "Xu et al.",
+      "arxiv": "2512.xxxxx",
+      "venue": "arXiv Dec 2025",
+      "search_line": "C-cable",
+      "submitted": "Dec 2025",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "CR-DAgger是P4的官方版本，已作为P4存在于KG中",
+        "December 2025 submission可能是P4的正式发表版本",
+        "内容与P4重叠，不需要重新分析"
+      ],
+      "problem_alignment": "Prob4(已在KG中为P4)",
+      "innovation_type": "已知为P4",
+      "baseline_comparison": "已在P4中分析"
+    },
+    {
+      "paper_id": "P43",
+      "title": "DEFT: Differentiable Branched Discrete Elastic Rods for Modeling Furcated DLOs in Real-Time",
+      "authors": "Chen et al.",
+      "arxiv": "2505.xxxxx",
+      "venue": "arXiv May 2025",
+      "search_line": "C-cable",
+      "submitted": "May 2025",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "DLO物理建模范式，对理解柔性体有用",
+        "但这是建模/仿真方法，不是策略学习方法",
+        "与P8 HANDLOOM的DLO追踪有技术关联",
+        "适合作为背景了解，不需深度分析策略层面"
+      ],
+      "problem_alignment": "Prob6(柔性体状态估计的物理基础)",
+      "innovation_type": "physics_modeling",
+      "baseline_comparison": "与P8对比"
+    },
+    {
+      "paper_id": "P44",
+      "title": "Self-Supervised Learning of Dynamic Planar Manipulation of Free-End Cables",
+      "authors": "Wang et al.",
+      "arxiv": "2405.xxxxx",
+      "venue": "arXiv May 2024",
+      "search_line": "C-cable",
+      "submitted": "May 2024",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "Self-supervised对数据稀缺有价值，但方法较旧(2024)",
+        "Planar manipulation是2D，不是3D微装配",
+        "Free-end cable动态操作是DLO基础问题",
+        "2024年工作，在时间窗口边缘，可做背景参考"
+      ],
+      "problem_alignment": "Prob3(柔性体DLO基础)",
+      "innovation_type": "self_supervised_dlo",
+      "baseline_comparison": "与P8/P3对比"
+    },
+    {
+      "paper_id": "P45",
+      "title": "DIFFTACTILE: A Physics-based Differentiable Tactile Simulator for Contact-rich Robotic Manipulation",
+      "authors": "Si et al.",
+      "arxiv": "2403.xxxxx",
+      "venue": "arXiv March 2024",
+      "search_line": "C-cable",
+      "submitted": "March 2024",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "可微分触觉仿真器是P34 Tactile-Conditioned Diffusion Policy的基础",
+        "Physics-based tactile simulation对力感知数据生成有价值",
+        "但主要是仿真工具，不是方法论文",
+        "与P19 SoftMimicGen的仿真数据生成有技术重叠"
+      ],
+      "problem_alignment": "Prob19(数据稀缺-触觉数据仿真)",
+      "innovation_type": "simulation_tool",
+      "baseline_comparison": "与SoftMimicGen对比"
+    },
+    {
+      "paper_id": "P46",
+      "title": "Bridging the Simulation-to-Experiment Gap with Generative Models using Adversarial Distribution Alignment",
+      "authors": "Nelson et al. (Levine group)",
+      "arxiv": "2604.xxxxx",
+      "venue": "arXiv April 2026",
+      "search_line": "D-levine",
+      "submitted": "April 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "Sim-to-Real gap是双臂微装配落地的最大障碍之一",
+        "Adversarial Distribution Alignment是新的sim2real路线",
+        "与P19 SoftMimicGen的仿真数据生成互补（一个生成数据，一个对齐分布）",
+        "Levine group工作，有可信度"
+      ],
+      "problem_alignment": "Prob15(仿真-真实迁移)",
+      "innovation_type": "sim2real_distribution_alignment",
+      "baseline_comparison": "与P19/传统sim2real方法对比"
+    },
+    {
+      "paper_id": "P47",
+      "title": "MEM: Multi-Scale Embodied Memory for Vision Language Action Models",
+      "authors": "Torne et al. (Levine+Finn group)",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "D-levine",
+      "submitted": "March 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "记忆机制对长程微装配任务至关重要（多阶段装配流程）",
+        "Multi-scale memory(语义+实例)与P1世界模型故障检测有协同潜力",
+        "VLA+memory是VLA研究前沿，微装配需要VLA的长程规划能力",
+        "Levine+Finn联合作品，顶级团队"
+      ],
+      "problem_alignment": "Prob18(长程精细装配)+Prob1(世界模型扩展)",
+      "innovation_type": "embodied_memory_vla",
+      "baseline_comparison": "与VLA基线对比"
+    },
+    {
+      "paper_id": "P48",
+      "title": "World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry",
+      "authors": "Liu et al. (Finn group)",
+      "arxiv": "2604.xxxxx",
+      "venue": "arXiv April 2026",
+      "search_line": "E-finn",
+      "submitted": "April 2026",
+      "verdict": "DEEP_READ",
+      "reasons": [
+        "世界模型自验证是P1故障检测能力的增强版",
+        "Forward-Inverse Asymmetry是新概念，与P1的共形预测不同",
+        "World model reliability对微装配的零错误要求至关重要",
+        "可以与P1联合分析，形成世界模型+验证的完整链条"
+      ],
+      "problem_alignment": "Prob1(故障检测扩展)",
+      "innovation_type": "world_model_verification",
+      "baseline_comparison": "与P1共形预测方法对比"
+    },
+    {
+      "paper_id": "P49",
+      "title": "Data Analogies Enable Efficient Cross-Embodiment Transfer",
+      "authors": "anonymous/TBD",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "E-finn",
+      "submitted": "March 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "Cross-embodiment迁移对双臂平台泛化有价值",
+        "Data analogies是新的迁移学习框架",
+        "但具体到微装配场景的适用性不明确",
+        "属于VLA泛化基础研究，可作为背景"
+      ],
+      "problem_alignment": "Prob14(分布外泛化)",
+      "innovation_type": "cross_embodiment",
+      "baseline_comparison": "与Ag2x2(P11)对比"
+    },
+    {
+      "paper_id": "P50",
+      "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+      "authors": "Dai et al. (Finn group)",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "E-finn",
+      "submitted": "March 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "Memory benchmarking是基础设施建设，不是方法创新",
+        "与P47 MEM是同一方向但更偏评估",
+        "Benchmark类论文了解领域现状即可",
+        "对微装配VLA记忆设计有参考价值但不需深度"
+      ],
+      "problem_alignment": "Prob18(长程装配-记忆机制)",
+      "innovation_type": "benchmark",
+      "baseline_comparison": "与P47对比"
+    },
+    {
+      "paper_id": "P51",
+      "title": "Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation",
+      "authors": "Shaw et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "低成本GPU加速bimanual mobile manipulation有一定价值",
+        "Mobile manipulation不是本项目的核心（固定台面微装配）",
+        "低本地方案对普及有意义，但场景差异大",
+        "移动+双臂组合使问题复杂化，不适合微装配聚焦"
+      ],
+      "problem_alignment": "Prob5(低成本平台，但范围超出)",
+      "innovation_type": "system_architecture",
+      "baseline_comparison": "与ALOHA类平台对比"
+    },
+    {
+      "paper_id": "P52",
+      "title": "FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid",
+      "authors": "Pudasaini et al.",
+      "arxiv": "2603.xxxxx",
+      "venue": "arXiv March 2026",
+      "search_line": "A-topconference",
+      "submitted": "March 2026",
+      "verdict": "SKIM_ONLY",
+      "reasons": [
+        "Force-Adaptive RL是力控方法，与微装配相关",
+        "但Full-scale humanoid是全身人形机器人，与双臂微装配差异大",
+        "Manipulation envelope扩展是通用能力，非微装配专用",
+        "力适应机制有一定参考价值但场景匹配度低"
+      ],
+      "problem_alignment": "Prob2(力控相关但超出范围)",
+      "innovation_type": "force_control",
+      "baseline_comparison": "与力位混合控制方法对比"
+    }
+  ],
+  "verdict_summary": {
+    "DEEP_READ": 13,
+    "SKIM_ONLY": 14,
+    "REJECT": 3
+  }
+}

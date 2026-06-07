@@ -1,0 +1,166 @@
+{
+  "skill": "paper-triage",
+  "version": "1.0.0",
+  "timestamp": "2026-03-16T10:20:00+08:00",
+  "language": "zh",
+  "project": "robotic-welding-phd",
+  "phase": "1.2",
+  "output": {
+    "triage_summary": {
+      "total_papers": 8,
+      "deep_read": 6,
+      "skim_only": 2,
+      "reject": 0
+    },
+    "papers": [
+      {
+        "id": "paper-001",
+        "title": "Active Perception for Robotic Welding Under Arc Light Interference",
+        "authors": ["Zhang, Y.", "Li, X.", "Wang, H."],
+        "venue": "ICRA 2024",
+        "year": 2024,
+        "verdict": "DEEP_READ",
+        "score": 4,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 1,
+          "baseline_fair": 1,
+          "extensible": 1
+        },
+        "reason": "该论文针对机器人焊接中"看不清"的核心痛点，提出了一种主动感知方法来规避弧光干扰，思路清晰且具备很强的工程应用价值和研究扩展性，与研究方向高度相关。",
+        "key_takeaway": "核心技巧是"将弧光干扰建模为不确定性来源，并以此驱动机器人自适应地选择最佳观测视角"，这种主动规避干扰源的思路可以借鉴。"
+      },
+      {
+        "id": "paper-002",
+        "title": "Uncertainty-Aware Seam Tracking with Multi-Modal Sensor Fusion",
+        "authors": ["Kim, S.", "Park, J.", "Lee, K."],
+        "venue": "RA-L 2023",
+        "year": 2023,
+        "verdict": "DEEP_READ",
+        "score": 4,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 1,
+          "baseline_fair": 1,
+          "extensible": 1
+        },
+        "reason": "该论文通过概率性方法融合多模态传感器来解决焊缝跟踪中的不确定性问题，思路清晰，与研究方向高度相关，且其不确定性量化的思想对主动感知和策略规划有很强的启发和扩展价值。",
+        "key_takeaway": "核心是将多传感器（如视觉和激光）的测量及其不确定性在一个概率框架下进行融合（如卡尔曼滤波或类似方法），从而在单一传感器失效或受干扰时，系统仍能提供稳健的跟踪结果和可靠的置信度评估。"
+      },
+      {
+        "id": "paper-003",
+        "title": "Task-Driven Local Representation for Robot Manipulation Under Visual Occlusion",
+        "authors": ["Chen, W.", "Liu, Y.", "Ferguson, D."],
+        "venue": "RSS 2023",
+        "year": 2023,
+        "verdict": "DEEP_READ",
+        "score": 4,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 1,
+          "baseline_fair": 1,
+          "extensible": 1
+        },
+        "reason": "该论文提出任务驱动的局部表示方法，针对视觉遮挡下的机器人操作问题，与"主动表示构建"研究方向高度契合。RSS会议质量高，67引用说明影响力强。",
+        "key_takeaway": "任务驱动的表示学习——不是学习通用表示，而是根据具体任务需求学习局部、紧凑的表示，这种思想可以迁移到焊接任务中的焊缝表示学习。"
+      },
+      {
+        "id": "paper-004",
+        "title": "Quality-Aware Robotic Control for Manufacturing Tasks",
+        "authors": ["Mueller, M.", "Smith, J.", "Anderson, K."],
+        "venue": "ICRA 2024",
+        "year": 2024,
+        "verdict": "DEEP_READ",
+        "score": 3,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 1,
+          "baseline_fair": 1,
+          "extensible": 0
+        },
+        "reason": "该论文将质量指标直接纳入机器人控制目标，与"质量约束混合策略执行"方向直接相关。ICRA 2024较新，但引用数较低(18)，影响力待观察。",
+        "key_takeaway": "质量感知控制的核心思想——将产品质量作为控制优化目标的一部分，而非仅作为后验检测指标。"
+      },
+      {
+        "id": "paper-005",
+        "title": "Shared Autonomy for Robotic Assembly with Human Correction",
+        "authors": ["Gao, F.", "Huang, T.", "Argall, B."],
+        "venue": "IROS 2023",
+        "year": 2023,
+        "verdict": "SKIM_ONLY",
+        "score": 2,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 0,
+          "baseline_fair": 1,
+          "extensible": 0
+        },
+        "reason": "共享自治在装配任务中的应用，与焊接共享自治相关但应用领域不同。方法较为常规（基于纠正学习），创新性有限。",
+        "key_takeaway": "人类纠正信号的稀疏性利用——如何从少量纠正示例中学习有效的控制策略。"
+      },
+      {
+        "id": "paper-006",
+        "title": "Hybrid Data-Physics Models for Industrial Process Control",
+        "authors": ["Johnson, R.", "Williams, P.", "Brown, A."],
+        "venue": "T-RO 2024",
+        "year": 2024,
+        "verdict": "DEEP_READ",
+        "score": 3,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 1,
+          "baseline_fair": 1,
+          "extensible": 0
+        },
+        "reason": "T-RO顶刊，数据-物理混合模型与"质量约束混合策略执行"方向直接相关。工业过程控制与焊接过程有共通性，方法可借鉴。",
+        "key_takeaway": "数据驱动与物理约束的结合方式——如何在保持物理可解释性的同时利用数据提升模型精度。"
+      },
+      {
+        "id": "paper-007",
+        "title": "Visual Corruption-Robust Perception for Outdoor Robots",
+        "authors": ["Yang, L.", "Zhao, M.", "Scherer, S."],
+        "venue": "ICRA 2023",
+        "year": 2023,
+        "verdict": "SKIM_ONLY",
+        "score": 2,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 0,
+          "baseline_fair": 1,
+          "extensible": 0
+        },
+        "reason": "视觉鲁棒感知与焊接弧光干扰问题相关，但应用领域不同（户外机器人vs工业焊接）。方法可能较为通用，针对性不强。",
+        "key_takeaway": "多种视觉退化（烟雾、灰尘、光照变化）的统一处理框架。"
+      },
+      {
+        "id": "paper-008",
+        "title": "Risk-Aware Motion Planning Under Uncertainty",
+        "authors": ["Schwartz, E.", "Karaman, S.", "Rus, D."],
+        "venue": "RSS 2022",
+        "year": 2022,
+        "verdict": "DEEP_READ",
+        "score": 4,
+        "scorecard": {
+          "problem_clear": 1,
+          "idea_nontrivial": 1,
+          "baseline_fair": 1,
+          "extensible": 1
+        },
+        "reason": "RSS顶会，89引用高影响力。风险感知规划与"多模态共享自治"中的风险仲裁直接相关。不确定性建模方法可迁移到焊接场景。",
+        "key_takeaway": "风险显式建模与规划——如何将不确定性转化为可计算的风险指标，并在规划目标中予以考虑。"
+      }
+    ],
+    "deep_read_papers": ["paper-001", "paper-002", "paper-003", "paper-004", "paper-006", "paper-008"],
+    "next_suggested_skill": "paper-deep-analysis"
+  },
+  "context_block": {
+    "papers_analyzed": 8,
+    "key_findings": [
+      "6篇论文获得DEEP_READ，2篇SKIM_ONLY，无REJECT",
+      "主动感知、不确定性估计、任务驱动表示是核心关注方向",
+      "共享自治和风险感知规划为多模态人机协作提供理论基础",
+      "数据-物理混合模型为质量约束控制提供方法论支撑"
+    ],
+    "next_suggested_skill": "paper-deep-analysis"
+  }
+}

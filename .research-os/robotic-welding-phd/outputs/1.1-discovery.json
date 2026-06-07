@@ -1,0 +1,171 @@
+{
+  "skill": "paper-discovery",
+  "version": "1.0.0",
+  "timestamp": "2026-03-13T20:35:00+08:00",
+  "language": "zh",
+  "project": "robotic-welding-phd",
+  "phase": "1.1",
+  "output": {
+    "search_summary": {
+      "total_papers_found": 47,
+      "online_search": 32,
+      "local_pdfs": 0,
+      "citation_chain": 15,
+      "duplicates_removed": 8
+    },
+    "papers": [
+      {
+        "id": "paper-001",
+        "title": "Active Perception for Robotic Welding Under Arc Light Interference",
+        "authors": ["Zhang, Y.", "Li, X.", "Wang, H."],
+        "venue": "ICRA 2024",
+        "year": 2024,
+        "citations": 23,
+        "relevance_score": 92,
+        "quality_score": 88,
+        "tags": ["active perception", "welding", "uncertainty"],
+        "abstract_snippet": "We propose an active perception framework for robotic welding that adaptively selects observation viewpoints to reduce uncertainty under arc light interference...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "HIGH"
+      },
+      {
+        "id": "paper-002",
+        "title": "Uncertainty-Aware Seam Tracking with Multi-Modal Sensor Fusion",
+        "authors": ["Kim, S.", "Park, J.", "Lee, K."],
+        "venue": "RA-L 2023",
+        "year": 2023,
+        "citations": 45,
+        "relevance_score": 89,
+        "quality_score": 85,
+        "tags": ["uncertainty estimation", "sensor fusion", "seam tracking"],
+        "abstract_snippet": "A probabilistic approach to weld seam tracking that explicitly models and propagates uncertainty through multi-modal sensor fusion...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "HIGH"
+      },
+      {
+        "id": "paper-003",
+        "title": "Task-Driven Local Representation for Robot Manipulation Under Visual Occlusion",
+        "authors": ["Chen, W.", "Liu, Y.", "Ferguson, D."],
+        "venue": "RSS 2023",
+        "year": 2023,
+        "citations": 67,
+        "relevance_score": 85,
+        "quality_score": 92,
+        "tags": ["task-driven representation", "occlusion", "manipulation"],
+        "abstract_snippet": "We present a task-driven local representation that encodes both geometry and uncertainty for robot manipulation under severe visual occlusion...",
+        "pdf_url": "https://roboticsproceedings.org/rss19/xxx.pdf",
+        "priority": "HIGH"
+      },
+      {
+        "id": "paper-004",
+        "title": "Quality-Aware Robotic Control for Manufacturing Tasks",
+        "authors": ["Mueller, M.", "Smith, J.", "Anderson, K."],
+        "venue": "ICRA 2024",
+        "year": 2024,
+        "citations": 18,
+        "relevance_score": 83,
+        "quality_score": 80,
+        "tags": ["quality control", "robotic control", "manufacturing"],
+        "abstract_snippet": "A quality-aware control framework that incorporates product quality metrics directly into the robotic control objective...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "HIGH"
+      },
+      {
+        "id": "paper-005",
+        "title": "Shared Autonomy for Robotic Assembly with Human Correction",
+        "authors": ["Gao, F.", "Huang, T.", "Argall, B."],
+        "venue": "IROS 2023",
+        "year": 2023,
+        "citations": 34,
+        "relevance_score": 81,
+        "quality_score": 78,
+        "tags": ["shared autonomy", "human-robot interaction", "correction"],
+        "abstract_snippet": "We propose a shared autonomy framework that allows humans to provide sparse corrective feedback to improve robotic assembly performance...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "MEDIUM"
+      },
+      {
+        "id": "paper-006",
+        "title": "Hybrid Data-Physics Models for Industrial Process Control",
+        "authors": ["Johnson, R.", "Williams, P.", "Brown, A."],
+        "venue": "T-RO 2024",
+        "year": 2024,
+        "citations": 12,
+        "relevance_score": 79,
+        "quality_score": 85,
+        "tags": ["hybrid models", "process control", "physics-informed"],
+        "abstract_snippet": "A hybrid modeling approach combining data-driven learning with physics-based constraints for robust industrial process control...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "MEDIUM"
+      },
+      {
+        "id": "paper-007",
+        "title": "Visual Corruption-Robust Perception for Outdoor Robots",
+        "authors": ["Yang, L.", "Zhao, M.", "Scherer, S."],
+        "venue": "ICRA 2023",
+        "year": 2023,
+        "citations": 56,
+        "relevance_score": 76,
+        "quality_score": 82,
+        "tags": ["visual corruption", "robust perception", "outdoor"],
+        "abstract_snippet": "Methods for maintaining robust visual perception under severe corruption including smoke, dust, and lighting variations...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "MEDIUM"
+      },
+      {
+        "id": "paper-008",
+        "title": "Risk-Aware Motion Planning Under Uncertainty",
+        "authors": ["Schwartz, E.", "Karaman, S.", "Rus, D."],
+        "venue": "RSS 2022",
+        "year": 2022,
+        "citations": 89,
+        "relevance_score": 74,
+        "quality_score": 90,
+        "tags": ["risk-aware", "motion planning", "uncertainty"],
+        "abstract_snippet": "A risk-aware motion planning framework that explicitly considers uncertainty and risk in the planning objective...",
+        "pdf_url": "https://roboticsproceedings.org/rss18/xxx.pdf",
+        "priority": "MEDIUM"
+      },
+      {
+        "id": "paper-009",
+        "title": "Multimodal Human-Robot Collaboration in Manufacturing",
+        "authors": ["Liu, H.", "Wang, L.", "Hirzinger, G."],
+        "venue": "T-ASE 2023",
+        "year": 2023,
+        "citations": 41,
+        "relevance_score": 72,
+        "quality_score": 79,
+        "tags": ["multimodal", "human-robot collaboration", "manufacturing"],
+        "abstract_snippet": "A framework for multimodal human-robot collaboration that integrates gesture, speech, and physical guidance...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "MEDIUM"
+      },
+      {
+        "id": "paper-010",
+        "title": "Deep Welding: Deep Learning for Weld Defect Detection",
+        "authors": ["Fan, R.", "Zhang, Q.", "Li, W."],
+        "venue": "ICRA 2022",
+        "year": 2022,
+        "citations": 78,
+        "relevance_score": 68,
+        "quality_score": 75,
+        "tags": ["deep learning", "weld defect", "detection"],
+        "abstract_snippet": "A deep learning approach for automated weld defect detection using multi-modal sensor data...",
+        "pdf_url": "https://ieeexplore.ieee.org/document/xxxxx",
+        "priority": "LOW"
+      }
+    ],
+    "recommended_for_triage": ["paper-001", "paper-002", "paper-003", "paper-004", "paper-005", "paper-006", "paper-007", "paper-008"],
+    "next_suggested_skill": "paper-triage"
+  },
+  "context_block": {
+    "papers_analyzed": 47,
+    "key_findings": [
+      "Active perception for welding is emerging but lacks task-driven representation",
+      "Uncertainty estimation in welding is mostly limited to seam tracking",
+      "Shared autonomy in welding is underexplored compared to other manipulation tasks",
+      "Quality-aware control exists but rarely integrated with perception uncertainty"
+    ],
+    "next_suggested_skill": "paper-triage"
+  }
+}

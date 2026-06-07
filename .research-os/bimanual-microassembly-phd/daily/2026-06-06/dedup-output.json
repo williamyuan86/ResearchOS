@@ -1,0 +1,147 @@
+[filter] Loaded 216 arXiv IDs, 0 DOIs, 226 titles
+{
+  "total": 12,
+  "already_known_count": 5,
+  "genuinely_new_count": 7,
+  "assets_indexed": {
+    "arxiv": 216,
+    "doi": 0,
+    "title": 226
+  },
+  "already_known": [
+    {
+      "id": "D01",
+      "title": "TwinVLA: Data-Efficient Bimanual Manipulation with Twin Single-Arm Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2511.05275",
+      "doi": "",
+      "match_key": "2511_05275",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2511_05275.json",
+      "asset_file": "paper_arxiv_2511_05275.json"
+    },
+    {
+      "id": "D03",
+      "title": "VLBiMan: Vision-Language Anchored One-Shot Demonstration Enables Generalizable Bimanual Robotic Manipulation",
+      "year": 2025,
+      "venue": "Submitted ICLR 2026",
+      "arxiv_id": "2509.25097",
+      "doi": "",
+      "match_key": "2509_25097",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2509_25097.json",
+      "asset_file": "paper_arxiv_2509_25097.json"
+    },
+    {
+      "id": "D04",
+      "title": "Task-Aware Bimanual Affordance Prediction via VLM-Guided Semantic-Geometric",
+      "year": 2026,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2604.08726",
+      "doi": "",
+      "match_key": "2604_08726",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2604_08726.json",
+      "asset_file": "paper_arxiv_2604_08726.json"
+    },
+    {
+      "id": "D08",
+      "title": "BiNoMaP: Learning Category-Level Bimanual Non-Prehensile Manipulation Primitives",
+      "year": 2025,
+      "venue": "Submitted ICLR 2026 Rejected",
+      "arxiv_id": "2509.21256",
+      "doi": "",
+      "match_key": "2509_21256",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2509_21256.json",
+      "asset_file": "paper_arxiv_2509_21256.json"
+    },
+    {
+      "id": "D09",
+      "title": "DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos",
+      "year": 2026,
+      "venue": "Submitted ICLR 2026 Rejected",
+      "arxiv_id": "2510.08475",
+      "doi": "",
+      "match_key": "2510_08475",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2510_08475.json",
+      "asset_file": "paper_arxiv_2510_08475.json"
+    }
+  ],
+  "genuinely_new": [
+    {
+      "id": "D02",
+      "title": "InstructVLA: Vision-Language-Action Instruction Tuning: From Understanding to Manipulation",
+      "year": 2026,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2507.17520",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D05",
+      "title": "Sim2Real VLA: Zero-Shot Generalization of Synthesized Skills to Realistic Manipulation",
+      "year": 2026,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D06",
+      "title": "MoMaGen: Generating Demonstrations under Soft and Hard Constraints for Multi-Step Bimanual Mobile Manipulation",
+      "year": 2026,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2510.18316",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D07",
+      "title": "BiDemoSyn: One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation",
+      "year": 2026,
+      "venue": "Submitted ICLR 2026 Rejected",
+      "arxiv_id": "",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D10",
+      "title": "Your Own Mobile Manipulator for Generalizable Robotics",
+      "year": 2026,
+      "venue": "arXiv tech report",
+      "arxiv_id": "2602.11150",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D11",
+      "title": "Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation",
+      "year": 2026,
+      "venue": "arXiv",
+      "arxiv_id": "2603.04466",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D12",
+      "title": "DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming",
+      "year": 2026,
+      "venue": "ICRA 2026 Workshop Dex",
+      "arxiv_id": "",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    }
+  ]
+}

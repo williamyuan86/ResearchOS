@@ -1,0 +1,19 @@
+{
+  "candidates": [
+    {"id":"N01","title":"Continuous Reasoning for Vision-Language-Action","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.00229"},
+    {"id":"N02","title":"Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.01072"},
+    {"id":"N03","title":"Completion at the Boundary (CaB): Deployable Switching with Completion-Aware Control under Limited Calibration","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.00145"},
+    {"id":"N04","title":"Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.02486"},
+    {"id":"N05","title":"PaCo-VLA: Passivity-Shielded Compliance Prior for Contact-Rich Vision-Language-Action Manipulation","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.00515"},
+    {"id":"N06","title":"Beyond Task Success: Behavioral and Representational Diagnostics for WAM and VLA","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.01095"},
+    {"id":"N07","title":"RoboSemanticBench: Diagnosing Semantic Grounding in Action Prediction for VLA Models","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.02277"},
+    {"id":"N08","title":"VLAMotor: Test-Guided Enhancement of Vision-Language-Action Models via Agent-BasedData Synthesis","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.00053"},
+    {"id":"N09","title":"AFUN: Towards an Affordance Foundation Model for Functionality Understanding","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.02551"},
+    {"id":"N10","title":"SafeVLA-Bench: A Benchmark for the Success-Safety Gap in Vision-Language-Action Models","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.00773"},
+    {"id":"N11","title":"PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.00537"},
+    {"id":"N12","title":"World-Task Factorization for Robot Learning","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.02027"},
+    {"id":"N13","title":"WALL-WM: Carving World Action Modeling at the Event Joints","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.01955"},
+    {"id":"N14","title":"FATE-VLA:Failue-aware test generation for vision-language-action models","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.02307"},
+    {"id":"N15","title":"Dynamic Resilient Spatio-Semantic Memory with Hybrid Localization for Mobile Manipulation","year":2026,"venue":"arXiv:cs.RO","arxiv_id":"2606.00576"}
+  ]
+}

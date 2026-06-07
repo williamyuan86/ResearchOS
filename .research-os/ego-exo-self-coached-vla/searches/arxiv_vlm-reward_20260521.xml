@@ -1,0 +1,290 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/wHKCy93yIttZ+ayzNpJVWRdOjZU</id>
+  <title>arXiv Query: search_query=all:VLM OR all:reward OR all:robot OR all:manipulation&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-05-20T22:19:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:VLM+OR+(all:reward+OR+(all:robot+OR+all:manipulation))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>102090</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20177v1</id>
+    <title>From Seeing to Thinking: Decoupling Perception and Reasoning Improves Post-Training of Vision-Language Models</title>
+    <updated>2026-05-19T17:58:40Z</updated>
+    <link href="https://arxiv.org/abs/2605.20177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in vision-language models (VLMs) emphasize long chain-of-thought reasoning; yet, we find that their performance on visual tasks is primarily limited by a lack of visual perception as opposed to reasoning itself. In this work, we systematically study the interplay between perception and reasoning in VLM post-training by decomposing their capabilities into three separate training stages: visual perception, visual reasoning, and textual reasoning, incorporating specialized training data. We demonstrate that visual perception (a) requires targeted optimization with specialized data; (b) serves as a fundamental scaffold that should be solidified through staged training before refining visual reasoning; and (c) is more effectively learned via RL than caption-based SFT. Our experiments across multiple VLMs demonstrate that staged training consistently improves both visual perception and reasoning performance over merged training. Notably, models trained with our approach achieve 1.5% higher reasoning accuracy with 20.8% shorter reasoning traces, suggesting that superior perception reduces the need for excessive reasoning. Furthermore, we show that this capability-based staging represents a new curriculum dimension orthogonal to traditional difficulty-based curricula, and combining both yields further additive gains. Our staged-training models achieve superior performance among open-weight VLMs, establishing advanced results on several visual math and perception (e.g., +5.2% on WeMath and +3.7% on RealWorldQA) tasks compared with the base counterpart.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:58:40Z</published>
+    <arxiv:comment>19 pages, 9 figures; Accepted to ICML 2026; Project Page: https://ucsc-vlaa.github.io/VLM-CapCurriculum/</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Juncheng Wu</name>
+    </author>
+    <author>
+      <name>Hardy Chen</name>
+    </author>
+    <author>
+      <name>Haoqin Tu</name>
+    </author>
+    <author>
+      <name>Xianfeng Tang</name>
+    </author>
+    <author>
+      <name>Freda Shi</name>
+    </author>
+    <author>
+      <name>Hui Liu</name>
+    </author>
+    <author>
+      <name>Hanqing Lu</name>
+    </author>
+    <author>
+      <name>Cihang Xie</name>
+    </author>
+    <author>
+      <name>Yuyin Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20174v1</id>
+    <title>Multi-axis Analysis of Image Manipulation Localization</title>
+    <updated>2026-05-19T17:54:33Z</updated>
+    <link href="https://arxiv.org/abs/2605.20174v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20174v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advanced image editing software enables easy creation of highly convincing image manipulations, which has been made even more accessible in recent years due to advances in generative AI. Manipulated images, while often harmless, could spread misinformation, create false narratives, and influence people's opinions on important issues. Despite this growing threat, there is limited research on detecting advanced manipulations across different visual domains. Thus, we introduce Analysis Under Domain-shifts, qualIty, Type, and Size (AUDITS), a comprehensive benchmark designed for studying axes of analysis in image manipulation detection. AUDITS comprises over 530K images from two distinct sources (user and news photos). We curate our dataset to support analysis across multiple axes using recent diffusion-based inpaintings, spanning a diverse range of manipulation types and sizes. We conduct experiments under different types of domain shift to evaluate robustness of existing image manipulation detection methods. Our goal is to drive further research in this area by offering new insights that would help develop more reliable and generalizable image manipulation detection methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:54:33Z</published>
+    <arxiv:comment>28 pages, 5 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Keanu Nichols</name>
+    </author>
+    <author>
+      <name>Divya Appapogu</name>
+    </author>
+    <author>
+      <name>Giscard Biamby</name>
+    </author>
+    <author>
+      <name>Dina Bashkirova</name>
+    </author>
+    <author>
+      <name>Anna Rohrbach</name>
+    </author>
+    <author>
+      <name>Bryan A. Plummer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20165v1</id>
+    <title>CaMo: Camera Motion Grounded Evaluation and Training for Vision-Language Models</title>
+    <updated>2026-05-19T17:50:25Z</updated>
+    <link href="https://arxiv.org/abs/2605.20165v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20165v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-Language Models (VLMs) achieve strong performance on spatial question answering benchmarks, yet it remains unclear whether such gains reflect genuine spatial intelligence. We show that existing spatial VLMs lack basic camera motion understanding, a key component of spatial cognition. We propose the Spatial Narrative Score (SNS), an evaluation framework that requires VLMs to generate explicit spatial narratives capturing both scene semantics and camera motion, followed by reasoning with a frozen proxy LLM. Under SNS, state-of-the-art spatial VLMs exhibit significant performance degradation despite high direct question answering accuracy. To address this gap, we introduce CaMo, a camera motion grounded VLM that achieves consistent performance across SNS evaluation and direct spatial question answering accuracy. Our results highlight the importance of explicit spatial narrative externalization for evaluating VLMs with transferable 3D spatial understanding. Our code, data, and model is available at https://github.com/hsiangwei0903/CaMo</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:50:25Z</published>
+    <arxiv:comment>Code and model available at https://github.com/hsiangwei0903/CaMo</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hsiang-Wei Huang</name>
+    </author>
+    <author>
+      <name>Junbin Lu</name>
+    </author>
+    <author>
+      <name>Kuang-Ming Chen</name>
+    </author>
+    <author>
+      <name>Jianxu Shangguan</name>
+    </author>
+    <author>
+      <name>Cheng-Yen Yang</name>
+    </author>
+    <author>
+      <name>Jenq-Neng Hwang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20164v1</id>
+    <title>Not Every Rubric Teaches Equally: Policy-Aware Rubric Rewards for RLVR</title>
+    <updated>2026-05-19T17:50:18Z</updated>
+    <link href="https://arxiv.org/abs/2605.20164v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20164v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reinforcement learning with verifiable rewards has made post-training highly effective when correctness can be checked automatically. However, many important model behaviors require satisfying several qualitative criteria at once. Rubric-based rewards address this setting by grading prompt-specific criteria and aggregating them into a scalar reward. Yet standard static aggregations conflate a criterion's human-assigned importance with its current usefulness as an optimization signal. We show that this assumption breaks down in rubric RL: many important criteria are already saturated or currently unreachable, while criteria that distinguish rollouts are not necessarily those with the largest human weights. We introduce POW3R, a policy-aware rubric reward framework that preserves human weights and category balance as the rubric objective while adapting criterion-level reward weights during training. POW3R uses rollout-level contrast to emphasize criteria that currently separate the policy's outputs, making the GRPO reward more informative without changing the underlying evaluation target. Across three base policies on two datasets spanning multimodal and text-only settings, POW3R wins $24$ of $30$ base-policy/metric comparisons, improving both mean rubric reward and strict completion (the fraction of prompts whose response satisfies every required rubric criterion) over vanilla GRPO with rubric rewards, and reaches the same plateau in $2.5$--$4\times$ fewer training steps. Rubric rewards should therefore distinguish what should matter in the final answer from what can teach the current policy.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:50:18Z</published>
+    <arxiv:comment>24 pages, 7 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Utkarsh Tyagi</name>
+    </author>
+    <author>
+      <name>Xingang Guo</name>
+    </author>
+    <author>
+      <name>MohammadHossein Rezaei</name>
+    </author>
+    <author>
+      <name>Daniel George</name>
+    </author>
+    <author>
+      <name>Anas Mahmoud</name>
+    </author>
+    <author>
+      <name>Jackson Lee</name>
+    </author>
+    <author>
+      <name>Bing Liu</name>
+    </author>
+    <author>
+      <name>Yunzhong He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20157v1</id>
+    <title>SAGE: Scalable Automatic Gating Ensemble for Confident Negative Harvesting in Fraud Detection</title>
+    <updated>2026-05-19T17:46:31Z</updated>
+    <link href="https://arxiv.org/abs/2605.20157v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20157v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Music streaming fraud, where bad actors artificially inflate stream counts to manipulate chart rankings and royalty payments, poses a significant threat to streaming services and legitimate content creators. Traditional fraud detection approaches struggle with a critical challenge: many legitimate edge cases, including super-fans and sleep-music sessions, exhibit activity patterns that closely mimic those of coordinated fraud. We present SAGE, a novel counterfactual-aware negative harvesting approach that combines SimHash-based stratified sampling with a modular gating ensemble for confident negative identification from unlabeled data. Our ensemble architecture employs pluggable statistical gates (currently instantiated with Mahalanobis distance and k-NN density) with configurable voting thresholds enabling adaptive precision-recall trade-offs. This addresses the representation bias problem in Positive-Unlabeled learning by ensuring comprehensive coverage of rare behavioral cohorts through floor-constrained sampling. Evaluation demonstrates strong precision and recall on held-out data. The approach generalizes across fraud detection domains, achieving strong performance on both customer-level and artist-level fraud without modification to the core methodology.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:46:31Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>WSDM Companion '26: Nineteenth ACM International Conference on Web Search and Data Mining, 2026, Pages 34 - 38</arxiv:journal_ref>
+    <author>
+      <name>Sudheer Tubati</name>
+    </author>
+    <author>
+      <name>Amit Goyal</name>
+    </author>
+    <arxiv:doi>10.1145/3779211.3793166</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3779211.3793166" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20085v1</id>
+    <title>Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation</title>
+    <updated>2026-05-19T16:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2605.20085v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20085v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robotic manipulation is often specified through language instructions or task identifiers, yet cluttered environments with similar objects are better handled by spatially indicating what to move and where to place it. Addressing the vision-centric challenge of object and goal specification, we present, to the best of our knowledge, the first formalization of Spatially Prompted Visual Trajectory Prediction (SP-VTP). This novel setting utilizes initial spatial prompts (like bounding boxes or points) to define task objectives, tasking the model with forecasting future end-effector trajectories from egocentric streams. To study this problem, we collect and annotate EgoSPT, a dataset of egocentric spatially prompted manipulation trajectories with first-frame object and target grounding annotations and recovered 3D end-effector motion. SP-VTP is challenging because the task specification is static, while the scene configuration evolves over time. To solve this problem, we propose SPOT(Spatially Prompted Object-Target Policy), which combines a task encoder for first-frame visual and coordinate spatial prompts, an observation encoder for current visual and history context, and a trajectory generator for future end-effector motion. Experiments under strict scene-level splits show that SPOT improves cross-scene trajectory prediction over non-prompted or single-source prompted baselines. Together, EgoSPT and SPOT establish a new spatial prompting problem SP-VTP, as a simple and scalable task condition for egocentric manipulation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:39:30Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yifan Li</name>
+    </author>
+    <author>
+      <name>Xinyu Zhou</name>
+    </author>
+    <author>
+      <name>Yunhao Ge</name>
+    </author>
+    <author>
+      <name>Yu Kong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20082v1</id>
+    <title>VL-DPO: Vision-Language-Guided Finetuning for Preference-Aligned Autonomous Driving</title>
+    <updated>2026-05-19T16:36:34Z</updated>
+    <link href="https://arxiv.org/abs/2605.20082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid growth of autonomous driving datasets has enabled the scaling of powerful motion forecasting models. While large-scale pretraining provides strong performance, the standard imitation objective may not fully capture the complex nuances of human driving preferences. Meanwhile, recent advances in vision-language models (VLMs) have demonstrated impressive reasoning and commonsense understanding. Building on these capabilities, this paper presents VL-DPO, a vision-language-guided framework that aligns ego-vehicle motion forecasting models with human preferences. Our approach leverages a VLM as a zero-shot reasoner to automatically generate preference pairs from a pretrained model's rollouts, which are then used to finetune the model via Direct Preference Optimization (DPO). We finetune our models on the Waymo Open End-to-End Driving Dataset (WOD-E2E) and evaluate performance against held-out human preference annotations using rater feedback score (RFS) and average displacement error (ADE). Our experiments confirm that the VLM's trajectory selection is a high-quality proxy for human preference. Our final model, VL-DPO, yields an 11.94% increase in RFS and a 10.01% reduction in ADE over the pretrained model.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:36:34Z</published>
+    <arxiv:comment>Published in International Conference on Robotics and Automation (ICRA), 2026 8 pages, 6 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zhefan Xu</name>
+    </author>
+    <author>
+      <name>Ghassen Jerfel</name>
+    </author>
+    <author>
+      <name>Marina Haliem</name>
+    </author>
+    <author>
+      <name>Qi Zhao</name>
+    </author>
+    <author>
+      <name>Jeonhyung Kang</name>
+    </author>
+    <author>
+      <name>Khaled S. Refaat</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20072v1</id>
+    <title>Probing Embodied LLMs: When Higher Observation Fidelity Hurts Problem Solving</title>
+    <updated>2026-05-19T16:27:00Z</updated>
+    <link href="https://arxiv.org/abs/2605.20072v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20072v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models are increasingly proposed as cognitive components for robotic systems, yet their opaque decision processes make it difficult to explain success or failure in closed-loop embodied tasks. Following an empirical AI methodology, we study embodied LLM agents behaviorally by varying the information available to the agent and measuring the resulting changes in behavior. Using the Lockbox, a sequential mechanical puzzle with hidden interdependencies, we evaluate LLMs across RGB, RGB-D, and ground-truth symbolic observations in a physical robotic setup and use controlled simulation to probe the resulting behavior. Counterintuitively, agents perform best under raw RGB input and worst under perfect ground-truth observations. In simulation, we probe this effect by randomly flipping perceived action outcomes and find that moderate noise improves performance, peaking at a 40% flip probability with a 2.85-fold success rate increase over the noise-free baseline. Further analysis links this gain to a reduction in repetitive action loops. These findings suggest that success rates alone are insufficient for evaluating LLMs, as measured performance may reflect the interaction between perceptual errors and reasoning failures rather than robust problem solving.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:27:00Z</published>
+    <arxiv:comment>Submitted to From Animals to Animats: The 18th International Conference on the Simulation of Adaptive Behavior (SAB)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Oussama Zenkri</name>
+    </author>
+    <author>
+      <name>Oliver Brock</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20066v1</id>
+    <title>Text-to-SPARQL Generation with Reinforcement Learning: A GRPO-based Approach on DBLP</title>
+    <updated>2026-05-19T16:20:57Z</updated>
+    <link href="https://arxiv.org/abs/2605.20066v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20066v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Knowledge graph question answering seeks to translate natural language questions into executable queries over knowledge graphs, but existing approaches often rely on large models or full supervision in the form of gold query annotations. This study examines whether reinforcement learning with outcome-based rewards can train a small instruction-tuned language model to perform zero-shot Text-to-SPARQL generation in the scholarly domain. Group-Relative Policy Optimization (GRPO) is applied to the Qwen3-1.7B model on DBLP-QuAD, using prompts that combine natural language questions with symbolic hints about entities and relations. Training relies on execution feedback, structural constraints, and answer-level rewards, with an additional variant that incorporates gold-query-based shaping. The resulting models are compared to the unmodified zero-shot baseline and to a supervised DoRA-finetuned baseline across answer-level accuracy, execution accuracy, category-wise scores, and generalization to held-out templates. GRPO substantially improves over the zero-shot baseline and exhibits competitive generalization, while supervised DoRA finetuning achieves higher overall accuracy on the same model scale. Ablation analyses indicate that execution-based rewards account for most gains, with additional shaping yielding limited additional benefit, suggesting that outcome-based reinforcement learning is a viable training strategy when gold queries are unavailable for token-level supervision.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:20:57Z</published>
+    <arxiv:comment>Accepted by NeSy 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jann Pfeifer</name>
+    </author>
+    <author>
+      <name>Debayan Banerjee</name>
+    </author>
+    <author>
+      <name>Ricardo Usbeck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20061v1</id>
+    <title>Rewarding Beliefs, Not Actions: Consistency-Guided Credit Assignment for Long-Horizon Agents</title>
+    <updated>2026-05-19T16:19:29Z</updated>
+    <link href="https://arxiv.org/abs/2605.20061v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20061v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reinforcement learning from verifiable rewards (RLVR) is a promising paradigm for improving large language model (LLM) agents on long-horizon interactive tasks. However, in partially observable environments, incomplete observations cause agent beliefs to drift over time, while delayed rewards obscure the causal impact of intermediate decisions, exacerbating temporal credit assignment challenges. To address this, we propose ReBel (Reward Belief), a process-level reinforcement learning algorithm that explicitly models structured belief states to summarize interaction history and guide subsequent policy learning. ReBel introduces belief-consistency supervision, converting discrepancies between predicted beliefs and observed feedback into dense self-supervised signals without requiring external step-wise annotations or verifiers. It also employs belief-aware grouping to compare trajectories under similar belief states, yielding more robust and lower-variance advantage estimates. We evaluate ReBel on challenging long-horizon benchmarks, including ALFWorld and WebShop. ReBel improves task success by up to $20.4$ percentage points over the episode-level baseline GRPO and increases sample efficiency by $2.1\times$. These results suggest that belief-aware self-supervision is a promising direction for reliable long-horizon decision-making under partial observability. Code is available at: https://github.com/Fateyetian/Rebel.git.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:19:29Z</published>
+    <arxiv:comment>10 pages, 4 figures, 3 tables, plus appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Wenjie Tang</name>
+    </author>
+    <author>
+      <name>Minne Li</name>
+    </author>
+    <author>
+      <name>Sijie Huang</name>
+    </author>
+    <author>
+      <name>Liquan Xiao</name>
+    </author>
+    <author>
+      <name>Yuan Zhou</name>
+    </author>
+  </entry>
+</feed>

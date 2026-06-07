@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-06-02T06:42:28+0800",
+  "records": [
+    {
+      "line_id": "L1b",
+      "core_query": "ego-exo broader",
+      "query": "site:openreview.net ego exo robot video",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L1c",
+      "core_query": "ego-exo official",
+      "query": "site:roboticsconference.org ego exo robot OR site:corl.org ego exo robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L2b",
+      "core_query": "third first broad",
+      "query": "site:openreview.net \"first-person\" \"third-person\" robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L2c",
+      "core_query": "third first no hyphen",
+      "query": "site:openreview.net \"first person\" \"third person\" robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L2d",
+      "core_query": "official third first",
+      "query": "site:roboticsconference.org \"third person\" robot OR site:corl.org \"third person\" robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L3b",
+      "core_query": "vlm reward broad",
+      "query": "site:openreview.net VLM reward robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L3c",
+      "core_query": "robot reward official",
+      "query": "site:corl.org VLM reward robot OR site:proceedings.mlr.press VLM reward robot OR site:papers.nips.cc VLM reward robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L4b",
+      "core_query": "hindsight language broad",
+      "query": "site:openreview.net hindsight language robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L4c",
+      "core_query": "her official broad",
+      "query": "site:papers.nips.cc hindsight experience replay OR site:proceedings.mlr.press hindsight robot",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L5b",
+      "core_query": "calvin broad openreview",
+      "query": "site:openreview.net CALVIN robot manipulation",
+      "duckduckgo": []
+    },
+    {
+      "line_id": "L5c",
+      "core_query": "calvin official broad",
+      "query": "site:proceedings.mlr.press CALVIN robot OR site:corl.org CALVIN robot OR site:papers.nips.cc CALVIN robot",
+      "duckduckgo": []
+    }
+  ]
+}

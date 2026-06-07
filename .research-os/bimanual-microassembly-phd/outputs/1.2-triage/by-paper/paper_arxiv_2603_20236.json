@@ -1,0 +1,17 @@
+{
+  "paper_id": "paper_arxiv_2603_20236",
+  "title": "EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "arxiv_id": "2603.20236",
+  "citation_count": 0,
+  "source": "arxiv_keyword",
+  "discovered_date": "2026-05-11",
+  "verdict": "REJECT",
+  "triage_source": "local_llm",
+  "relevance_score": 55,
+  "open_source_code": {
+    "available": false
+  },
+  "notes": "Unimanual to bimanual transfer via energy-based models; not specific to microassembly"
+}

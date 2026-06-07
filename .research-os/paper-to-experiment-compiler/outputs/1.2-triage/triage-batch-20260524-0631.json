@@ -1,0 +1,67 @@
+{
+  "project_id": "proj_paper-to-experiment-compiler",
+  "stage_run_id": "run_1.2_05240631",
+  "timestamp": "2026-05-24T06:31:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "2508.16671",
+    "2506.19724",
+    "2506.17335",
+    "2603.28589"
+  ],
+  "completed_paper_ids": [
+    "2508.16671",
+    "2506.19724",
+    "2506.17335",
+    "2603.28589"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 4,
+  "deep_read_count": 1,
+  "skim_only_count": 3,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 4
+  },
+  "verdicts": [
+    {
+      "paper_id": "2508.16671",
+      "title": "Reflective Paper-to-Code Reproduction Enabled by Fine-Grained Verification",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 3,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "2506.19724",
+      "title": "From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "2506.17335",
+      "title": "LMR-BENCH: Evaluating LLM Agent's Ability on Reproducing Language Modeling Research",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "2603.28589",
+      "title": "Towards a Medical AI Scientist",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm"
+    }
+  ],
+  "schema_version": "2.7.0"
+}

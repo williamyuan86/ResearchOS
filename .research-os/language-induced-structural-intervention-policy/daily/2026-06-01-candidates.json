@@ -1,0 +1,16 @@
+{
+  "candidates": [
+    {"id": "N01", "title": "Phase-Conditioned Imitation Learning with Autonomous Failure Recovery for Robust Deformable Object Manipulation", "year": 2026, "arxiv_id": "2605.29407"},
+    {"id": "N02", "title": "Enhancing Vision-Language-Action Models via 3D Spatial and Instance Understanding", "year": 2026, "arxiv_id": "2605.29416"},
+    {"id": "N03", "title": "Cross-Task Procedural Memory Transfer for Vision-Language-Action Models", "year": 2026, "arxiv_id": "2605.29562"},
+    {"id": "N04", "title": "How VLAs Fail Differently: Black-Box Action Monitoring Reveals Architecture-Specific Failure Signatures", "year": 2026, "arxiv_id": "2605.28726"},
+    {"id": "N05", "title": "Learning Reusable Motion Primitives for Efficient and Generalizable Robotic Manipulation", "year": 2026, "arxiv_id": "2605.28634"},
+    {"id": "N06", "title": "Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation", "year": 2026, "arxiv_id": "2605.28812"},
+    {"id": "N07", "title": "MARS Policy: Multimodality Only When It Matters", "year": 2026, "arxiv_id": "2605.29766"},
+    {"id": "N08", "title": "LLM-Guided Future Hypotheses for Horizon-Aware Exploration in Multi-Step Robot Manipulation", "year": 2026, "arxiv_id": "2605.29864"},
+    {"id": "N09", "title": "Fisher-Preserving Guidance: Training-Free Manifold Constraints for Safe Diffusion Control", "year": 2026, "arxiv_id": "2605.29937"},
+    {"id": "N10", "title": "Bridging Offline Reinforcement Learning and Online Residual Adaptation for Real-World Dexterous VLA Models", "year": 2026, "arxiv_id": "2605.30226"},
+    {"id": "N11", "title": "Rethinking Robotics Perception via Tri-Modal-Dynamics Guided Representation", "year": 2026, "arxiv_id": "2605.30350"},
+    {"id": "N12", "title": "RoboWits: Unexpected Challenges for Robotic Creative Problem Solving", "year": 2026, "arxiv_id": "2605.30326"}
+  ]
+}

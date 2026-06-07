@@ -1,0 +1,34 @@
+{
+  "paper_id": "D17",
+  "title": "Beyond Sight: Finetuning Generalist Robot Policies with Heterogeneous Sensors via Language Grounding",
+  "arxiv_id": "2501.04693",
+  "year": 2025,
+  "venue": "arXiv cs.RO",
+  "verdict": "DEEP_READ",
+  "method_snapshot": {
+    "core_problem": "通用机器人策略在视觉被遮挡时性能骤降；触觉、听觉等异构传感器未被充分利用",
+    "problem_solved": "通过语言 grounding 将异构传感器（视觉+触觉+听觉）整合到通用机器人策略微调中",
+    "importance": "Sergey Levine, Chelsea Finn, Pieter Abbeel 联合署名；探索多模态感知融合的新范式",
+    "method_overview": "Beyond Sight 提出：(1) 异构传感器编码：将触觉、听觉等非视觉传感器与视觉一起编码到统一表示；(2) 语言 Grounding：通过语言指令将多模态感知与任务语义对齐；(3) 差异化微调策略：对视觉和触觉采用不同的微调策略。方法在 π_0 等通用策略基础上微调，在视觉遮挡场景下显著改善",
+    "key_components": [
+      {"name": "异构传感器编码器", "function": "将触觉/听觉编码为与视觉兼容的表示", "coordination": "输出统一的感知特征"},
+      {"name": "语言 Grounding 模块", "function": "通过语言指令对齐多模态感知与任务", "coordination": "建立感知-语义的映射"},
+      {"name": "差异化微调", "function": "对不同传感器模态采用不同训练策略", "coordination": "防止过拟合到单一模态"}
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "F_fused = Concat(E_vision(o), E_tactile(τ), E_audio(a))", "meaning": "融合视觉、触觉、听觉特征"}
+      ],
+      "optimization_target": "语言条件多模态模仿学习：L = E[||π(F_fused, l) - a||²]"
+    },
+    "innovations": {
+      "method": "首个将触觉+听觉+视觉统一微调到通用机器人策略的工作；语言作为跨模态桥梁",
+      "experiment": "在视觉遮挡场景下成功率从31%提升到67%",
+      "system": "基于 π_0 框架，是顶级实验室联合工作"
+    },
+    "core_difference_vs_sota": "与 π_0.7（通用基础模型）不同，Beyond Sight 专门探索如何高效利用异构传感器提升抗遮挡能力",
+    "experiment_takeaway": "语言 grounding 是融合异构传感器的有效机制；触觉信号在精细操作中作用显著",
+    "limitations_and_future_work": "目前仅验证于特定任务；扩展到通用异构传感是未来方向",
+    "one_line_summary": "通过语言 grounding 整合视觉+触觉+听觉，Fin/Lev/Abbeel 联合探索多模态感知融合"
+  }
+}

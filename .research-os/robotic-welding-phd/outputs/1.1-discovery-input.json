@@ -1,0 +1,21 @@
+{
+  "topic": "主动表示构建、质量约束混合策略执行与多模态共享自治 - 面向中大型结构件智能焊接工作站",
+  "scope": {
+    "years": "2020-2026",
+    "venues": ["ICRA", "IROS", "RA-L", "T-RO", "RSS", "CoRL", "Learning for Dynamics and Control"],
+    "keywords": [
+      "active perception robotic welding",
+      "uncertainty estimation welding",
+      "shared autonomy robotic welding",
+      "hybrid control welding",
+      "task-driven representation welding",
+      "robotic welding visual corruption",
+      "quality-aware robotic control",
+      "multimodal human-robot welding",
+      "active representation building",
+      "weld seam tracking uncertainty"
+    ]
+  },
+  "local_pdf_dir": null,
+  "citation_depth": 2
+}

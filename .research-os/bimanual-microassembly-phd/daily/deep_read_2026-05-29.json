@@ -1,0 +1,32 @@
+[
+  {
+    "id": "D01",
+    "title": "DexJoCo: A Benchmark and Toolkit for Task-Oriented Dexterous Manipulation on MuJoCo",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "arxiv_id": "2605.16257",
+    "authors": "Hanwen Wang, Weizhi Zhao, Xiangyu Wang, Siyuan Huang, He Lin, Boyuan Zheng, Rongtao Xu, Gang Wang, Yao Mu, He Wang, Lue Fan, Hongsheng Li, Zhaoxiang Zhang, Tieniu Tan",
+    "verdict": "DEEP_READ",
+    "paper_id": "paper_arxiv_2605_16257"
+  },
+  {
+    "id": "D02",
+    "title": "How VLAs Fail Differently: Black-Box Action Monitoring Reveals Architecture-Specific Failure Signatures",
+    "year": 2026,
+    "venue": "arXiv preprint (ICRA 2026 Workshop)",
+    "arxiv_id": "2605.28726",
+    "authors": "Krishnam Gupta",
+    "verdict": "DEEP_READ",
+    "paper_id": "paper_arxiv_2605_28726"
+  },
+  {
+    "id": "D03",
+    "title": "SI-Diff: A Framework for Learning Search and High-Precision Insertion with a Force-Domain Diffusion Policy",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "arxiv_id": "2605.12247",
+    "authors": "Yibo Liu, Stanko Oparnica, Simon Shewchun-Jakaitis, Guoyi Fu, Jie Wang, Jun Yang, Anand Jagannathan, Tony Hong-Yau Lo",
+    "verdict": "DEEP_READ",
+    "paper_id": "paper_arxiv_2605_12247"
+  }
+]

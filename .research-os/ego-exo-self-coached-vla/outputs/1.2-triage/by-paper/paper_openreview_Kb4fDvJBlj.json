@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_Kb4fDvJBlj",
+  "title": "PartInstruct: Part-level Instruction Following for Fine-grained Robot Manipulation",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "Primarily a benchmark/dataset paper; comprehensive test suite is valuable but method is standard imitation+part-level instructions; novelty is in the data not the approach",
+  "method_snapshot": {
+    "core_problem": "513 objects × 14 categories, 1302 tasks in 16 classes. Over 10K expert demonstrations in 3D simulato",
+    "problem_solved": "PartInstruct: Part-level Instruction Following for Fine-grained Robot Manipulation",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "Primarily a benchmark/dataset paper; comprehensive test suite is valuable but method is standard imitation+part-level instructions; novelty is in the data not the approach",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "Primarily a benchmark/dataset paper; comprehensive test suite is valuable but method is standard imitation+part-level instructions; novelty is in the data not the approach",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "Primarily a benchmark/dataset paper; comprehensive test suite is valuable but method is standard imitation+part-level instructions; novelty is in the data not the approach"
+  }
+}

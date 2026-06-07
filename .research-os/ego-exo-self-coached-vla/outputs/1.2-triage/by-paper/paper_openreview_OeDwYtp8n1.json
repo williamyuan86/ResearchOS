@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_OeDwYtp8n1",
+  "title": "Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "Trajectory-conditioned video generation for manipulation is a reasonable approach but largely engineering integration of existing VDM+trajectory methods",
+  "method_snapshot": {
+    "core_problem": "Video diffusion model conditioned on collaborative trajectory (robot arm + manipulated object). Deco",
+    "problem_solved": "Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "Trajectory-conditioned video generation for manipulation is a reasonable approach but largely engineering integration of existing VDM+trajectory methods",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "Trajectory-conditioned video generation for manipulation is a reasonable approach but largely engineering integration of existing VDM+trajectory methods",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "Trajectory-conditioned video generation for manipulation is a reasonable approach but largely engineering integration of existing VDM+trajectory methods"
+  }
+}

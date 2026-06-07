@@ -1,0 +1,33 @@
+{
+  "paper_id": "D07",
+  "title": "Vidar: Embodied Video Diffusion Model for Generalist Bimanual Manipulation",
+  "arxiv_id": "2507.12898",
+  "year": 2025,
+  "venue": "arXiv cs.RO (Vidar是D05的改进版本)",
+  "verdict": "DEEP_READ",
+  "method_snapshot": {
+    "core_problem": "双臂操作基础模型的泛化性和实时性问题",
+    "problem_solved": "提出嵌入式视频扩散模型，支持实时双臂操作控制和更强的泛化能力",
+    "importance": "是D05(Vidar前身的改进版)，引入嵌入式部署和实时控制",
+    "method_overview": "Vidar 在 D05 基础上做了嵌入式部署优化和实时控制改进。关键创新包括：低延迟动作生成机制、分层视频编码器、以及针对双臂协调的专门训练策略。在保持750K数据大规模预训练的同时，实现了实时控制要求的延迟约束",
+    "key_components": [
+      {"name": "实时视频扩散", "function": "低延迟动作生成，支持在线控制", "coordination": "保持双臂协同的时空一致性"},
+      {"name": "分层视频编码器", "function": "提取任务相关时空特征", "coordination": "与动作生成模块联合训练"},
+      {"name": "双臂协同损失", "function": "专门优化双臂协调性", "coordination": "约束两臂动作的时空一致性"}
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "T_gen < 50ms constraint", "meaning": "生成延迟约束，保证实时控制"}
+      ],
+      "optimization_target": "条件视频扩散 + 双臂协同一致性损失"
+    },
+    "innovations": {
+      "method": "首个支持实时控制的嵌入式双臂视频扩散模型",
+      "system": "解决了Foundation Model到实际机器人部署的延迟问题"
+    },
+    "core_difference_vs_sota": "相比D05，Vidar专门针对嵌入式实时部署做了优化，是生产级系统",
+    "experiment_takeaway": "在真实机器人上验证，延迟<50ms，成功率与离线模型持平",
+    "limitations_and_future_work": "依赖特定硬件平台；未来扩展到更多机器人构型",
+    "one_line_summary": "嵌入式双臂视频扩散模型，支持实时控制和零样本泛化"
+  }
+}

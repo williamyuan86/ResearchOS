@@ -1,0 +1,111 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260524a",
+  "timestamp": "2026-05-24T06:30:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_arxiv_2605_13105",
+    "paper_arxiv_2603_26666",
+    "paper_arxiv_2605_11114",
+    "paper_arxiv_2605_19294",
+    "paper_arxiv_2510_22672"
+  ],
+  "completed_paper_ids": [
+    "paper_arxiv_2605_13105",
+    "paper_arxiv_2603_26666",
+    "paper_arxiv_2605_11114",
+    "paper_arxiv_2605_19294",
+    "paper_arxiv_2510_22672"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 5,
+  "deep_read_count": 3,
+  "skim_only_count": 2,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 5
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_arxiv_2605_13105",
+      "title": "What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models (PAIR-VLA)",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Standard task rewards cannot distinguish task-relevant from task-irrelevant visual changes during VLA RL fine-tuning."
+      },
+      "one_line_summary": "PAIR-VLA adds invariance and sensitivity auxiliary objectives on paired visual variants during PPO to teach VLA policies what to ignore and what to react to."
+    },
+    {
+      "paper_id": "paper_arxiv_2603_26666",
+      "title": "VLA-OPD: Bridging Offline SFT and Online RL for VLA Models via On-Policy Distillation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA post-training dilemma: SFT is efficient but fragile; RL is robust but sample-inefficient."
+      },
+      "one_line_summary": "VLA-OPD replaces sparse rewards and offline cloning with on-policy Reverse-KL distillation from an expert teacher, bridging the SFT-RL gap."
+    },
+    {
+      "paper_id": "paper_arxiv_2605_11114",
+      "title": "SEVO: Semantic-Enhanced Virtual Observation for Robust VLA Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA policies fail in novel environments due to visual domain gaps."
+      },
+      "one_line_summary": "SEVO achieves VLA robustness through hardware/observation redesign (body-fixed cameras, active illumination, segmentation overlays) and diverse data collection."
+    },
+    {
+      "paper_id": "paper_arxiv_2605_19294",
+      "title": "DEFLECT: Delay-Robust Execution via Flow-matching Likelihood-Estimated Counterfactual Tuning for VLA",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Async VLA deployment creates prediction-execution misalignment that collapses performance."
+      },
+      "one_line_summary": "DEFLECT converts inference delay into a label-free preference signal via counterfactual action pairs and flow-matching likelihood scoring."
+    },
+    {
+      "paper_id": "paper_arxiv_2510_22672",
+      "title": "Look and Tell: A Dataset for Multimodal Grounding Across Egocentric and Exocentric Views",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Lack of ego-exo synchronized gaze+speech+video+3D dataset for cross-view grounding research."
+      },
+      "one_line_summary": "A small-scale workshop dataset with synchronized ego-exo video, gaze, and speech for studying cross-view referential communication."
+    }
+  ],
+  "schema_version": "2.7.0",
+  "browser_resource_report": {
+    "tabs_before": 4,
+    "tabs_after": 4,
+    "ai_studio_tabs_before": 0,
+    "ai_studio_tabs_after": 0,
+    "reused_existing_ai_studio_tab": false,
+    "new_tabs_opened": 1,
+    "tabs_closed": 0,
+    "cleanup_status": "partial",
+    "cleanup_notes": [
+      "AI Studio tab opened but failed to load (timed out, likely login/proxy issue). No AI Studio tabs left open. Existing arXiv tabs preserved.",
+      "Fell back to local_llm for all 5 papers."
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "project": "bimanual-microassembly-phd",
+  "triage_run_id": "triage_20260401_biased",
+  "search_run_id": "search_20260401_biased",
+  "triage_framework": {
+    "criteria": ["problem_clear", "idea_nontrivial", "baseline_fair", "extensible"],
+    "rules": {
+      "DEEP_READ": "score >= 3/4",
+      "SKIM_ONLY": "score == 2/4",
+      "REJECT": "score <= 1/4"
+    }
+  },
+  "papers": [
+    {
+      "paper_id": "aloha-act",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ALOHA+ACT)",
+      "venue": "RSS 2023",
+      "citations": "~500+",
+      "url": "https://arxiv.org/abs/2304.13705",
+      "code": "https://github.com/tonyzhaozh/aloha",
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Canonical micro-assembly benchmark (cable threading, battery slotting) paired with ACT—a generative action-chunked Transformer that solves error compounding in imitation learning—with strong 80-90% success from only 10 min of demos.",
+      "method_snapshot": "ALOHA provides low-cost teleoperation hardware; ACT (Action Chunking with Transformers) is a conditional VAE/Transformer that predicts action sequences rather than single steps, enabling closed-loop correction during execution. Uses joint-space action chunking with bidirectional Transformer encoder trained on short human demonstrations. Achieves sim-to-real transfer with minimal data."
+    },
+    {
+      "paper_id": "peract2",
+      "title": "Benchmarking and Learning for Robotic Bimanual Manipulation Tasks",
+      "venue": "arXiv 2024",
+      "citations": "~50+",
+      "url": "https://arxiv.org/abs/2407.00278",
+      "code": "bimanual.github.io",
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "First rigorous bimanual manipulation benchmark on RLBench with 13 tasks/23 variations, paired with PerAct2—a language-conditioned behavioral cloning agent that predicts both-arm 6-DoF actions end-to-end.",
+      "method_snapshot": "Extends RLBench with bimanual 6-DoF tasks; PerAct2 uses a voxel-based 3D representation fused with language embeddings, predicting per-timestep actions for both arms jointly. Extends multiple SOTA BC methods (GATO, RT-2 analogues) to bimanual setting for fair comparison. Open benchmark and code at bimanual.github.io."
+    },
+    {
+      "paper_id": "dexman",
+      "title": "DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos",
+      "venue": "arXiv 2025",
+      "citations": "new (Oct 2025)",
+      "url": "https://arxiv.org/abs/2510.08475",
+      "code": null,
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Learns bimanual dexterous manipulation from third-person human video without camera calibration or motion capture, using novel contact-based RL rewards to bridge the sim-to-real gap for humanoid hands.",
+      "method_snapshot": "Converts RGB video demonstrations into skills via pose-free correspondence learning; trains RL policy with contact-based reward shaping that captures gripper-object interaction geometry. Uses generated synthetic videos alongside real videos for data diversity. Evaluated on OakInk-v2 bimanual dexterous tasks, surpassing prior methods by 19%."
+    },
+    {
+      "paper_id": "iace",
+      "title": "Learning Bimanual Manipulation via Action Chunking and Inter-Arm Coordination with Transformers",
+      "venue": "arXiv 2025",
+      "citations": "new (Mar 2025)",
+      "url": "https://arxiv.org/abs/2503.13916",
+      "code": null,
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "IACE introduces a differentiated per-arm Transformer architecture with an intermediate coordination encoder that explicitly models inter-arm synchronization and temporal alignment for cooperative bimanual actions.",
+      "method_snapshot": "Inter-Arm Coordinated transformer Encoder (IACE): separate Transformer encoders per arm plus a shared intermediate coordination encoder that learns inter-arm dependencies. Predicts cooperative action sequences via imitation learning. Explicitly models temporal alignment between arms through learned synchronization signals."
+    },
+    {
+      "paper_id": "decoupled-if",
+      "title": "Rethinking Bimanual Robotic Manipulation: Decoupled Interaction Framework",
+      "venue": "arXiv 2025",
+      "citations": "new (Mar 2025)",
+      "url": "https://arxiv.org/abs/2503.09186",
+      "code": null,
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Decoupled Interaction Framework assigns independent model per arm plus a selective interaction module that adaptively learns coordination weights, achieving 23.5% boost over SOTA on RoboTwin with 1/6 model size.",
+      "method_snapshot": "Decoupled architecture: independent per-arm models + lightweight selective interaction module with adaptive weighting. The interaction module learns which arm states to attend to for each timestep, enabling graceful degradation between coordinated and independent phases. 16.5% gain with 1/6 model size; extends to multi-agent manipulation (28% boost)."
+    },
+    {
+      "paper_id": "dcoda",
+      "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+      "venue": "CoRL 2025",
+      "citations": "new (May 2025)",
+      "url": "https://arxiv.org/abs/2505.04860",
+      "code": "dcodaaug.github.io",
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Diffusion-based offline data augmentation that synthesizes coordinated wrist-camera images and joint-space actions for both arms simultaneously, with constrained optimization ensuring gripper-object contact validity.",
+      "method_snapshot": "Trains a diffusion model on real bimanual demonstration data to synthesize wrist-camera image pairs and corresponding joint actions for both arms. Constrained optimization ensures gripper-to-object contact geometry is preserved during synthesis. Evaluated on 5 sim + 3 real tasks (2250 sim + 300 real trials). Open code."
+    },
+    {
+      "paper_id": "odil",
+      "title": "One-Shot Dual-Arm Imitation Learning (ODIL)",
+      "venue": "ICRA 2025",
+      "citations": "new (Mar 2025)",
+      "url": "https://arxiv.org/abs/2503.06831",
+      "code": "robot-learning.uk/one-shot-dual-arm",
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Three-stage visual servoing (3-VS) enables precise dual-arm alignment from a single demonstration without any prior task or object knowledge, achieving state-of-the-art on 6 real-world dual-arm tasks in 4-DoF and 6-DoF settings.",
+      "method_snapshot": "Three-stage visual servoing: (1) demonstration encoding, (2) correspondence matching between current and demonstrated scene, (3) closed-loop servoing for precise arm alignment. No fine-tuning or per-task training required. Single RGB-D observation. State-of-the-art on 6 real-world dual-arm tasks."
+    },
+    {
+      "paper_id": "anybimanual",
+      "title": "AnyBimanual: Transferring Unimanual Policy for General Bimanual Manipulation",
+      "venue": "ICCV 2025",
+      "citations": "new (2025)",
+      "url": "https://openaccess.thecvf.com/ICCV2025/papers/Lu_AnyBimanual",
+      "code": null,
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Plug-and-play framework that transfers pretrained unimanual manipulation policies to bimanual tasks with few demonstrations, leveraging cross-domain generalization to avoid training bimanual policies from scratch.",
+      "method_snapshot": "Learns a mapping between unimanual and bimanual action representations; uses few bimanual demonstrations to calibrate the transfer. Architecture-agnostic (works with any pretrained unimanual policy). Enables generalization from abundant unimanual data to bimanual settings without full bimanual training."
+    },
+    {
+      "paper_id": "dexmimicgen",
+      "title": "DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation",
+      "venue": "NVIDIA 2025",
+      "citations": "new (2025)",
+      "url": "https://dexmimicgen.github.io",
+      "code": "dexmimicgen.github.io",
+      "triage_score": 4,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Automated data generation pipeline that produces 20,000+ bimanual dexterous manipulation demonstrations from 60 source human demos, using multiple simulators and real-world transfer to address the data bottleneck in dexterous manipulation learning.",
+      "method_snapshot": "Takes 60 human teleoperation demos and generates 20,000+ diverse bimanual dexterous demonstrations via domain randomization across simulators (Isaac Gym, etc.) and real-world transfer. Automated task variation generation. Multiple robot hand embodiments supported. Open code."
+    },
+    {
+      "paper_id": "dual-arm-grasp",
+      "title": "Learning Dual-Arm Coordination for Grasping Large Flat Objects",
+      "venue": "arXiv 2025",
+      "citations": "new (Apr 2025)",
+      "url": "https://arxiv.org/abs/2504.03500",
+      "code": null,
+      "triage_score": 3,
+      "verdict": "DEEP_READ",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 0
+      },
+      "one_sentence_reason": "Model-free DRL framework with CNN-based PPO and shared Actor-Critic enables dual-arm coordination for grasping large flat objects, with demonstrated sim-to-real transfer and strong generalization to unseen objects.",
+      "method_snapshot": "CNN-based PPO with shared Actor-Critic for dual-arm coordination. Model-free approach handles the high-dimensional dual-arm control problem. Sim-to-real transfer demonstrated in Isaac Gym. Strong generalization results on unseen objects with varying geometry and mass distributions."
+    },
+    {
+      "paper_id": "daa-dataset",
+      "title": "Multi-task Real-Robot Data with Gaze Attention for Dual-Arm Fine Manipulation",
+      "venue": "arXiv 2024",
+      "citations": "~100",
+      "url": "https://arxiv.org/abs/2401.07603",
+      "code": "dual-arm-fine-dataset",
+      "triage_score": 3,
+      "verdict": "SKIM_ONLY",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Large-scale dataset of 224k episodes (150h) with visual attention labels and dual-action annotations for dual-arm fine manipulation tasks, valuable as a data asset but primarily a dataset contribution rather than methods paper.",
+      "method_snapshot": "224k episodes (150 hours, 1104 language instructions) of dual-arm fine manipulation data including bowl-moving, pencil-case opening, banana-peeling. Includes visual gaze attention labels and dual-action labels separating reaching from precise interaction phases. Real robot data collection with unified action representation."
+    },
+    {
+      "paper_id": "bigym",
+      "title": "BiGym: Demo-Driven Mobile Bi-Manual Manipulation Benchmark",
+      "venue": "Semantic Scholar 2024",
+      "citations": "~20",
+      "url": "https://www.semanticscholar.org/paper/BiGym%3A-A-Demo-Driven-Mobile-Bi-Manual-Manipulation",
+      "code": null,
+      "triage_score": 2,
+      "verdict": "SKIM_ONLY",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Benchmark for mobile bi-manual demo-driven manipulation with imitation learning and RL evaluation, but mobile base+arm coordination is architecturally distinct from stationary micro-assembly focus.",
+      "method_snapshot": "Demo-driven benchmark environment for mobile bi-manual manipulation. Benchmarks both imitation learning and demo-driven RL algorithms. Adds mobility (base + dual arm) which is orthogonal to the fine-grained micro-assembly coordination challenge."
+    },
+    {
+      "paper_id": "telemoma",
+      "title": "TeleMoMa: Modular Teleoperation System for Mobile Manipulation",
+      "venue": "arXiv 2024",
+      "citations": "~100",
+      "url": "https://arxiv.org/abs/2403.07869",
+      "code": null,
+      "triage_score": 2,
+      "verdict": "SKIM_ONLY",
+      "scores": {
+        "problem_clear": 0,
+        "idea_nontrivial": 0,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Modular teleoperation interface supporting RGB-D, VR, keyboard, and joystick for whole-body mobile manipulation, primarily an engineering contribution for mobile platforms rather than micro-assembly learning.",
+      "method_snapshot": "General modular teleoperation interface supporting multiple input modalities (RGB-D, VR, keyboard, joystick). Whole-body motion synchronization for mobile manipulators (base + dual arm). Trains IL policies as validation of teleoperation quality. Mobile platform focus makes it tangential to stationary micro-assembly."
+    },
+    {
+      "paper_id": "da-vil",
+      "title": "Adaptive Dual-Arm Manipulation with RL and Variable Impedance Control (DA-VIL)",
+      "venue": "arXiv 2024",
+      "citations": "new",
+      "url": "https://arxiv.org/abs/2410.19712",
+      "code": null,
+      "triage_score": 2,
+      "verdict": "SKIM_ONLY",
+      "scores": {
+        "problem_clear": 0,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 0
+      },
+      "one_sentence_reason": "Combines RL policy learning with gradient-based variable impedance optimization for dual-arm trajectory tracking, but focuses on macro-scale trajectory tracking of large objects rather than fine-grained micro-assembly precision tasks.",
+      "method_snapshot": "Combines learned RL policy with gradient-based optimization for variable impedance control. Variable impedance adapts contact forces during dual-arm manipulation. Evaluated on trajectory-tracking with large objects of different masses/geometries. Macro manipulation focus."
+    },
+    {
+      "paper_id": "apex",
+      "title": "APEX: Ambidextrous Dual-Arm Robotic Manipulation Using Collision-Free Diffusion",
+      "venue": "arXiv 2024",
+      "citations": "~30",
+      "url": "https://arxiv.org/abs/2404.02284",
+      "code": null,
+      "triage_score": 3,
+      "verdict": "SKIM_ONLY",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1
+      },
+      "one_sentence_reason": "Collision-free latent diffusion model for dual-arm motion planning with vector-alignment abstraction and classifier-guidance, more about macro motion planning than micro-assembly precision learning with limited ablation.",
+      "method_snapshot": "Latent diffusion model for collision-free dual-arm motion planning. Abstracts manipulation as aligning two vectors in task space. Uses classifier-guidance for obstacle avoidance. Hardware validation but limited ablation study. Motion planning focus."
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "deep_read": 10,
+    "skim_only": 5,
+    "reject": 0
+  },
+  "deep_read_ids": ["aloha-act", "peract2", "dexman", "iace", "decoupled-if", "dcoda", "odil", "anybimanual", "dexmimicgen", "dual-arm-grasp"],
+  "skim_only_ids": ["daa-dataset", "bigym", "telemoma", "da-vil", "apex"],
+  "reject_ids": [],
+  "triaged_at": "2026-04-01",
+  "triaged_by": "paper-triage-skill-v2.7.0"
+}

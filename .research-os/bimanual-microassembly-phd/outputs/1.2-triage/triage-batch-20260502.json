@@ -1,0 +1,51 @@
+{
+  "project_id": "proj_bimanual_microassembly_phd",
+  "stage_run_id": "run_1.2_20260502",
+  "timestamp": "2026-05-02T22:00:00Z",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "title_based_triage"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": ["P01","P02","P03","P04","P05","P06","P07","P08","P09","P10","P11","P12","P13","P14","P15","P16","P17","P18","P19","P20","P21","P22","P23","P24","P25","P26","P27"],
+  "completed_paper_ids": ["P01","P02","P03","P04","P05","P06","P07","P08","P09","P10","P11","P12","P13","P14","P15","P16","P17","P18","P19","P20","P21","P22","P23","P24","P25","P26","P27"],
+  "missing_paper_ids": [],
+  "total_papers": 27,
+  "deep_read_count": 8,
+  "skim_only_count": 12,
+  "reject_count": 7,
+  "execution_summary": {
+    "title_based_triage_count": 27
+  },
+  "verdicts": [
+    {"paper_id": "P01", "title": "VTouch++: A Multimodal Dataset with Vision-Based Tactile Enhancement for Bimanual Manipulation", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P02", "title": "GenerativeMPC: VLM-RAG-guided Whole-Body MPC with Virtual Impedance for Bimanual Mobile Manipulation", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "P03", "title": "Whole-Body Mobile Manipulation using Offline Reinforcement Learning on Sub-optimal Controllers", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "P04", "title": "TAMEn: Tactile-Aware Manipulation Engine for Closed-Loop Data Collection in Contact-Rich Tasks", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P05", "title": "BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "P06", "title": "CRAFT: Video Diffusion for Bimanual Robot Data Generation", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "P07", "title": "SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P08", "title": "EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "P09", "title": "MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Language-Conditioned Mixture-of-Experts Transformers", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "P10", "title": "Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "P11", "title": "Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning via Subtask-Level Progress Rate and Keyframe Memory", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P12", "title": "PVI: Plug-in Visual Injection for Vision-Language-Action Models", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "P13", "title": "Push, Press, Slide: Mode-Aware Planar Contact Manipulation via Reduced-Order Models", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P14", "title": "HandelBot: Real-World Piano Playing via Fast Adaptation of Dexterous Robot Policies", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P15", "title": "Contact Coverage-Guided Exploration for General-Purpose Dexterous Manipulation", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "P16", "title": "Learning Bimanual Cloth Manipulation with Vision-based Tactile Sensing via Single Robotic Arm", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P17", "title": "Cutting the Cord: System Architecture for Low-Cost GPU-Accelerated Bimanual Mobile Manipulation", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P18", "title": "FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "P19", "title": "EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "P20", "title": "Towards Human-Like Manipulation through RL-Augmented Teleoperation and Mixture-of-Dexterous-Experts VLA", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P21", "title": "DAISS: Phase-Aware Imitation Learning for Dual-Arm Robotic Ultrasound-Guided Interventions", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "P22", "title": "Foundational World Models Accurately Detect Bimanual Manipulator Failures", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P23", "title": "Unified Learning of Temporal Task Structure and Action Timing for Bimanual Robot Manipulation", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "P24", "title": "CDF-Glove: A Cable-Driven Force Feedback Glove for Dexterous Teleoperation", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P25", "title": "UltraDexGrasp: Learning Universal Dexterous Grasping for Bimanual Robots with Synthetic Data", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "P26", "title": "HoMMI: Learning Whole-Body Mobile Manipulation from Human Demonstrations", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "P27", "title": "PhysGraph: Physically-Grounded Graph-Transformer Policies for Bimanual Dexterous Hand-Tool-Object Manipulation", "verdict": "DEEP_READ", "item_status": "terminal"}
+  ],
+  "schema_version": "2.7.0"
+}

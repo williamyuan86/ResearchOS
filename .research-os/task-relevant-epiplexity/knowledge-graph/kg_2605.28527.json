@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "paper_2605.28527",
+      "type": "paper",
+      "title": "What Frozen VLAs Already Know About Success",
+      "authors": "Jiachen Zhang, Junnan Nie, Junyi Lao et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28527",
+      "tre_verdict": "DEEP_READ"
+    },
+    {
+      "id": "method_linear_probe_outcome",
+      "type": "method",
+      "name": "Linear Probe for Outcome/Success Signal"
+    },
+    {
+      "id": "method_test_time_selector",
+      "type": "method",
+      "name": "Test-Time Action Prefix Selector"
+    },
+    {
+      "id": "problem_compute_bounded_vla",
+      "type": "problem",
+      "name": "Compute-Bounded VLA Learning"
+    },
+    {
+      "id": "problem_info_extraction_from_trajectories",
+      "type": "problem",
+      "name": "Information Extraction from Trajectories"
+    },
+    {
+      "id": "problem_ood_generalization",
+      "type": "problem",
+      "name": "OOD Generalization in Robot Policies"
+    }
+  ],
+  "edges": [
+    {"from": "paper_2605.28527", "to": "method_linear_probe_outcome", "relation": "proposes"},
+    {"from": "paper_2605.28527", "to": "method_test_time_selector", "relation": "proposes"},
+    {"from": "paper_2605.28527", "to": "problem_compute_bounded_vla", "relation": "addresses"},
+    {"from": "paper_2605.28527", "to": "problem_info_extraction_from_trajectories", "relation": "addresses"},
+    {"from": "paper_2605.28527", "to": "problem_ood_generalization", "relation": "addresses"},
+    {"from": "method_linear_probe_outcome", "to": "problem_info_extraction_from_trajectories", "relation": "measures"},
+    {"from": "method_test_time_selector", "to": "problem_ood_generalization", "relation": "improves"},
+    {"from": "paper_2605.28527", "relation": "builds_on", "note": "VLA frozen representations encode task-relevant success information without explicit reward training"}
+  ],
+  "tre_connections": [
+    {
+      "connection": "Both papers ask: what information does the model extract from trajectory data? D03 shows linear probes on frozen VLA features reliably predict success — directly maps to TRE: frozen representations as a TRE proxy for task-relevant information.",
+      "tre_relevance": "HIGH - directly investigates whether/how model representations encode task-outcome information from demonstrations, which is the core of TRE"
+    }
+  ]
+}

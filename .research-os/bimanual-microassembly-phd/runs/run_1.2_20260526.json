@@ -1,0 +1,20 @@
+{
+  "run_id": "run_1.2_20260526",
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage": "1.2-triage",
+  "timestamp": "2026-05-26T06:00:00+08:00",
+  "model_used": "minimax-portal/MiniMax-M2.7",
+  "total_papers_triaged": 20,
+  "deep_read_count": 8,
+  "skim_only_count": 6,
+  "reject_count": 6,
+  "deep_read_arxiv_ids": ["2605.16043","2605.13452","2604.20444","2604.20348","2604.05831","2604.03552","2603.15265","2603.13315"],
+  "de_dup_result": {
+    "genuinely_new_count": 5,
+    "already_known_count": 3
+  },
+  "genuinely_new": ["2605.16043","2605.13452","2604.20444","2603.15265","2603.13315"],
+  "already_known": ["2604.20348","2604.05831","2604.03552"],
+  "search_date": "2026-05-25",
+  "sources": ["arxiv_keyword_search:bimanual robot manipulation", "arxiv_keyword_search:dexterous manipulation RL"]
+}

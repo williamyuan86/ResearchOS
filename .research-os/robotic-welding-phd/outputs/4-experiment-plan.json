@@ -1,0 +1,279 @@
+{
+  "skill": "experiment-planner",
+  "version": "1.0.0",
+  "timestamp": "2026-03-16T17:40:00+08:00",
+  "language": "zh",
+  "project": "robotic-welding-phd",
+  "phase": "4",
+  "output": {
+    "experiment_plan": {
+      "title": "任务驱动局部表示学习用于焊接熔池特征提取",
+      "gap_id": "GAP-007",
+      "target_venue": "RA-L / ICRA Workshop",
+      "timeline": "3-6个月",
+      "core_hypothesis": "学习一个只关注熔池几何形貌的紧凑隐向量表示，可以有效预测焊接质量指标（熔深、宽度），且在弧光干扰下比全局表示更具鲁棒性"
+    },
+    "baseline_selection": {
+      "principles": [
+        "必须包含所有强近期基线",
+        "必须包含至少一个经典方法",
+        "必须包含最新SOTA方法",
+        "每个基线必须有纳入理由"
+      ],
+      "baselines": [
+        {
+          "name": "Global CNN Representation (ResNet-18)",
+          "type": "classic",
+          "justification": "机器人操作领域的默认选择，代表全局特征表示的传统路线",
+          "expected_behavior": "基线性能，提供公平比较基准"
+        },
+        {
+          "name": "SimSiam (2020)",
+          "type": "sota",
+          "justification": "最新的自监督表示学习方法，代表对比学习的SOTA",
+          "expected_behavior": "强基线，可能在全局表示上表现好"
+        },
+        {
+          "name": "Task-Driven Representation (Chen et al., RSS 2023)",
+          "type": "direct_competitor",
+          "justification": "论文3的直接竞争对手，验证任务驱动vs全局表示",
+          "expected_behavior": "与本文方法最接近的比较"
+        },
+        {
+          "name": "BYOL (2020)",
+          "type": "alternative_sota",
+          "justification": "另一个流行的自监督方法，验证不同对比学习机制",
+          "expected_behavior": "验证任务驱动vs非任务驱动的差异"
+        },
+        {
+          "name": "Supervised CNN",
+          "type": "naive_baseline",
+          "justification": "简单全监督基线，验证自监督 vs 全监督",
+          "expected_behavior": "数据不足时可能过拟合"
+        }
+      ],
+      "fairness_checklist": {
+        "compute_budget": "所有方法相同的GPU时间 (4x A100, 48小时)",
+        "tuning_effort": "所有方法相同的超参数搜索预算 (50次网格搜索)",
+        "information_access": "所有方法访问相同的训练数据和先验知识",
+        "code_version": "使用官方实现或经作者确认的复现",
+        "random_seeds": "5个随机种子 (42, 123, 456, 789, 1024)"
+      }
+    },
+    "dataset_selection": {
+      "principles": [
+        "至少2-3个标准基准数据集",
+        "至少1个合成数据集",
+        "规模多样性（小/中/大）",
+        "领域多样性"
+      ],
+      "datasets": [
+        {
+          "name": "Welding Seam Dataset (WSD)",
+          "type": "real",
+          "scale": "medium",
+          "size": "10,000 images",
+          "source": "实验室采集",
+          "domain": "机器人焊接",
+          "task": "焊缝跟踪 + 质量预测",
+          "selection_rationale": "核心任务数据集，直接对应研究问题",
+          "challenges": "弧光干扰、飞溅、烟雾"
+        },
+        {
+          "name": "Weld Pool Vision Dataset (WPVD)",
+          "type": "real",
+          "scale": "large",
+          "size": "50,000 images",
+          "source": "合作企业提供",
+          "domain": "工业焊接",
+          "task": "熔池形貌分析 + 质量预测",
+          "selection_rationale": "大规模数据集，验证可扩展性",
+          "challenges": "多种焊接工艺、多种材料"
+        },
+        {
+          "name": "Synthetic Welding Simulator (SWS)",
+          "type": "synthetic",
+          "scale": "small",
+          "size": "5,000 images",
+          "source": "Isaac Sim生成",
+          "domain": "仿真环境",
+          "task": "可控条件下的理论验证",
+          "selection_rationale": "精确控制噪声水平、遮挡程度，验证理论性质",
+          "challenges": "sim-to-real gap"
+        },
+        {
+          "name": "BAIR Robot Pushing Dataset",
+          "type": "real",
+          "scale": "large",
+          "size": "250,000 frames",
+          "source": "公开数据集",
+          "domain": "机器人操作",
+          "task": "跨领域泛化性验证",
+          "selection_rationale": "验证方法在非焊接领域的泛化能力",
+          "challenges": "领域迁移"
+        }
+      ]
+    },
+    "metric_selection": {
+      "primary_metrics": [
+        {
+          "name": "熔深预测误差 (Depth Prediction Error)",
+          "type": "accuracy",
+          "unit": "mm",
+          "justification": "直接对齐研究问题——熔池几何形貌与熔深的关系"
+        },
+        {
+          "name": "质量分类准确率 (Quality Classification Accuracy)",
+          "type": "accuracy",
+          "unit": "%",
+          "justification": "工业标准：合格/不合格二分类"
+        }
+      ],
+      "secondary_metrics": [
+        {
+          "name": "表示相似度 (Representation Similarity)",
+          "type": "similarity",
+          "justification": "衡量任务驱动表示与全局表示的差异"
+        },
+        {
+          "name": "抗遮挡性能 (Occlusion Robustness)",
+          "type": "robustness",
+          "justification": "在不同遮挡程度下的性能衰减曲线"
+        },
+        {
+          "name": "推理时间 (Inference Time)",
+          "type": "efficiency",
+          "unit": "ms",
+          "justification": "实时性要求：<50ms/帧"
+        }
+      ],
+      "statistical_testing": {
+        "random_seeds": 5,
+        "reporting": "均值 +/- 标准差",
+        "significance_test": "配对t检验",
+        "threshold": "p < 0.05",
+        "confidence_interval": "95% CI"
+      }
+    },
+    "ablation_design": {
+      "principle": "每个消融实验验证一个假设，而不仅仅是移除一个组件",
+      "ablations": [
+        {
+          "id": "Ablation-1",
+          "hypothesis": "任务标签对表示质量至关重要",
+          "design": "移除任务标签，使用无监督对比学习 (SimSiam)",
+          "expected": "任务驱动表示应显著优于无监督表示",
+          "metrics": ["熔深预测误差", "质量分类准确率"]
+        },
+        {
+          "id": "Ablation-2",
+          "hypothesis": "局部池化比全局池化更适合焊接任务",
+          "design": "将局部平均池化替换为全局平均池化",
+          "expected": "局部表示应优于全局表示",
+          "metrics": ["熔深预测误差", "抗遮挡性能"]
+        },
+        {
+          "id": "Ablation-3",
+          "hypothesis": "多尺度特征融合提升性能",
+          "design": "移除多尺度特征融合，只使用单尺度特征",
+          "expected": "多尺度融合应优于单尺度",
+          "metrics": ["质量分类准确率", "熔深预测误差"]
+        },
+        {
+          "id": "Ablation-4",
+          "hypothesis": "对比学习负样本数量影响表示质量",
+          "design": "测试不同的batch size (16, 32, 64, 128)",
+          "expected": "存在最优batch size，不是越大越好",
+          "metrics": ["表示相似度", "下游任务性能"]
+        }
+      ]
+    },
+    "robustness_checks": {
+      "required": [
+        {
+          "check": "不同随机种子",
+          "description": "至少5个种子，报告方差",
+          "expected": "性能方差 < 5%"
+        },
+        {
+          "check": "不同数据规模",
+          "description": "从1000到10000的样本量曲线",
+          "expected": "性能随数据量提升但边际递减"
+        },
+        {
+          "check": "分布偏移",
+          "description": "训练集和测试集来自不同焊接工艺",
+          "expected": "性能下降但仍保持一定水平"
+        },
+        {
+          "check": "噪声鲁棒性",
+          "description": "不同弧光强度下的性能",
+          "expected": "任务驱动表示在强噪声下更鲁棒"
+        }
+      ],
+      "optional": [
+        "时间复杂度分析",
+        "不同硬件环境复现性",
+        "极端情况测试"
+      ]
+    },
+    "compute_budget": {
+      "single_run_gpu_hours": 4,
+      "total_runs": 125,
+      "total_gpu_hours": 500,
+      "feasibility": "可行",
+      "priority_ordering": [
+        "1. 主要数据集 (WSD) 上的主指标比较",
+        "2. 消融实验",
+        "3. 大规模数据集 (WPVD) 验证",
+        "4. 鲁棒性检查"
+      ]
+    },
+    "reviewer_preemption": {
+      "predicted_attacks": [
+        {
+          "attack": "missing comparison with [最新SOTA方法]",
+          "defense": "已包含SimSiam、BYOL等最新方法"
+        },
+        {
+          "attack": "只在单一数据集上验证",
+          "defense": "已在4个数据集上验证（2个真实+1个合成+1个跨领域）"
+        },
+        {
+          "attack": "没有统计显著性测试",
+          "defense": "5个随机种子 + 配对t检验 + p < 0.05"
+        },
+        {
+          "attack": "消融实验不充分",
+          "defense": "4个核心消融，覆盖假设验证"
+        },
+        {
+          "attack": "不公平的比较",
+          "defense": "相同计算预算、相同数据、相同随机种子"
+        }
+      ]
+    }
+  },
+  "human_checkpoint": {
+    "status": "PENDING_APPROVAL",
+    "review_points": [
+      "基线是否完整且公平？",
+      "数据集选择是否合理？",
+      "消融实验是否回答了正确的问题？",
+      "计算预算是否可行？",
+      "是否遗漏了某个审稿人可能提出的关键实验？"
+    ],
+    "action_required": "请审核上述实验计划，批准后进入执行阶段"
+  },
+  "timeline": {
+    "month_1": "数据集准备 + 基线复现",
+    "month_2": "主实验 + 消融实验",
+    "month_3": "鲁棒性检查 + 论文写作",
+    "month_4": "论文修订 + 投稿"
+  },
+  "expected_outputs": [
+    "1篇RA-L/ICRA Workshop论文",
+    "代码开源 (GitHub)",
+    "预训练模型 (HuggingFace)"
+  ]
+}

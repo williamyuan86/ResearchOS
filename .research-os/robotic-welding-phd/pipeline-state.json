@@ -1,0 +1,139 @@
+{
+  "project_name": "robotic-welding-phd",
+  "language": "zh",
+  "auto_mode": false,
+  "current_phase": "4",
+  "current_state": "EXPERIMENT_EXECUTING",
+  "created_at": "2026-03-13T20:30:00+08:00",
+  "updated_at": "2026-03-16T17:40:00+08:00",
+  "loop_counters": {
+    "topic_selection": { "iteration": 0, "max": 3 },
+    "experiment": { "iteration": 0 }
+  },
+  "skill_outputs": {
+    "1.1-discovery": {
+      "status": "completed",
+      "timestamp": "2026-03-13T20:35:00+08:00",
+      "papers_found": 47,
+      "recommended_for_triage": 8
+    },
+    "1.2-triage": {
+      "status": "completed",
+      "timestamp": "2026-03-16T10:20:00+08:00",
+      "papers_triaged": 8,
+      "deep_read": 6,
+      "skim_only": 2,
+      "reject": 0
+    },
+    "1.3-deep-analysis": {
+      "status": "completed",
+      "timestamp": "2026-03-16T11:15:00+08:00",
+      "papers_analyzed": 6,
+      "papers_total": 6
+    },
+    "2.1-knowledge-graph": {
+      "status": "completed",
+      "timestamp": "2026-03-16T14:45:00+08:00",
+      "nodes": {
+        "problems": 7,
+        "methods": 10,
+        "datasets": 3,
+        "metrics": 5
+      },
+      "clusters": 4,
+      "top_gaps_identified": 7
+    },
+    "2.2-gap-finder": {
+      "status": "completed",
+      "timestamp": "2026-03-16T16:55:00+08:00",
+      "gaps_found": 7,
+      "high_quality_gaps": 3,
+      "top_gap": "GAP-001"
+    },
+    "3-topic-assessor": {
+      "status": "completed",
+      "timestamp": "2026-03-16T17:15:00+08:00",
+      "recommendation": "pass",
+      "overall_score": 8.0,
+      "viability": "HIGH"
+    },
+    "4-experiment-plan": {
+      "status": "approved",
+      "timestamp": "2026-03-16T17:40:00+08:00",
+      "topic": "GAP-007: 任务驱动局部表示学习用于焊接熔池",
+      "target_venue": "RA-L/ICRA Workshop",
+      "timeline": "3-6个月",
+      "baselines": 5,
+      "datasets": 4,
+      "ablations": 4
+    }
+  },
+  "decision_log": [
+    {
+      "step": "1.1",
+      "action": "paper-discovery executed",
+      "timestamp": "2026-03-13T20:35:00+08:00",
+      "result": "47 papers found, 8 recommended for triage"
+    },
+    {
+      "step": "1.2",
+      "action": "paper-triage executed",
+      "timestamp": "2026-03-16T10:20:00+08:00",
+      "result": "8 papers triaged: 6 DEEP_READ, 2 SKIM_ONLY, 0 REJECT"
+    },
+    {
+      "step": "1.3",
+      "action": "paper-deep-analysis executed",
+      "timestamp": "2026-03-16T11:15:00+08:00",
+      "result": "6 papers deeply analyzed, core research trajectory identified"
+    },
+    {
+      "step": "2.1",
+      "action": "knowledge-graph-builder executed",
+      "timestamp": "2026-03-16T14:45:00+08:00",
+      "result": "knowledge graph built: 7 problems, 10 methods, 4 clusters, 7 gaps identified"
+    },
+    {
+      "step": "2.2",
+      "action": "research-gap-finder executed",
+      "timestamp": "2026-03-16T16:55:00+08:00",
+      "result": "7 gaps identified, 3 high-quality gaps (GAP-001, GAP-003, GAP-007)"
+    },
+    {
+      "step": "3",
+      "action": "topic-assessor executed",
+      "timestamp": "2026-03-16T17:15:00+08:00",
+      "result": "Viability assessment: PASS, overall score 8.0/10, HIGH VIABILITY"
+    },
+    {
+      "step": "4",
+      "action": "experiment-plan designed",
+      "timestamp": "2026-03-16T17:40:00+08:00",
+      "result": "Experiment plan for GAP-007: 5 baselines, 4 datasets, 4 ablations, awaiting human approval"
+    }
+  ],
+  "parsed_input": {
+    "topic": "主动表示构建、质量约束混合策略执行与多模态共享自治 - 面向中大型结构件智能焊接工作站",
+    "scope": {
+      "years": "2020-2026",
+      "venues": ["ICRA", "IROS", "RA-L", "T-RO", "RSS"],
+      "keywords": ["active perception", "uncertainty estimation", "robotic welding", "shared autonomy", "hybrid control", "task-driven representation"]
+    },
+    "local_pdf_dir": null,
+    "target_venue": "ICRA/RA-L",
+    "papers": {
+      "Paper A": {
+        "title": "Active Representation Building for Robotic Welding under Extreme Visual Corruption",
+        "focus": "任务驱动局部表示 + 主动观测决策 + 不确定性校准"
+      },
+      "Paper B": {
+        "title": "Quality-Aware Hybrid Data-Physics Policy for Robotic Welding under Geometric and Process Uncertainty",
+        "focus": "质量代理驱动 + 混合 data-physics 控制 + 离线到在线适配"
+      },
+      "Paper C": {
+        "title": "Risk-Aware Shared Autonomy for Robotic Welding with Multimodal Human Corrective Feedback",
+        "focus": "风险感知仲裁 + 多模态修正反馈 + 共享自治学习"
+      }
+    }
+  }
+}

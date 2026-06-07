@@ -1,0 +1,19 @@
+{
+  "paper_id": "paper_arxiv_2603_25725",
+  "title": "SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation",
+  "authors": "Masoud Moghani, Mahdi Azizian, Animesh Garg, Yuke Zhu, Sean Huver, Ajay Mandlekar",
+  "venue": "arXiv:2603.25725",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2603.25725",
+  "abstract": "Large-scale robot datasets have facilitated the learning of wide range of robot manipulation skills, but remain difficult to collect at scale. Simulation and synthetic data generation have proven effective for rigid-body tasks, but deformable object manipulation remains a crucial gap. SoftMimicGen is an automated data generation pipeline for deformable object manipulation tasks, covering stuffed animal, rope, tissue, towel across four robot embodiments: single-arm, bimanual arms, humanoid, and surgical robot.",
+  "relevance_score": 92,
+  "source": "online",
+  "citation_count": 0,
+  "open_source_code": {
+    "available": true,
+    "repo_url": "https://softmimicgen.github.io",
+    "official": true,
+    "discovered_via": "project_page",
+    "reproducibility_status": "official"
+  }
+}

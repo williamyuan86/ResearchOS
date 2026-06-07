@@ -1,0 +1,52 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260517",
+  "timestamp": "2026-05-17T22:00:00Z",
+  "model_used": {"provider": "local", "name": "session-default", "execution_path": "tool_only"},
+  "schema_version": "2.7.0",
+  "total_papers": 23,
+  "deep_read_count": 9,
+  "skim_only_count": 8,
+  "reject_count": 1,
+  "verdicts": [
+    {"paper_id":"D01","title":"Rethinking Bimanual Robotic Manipulation","arxiv_id":"2503.09186","verdict":"DEEP_READ","triage_score":4,"source":"existing","reason":"解耦交互框架对双臂协调有新见解"},
+    {"paper_id":"D02","title":"ROPA: Synthetic Robot Pose Generation","arxiv_id":"2509.19454","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"RGB-D数据增强; ICRA 2026已收录"},
+    {"paper_id":"D03","title":"Bimanual Robot Manipulation via Multi-Agent In-Context Learning","arxiv_id":"2604.20348","verdict":"DEEP_READ","triage_score":4,"source":"existing","reason":"LLM多Agent协调双臂"},
+    {"paper_id":"D04","title":"RoboTwin Dual-Arm Collaboration Challenge","arxiv_id":"2506.23351","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"CVPR 2025挑战赛; benchmark新论文"},
+    {"paper_id":"D05","title":"Vidar: Embodied Video Diffusion Model","arxiv_id":"2507.12898","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"750K演示视频基础模型双臂; 新工作"},
+    {"paper_id":"D07","title":"Vidar: Embodied Video Diffusion Model (same as D05)","arxiv_id":"2507.12898","verdict":"REJECT","triage_score":4,"source":"dedup","reason":"DUPLICATE: 与D05相同arXiv ID"},
+    {"paper_id":"D08","title":"DexMimicGen: Automated Data Generation","arxiv_id":"2410.24185","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"DexMimicGen自动化数据生成; 高相关"},
+    {"paper_id":"D09","title":"Large Pre-Trained Models for Bimanual Manipulation in 3D","arxiv_id":"2509.20579","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"3D双臂预训练模型; 新方向"},
+    {"paper_id":"D10","title":"D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation","arxiv_id":"2505.04860","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"D-CODA数据增强; 直接相关"},
+    {"paper_id":"D11","title":"UniBiDex: A Unified Teleoperation Framework","arxiv_id":"2601.04629","verdict":"DEEP_READ","triage_score":4,"source":"existing","reason":"UniBiDex灵巧手遥操作框架"},
+    {"paper_id":"D13","title":"TeleOpBench: A Simulator-Centric Benchmark","arxiv_id":"2505.12748","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"TeleOpBench双臂灵巧遥操作benchmark"},
+    {"paper_id":"D15","title":"EquiBim: Learning Symmetry-Equivariant Policy","arxiv_id":"2603.08541","verdict":"DEEP_READ","triage_score":4,"source":"existing","reason":"EquiBim等变双臂策略"},
+    {"paper_id":"D17","title":"Beyond Sight: Heterogeneous Sensors","arxiv_id":"2501.04693","verdict":"SKIM_ONLY","triage_score":2,"source":"discovery","reason":"通用机器人heterogeneous传感器微调"},
+    {"paper_id":"D18","title":"How to Peel with a Knife","arxiv_id":"2603.03280","verdict":"SKIM_ONLY","triage_score":2,"source":"existing","reason":"人类偏好对齐"},
+    {"paper_id":"D19","title":"D-REX: Differentiable Real-to-Sim-to-Real","arxiv_id":"2603.01151","verdict":"SKIM_ONLY","triage_score":2,"source":"existing","reason":"灵巧抓取sim2real"},
+    {"paper_id":"D20","title":"Perceptive Humanoid Parkour","arxiv_id":"2602.15827","verdict":"SKIM_ONLY","triage_score":2,"source":"existing","reason":"类人运动与技能链接"},
+    {"paper_id":"D21","title":"DreamDojo: A Generalist Robot World Model","arxiv_id":"2602.06949","verdict":"SKIM_ONLY","triage_score":2,"source":"existing","reason":"通用世界模型"},
+    {"paper_id":"D22","title":"DART: Learning-Enhanced MPC for Dual-Arm Non-Prehensile Manipulation","arxiv_id":"2604.17833","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"DART双臂非前馈操作（服务员托盘场景）；与微操作直接相关"},
+    {"paper_id":"D23","title":"Real-Time Execution of Action Chunking Flow Policies","arxiv_id":"2506.07339","verdict":"SKIM_ONLY","triage_score":2,"source":"discovery","reason":"Action chunking通用方法，非双臂特化"},
+    {"paper_id":"D24","title":"Intention-Conditioned Flow Occupancy Models","arxiv_id":"2506.08902","verdict":"SKIM_ONLY","triage_score":2,"source":"discovery","reason":"通用RL预训练框架"},
+    {"paper_id":"D25","title":"RoboArena: Distributed Real-World Evaluation","arxiv_id":"2506.18123","verdict":"DEEP_READ","triage_score":3,"source":"existing","reason":"RoboArena通用机器人策略评测"},
+    {"paper_id":"D26","title":"Learning while Deploying: Fleet-Scale RL","arxiv_id":"2605.00416","verdict":"DEEP_READ","triage_score":3,"source":"existing","reason":"Fleet-scale RL for generalist robot policies"},
+    {"paper_id":"D27","title":"Trajectory-Consistent Flow Matching","arxiv_id":"2605.08511","verdict":"SKIM_ONLY","triage_score":3,"source":"discovery","reason":"通用manipulation policy"},
+    {"paper_id":"D28","title":"Hand-in-the-Loop: Improving Dexterous VLA","arxiv_id":"2605.15157","verdict":"DEEP_READ","triage_score":4,"source":"discovery","reason":"Hand-in-the-Loop: 灵巧手VLA干预纠正; 高自由度灵巧操作直接相关"}
+  ],
+  "dedup_summary": {
+    "total_candidates": 23,
+    "already_known": 6,
+    "genuinely_new": 17,
+    "known_assets": [
+      {"id":"D01","arxiv_id":"2503.09186","asset":"paper_arxiv_2503_09186.json"},
+      {"id":"D03","arxiv_id":"2604.20348","asset":"paper_arxiv_2604_20348.json"},
+      {"id":"D11","arxiv_id":"2601.04629","asset":"paper_arxiv_2601_04629.json"},
+      {"id":"D15","arxiv_id":"2603.08541","asset":"paper_arxiv_2603_08541.json"},
+      {"id":"D25","arxiv_id":"2506.18123","asset":"paper_arxiv_2503_24278.json","match":"title_sim"},
+      {"id":"D26","arxiv_id":"2605.00416","asset":"paper_arxiv_2605_00416.json"}
+    ]
+  },
+  "truly_new_deep_read_count": 9,
+  "truly_new_deep_read_ids": ["D02","D04","D05","D08","D09","D10","D13","D22","D28"]
+}

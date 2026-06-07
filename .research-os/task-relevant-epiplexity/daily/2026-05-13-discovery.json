@@ -1,0 +1,105 @@
+{
+  "date": "2026-05-13",
+  "run_id": "tre-daily-discovery-2026-05-13",
+  "project": "task-relevant-epiplexity",
+  "search_rounds": 6,
+  "search_queries": [
+    "epiplexity robot learning compute-bounded",
+    "task-relevant information robot data efficiency",
+    "MDL robot policy learning",
+    "learnable information gain robot manipulation",
+    "sample efficient robot imitation data selection",
+    "information gain robot policy data efficiency"
+  ],
+  "known_foundational_papers": [
+    "2601.03220 (Epiplexity, 2026-01)",
+    "2410.11820 (ADO, 2024-10)",
+    "2603.02218 (Self-Play Learnable Info Gain, 2026-03)"
+  ],
+  "candidate_papers_discovered": [
+    {
+      "arxiv_id": "2605.12369",
+      "title": "GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
+      "authors": ["Xiaosong Jia", "Bowen Yang", "Zuhao Ge"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Vision-Language-Action (VLA) models aim for general robot learning by aligning action as a modality within powerful Vision-Language Models (VLMs). Existing VLAs rely on end-to-end supervision to implicitly enable the action decoding process to learn task-relevant features. However, without explicit guidance, these models often overfit to spurious correlations, such as visual shortcuts or environment artifacts. GuidedVLA proposes plug-and-play action attention specialization that explicitly learns task-relevant features rather than relying on end-to-end implicit supervision.",
+      "relevance_to_tre": "high",
+      "key_signal": "名称即为'Task-Relevant Factors'，显式学习任务相关特征而非隐式端到端监督——与 TRE 核心主张（从轨迹中提取任务相关结构）高度共鸣。GuidedVLA 显式建模 task-relevant features，是 TRE 论文related work 的直接候选。"
+    },
+    {
+      "arxiv_id": "2605.12084",
+      "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+      "authors": ["Youwei Yu", "Jionghao Wang", "Zhengming Yu", "Wenping Wang"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Designing learnable information-theoretic objectives for robot exploration remains challenging. Such objectives aim to guide exploration toward data that reduces uncertainty in model parameters, yet it is often unclear what information the collected data can actually reveal. Many parameter directions are weakly observable or unidentifiable. To address this, we propose Quasi-OED (QOED): (i) performs eigenspace analysis of the Fisher information matrix to identify observable subspace and select identifiable parameter directions, and (ii) modifies the exploration objective to emphasize these directions while suppressing nuisance effects. QOED improves policy performance over RL baselines by up to 35.23% on navigation and manipulation tasks.",
+      "relevance_to_tre": "high",
+      "key_signal": "使用 Fisher 信息矩阵的特征空间分析来识别可观察子空间并选择可识别参数方向——本质上是在做「learnable information」评估和引导，与 TRE 的信息论框架形成互补。QOED 的「identifiable direction selection + nuisance suppression」可整合进 TRE proxy 设计。"
+    },
+    {
+      "arxiv_id": "2605.12236",
+      "title": "TMRL: Diffusion Timestep-Modulated Pretraining Enables Exploration for Efficient Policy Finetuning",
+      "authors": ["Matthew M. Hong", "Jesse Zhang", "Anusha Nagabandi"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Fine-tuning pre-trained robot policies with RL often inherits bottlenecks from BC pre-training (narrow action distributions lacking coverage for downstream exploration). TMRL proposes a unified framework bridging BC pre-training and RL fine-tuning by enabling exploration necessary for efficient policy finetuning. Uses diffusion timestep-modulated pretraining to address the narrow action distribution problem.",
+      "relevance_to_tre": "medium-high",
+      "key_signal": "通过 diffusion timestep 调制来解决 BC 预训练的窄动作分布瓶颈——与 NoiseGate 的 timestep gating 方法论共鸣，methodologically related to TRE 的信息选择性主题"
+    },
+    {
+      "arxiv_id": "2605.12162",
+      "title": "X-Imitator: Spatial-Aware Imitation Learning via Bidirectional Action-Pose Interaction",
+      "authors": ["Kai Xiong", "Hongjie Fang", "Lixin Yang"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Effectively handling the interplay between spatial perception and action generation remains a critical bottleneck in robotic manipulation. Existing methods typically treat spatial perception and action execution as decoupled or strictly unidirectional processes. X-Imitator proposes a versatile dual-direction framework where spatial perception and action execution mutually inform each other through bidirectional interaction.",
+      "relevance_to_tre": "medium",
+      "key_signal": "双向动作-姿态交互的 spatial-aware imitation learning — 与 TRE 数据效率有弱共鸣，但核心在感知-动作耦合而非信息论度量"
+    },
+    {
+      "arxiv_id": "2605.12167",
+      "title": "From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation",
+      "authors": ["Yajie Li", "Bozhou Zhang", "Chun Gu"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Video generation models offer a promising imagination mechanism for robot manipulation by predicting long-horizon future observations, but effectively exploiting these imagined futures for action execution remains challenging. Existing approaches either condition policies on predicted frames or directly decode generated videos into actions. MoLatAct proposes a mixture of latent actions that bridges video generation and action execution by learning latent action representations from video data.",
+      "relevance_to_tre": "medium",
+      "key_signal": "视频生成模型用于机器人操作——latent action mixture 用于 bridging video generation 和 action execution。与 TRE 数据效率有方法论共鸣，但核心在想象机制而非数据选择"
+    },
+    {
+      "arxiv_id": "2605.12228",
+      "title": "Morphologically Equivariant Flow Matching for Bimanual Mobile Manipulation",
+      "authors": ["Max Siebenborn", "Daniel Ordoñez Apraez", "Sophie Lueth"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Mobile manipulation requires coordinated control of high-dimensional, bimanual robots. Imitation learning methods typically ignore bilateral morphological symmetry inherent in such systems. This paper argues that morphological symmetry is an underexplored but crucial inductive bias for learning in bimanual mobile manipulation. Proposes morphologically equivariant flow matching that leverages bilateral symmetry as inductive bias.",
+      "relevance_to_tre": "medium",
+      "key_signal": "形态对称性作为双腕移动操作的归纳偏置——对称性是一种结构，但与 TRE 的任务相关结构信息密度主题关联较弱"
+    },
+    {
+      "arxiv_id": "2605.12247",
+      "title": "SI-Diff: A Framework for Learning Search and High-Precision Insertion with a Force-Domain Diffusion Policy",
+      "authors": ["Yibo Liu", "Stanko Oparnica", "Simon Shewchun-Jakaitis"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Contact-rich assembly (peg-in-hole) poses significant challenges due to uncertainties in relative poses and small clearances. Existing approaches address search and insertion separately. SI-Diff supports both tasks within a single model using a force-domain diffusion policy for contact-rich assembly.",
+      "relevance_to_tre": "medium",
+      "key_signal": "力域扩散策略用于接触丰富的装配任务——领域特定的效率提升而非 TRE 关心的任务相关结构信息度量"
+    },
+    {
+      "arxiv_id": "2605.12386",
+      "title": "SafeManip: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation",
+      "authors": ["Chengyue Huang", "Khang Vo Huynh", "Sebastian Elbaum"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Robotic manipulation is typically evaluated by task success, but successful completion does not guarantee safe execution. SafeManip introduces a property-driven benchmark for temporal safety evaluation, moving beyond task completion or per-state constraint violations. Defines reusable safety templates over finite executions using LTLf.",
+      "relevance_to_tre": "low",
+      "key_signal": "时序安全评估基准——与 TRE 的样本效率主题不相关，属于评估benchmark而非数据/效率方法"
+    }
+  ],
+  "de_dup_note": "已知基础论文（2601.03220, 2410.11820, 2603.02218）已排除。与2026-05-12结果无重复（今日新发现来自新提交论文）。实际全新候选：8篇（含2篇DEEP_READ, 5篇SKIM_ONLY, 1篇REJECT）。",
+  "epiplexity_followup_status": "仍未发现 epiplexity × robot learning 的直接 follow-up。QOED (2605.12084) 使用 Fisher 信息矩阵做 learnable information objectives，与 TRE 信息论框架互补但非显式基于 Epiplexity。今日 GuidedVLA (2605.12369) 名称即为 'Task-Relevant Factors'，是 TRE 核心概念命名的直接共鸣。",
+  "search_coverage": "arXiv cs.RO 2026-05-12/13 新提交扫描，覆盖多路查询。搜索受到速率限制影响，部分通过专项查询补充。今日新增 8 篇候选。",
+  "summary": "今日发现 8 篇全新候选，含 2 篇 DEEP_READ（GuidedVLA、QOED）和 5 篇 SKIM_ONLY，1 篇 REJECT（SafeManip）。最大发现：GuidedVLA 显式建模 'Task-Relevant Factors'，命名直接命中 TRE 核心概念；QOED 使用 Fisher 信息矩阵做可学习信息目标，与 TRE 信息论框架互补。Epiplexity 仍无机器人直接 follow-up。"
+}

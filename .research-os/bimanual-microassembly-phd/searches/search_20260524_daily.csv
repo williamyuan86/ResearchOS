@@ -1,0 +1,15 @@
+source_group,source_line,arxiv_id,title,year,citation_count,venue,authors,relevance_score,relevance_reason
+topconf,cs.RO/new,2605.21688,Closed-Loop Sim-to-Real Reinforcement Learning for Deformable Microfiber Shape Control,2026,0,arXiv,,9,"Microfiber shape control with dual-gripper, direct micro-manipulation relevance"
+topconf,cs.RO/new,2605.21710,PGDG: Physically Grounded Data Generation for Robust Bimanual Policy Learning from a Single Demonstration,2026,0,arXiv,,9,"Bimanual policy learning, contact-rich tasks, assembly in simulation"
+topconf,cs.RO/new,2605.21811,"Safe and Steerable Geometric Motion Policies for Robotic Dexterous Manipulation (SafePBDS)",2026,0,arXiv,,7,"23-DOF dexterous manipulation, safety guarantees, applicable to assembly"
+topconf,cs.RO/new,2605.22082,"CoRMA: Contrastive RMA for Contact-Rich Meta-Adaptation",2026,0,arXiv,,8,"Assembly tasks (PegInsert, GearMesh, NutThread), force-dominant adaptation"
+topconf,cs.RO/new,2605.22021,"Industrial Dual-Arm Box Handling via Online Inertial Estimation and Convex Wrench Optimization",2026,0,RCIM Journal,,6,"Dual-arm handling, friction-aware manipulation dynamics"
+topconf,cs.RO/cross,2605.22493,Understanding Multimodal Failure in Action-Chunking Behavioral Cloning,2026,0,arXiv,,7,"Action-chunking BC analysis, relevant to bimanual policy learning"
+topconf,cs.RO/new,2605.21976,"TacO: Benchmarking Tactile Sensors for Object Manipulation",2026,0,arXiv,,6,"Tactile sensing for manipulation, plug insertion, contact-rich tasks"
+topconf,cs.RO/new,2605.22283,"SOMA: Spatial Memory for Out-of-Vision Manipulation in VLA",2026,0,ICML 2026,,6,"Spatial memory for VLA, dual-arm scenarios, relevant for assembly"
+topconf,cs.RO/new,2605.22639,"Symmetries Here and There, Combined Everywhere: Cross-space Symmetry Compositions in Robotics",2026,0,arXiv,,7,"Dual-arm robot symmetry equivariance, potentially applicable to bimanual"
+topconf,cs.RO/new,2605.21572,"PhysX-Omni: Unified Simulation-Ready Physical 3D Generation",2026,0,arXiv,,6,"Simulation assets for robotics, useful for assembly simulation"
+topconf,cs.RO/new,2605.21862,"EvoScene-VLA: Evolving Scene Beliefs Inside the Action Decoder for Chunked Robot Control",2026,0,arXiv,,5,"General VLA approach for robot control"
+topconf,cs.RO/new,2605.22183,"AVP: Action with Visual Primitives",2026,0,arXiv,,5,"VLA for manipulation, pick-and-place tasks"
+scientist,none,,No new papers found from Yann LeCun/Sergey Levine/Pieter Abbeel/Chelsea Finn/Andrew Ng/Demis Hassabis/Jeff Clune/NVIDIA Robotics in latest arXiv batch,2026,0,none,,0,No relevant papers from named scientists found in this batch
+hn,none,,No robotics/AI papers in today's HN top stories,2026,0,none,,0,No robotics papers found from HackerNews

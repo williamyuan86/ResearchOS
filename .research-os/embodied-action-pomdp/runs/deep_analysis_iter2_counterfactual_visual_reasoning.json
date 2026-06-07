@@ -1,0 +1,41 @@
+{
+  "paper_id": "2504.06538",
+  "title": "[已撤回] Counterfactual Visual Reasoning for Robot Manipulation",
+  "authors": ["Daniel Tcheurekdjian et al."],
+  "venue": "arXiv (Withdrawn)",
+  "year": 2025,
+  "arxiv_id": "2504.06538",
+  "note": "该论文已被作者撤回。撤回原因：同行评审反馈指出实验设计无法充分支持所提出的因果关系主张，该工作为本科初步研究，需要进一步实验验证。",
+  "status": "WITHDRAWN",
+  "core_contribution": "原论文提出OPAL (Operant Physical Agent with Language)，引入拓扑约束到流匹配进行机器人控制，通过拓扑注意力将因果理解嵌入Transformer架构",
+  "relevance_score": 0,
+  "method_analysis": {
+    "original_methods": [
+      "拓扑约束流匹配",
+      "拓扑注意力",
+      "动作序列的拓扑结构化表示"
+    ],
+    "action_dependent_pomdp_connection": [
+      "原论文声称通过拓扑注意力嵌入因果理解，但因实验验证不足被撤回"
+    ],
+    "migration_to_welding": [
+      "由于论文被撤回，不建议直接借鉴其方法"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": "无（论文撤回）",
+    "baselines": "无",
+    "evaluation_metrics": "无"
+  },
+  "implications": {
+    "借鉴点": [
+      "不推荐 - 论文已被撤回",
+      "如需反事实推理，可参考FailSafe (2510.01642)等已验证工作"
+    ],
+    "three_paper_framework_mapping": {
+      "paper3_counterfactual_recovery": "不适用 - 论文已撤回"
+    }
+  },
+  "open_source": null,
+  "timestamp": "2026-03-22T13:45:00Z"
+}

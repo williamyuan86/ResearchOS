@@ -1,0 +1,57 @@
+{
+  "date": "2026-05-13",
+  "run_id": "tre-daily-triage-2026-05-13",
+  "project": "task-relevant-epiplexity",
+  "total_candidates": 8,
+  "triage_results": [
+    {
+      "arxiv_id": "2605.12369",
+      "title": "GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
+      "triage_decision": "DEEP_READ",
+      "rationale": "名称即为'Task-Relevant Factors'——显式学习任务相关特征而非隐式端到端监督，直接对应 TRE 核心概念。GuidedVLA 的 'task-relevant features' vs 'spurious correlations' 区分与 TRE 的 'task-relevant structure vs raw bytes' 框架高度共鸣。可作为 TRE 论文 related work 的直接候选，或作为实验对照方法。"
+    },
+    {
+      "arxiv_id": "2605.12084",
+      "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+      "triage_decision": "DEEP_READ",
+      "rationale": "使用 Fisher 信息矩阵的特征空间分析识别可观察子空间和可识别参数方向，并修改探索目标以强调这些方向同时抑制干扰效应。这本质上是一个「learnable information」评估和引导系统，与 TRE 的信息论框架互补。QOED 的 identifiable direction selection 可整合进 TRE proxy 设计，作为信息密度的操作化指标。"
+    },
+    {
+      "arxiv_id": "2605.12236",
+      "title": "TMRL: Diffusion Timestep-Modulated Pretraining Enables Exploration for Efficient Policy Finetuning",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "通过 diffusion timestep 调制解决 BC 预训练的窄动作分布瓶颈——与 NoiseGate timestep gating 方法论共鸣，属于 TRE 相关但非核心方向。"
+    },
+    {
+      "arxiv_id": "2605.12162",
+      "title": "X-Imitator: Spatial-Aware Imitation Learning via Bidirectional Action-Pose Interaction",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "双向动作-姿态交互的 spatial-aware imitation learning — 与 TRE 数据效率有弱共鸣，但核心在感知-动作耦合而非信息论度量。"
+    },
+    {
+      "arxiv_id": "2605.12167",
+      "title": "From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "视频生成模型 + latent action mixture 用于 bridging video 和 action — 与 TRE 数据效率有方法论共鸣，但核心在想象机制而非数据选择。"
+    },
+    {
+      "arxiv_id": "2605.12228",
+      "title": "Morphologically Equivariant Flow Matching for Bimanual Mobile Manipulation",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "形态对称性作为双腕移动操作的归纳偏置——对称性是一种结构，但与 TRE 的任务相关结构信息密度主题关联较弱。"
+    },
+    {
+      "arxiv_id": "2605.12247",
+      "title": "SI-Diff: A Framework for Learning Search and High-Precision Insertion with a Force-Domain Diffusion Policy",
+      "triage_decision": "SKIM_ONLY",
+      "rationale": "力域扩散策略用于接触丰富的装配任务——领域特定的效率提升而非 TRE 关心的任务相关结构信息度量。"
+    },
+    {
+      "arxiv_id": "2605.12386",
+      "title": "SafeManip: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation",
+      "triage_decision": "REJECT",
+      "rationale": "时序安全评估基准——与 TRE 的样本效率主题不相关，属于评估 benchmark 而非数据/效率方法。"
+    }
+  ],
+  "summary": "今日 8 篇候选：2 DEEP_READ（GuidedVLA, QOED），5 SKIM_ONLY，1 REJECT（SafeManip）。GuidedVLA 直接命中 TRE 核心概念命名；QOED 提供 Fisher 信息矩阵互补框架。"
+}

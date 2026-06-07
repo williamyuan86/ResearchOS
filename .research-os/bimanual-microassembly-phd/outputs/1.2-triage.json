@@ -1,0 +1,70 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "timestamp": "2026-03-19T09:45:00+08:00",
+  "deep_read_count": 9,
+  "papers": [
+    {
+      "paper_id": "paper_arxiv_2603_06987",
+      "title": "Foundational World Models Accurately Detect Bimanual Manipulator Failures",
+      "authors": "Isaac R. Ward, et al.",
+      "venue": "ICRA 2026",
+      "direction": "异常检测 (论文C)"
+    },
+    {
+      "paper_id": "paper_arxiv_2510_19268",
+      "title": "Hierarchical DLO Routing with RL and In-Context Vision-language Models",
+      "authors": "Mingen Li, et al.",
+      "venue": "arXiv 2025",
+      "direction": "线缆操作"
+    },
+    {
+      "paper_id": "paper_arxiv_2509_13731",
+      "title": "Reinforcement Learning for Robotic Insertion of Flexible Cables in Industrial Settings",
+      "authors": "Jeongwoo Park, et al.",
+      "venue": "arXiv 2025",
+      "direction": "工业电缆插入"
+    },
+    {
+      "paper_id": "paper_arxiv_2506_16685",
+      "title": "Compliant Residual DAgger: Improving Real-World Contact-Rich Manipulation",
+      "authors": "Xiaomeng Xu, et al. (Stanford)",
+      "venue": "arXiv 2025",
+      "direction": "残差策略 (论文B)"
+    },
+    {
+      "paper_id": "paper_arxiv_2410_13126",
+      "title": "ALOHA Unleashed: A Simple Recipe for Robot Dexterity",
+      "authors": "Tony Z. Zhao, et al. (Stanford)",
+      "venue": "arXiv 2024",
+      "direction": "扩散策略平台"
+    },
+    {
+      "paper_id": "paper_arxiv_2307_08927",
+      "title": "Multi-Stage Cable Routing through Hierarchical Imitation Learning",
+      "authors": "Jianlan Luo, et al. (Google DeepMind)",
+      "venue": "T-RO 2024",
+      "direction": "线缆路由"
+    },
+    {
+      "paper_id": "paper_arxiv_2303_08975",
+      "title": "HANDLOOM: Learned Tracing of One-Dimensional Objects",
+      "authors": "Vainavi Viswanath, et al. (Berkeley)",
+      "venue": "arXiv 2023",
+      "direction": "线缆状态估计 (论文A)"
+    },
+    {
+      "paper_id": "paper_arxiv_2503_23271",
+      "title": "Learning Coordinated Bimanual Manipulation Policies",
+      "authors": "Haonan Chen, et al.",
+      "venue": "ICRA 2025",
+      "direction": "双臂协调"
+    },
+    {
+      "paper_id": "paper_arxiv_2508_14542",
+      "title": "Taming VR Teleoperation for Multi-Task Bimanual Manipulation",
+      "authors": "Weize Li, et al.",
+      "venue": "ICRA 2025 WBCD Champion",
+      "direction": "双臂竞赛方案"
+    }
+  ]
+}

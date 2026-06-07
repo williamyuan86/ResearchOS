@@ -1,0 +1,542 @@
+{
+  "version": "1.0",
+  "project": "task-relevant-epiplexity",
+  "last_updated": "2026-06-02T06:32:00+08:00",
+  "papers": [
+    {
+      "id": "paper_2605.28527",
+      "type": "paper",
+      "title": "What Frozen VLAs Already Know About Success: A Probing Study of Value-Like Structure in Foundation Robot Policies",
+      "authors": "Jiachen Zhang, Junnan Nie, Junyi Lao et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.28527",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-05-31",
+      "discovery_source": "arXiv cs.RO recent 2026-05-27 to 2026-05-29",
+      "abstract_summary": "Probes frozen VLA features (OpenVLA, Pi0.5, DINOv2, CLIP) with linear probes from mixed success/failed trajectories to recover Monte-Carlo outcome targets. Shows success is predictable from frozen features without retraining. Test-time selector boosts Pi0.5 from 26.7% to 44.3% success rate."
+    },
+    {
+      "id": "paper_2605.30383",
+      "type": "paper",
+      "title": "Structured interactions improve distributed coordination beyond model scaling in a real-world multi-robot system",
+      "authors": "Junping Wang, Zhizhong Zhang, Yongqiang Tang, Geng Zheng, Jiaming Zhang, Shiji Song, Yanmei Li, Yushan Ma",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.30383",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Scaling individual robot capabilities is common but costly. Here we investigate a system-level design question in real-world multi-robot coordination: given matched hardware budgets, does restructuring communication among robots yield larger gains than increasing onboard model size? Using a representative transport-and-mapping task with 10 physical robots (5 runs per condition, 60 runs total), we find that switching from fully connected to modular hierarchical interactions improves normalised performance by 47 points (0--100), whereas doubling neural network hidden size yields at most 9 points. Nested mixed-effects model comparisons show a substantially larger improvement in model fit for topology than for scal"
+    },
+    {
+      "id": "paper_2605.30484",
+      "type": "paper",
+      "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+      "authors": "Zeyuan He, Bowen Yang, Zhirui Fang, Keru Zhou, Lei Jiang, Jingjing Qian, Fan Mo, Junchi Yan, Philip Torr, Xiu Li, Li Jiang, Jialin Yu",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.30484",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Vision-Language-Action (VLA) models have shown promise for robotic manipulation, yet most existing policies operate reactively by directly regressing actions from current observations, without explicitly modeling future dynamics. This limits their ability to generalize under out-of-distribution perturbations. To address this issue, we propose ELAN4D, an embodiment-centric, 4D-aware training framework that enhances VLA policies with future robot keypoint tracks as predictive spatio-temporal supervision. Using only forward kinematics from proprioceptive states, we derive 3D displacement tracks of robot keypoints, such as joints and the end-effector, with negligible preprocess cost. These tracks provide metric and"
+    },
+    {
+      "id": "paper_2605.30695",
+      "type": "paper",
+      "title": "Primitive Subspaces Mediate Few-Shot Transfer in VLAs",
+      "authors": "Anya Singh, Cabrel Happi, Jai Relan, Varun Nair, Vidyut Baradwaj",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.30695",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Deploying vision-language-action (VLA) policies in industrial environments requires the ability to teach new tasks at low cost, a property current VLAs lack, since each new task requires fine-tuning. We investigate whether primitive-aware training produces a transferable artifact: a learned library of sub-skills that can be composed at inference time, conditioned on a small number of demonstrations, to perform tasks the policy was never trained on. We train two VLA architectures with different inductive biases, OpenVLA and $\\pi_{0.5}$, on the REASSEMBLE contact-rich assembly dataset under matched LoRA fine-tuning recipes and locked hyperparameters, varying training between flat trajectories and primitive-segmen"
+    },
+    {
+      "id": "paper_2605.30671",
+      "type": "paper",
+      "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+      "authors": "Varun Nair, Vidyut Baradwaj, Jiahang He, Anya Singh, Jai Relan, Cabrel Happi",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.30671",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Recovering ego-camera orientation from manipulation video is a prerequisite for disentangling hand motion from camera motion, a key step in imitation learning from egocentric demonstrations. The obvious approach, inferring orientation from scene geometry, fails when hands occlude the frame: VGGT, a 1B-parameter scene reconstruction model, scores worse than a constant predictor on the TACO benchmark. We identify an alternative visual concept that is present precisely when scene geometry is absent: kinematic coupling dynamics, the structured physical relationship between wrist motion and camera orientation imposed by the arm-shoulder-head chain. We find that this concept is compact (4D inter-wrist features outper"
+    },
+    {
+      "id": "paper_2605.30795",
+      "type": "paper",
+      "title": "Feat2Go: Visual Feature-Grounded Value Estimation for Embodied Reinforcement Learning",
+      "authors": "Junyang Shu, Zhiwei Lin, Bingqing Wei, Yongtao Wang",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.30795",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Reinforcement learning is a promising approach for improving the capabilities of vision-language-action (VLA) models while avoiding the heavy data requirements of imitation learning. However, its effectiveness for VLA models is often constrained by sparse supervision and the difficulty of designing informative reward signals for long-horizon manipulation. In this work, we present Feat2Go, a fine-grained value estimation framework for embodied reinforcement learning. Specifically, Feat2Go first derives a continuous progress target from a pretrained visual world model by measuring patch-level similarity to subgoal states and partitioning episodes into semantic stages with trend-based clustering. We then train an "
+    },
+    {
+      "id": "paper_2605.30834",
+      "type": "paper",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "authors": "Seongheon Park, Wendi Li, Changdae Oh, Samuel Yeh, Zsolt Kira, Michael Hagenow, Sharon Li",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.30834",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Vision-Language-Action (VLA) models enable robots to follow natural language instructions and generalize across diverse tasks, but they remain vulnerable to execution failures that compromise reliability in real-world deployment. Detecting such failures during execution is therefore critical for the robust deployment of embodied systems. Existing failure detection methods either rely on expensive action resampling or external models, while alternatives propagate trajectory-level labels uniformly across every timestep, obscuring localized failure signals. In this paper, we propose \\textbf{Hide-and-Seek}, a framework that formulates VLA failure detection as a coarsely supervised learning problem. By combining int"
+    },
+    {
+      "id": "paper_2605.30957",
+      "type": "paper",
+      "title": "RDGen: Demonstration Generation for High-Quality Robot Learning via Reinforcement Learning",
+      "authors": "Zijian Zhu, Menglin Zou, Zhuang Li, Yaojie Tu, Xinhai Sun",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.30957",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Vision-Language-Action (VLA) models have emerged as a promising paradigm for general-purpose robot control. However, their performance remains fundamentally constrained by the availability of high-quality robot trajectory data. In current robot learning practice, such data are primarily collected through human teleoperation, which is labor-intensive, costly, and difficult to scale. In this paper, we propose RDGen, a sim-to-real reinforcement learning framework for generating high-quality robot demonstrations. Rather than employing reinforcement learning solely as the final control policy, RDGen leverages trained RL policies as a structured trajectory generator. The system consists of a VLM-based task parser tha"
+    },
+    {
+      "id": "paper_2605.31110",
+      "type": "paper",
+      "title": "Building Generalization Into Behavior Generation Via Adaptive Compositions of Regularities",
+      "authors": "Aravind Battaje, Malte Bernhard, Vito Mengers, Oliver Brock",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "arxiv_id": "2605.31110",
+      "tre_verdict": "DEEP_READ",
+      "added_date": "2026-06-02",
+      "discovery_source": "venue-first browser searches + arXiv cs.RO/new supplement",
+      "abstract_summary": "Generalization in robotics requires prior knowledge about how the world is structured, yet this structure changes from one situation to the next. This paper investigates the proposition that generalization arises from adaptively composing regularities -- predictable relationships within the robot-environment system -- into situation-appropriate structures for behavior generation. We examine this proposition by analyzing the mechanism in AICON (Active InterCONnect), a framework representing regularities as interacting processes in a differentiable network, where sensory feedback realizes composition and gradient descent generates behavior. To isolate adaptive composition as the key mechanism, we study a simple s"
+    }
+  ],
+  "methods": [
+    {
+      "id": "method_linear_probe_outcome",
+      "type": "method",
+      "name": "Linear Probe for Outcome/Success Signal",
+      "paper_ref": "paper_2605.28527"
+    },
+    {
+      "id": "method_test_time_selector",
+      "type": "method",
+      "name": "Test-Time Action Prefix Selector",
+      "paper_ref": "paper_2605.28527"
+    },
+    {
+      "id": "method_modular_hierarchical_interaction_topology",
+      "type": "method",
+      "name": "Modular Hierarchical Interaction Topology",
+      "paper_ref": "paper_2605.30383"
+    },
+    {
+      "id": "method_elan4d",
+      "type": "method",
+      "name": "ELAN4D",
+      "paper_ref": "paper_2605.30484"
+    },
+    {
+      "id": "method_embodiment_centric_4d_track_supervision",
+      "type": "method",
+      "name": "Embodiment-Centric 4D Track Supervision",
+      "paper_ref": "paper_2605.30484"
+    },
+    {
+      "id": "method_primitive_aware_vla_training",
+      "type": "method",
+      "name": "Primitive-Aware VLA Training",
+      "paper_ref": "paper_2605.30695"
+    },
+    {
+      "id": "method_primitive_decodable_hidden_subspace",
+      "type": "method",
+      "name": "Primitive-Decodable Hidden Subspace",
+      "paper_ref": "paper_2605.30695"
+    },
+    {
+      "id": "method_wristcompass",
+      "type": "method",
+      "name": "WristCompass",
+      "paper_ref": "paper_2605.30671"
+    },
+    {
+      "id": "method_kinematic_coupling_dynamics",
+      "type": "method",
+      "name": "Kinematic Coupling Dynamics",
+      "paper_ref": "paper_2605.30671"
+    },
+    {
+      "id": "method_feat2go",
+      "type": "method",
+      "name": "Feat2Go",
+      "paper_ref": "paper_2605.30795"
+    },
+    {
+      "id": "method_semantic_stage_progress_reshaping",
+      "type": "method",
+      "name": "Semantic Stage Progress Reshaping",
+      "paper_ref": "paper_2605.30795"
+    },
+    {
+      "id": "method_hide_and_seek",
+      "type": "method",
+      "name": "Hide-and-Seek",
+      "paper_ref": "paper_2605.30834"
+    },
+    {
+      "id": "method_inter_intra_trajectory_contrastive_failure_localization",
+      "type": "method",
+      "name": "Inter/Intra-Trajectory Contrastive Failure Localization",
+      "paper_ref": "paper_2605.30834"
+    },
+    {
+      "id": "method_rdgen",
+      "type": "method",
+      "name": "RDGen",
+      "paper_ref": "paper_2605.30957"
+    },
+    {
+      "id": "method_rl_rollouts_as_structured_demonstrations",
+      "type": "method",
+      "name": "RL Rollouts as Structured Demonstrations",
+      "paper_ref": "paper_2605.30957"
+    },
+    {
+      "id": "method_aicon",
+      "type": "method",
+      "name": "AICON",
+      "paper_ref": "paper_2605.31110"
+    },
+    {
+      "id": "method_adaptive_composition_of_regularities",
+      "type": "method",
+      "name": "Adaptive Composition of Regularities",
+      "paper_ref": "paper_2605.31110"
+    }
+  ],
+  "problems": [
+    {
+      "id": "problem_compute_bounded_vla",
+      "type": "problem",
+      "name": "Compute-Bounded VLA Learning",
+      "paper_ref": "paper_2605.28527"
+    },
+    {
+      "id": "problem_info_extraction_from_trajectories",
+      "type": "problem",
+      "name": "Information Extraction from Trajectories",
+      "paper_ref": "paper_2605.28527"
+    },
+    {
+      "id": "problem_ood_generalization",
+      "type": "problem",
+      "name": "OOD Generalization in Robot Policies",
+      "paper_ref": "paper_2605.28527"
+    },
+    {
+      "id": "problem_compute_bounded_learning",
+      "type": "problem",
+      "name": "compute-bounded learning"
+    },
+    {
+      "id": "problem_structure_vs_scaling",
+      "type": "problem",
+      "name": "structure vs scaling"
+    },
+    {
+      "id": "problem_task_relevant_supervision",
+      "type": "problem",
+      "name": "task-relevant supervision"
+    },
+    {
+      "id": "problem_sample_efficiency",
+      "type": "problem",
+      "name": "sample efficiency"
+    },
+    {
+      "id": "problem_reusable_structure",
+      "type": "problem",
+      "name": "reusable structure"
+    },
+    {
+      "id": "problem_learnable_physical_structure",
+      "type": "problem",
+      "name": "learnable physical structure"
+    },
+    {
+      "id": "problem_cross_dataset_transfer",
+      "type": "problem",
+      "name": "cross-dataset transfer"
+    },
+    {
+      "id": "problem_task_relevant_progress_estimation",
+      "type": "problem",
+      "name": "task-relevant progress estimation"
+    },
+    {
+      "id": "problem_trajectory_level_signal_localization",
+      "type": "problem",
+      "name": "trajectory-level signal localization"
+    },
+    {
+      "id": "problem_failure_prediction",
+      "type": "problem",
+      "name": "failure prediction"
+    },
+    {
+      "id": "problem_demonstration_quality",
+      "type": "problem",
+      "name": "demonstration quality"
+    },
+    {
+      "id": "problem_data_efficiency",
+      "type": "problem",
+      "name": "data efficiency"
+    },
+    {
+      "id": "problem_composable_regularities",
+      "type": "problem",
+      "name": "composable regularities"
+    }
+  ],
+  "edges": [
+    {
+      "from": "paper_2605.28527",
+      "to": "method_linear_probe_outcome",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.28527",
+      "to": "method_test_time_selector",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.28527",
+      "to": "problem_compute_bounded_vla",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.28527",
+      "to": "problem_info_extraction_from_trajectories",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.28527",
+      "to": "problem_ood_generalization",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30383",
+      "to": "method_modular_hierarchical_interaction_topology",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30383",
+      "to": "problem_compute_bounded_learning",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30383",
+      "to": "problem_structure_vs_scaling",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30484",
+      "to": "method_elan4d",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30484",
+      "to": "method_embodiment_centric_4d_track_supervision",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30484",
+      "to": "problem_ood_generalization",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30484",
+      "to": "problem_task_relevant_supervision",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30695",
+      "to": "method_primitive_aware_vla_training",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30695",
+      "to": "method_primitive_decodable_hidden_subspace",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30695",
+      "to": "problem_sample_efficiency",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30695",
+      "to": "problem_reusable_structure",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30671",
+      "to": "method_wristcompass",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30671",
+      "to": "method_kinematic_coupling_dynamics",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30671",
+      "to": "problem_learnable_physical_structure",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30671",
+      "to": "problem_cross_dataset_transfer",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30795",
+      "to": "method_feat2go",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30795",
+      "to": "method_semantic_stage_progress_reshaping",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30795",
+      "to": "problem_ood_generalization",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30795",
+      "to": "problem_task_relevant_progress_estimation",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30834",
+      "to": "method_hide_and_seek",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30834",
+      "to": "method_inter_intra_trajectory_contrastive_failure_localization",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30834",
+      "to": "problem_trajectory_level_signal_localization",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30834",
+      "to": "problem_failure_prediction",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30957",
+      "to": "method_rdgen",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30957",
+      "to": "method_rl_rollouts_as_structured_demonstrations",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.30957",
+      "to": "problem_demonstration_quality",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.30957",
+      "to": "problem_data_efficiency",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.31110",
+      "to": "method_aicon",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.31110",
+      "to": "method_adaptive_composition_of_regularities",
+      "relation": "proposes"
+    },
+    {
+      "from": "paper_2605.31110",
+      "to": "problem_ood_generalization",
+      "relation": "addresses"
+    },
+    {
+      "from": "paper_2605.31110",
+      "to": "problem_composable_regularities",
+      "relation": "addresses"
+    }
+  ],
+  "tre_connections": [
+    {
+      "paper_id": "paper_2605.28527",
+      "tre_relevance": "HIGH",
+      "connection": "Both ask what task-relevant information a model extracts from trajectories. D03 shows linear probes on frozen VLA features reliably predict success — frozen representations serve as a TRE proxy for task-relevant information. This is the first empirical evidence directly linking VLA representation structure to success outcome signals, validating the core hypothesis of TRE."
+    },
+    {
+      "paper_id": "paper_2605.30383",
+      "tre_relevance": "HIGH",
+      "connection": "Matches TRE framing unusually well: under matched hardware budgets, modular interaction structure improves physical multi-robot performance far more than doubling hidden size. Not a trajectory TRE proxy, but direct empirical evidence that reusable structure can dominate raw model scale."
+    },
+    {
+      "paper_id": "paper_2605.30484",
+      "tre_relevance": "HIGH",
+      "connection": "Compact embodiment-centric 4D supervision derived at negligible preprocess cost improves VLA OOD robustness. Strong design analogue for a task-relevant, compute-cheap structural training signal."
+    },
+    {
+      "paper_id": "paper_2605.30695",
+      "tre_relevance": "HIGH",
+      "connection": "Primitive segmentation creates a causally necessary transferable hidden subspace and a 3x few-shot efficiency gap under matched training recipes. This is direct evidence that reusable task structure, not demonstration count alone, predicts transfer."
+    },
+    {
+      "paper_id": "paper_2605.30671",
+      "tre_relevance": "HIGH",
+      "connection": "A compact 4D kinematic-coupling signal beats far larger scene representations and transfers zero-shot across datasets. Valuable example of an efficiently learnable, physically grounded TRE-like feature."
+    },
+    {
+      "paper_id": "paper_2605.30795",
+      "tre_relevance": "HIGH",
+      "connection": "Extracts semantic stages and continuous progress targets from visual features, then uses structural progress to improve OOD VLA RL. Close to task-relevant signal extraction and TRE-proxy construction."
+    },
+    {
+      "paper_id": "paper_2605.30834",
+      "tre_relevance": "HIGH",
+      "connection": "Derives temporally localized failure signals from trajectory-level labels without step annotation. Directly useful for designing trajectory-level TRE estimators and testing whether local structural signals explain failure."
+    },
+    {
+      "paper_id": "paper_2605.30957",
+      "tre_relevance": "HIGH",
+      "connection": "Compares RL-generated and human teleoperation demonstrations as supervisory signals; smoother RL rollouts yield better downstream VLA performance. A concrete test case for TRE: equal-ish data volume, different learnable structure quality."
+    },
+    {
+      "paper_id": "paper_2605.31110",
+      "tre_relevance": "HIGH",
+      "connection": "Generalization emerges from adaptive composition of predictable regularities; ablations modulate which structures matter by informativeness. Conceptually close to the reusable-structure core of TRE, though demonstrated in simple simulation."
+    }
+  ]
+}

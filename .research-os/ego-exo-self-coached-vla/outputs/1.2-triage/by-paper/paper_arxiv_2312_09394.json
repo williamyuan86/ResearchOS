@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "paper_id": "paper_arxiv_2312_09394",
+  "title": "HiER: Highlight Experience Replay for Boosting Off-Policy Reinforcement Learning Agents",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "one_line_reason": "Experience-replay mechanism is relevant to Language-HER, but it lacks language/critique grounding and appears to be generic off-policy RL rather than VLA/robot-specific.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 0,
+    "total": 2
+  },
+  "method_snapshot": {
+    "core_problem": "Sparse rewards and continuous robot state/action spaces make off-policy RL sample-inefficient.",
+    "problem_solved": "Prioritize or highlight replay samples that are more useful for learning.",
+    "importance": "Useful as a replay-design baseline when deciding how to weight critique-conditioned hindsight samples.",
+    "method_overview": "HiER appears to modify experience replay by identifying highlighted experiences that can better guide off-policy learning under sparse rewards. For our project, it is a design reference for replay prioritization, not a direct language-conditioned correction method. It can inform whether critique-labeled failure/success segments should be replayed with differential weights.",
+    "key_components": [
+      {
+        "name": "highlight selection",
+        "function": "identifies high-value transitions",
+        "coordination": "changes replay buffer sampling"
+      },
+      {
+        "name": "off-policy replay",
+        "function": "reuses stored transitions for sparse-reward learning",
+        "coordination": "feeds the RL update"
+      },
+      {
+        "name": "sparse reward handling",
+        "function": "improves learning signal density",
+        "coordination": "partially substitutes for dense reward engineering"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Likely standard off-policy RL objective with altered replay distribution; exact formulas require PDF."
+    },
+    "innovations": {
+      "method": "Replay prioritization/highlighting.",
+      "theory": "Unknown.",
+      "system": "Generic RL agent training.",
+      "experiment": "Need verify robot benchmarks and baselines."
+    },
+    "core_difference_vs_sota": "Focuses on which experiences to replay, not on relabeling goals or adding natural-language critique.",
+    "experiment_takeaway": "Metadata says robotics is challenging under sparse rewards, but project-specific robot evidence unclear.",
+    "limitations_and_future_work": "Does not solve critique generation, cross-view grounding, or VLA action correction.",
+    "one_line_summary": "A generic replay-prioritization paper worth skimming for buffer weighting ideas."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

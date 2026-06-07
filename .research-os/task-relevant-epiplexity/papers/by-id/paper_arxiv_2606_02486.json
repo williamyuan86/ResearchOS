@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_02486",
+  "title": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation",
+  "authors": "Shahram Najam Syed, Arthur Jakobsson, Haoran Hao, Jeffrey Ichnowski",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.02486",
+  "abstract": "AHEAD adds a 4.9M-parameter latent world model to frozen 7B OpenVLA; predicts future patch tokens with velocity/acceleration and task saliency for dynamic manipulation, improving success across simulation and real xArm tasks.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Strong low-compute structural adapter: small task-salient predictive module dramatically improves frozen VLA under dynamic/OOD timing stress.",
+  "added_date": "2026-06-03"
+}

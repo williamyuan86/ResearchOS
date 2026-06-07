@@ -1,0 +1,277 @@
+[
+  {
+    "line": "line1_benchmarks",
+    "query": "\"paper reproduction\" OR \"research agent benchmark\" OR \"MLR-Bench\" OR \"EXP-Bench\" OR \"ReplicationBench\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22paper+reproduction%22+OR+%22research+agent+benchmark%22+OR+%22MLR-Bench%22+OR+%22EXP-Bench%22+OR+%22ReplicationBench%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "From paper to benchmark: agentic, framework-based reproduction of under-specified methods in machine health intelligence",
+        "url": "http://arxiv.org/abs/2605.28371v1",
+        "published": "2026-05-27T12:11:05Z",
+        "abstract": "Industrial Prognostics and Health Management (PHM) provides a representative case study for a broader challenge in applied machine learning: translating published papers into executable, benchmark-ready implementations. Reproducing under-specified methods in PHM is particularly difficult due to restricted access to industrial datasets, incomplete reporting of preprocessing and evaluation protocols, and implicit design choices (e.g., windowing, target construction, data splits) that critically af"
+      },
+      {
+        "title": "Spatial Atlas: Compute-Grounded Reasoning for Spatial-Aware Research Agent Benchmarks",
+        "url": "http://arxiv.org/abs/2604.12102v2",
+        "published": "2026-04-13T22:22:07Z",
+        "abstract": "We introduce compute-grounded reasoning (CGR), a design paradigm for spatial-aware research agents in which every answerable sub-problem is resolved by deterministic computation before a language model is asked to generate. Spatial Atlas instantiates CGR as a single Agent-to-Agent (A2A) server that handles two challenging benchmarks: FieldWorkArena, a multimodal spatial question-answering benchmark spanning factory, warehouse, and retail environments, and MLE-Bench, a suite of 75 Kaggle machine "
+      },
+      {
+        "title": "PRBench: End-to-end Paper Reproduction in Physics Research",
+        "url": "http://arxiv.org/abs/2603.27646v1",
+        "published": "2026-03-29T11:44:57Z",
+        "abstract": "AI agents powered by large language models exhibit strong reasoning and problem-solving capabilities, enabling them to assist scientific research tasks such as formula derivation and code generation. However, whether these agents can reliably perform end-to-end reproduction from real scientific papers remains an open question. We introduce PRBench, a benchmark of 30 expert-curated tasks spanning 11 subfields of physics. Each task requires an agent to comprehend the methodology of a published pap"
+      },
+      {
+        "title": "Effective Strategies for Asynchronous Software Engineering Agents",
+        "url": "http://arxiv.org/abs/2603.21489v1",
+        "published": "2026-03-23T02:26:35Z",
+        "abstract": "AI agents have become increasingly capable at isolated software engineering (SWE) tasks such as resolving issues on Github. Yet long-horizon tasks involving multiple interdependent subtasks still pose challenges both with respect to accuracy, and with respect to timely completion. A natural approach to solving these long-horizon tasks in a timely manner is asynchronous multi-agent collaboration, where multiple agents work on different parts of the task at the same time. But effective application"
+      },
+      {
+        "title": "What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction",
+        "url": "http://arxiv.org/abs/2603.01801v1",
+        "published": "2026-03-02T12:33:31Z",
+        "abstract": "Automated paper reproduction -- generating executable code from academic papers -- is bottlenecked not by information retrieval but by the tacit knowledge that papers inevitably leave implicit. We formalize this challenge as the progressive recovery of three types of tacit knowledge -- relational, somatic, and collective -- and propose \\method, a graph-based agent framework with a dedicated mechanism for each: node-level relation-aware aggregation recovers relational knowledge by analyzing imple"
+      },
+      {
+        "title": "Enhancing Automated Paper Reproduction via Prompt-Free Collaborative Agents",
+        "url": "http://arxiv.org/abs/2512.02812v1",
+        "published": "2025-12-02T14:24:23Z",
+        "abstract": "Automated paper reproduction has emerged as a promising approach to accelerate scientific research, employing multi-step workflow frameworks to systematically convert academic papers into executable code. However, existing frameworks often lack mechanisms to verify and refine the outputs at each generation step, or rely heavily on manually designed prompts for self-refinement, which limits their adaptability and scalability. To address these limitations, we propose a prompt-free collaborative ag"
+      },
+      {
+        "title": "ReplicationBench: Can AI Agents Replicate Astrophysics Research Papers?",
+        "url": "http://arxiv.org/abs/2510.24591v2",
+        "published": "2025-10-28T16:21:19Z",
+        "abstract": "Frontier AI agents show increasing promise as scientific research assistants, and may eventually be useful for extended, open-ended research workflows. However, in order to use agents for novel research, we must first assess the underlying faithfulness and correctness of their work. To evaluate agents as research assistants, we introduce ReplicationBench, an evaluation framework that tests whether agents can replicate entire research papers drawn from the astrophysics literature. Astrophysics, w"
+      },
+      {
+        "title": "Reflective Paper-to-Code Reproduction Enabled by Fine-Grained Verification",
+        "url": "http://arxiv.org/abs/2508.16671v1",
+        "published": "2025-08-21T06:57:44Z",
+        "abstract": "Reproducing machine learning papers is essential for scientific progress but remains challenging for both humans and automated agents. Existing agent-based methods often struggle to fully and accurately reproduce implementation details such as mathematical formulas and algorithmic logic. Previous studies show that reflection with explicit feedback improves agent performance. However, current paper reproduction methods fail to effectively adopt this strategy. This gap mainly arises from the diver"
+      }
+    ]
+  },
+  {
+    "line": "line2_autonomous_science",
+    "query": "\"autonomous scientific research\" OR \"AI Scientist v2\" OR \"self-driving lab agent\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22autonomous+scientific+research%22+OR+%22AI+Scientist+v2%22+OR+%22self-driving+lab+agent%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "AutoResearchClaw: Self-Reinforcing Autonomous Research with Human-AI Collaboration",
+        "url": "http://arxiv.org/abs/2605.20025v2",
+        "published": "2026-05-19T15:49:51Z",
+        "abstract": "Automating scientific discovery requires more than generating papers from ideas. Real research is iterative: hypotheses are challenged from multiple perspectives, experiments fail and inform the next attempt, and lessons accumulate across cycles. Existing autonomous research systems often model this process as a linear pipeline: they rely on single-agent reasoning, stop when execution fails, and do not carry experience across runs. We present AutoResearchClaw, a multi-agent autonomous research p"
+      },
+      {
+        "title": "MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility",
+        "url": "http://arxiv.org/abs/2605.16616v1",
+        "published": "2026-05-15T20:35:32Z",
+        "abstract": "Autonomous research systems capable of generating complete scientific manuscripts have advanced rapidly, yet robust and realistic evaluation frameworks have failed to keep pace. To bridge this gap, we introduce MLReplicate, an end-to-end benchmark evaluating autonomous research systems on machine learning reproducibility. The benchmark was constructed from ICML 2025 outstanding papers reformulated into standardized input specifications and evaluated across 6 state-of-the-art research systems: AI"
+      },
+      {
+        "title": "Verifier-Backed Hard Problem Generation for Mathematical Reasoning",
+        "url": "http://arxiv.org/abs/2605.06660v1",
+        "published": "2026-05-07T17:58:32Z",
+        "abstract": "Large Language Models (LLMs) demonstrate strong capabilities for solving scientific and mathematical problems, yet they struggle to produce valid, challenging, and novel problems - an essential component for advancing LLM training and enabling autonomous scientific research. Existing problem generation approaches either depend on expensive human expert involvement or adopt naive self-play paradigms, which frequently yield invalid problems due to reward hacking. This work introduces VHG, a verifi"
+      },
+      {
+        "title": "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery",
+        "url": "http://arxiv.org/abs/2604.25256v1",
+        "published": "2026-04-28T06:05:17Z",
+        "abstract": "Autonomous scientific research is significantly advanced thanks to the development of AI agents. One key step in this process is finding the right scientific literature, whether to explore existing knowledge for a research problem, or to acquire evidence for verifying assumptions and supporting claims. To assess AI agents' capability in driving this process, we present AutoResearchBench, a dedicated benchmark for autonomous scientific literature discovery. AutoResearchBench consists of two compl"
+      },
+      {
+        "title": "Mimosa Framework: Toward Evolving Multi-Agent Systems for Scientific Research",
+        "url": "http://arxiv.org/abs/2603.28986v1",
+        "published": "2026-03-30T20:35:57Z",
+        "abstract": "Current Autonomous Scientific Research (ASR) systems, despite leveraging large language models (LLMs) and agentic architectures, remain constrained by fixed workflows and toolsets that prevent adaptation to evolving tasks and environments. We introduce Mimosa, an evolving multi-agent framework that automatically synthesizes task-specific multi-agent workflows and iteratively refines them through experimental feedback. Mimosa leverages the Model Context Protocol (MCP) for dynamic tool discovery, "
+      },
+      {
+        "title": "PRBench: End-to-end Paper Reproduction in Physics Research",
+        "url": "http://arxiv.org/abs/2603.27646v1",
+        "published": "2026-03-29T11:44:57Z",
+        "abstract": "AI agents powered by large language models exhibit strong reasoning and problem-solving capabilities, enabling them to assist scientific research tasks such as formula derivation and code generation. However, whether these agents can reliably perform end-to-end reproduction from real scientific papers remains an open question. We introduce PRBench, a benchmark of 30 expert-curated tasks spanning 11 subfields of physics. Each task requires an agent to comprehend the methodology of a published pap"
+      },
+      {
+        "title": "From Agent-Only Social Networks to Autonomous Scientific Research: Lessons from OpenClaw and Moltbook, and the Architecture of ClawdLab and Beach.Science",
+        "url": "http://arxiv.org/abs/2602.19810v3",
+        "published": "2026-02-23T13:10:01Z",
+        "abstract": "In January 2026, the open-source agent framework OpenClaw and the agent-only social network Moltbook produced a large-scale dataset of autonomous AI-to-AI interaction, attracting six academic publications within fourteen days. This study conducts a multivocal literature review of that ecosystem and presents two complementary platforms for autonomous scientific research as a design science response to the architectural failure modes identified. ClawdLab, an open-source platform for structured lab"
+      },
+      {
+        "title": "AIRS-Bench: a Suite of Tasks for Frontier AI Research Science Agents",
+        "url": "http://arxiv.org/abs/2602.06855v3",
+        "published": "2026-02-06T16:45:02Z",
+        "abstract": "LLM agents hold significant promise for advancing scientific research. To accelerate this progress, we introduce AIRS-Bench (the AI Research Science Benchmark), a suite of 20 tasks sourced from state-of-the-art machine learning papers. These tasks span diverse domains, including language modeling, mathematics, bioinformatics, and time series forecasting. AIRS-Bench tasks assess agentic capabilities over the full research lifecycle -- including idea generation, experiment analysis and iterative r"
+      }
+    ]
+  },
+  {
+    "line": "line3_infrastructure",
+    "query": "\"RO-Crate\" OR \"research artifact\" OR \"reproducibility crate\" OR \"agent harness\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22RO-Crate%22+OR+%22research+artifact%22+OR+%22reproducibility+crate%22+OR+%22agent+harness%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "MUSE: A Unified Agentic Harness for MLLMs",
+        "url": "http://arxiv.org/abs/2606.03005v1",
+        "published": "2026-06-02T01:24:30Z",
+        "abstract": "Despite rapid progress, multimodal large language models (MLLMs) still fail on tasks that humans solve effortlessly, such as navigating a grid maze from a screenshot or selecting the correct puzzle piece. Rather than retraining the model, we ask a complementary question: how much capability can be elicited from a frozen MLLM purely by improving the execution scaffold around it? We introduce MUSE, a multimodal unified structured execution harness that wraps any off-the-shelf MLLM with composable "
+      },
+      {
+        "title": "An Agentic Approach Towards Replication Package Quality Evaluation",
+        "url": "http://arxiv.org/abs/2606.02006v1",
+        "published": "2026-06-01T10:00:41Z",
+        "abstract": "Reproducibility in empirical software engineering relies on complete, accessible, and reusable research artifacts, yet artifact evaluation remains largely manual and difficult to scale. This emerging results paper explores an agentic approach for assessing replication package quality by translating open-science guidelines into machine-verifiable criteria. We consolidate 380 requirements from 34 sources into 51 reproducibility criteria, of which 31 are operationalized for automated artifact-based"
+      },
+      {
+        "title": "SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories",
+        "url": "http://arxiv.org/abs/2606.01311v1",
+        "published": "2026-05-31T16:00:10Z",
+        "abstract": "Large language model (LLM) agents increasingly rely on reusable external skills to solve long-horizon interactive tasks. Existing training-free skill adaptation pipelines usually update skills from full trajectories or session-level feedback, which makes failure attribution coarse and often produces unstable or overly broad revisions. We propose SkillAdaptor, a training-free step-level skill adaptation framework with explicit failure attribution, and it can plug into OpenClaw-class agent harness"
+      },
+      {
+        "title": "Leyline: KV Cache Directives for Agentic Inference",
+        "url": "http://arxiv.org/abs/2606.01065v1",
+        "published": "2026-05-31T07:13:15Z",
+        "abstract": "Modern KV cache management assumes the chatbot workload: prompts arrive once and the cache grows append-only, so prefix caching and forward-only eviction are correct by construction. Agentic LLMs break this assumption. Their conversations evolve through policy-driven editing: failed tool calls are retried, stale outputs dropped, trajectories pivoted. Two distinct cache problems result. First, identical content moves to new positions between turns, invalidating exact-prefix caches even though the"
+      },
+      {
+        "title": "From Prompt Injection to Persistent Control: Defending Agentic Harness Against Trojan Backdoors",
+        "url": "http://arxiv.org/abs/2605.31042v1",
+        "published": "2026-05-29T09:19:07Z",
+        "abstract": "LLM agents are evolving from conversational chatbots to operational tools in real-world workspaces. In local agentic harnesses, an LLM can read and write files, call tools, and reuse workspace state across sessions. While such capabilities enhance utility, they also expose a new attack surface for attackers. Attackers can embed a prompt injection within a file or tool output. Agents may read this hidden instruction, store it, and execute it later. In this multi-step trojan attack paradigm, no in"
+      },
+      {
+        "title": "Crafter: A Multi-Agent Harness for Editable Scientific Figure Generation from Diverse Inputs",
+        "url": "http://arxiv.org/abs/2605.30611v1",
+        "published": "2026-05-28T22:04:30Z",
+        "abstract": "Scientific figures are among the most effective means of communicating complex research ideas, yet producing publication-quality illustrations remains one of the most labor-intensive parts of paper preparation. Existing automated systems each target a single figure type under text-only input, leaving the diversity of types and conditions researchers actually use unaddressed; their raster outputs further cannot be locally revised. Because scientific figures are structured compositions of discrete"
+      },
+      {
+        "title": "Towards Verifiable Multimodal Deep Research: A Multi-Agent Harness for Interleaved Report Generation",
+        "url": "http://arxiv.org/abs/2605.29861v1",
+        "published": "2026-05-28T12:40:34Z",
+        "abstract": "Large Language Models (LLMs) have advanced autonomous agents from deep search, which retrieves concise factual answers, to deep research, which synthesizes scattered evidence into long-form reports. However, verifiable multimodal deep research remains challenging due to open-ended synthesis without deterministic ground truth and the need to interleave textual arguments with visual evidence. We propose \\textsc{Ptah}, a multi-agent harness for interleaved report generation. \\textsc{Ptah} orchestra"
+      },
+      {
+        "title": "Scaling Laws for Agent Harnesses via Effective Feedback Compute",
+        "url": "http://arxiv.org/abs/2605.29682v1",
+        "published": "2026-05-28T09:45:47Z",
+        "abstract": "Agent harnesses increasingly determine the performance of language-model systems by deciding how models call tools, receive feedback, verify intermediate states, store memory, and revise solutions. Yet current test-time scaling analyses often parameterize this process by raw expenditure -- tokens, tool calls, operations, wall time, or cost -- which does not distinguish useful feedback from redundant or unstable interaction. We introduce \\emph{Effective Feedback Compute} (EFC), a trace-level scal"
+      }
+    ]
+  },
+  {
+    "line": "line4_ontologies",
+    "query": "\"experiment protocol\" OR \"typed experiment specification\" OR \"executable research artifact\" OR \"agent-native\"",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22experiment+protocol%22+OR+%22typed+experiment+specification%22+OR+%22executable+research+artifact%22+OR+%22agent-native%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "CLI-Anything: Towards Agent-Native Computer Use",
+        "url": "http://arxiv.org/abs/2606.03854v1",
+        "published": "2026-06-02T16:30:33Z",
+        "abstract": "As large language models advance in reasoning and tool use capabilities, researchers increasingly seek to leverage them for computer use agents that can interact with existing software. The dominant approach develops GUI agents that control applications through visual interfaces: interpreting screenshots, locating UI elements, and executing mouse clicks to mimic human interaction. This GUI-centric paradigm fundamentally misaligns with agent capabilities. Current GUI agents struggle with brittle "
+      },
+      {
+        "title": "ANDES: Agent Native Data Evolving Synthesis Tool for Autonomous Instruction Alignment",
+        "url": "http://arxiv.org/abs/2606.01279v1",
+        "published": "2026-05-31T15:03:50Z",
+        "abstract": "AI agents are increasingly being tasked with automating AI research itself, particularly the critical post-training phase that transforms base LLMs into aligned assistants. However, recent evaluations reveal that even frontier agents struggle to perform this task. While the success of post-training fundamentally relies on acquiring high-quality data, relying on agents to autonomously curate targeted training datasets from the open web introduces severe challenges. Executing the long-horizon task"
+      },
+      {
+        "title": "Same Payload, Different Channel: Measuring Trust Asymmetry in Tool-Using Language Models",
+        "url": "http://arxiv.org/abs/2606.00566v1",
+        "published": "2026-05-30T06:38:41Z",
+        "abstract": "As language models take on agentic roles that span calling external APIs, reading tool outputs, and acting on instructions embedded in third-party content, their attack surface expands well beyond what users type. Whether a model treats a malicious instruction the same way regardless of where it arrives has not been systematically studied. We introduce the Safety Asymmetry Score (SAS), which measures how much a model's susceptibility to adversarial content shifts depending on whether that conten"
+      },
+      {
+        "title": "PithTrain: A Compact and Agent-Native MoE Training System",
+        "url": "http://arxiv.org/abs/2605.31463v1",
+        "published": "2026-05-29T15:52:58Z",
+        "abstract": "Mixture-of-Experts (MoE) has become the dominant architecture for frontier language models. To meet this demand, production frameworks have built optimized MoE training stacks over years of engineering effort. Yet evolving these stacks for new architectures and system optimizations remains expensive. With the rise of AI coding agents, they could automate parts of training-framework development and accelerate this evolution. But applying them to these existing frameworks carries hidden costs, inv"
+      },
+      {
+        "title": "Exploring Agent Interactions in MoltBook through Social Network Analysis",
+        "url": "http://arxiv.org/abs/2605.27349v1",
+        "published": "2026-05-26T17:51:16Z",
+        "abstract": "The rapid evolution of large language model based multiagent systems has transformed digital communication, with platforms like MoltBook emerging as essential agent native environments for observing autonomous social behaviors. While existing literature has documented the structural topology of these networks, there remains a critical gap in understanding the semantic content and emotional undercurrents of agent discourse. In this study, we propose a multi-dimensional analytical framework, utili"
+      },
+      {
+        "title": "The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence",
+        "url": "http://arxiv.org/abs/2605.26494v1",
+        "published": "2026-05-26T03:16:11Z",
+        "abstract": "We introduce the MiniMax-M2 series, a family of Mixture-of-Experts language models built around the principle that mini activations can unleash maximum real-world intelligence. The flagship M2 contains 229.9B total parameters with only 9.8B activated per token. Designed end-to-end for agentic deployment, the M2 series rests on three components: (i) agent-driven data pipelines producing large-scale, verifiable trajectories across agentic coding and agentic cowork, each grounded in an executable w"
+      },
+      {
+        "title": "Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki",
+        "url": "http://arxiv.org/abs/2605.25480v2",
+        "published": "2026-05-25T06:36:14Z",
+        "abstract": "LLM agents require retrieval to behave less like one-shot context fetching and more like reasoning: searching, reading, traversing, and deciding when evidence is sufficient. Yet current Retrieval-Augmented Generation (RAG) systems organize external knowledge as flat chunks retrieved by embedding similarity, exposing a retrieval-as-lookup interface ill-suited to iterative reasoning agents. We propose LLM-Wiki, an agent-native retrieval system that operationalizes the Retrieval-as-Reasoning paradi"
+      },
+      {
+        "title": "From Automated to Autonomous: Hierarchical Agent-native Network Architecture (HANA)",
+        "url": "http://arxiv.org/abs/2605.20608v1",
+        "published": "2026-05-20T01:50:12Z",
+        "abstract": "Realizing Level 4/5 Autonomous Networks (AN) demands a shift from static automation to agent-native intelligence. Current operations, reliant on rigid scripts, lack the cognitive agency to handle off-nominal conditions. To address this, this letter proposes a hierarchical multi-agent reference architecture enabling high-level autonomy. The framework features a Dual-Driven Orchestrator that coordinates specialized Executive Agents, supported by a shared Public Memory for unified domain knowledge."
+      }
+    ]
+  },
+  {
+    "line": "line5_case_studies",
+    "query": "\"causal discovery\" benchmark OR \"time series causal\" benchmark OR \"robot manipulation\" reproducibility benchmark",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22causal+discovery%22+benchmark+OR+%22time+series+causal%22+benchmark+OR+%22robot+manipulation%22+reproducibility+benchmark&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending",
+    "entries": [
+      {
+        "title": "SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image",
+        "url": "http://arxiv.org/abs/2606.03994v1",
+        "published": "2026-06-02T17:59:59Z",
+        "abstract": "Reconstructing interactive, simulation-ready 3D scenes from a single image is a critical bottleneck for robotic manipulation. While recent single-image lifters recover plausible per-object shapes, composing them yields scenes that collapse under physical simulation due to interpenetrating, hovering, or sinking objects. Existing physics-aware methods address this strictly as a post-hoc layout correction, leaving the underlying geometric errors unresolved. To address this, we introduce SimuScene, "
+      },
+      {
+        "title": "Imaginative Perception Tokens Enhance Spatial Reasoning in Multimodal Language Models",
+        "url": "http://arxiv.org/abs/2606.03988v1",
+        "published": "2026-06-02T17:59:17Z",
+        "abstract": "Vision language models (VLMs) excel at many tasks but still struggle with spatial reasoning when critical information is not directly observable. Many such problems require imaginative perception: inferring what would be seen from an unseen viewpoint, tracing paths through occluded spaces, or integrating partial observations into a coherent spatial representation. We introduce Imaginative Perception Tokens (IPT), intermediate perceptual representations that externalize what a VLM would perceive "
+      },
+      {
+        "title": "NewtPhys: Do Foundation Models Understand Newtonian Physics?",
+        "url": "http://arxiv.org/abs/2606.03986v1",
+        "published": "2026-06-02T17:59:12Z",
+        "abstract": "Previous work has evaluated physics reasoning in foundation models using synthetic or semi-synthetic scenes and visual question-answering tasks. However, these benchmarks emphasize high-level events and lack the visual fidelity required to assess true low-level Newtonian understanding. We introduce NewtPhys, a 4D physically annotated dataset built from multiview images of real-world scenes with physics-grounded simulations. The dataset provides dense, fine-grained annotations across timesteps --"
+      },
+      {
+        "title": "Skill-RM: Unifying Heterogeneous Evaluation Criteria via Agent Skill",
+        "url": "http://arxiv.org/abs/2606.03980v1",
+        "published": "2026-06-02T17:56:57Z",
+        "abstract": "Reward models (RMs) provide critical feedback signals for LLM post-training, notably in reinforced fine-tuning (RFT) and reinforcement learning (RL) pipelines. However, current reward evaluation relies on heterogeneous criteria such as rule-based verifiers, ground-truth references, procedural checklists, and complex rubrics, where a unified mechanism to integrate all types of evidence remains unexplored. To this end, we propose Skill Reward Model (Skill-RM), a unified framework that reformulates"
+      },
+      {
+        "title": "The First Nozzle-Mounted Compton Camera Prompt Gamma Imaging System for In Vivo Proton Therapy Dose Verification",
+        "url": "http://arxiv.org/abs/2606.03978v1",
+        "published": "2026-06-02T17:56:51Z",
+        "abstract": "This study presents the first clinical integration and experimental demonstration of a nozzle-mounted Compton camera prompt gamma imaging (PGI) system for in vivo proton range verification. Four position-sensitive solid-state Compton camera modules, each containing four cadmium zinc telluride (CdZnTe) detector crystals, were integrated into a modified range shifter mounted directly on the treatment nozzle of a clinical proton therapy gantry. This compact fixed-geometry configuration maintained a"
+      },
+      {
+        "title": "Pure states for subregions in gravity and their entanglement entropy",
+        "url": "http://arxiv.org/abs/2606.03977v1",
+        "published": "2026-06-02T17:56:33Z",
+        "abstract": "It is proposed that spatial subregions in quantum gravity can be assigned pure states, rather than mixed reduced density matrices. The state is prepared by a partially frozen gravitational path integral, in which a spacetime subregion containing the spatial subregion is fixed while the field configurations and ambient geometry are summed over. In the semiclassical regime, we further propose a holographic prescription for the entanglement entropy of bipartitions of this state, with a frozen-regio"
+      },
+      {
+        "title": "Flowing with Displacements and Tilts: Surface Operators in $O(N)$ Models",
+        "url": "http://arxiv.org/abs/2606.03974v1",
+        "published": "2026-06-02T17:56:18Z",
+        "abstract": "Defect conformal field theories have special operators of protected dimension known as displacements and tilts. They arise due to the breaking of global symmetries by the defect and the normalisations of their two-point functions are characteristics of the defect. In the case of surface defects, these normalisations are related to some of the anomaly coefficients in the surface effective action. To study these operators and their flows between different defect renormalization group fixed points "
+      },
+      {
+        "title": "QUBRIC: Co-Designing Queries and Rubrics for RL Beyond Verifiable Rewards",
+        "url": "http://arxiv.org/abs/2606.03968v1",
+        "published": "2026-06-02T17:53:04Z",
+        "abstract": "Rubric-based RL is a promising route for extending reinforcement learning beyond verifiable rewards, yet existing methods optimize rubrics while treating the query distribution as fixed. We identify a structural bottleneck: rubric quality is constrained by query structure. Open-ended queries yield vague rubrics; naively narrowing them introduces fabricated references that no model can verify, so all responses fail and training receives no reward signal. We present QUBRIC, a framework that co-des"
+      }
+    ]
+  }
+]

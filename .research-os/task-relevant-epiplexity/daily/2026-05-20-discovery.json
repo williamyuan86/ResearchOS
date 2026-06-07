@@ -1,0 +1,74 @@
+{
+  "date": "2026-05-20",
+  "run_id": "tre-daily-discovery-2026-05-20",
+  "project": "task-relevant-epiplexity",
+  "search_method": "arXiv cs.RO new submissions (May 18-19, 2026) + targeted arXiv search by keyword",
+  "submission_date_filtered": "2026-05-17 to 2026-05-18",
+  "total_submitted": 74,
+  "scanned": 50,
+  "dedup_candidates": 6,
+  "truly_new_count": 6,
+  "deep_read": 1,
+  "skim_only": 4,
+  "reject": 1,
+  "search_queries": [
+    "arXiv cs.RO new submissions (2026-05-19 listing, 74 papers)",
+    "Brave Search (unavailable — rate limited)",
+    "Semantic Scholar API (rate limited)",
+    "arXiv keyword search: 'epiplexity robot', 'data complexity robot policy', 'SmolVLA efficiency'"
+  ],
+  "competitor_check": {
+    "DeMiAn_2605.17077": "NEW DEEP_READ — language density as information lever for fixed data",
+    "Epiplexity_2601.03220": "No direct follow-up work in today's listing",
+    "ADO_2410.11820": "Not in today's new listing",
+    "SelfPlayLIG_2603.02218": "Not in today's new listing",
+    "SkiP_2605.15536": "Already tracked (May-19 DEEP_READ)",
+    "FrameSkip_2605.13757": "Already tracked (May-19 DEEP_READ)"
+  },
+  "epiplexity_followup": "No direct epiplexity follow-up from 2601.03220 authors in this batch. However, DeMiAn (2605.17077) studies the compute-performance frontier of annotation generation vs policy training — a complementary perspective on compute-bounded data augmentation.",
+  "deep_read_papers": [
+    {
+      "arxiv_id": "2605.17077",
+      "title": "How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning (DeMiAn)",
+      "authors": ["Bosung Kim", "Ruiyi Wang", "David Acuna", "Jaehun Jung", "Alexander Trevithick", "Brandon Cui", "Yejin Choi", "Prithviraj Ammanabrolu"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Studies language density as a lever for extracting more signal from a fixed robot or egocentric-video corpus. Introduces DeMiAn: re-labels demonstration segments with VLM-generated annotations along four aspects (physical motion, scene composition, arm pose, reasoning); a learned instructor maps task description + initial scene to task-appropriate annotation at deployment. Tests on 1M+ robot manipulation clips and 50K EgoVerse videos, improving both VLA policies and video-based world-action models without collecting new demonstrations. On RoboCasa, the instructor raises success by 5+ points. Studies compute-performance frontier: annotation-generation FLOPs vs downstream task performance.",
+      "tre_relevance": "DEEP_READ — directly studies data quality vs quantity under fixed budget. Language density is a form of TRE: extracting more task-relevant structure per byte of demonstration data. The compute-performance frontier analysis (annotation FLOPs vs policy FLOPs) aligns with TRE's compute-bounded framing."
+    }
+  ],
+  "skim_only_papers": [
+    {
+      "arxiv_id": "2605.17144",
+      "title": "COAST: Steering VLA Latent Representations",
+      "verdict": "SKIM_ONLY",
+      "reason": "Inference-time latent intervention via conceptors. Not about data efficiency or training signal quality."
+    },
+    {
+      "arxiv_id": "2605.17486",
+      "title": "DyGRO-VLA: Cross-Task Scaling via Dynamic Grouped Residual Optimization",
+      "verdict": "SKIM_ONLY",
+      "reason": "Information-theoretic principles for cross-task VLA representations. Info-theoretic framing relevant but the focus is multi-task RL optimization, not data selection/quality metrics."
+    },
+    {
+      "arxiv_id": "2605.18556",
+      "title": "Key-Gram: Extensible World Knowledge for Embodied Manipulation",
+      "verdict": "SKIM_ONLY",
+      "reason": "Conditional-memory framework for separating language knowledge from visual reasoning. Not about data efficiency or TRE."
+    },
+    {
+      "arxiv_id": "2603.07404",
+      "title": "Adaptive Capacity Allocation for Vision Language Action Fine-tuning",
+      "verdict": "SKIM_ONLY",
+      "reason": "PEFT rank analysis for VLA fine-tuning. Studies compute-efficiency of adaptation but not signal quality in training data."
+    }
+  ],
+  "reject_papers": [
+    {
+      "arxiv_id": "2605.17517",
+      "title": "AffordVLA: Injecting Affordance Representations into VLA Models",
+      "reason": "Affordance injection for perception, not data efficiency or TRE. Supervision format improvement, not data quality measurement."
+    }
+  ],
+  "remaining_not_scanned": "20 papers from the 2605.17xxx-2605.18xxx range not scanned due to arXiv rate limiting (unlikely to contain TRE-relevant papers based on title-based filtering)"
+}

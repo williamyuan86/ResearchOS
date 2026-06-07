@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_2LLu3gavF1",
+  "title": "Robot See Robot Do: Imitating Articulated Object Manipulation with Monocular 4D Reconstruction",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "4D-DPM for monocular articulated object manipulation is novel; no fine-tuning requirement + YuMi bimanual real robot eval is strong; extension limited but technical depth is there",
+  "method_snapshot": {
+    "core_problem": "4D Differentiable Part Models (4D-DPM) recovers 3D part motion from monocular video. Plans bimanual ",
+    "problem_solved": "Robot See Robot Do: Imitating Articulated Object Manipulation with Monocular 4D Reconstruction",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "4D-DPM for monocular articulated object manipulation is novel; no fine-tuning requirement + YuMi bimanual real robot eval is strong; extension limited but technical depth is there",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "4D-DPM for monocular articulated object manipulation is novel; no fine-tuning requirement + YuMi bimanual real robot eval is strong; extension limited but technical depth is there",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "4D-DPM for monocular articulated object manipulation is novel; no fine-tuning requirement + YuMi bimanual real robot eval is strong; extension limited but technical depth is there"
+  }
+}

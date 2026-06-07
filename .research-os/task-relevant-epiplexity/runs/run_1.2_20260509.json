@@ -1,0 +1,19 @@
+{
+  "run_id": "run_1.2_20260509",
+  "project_id": "proj_task-relevant-epiplexity",
+  "stage": "1.2-triage",
+  "timestamp": "2026-05-09T06:15:00+08:00",
+  "status": "completed",
+  "total_papers": 6,
+  "deep_read_count": 3,
+  "skim_only_count": 3,
+  "reject_count": 0,
+  "execution_path": "browser_direct",
+  "sources": {
+    "arxiv_direct_browse": 6
+  },
+  "batch_output": "triage-batch-20260509.json",
+  "search_run_id": "search_20260509_tre",
+  "filter_script": null,
+  "filter_result": "skipped_not_found"
+}

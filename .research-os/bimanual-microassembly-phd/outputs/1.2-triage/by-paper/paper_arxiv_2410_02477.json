@@ -1,0 +1,34 @@
+{
+  "paper_id": "paper_arxiv_2410_02477",
+  "title": "BiDexHD: Learning Diverse Bimanual Dexterous Manipulation Skills from Human Demonstrations",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "source": "openreview_iclr",
+  "method_snapshot": {
+    "core_problem": "Bimanual dex manipulation has high-dimensional action spaces and limited task diversity in benchmarks",
+    "problem_solved": "How to efficiently learn diverse bimanual dex skills at scale without expensive hand-crafted reward engineering",
+    "importance": "TACO dataset has 141 tasks but existing methods require per-task reward design; BiDexHD automates task construction",
+    "method_overview": "BiDexHD auto-constructs tasks from existing bimanual datasets and uses teacher-student distillation: teacher learns state-based policies with a general two-stage reward function, student is vision-based. This enables scaling to 141 tasks with zero-shot generalization at 51%.",
+    "key_components": [
+      {"name": "Task Unification Framework", "function": "Auto-construct diverse bimanual tasks from existing datasets without per-task reward design", "coordination": "Shared behavior representation across task categories"},
+      {"name": "Two-Stage Reward Function", "function": "General reward for shared behaviors across tasks, avoiding hand-crafted per-task rewards", "coordination": "Teacher stage: state-based policy learning"},
+      {"name": "Teacher-Student Distillation", "function": "Distill multi-task teacher into vision-based student policy", "coordination": "Vision student enables deployment without state info"},
+      {"name": "TACO Dataset (141 tasks, 6 categories)", "function": "Evaluation benchmark spanning diverse bimanual manipulation scenarios", "coordination": "Trained on auto-constructed tasks, tested on held-out categories"}
+    ],
+    "math_summary": {
+      "important_formulas": ["Two-stage reward: R_task = R_structure + R_success", "Teacher: state-based π_θ(a|s)", "Student: vision-based π_ψ(a|o)", "Distillation: L = KL(π_ψ || π_θ)"],
+      "optimization_target": "Maximize task fulfillment rate across 141 tasks; generalize to unseen task categories"
+    },
+    "innovations": {
+      "method": "First auto-construction of diverse bimanual dex task set from existing datasets; general two-stage reward replacing hand-crafted rewards",
+      "theory": "Shared behavior abstraction across task categories enables zero-shot generalization",
+      "system": "BiDexHD teacher-student pipeline on TACO benchmark",
+      "experiment": "74.59% success on trained tasks, 51.07% on unseen — strong zero-shot generalization"
+    },
+    "core_difference_vs_sota": "Unlike prior work requiring per-task reward engineering, BiDexHD uses a general two-stage reward and auto-constructed tasks. Directly relevant to microassembly data scalability.",
+    "experiment_takeaway": "Teacher-student distillation enables 51% zero-shot generalization to unseen task categories — promising for scalable microassembly data generation",
+    "limitations_and_future_work": "Generalization to real-world deployment; sim-to-real gap; integration with force feedback",
+    "one_line_summary": "Auto-constructs 141 bimanual dex tasks from existing datasets via teacher-student distillation, achieving 51% zero-shot generalization."
+  }
+}

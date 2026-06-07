@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "paper_id": "paper_arxiv_2603_02115",
+  "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+  "verdict": "DEEP_READ",
+  "triage_score": 3,
+  "one_line_reason": "Trajectory-comparison reward modeling is central to the reward-construction side of Self-Coached VLA, though it may be less critique/language-specific.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 1,
+    "total": 3
+  },
+  "method_snapshot": {
+    "core_problem": "Dense absolute task-progress labels are expensive/ambiguous at scale, especially when large robot datasets contain many failed or suboptimal trajectories.",
+    "problem_solved": "Combines intra-trajectory progress supervision with inter-trajectory preference supervision for scalable robot reward modeling.",
+    "importance": "This directly informs the reward-score part of Schema-grounded Ego Critic and gives an alternative to manually annotated step progress.",
+    "method_overview": "Robometer trains a general-purpose reward model using both within-trajectory progress labels and trajectory-comparison preferences. The key transferable idea is to use relative comparisons among successful, failed, and suboptimal trajectories instead of requiring dense human progress annotations everywhere.",
+    "key_components": [
+      {
+        "name": "intra-trajectory progress objective",
+        "function": "learns local progress signal",
+        "coordination": "provides frame/step reward"
+      },
+      {
+        "name": "inter-trajectory preference objective",
+        "function": "ranks/subselects better trajectories",
+        "coordination": "handles failures/suboptimal data"
+      },
+      {
+        "name": "general-purpose reward model",
+        "function": "scores robot behavior beyond one task",
+        "coordination": "candidate reward model for replay weighting"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Dual objective over progress prediction and trajectory preference ranking."
+    },
+    "innovations": {
+      "method": "Dual progress+preference supervision for robotic reward models.",
+      "theory": "No theory claim visible from metadata.",
+      "system": "Scalable reward-model training pipeline.",
+      "experiment": "Needs PDF verification for datasets and manipulation transfer."
+    },
+    "core_difference_vs_sota": "Moves from absolute dense progress labels to mixed progress/preference supervision, which is more compatible with messy robot datasets.",
+    "experiment_takeaway": "Promising but baseline fairness/details need deep read.",
+    "limitations_and_future_work": "Likely reward-only; may not output language critique or closed failure modes.",
+    "one_line_summary": "A strong reward-modeling reference for turning heterogeneous robot trajectories into usable reward signals."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

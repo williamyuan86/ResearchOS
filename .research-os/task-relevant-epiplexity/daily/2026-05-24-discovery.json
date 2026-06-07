@@ -1,0 +1,54 @@
+{
+  "date": "2026-05-24",
+  "source": "arxiv:cs.RO/new (Fri May 22 batch)",
+  "total_papers_scanned": 74,
+  "triage": {
+    "DEEP_READ": [],
+    "SKIM_ONLY": [
+      {
+        "id": "2605.22493",
+        "title": "Understanding Multimodal Failure in Action-Chunking Behavioral Cloning",
+        "venue": "arXiv (cs.LG/RO)",
+        "reason": "Analyzes multimodal failure modes in action-chunking policies. Related to understanding data-structural constraints in BC but not TRE-proxy."
+      },
+      {
+        "id": "2605.22183",
+        "title": "Action with Visual Primitives (AVP)",
+        "venue": "arXiv (cs.RO/AI)",
+        "reason": "VLA architecture with visual-primitive interface. Reports 27.61% data efficiency improvement over pi_0.5. VLA efficiency method."
+      },
+      {
+        "id": "2605.22123",
+        "title": "Beyond Pixels: Learning Invariant Rewards for Real-World Robotics From a Few Demonstrations",
+        "venue": "arXiv (cs.RO)",
+        "reason": "Reward learning from few demonstrations with zero-shot OOD generalization. Related to sample efficiency paradigm."
+      },
+      {
+        "id": "2605.21862",
+        "title": "Evolving Scene Beliefs Inside the Action Decoder for Chunked Robot Control (EvoScene-VLA)",
+        "venue": "arXiv (cs.RO/AI)",
+        "reason": "Recurrent scene state across action chunks for VLA. Architecture efficiency idea."
+      },
+      {
+        "id": "2605.22221",
+        "title": "Spatial Memory for Out-of-Vision Manipulation (SOMA)",
+        "venue": "arXiv (cs.RO)",
+        "reason": "VLA architecture with spatial memory for objects leaving field of view."
+      },
+      {
+        "id": "2605.22321",
+        "title": "CoRMA: Contrastive Representation Model Adaptation for Contact-Rich Sim-to-Real",
+        "venue": "arXiv (cs.RO)",
+        "reason": "Domain adaptation with semantic contact context. Related to data efficiency for sim-to-real transfer."
+      }
+    ],
+    "REJECT": 68
+  },
+  "tracking_papers": {
+    "epiplexity_original": "arXiv:2601.03220 - unchanged, v2 same",
+    "ado": "arXiv:2410.11820 - unchanged",
+    "self_play_info_gain": "arXiv:2603.02218 - unchanged",
+    "smolvla_lightdp": "no new follow-up papers found this round"
+  },
+  "note": "No epiplexity or TRE-proxy related papers found this week. The new cs.RO batch is dominated by manipulation architecture papers (VLA improvements), aerial robotics, autonomous driving, and multi-robot systems."
+}

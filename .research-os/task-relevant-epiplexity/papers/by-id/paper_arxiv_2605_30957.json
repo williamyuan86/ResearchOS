@@ -1,0 +1,31 @@
+{
+  "id": "D07",
+  "paper_id": "paper_arxiv_2605_30957",
+  "arxiv_id": "2605.30957",
+  "title": "RDGen: Demonstration Generation for High-Quality Robot Learning via Reinforcement Learning",
+  "authors": [
+    "Zijian Zhu",
+    "Menglin Zou",
+    "Zhuang Li",
+    "Yaojie Tu",
+    "Xinhai Sun"
+  ],
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "url": "https://arxiv.org/abs/2605.30957",
+  "abstract": "Vision-Language-Action (VLA) models have emerged as a promising paradigm for general-purpose robot control. However, their performance remains fundamentally constrained by the availability of high-quality robot trajectory data. In current robot learning practice, such data are primarily collected through human teleoperation, which is labor-intensive, costly, and difficult to scale. In this paper, we propose RDGen, a sim-to-real reinforcement learning framework for generating high-quality robot demonstrations. Rather than employing reinforcement learning solely as the final control policy, RDGen leverages trained RL policies as a structured trajectory generator. The system consists of a VLM-based task parser that identifies task-relevant objects, a Grounding DINO-based object localizer, and an RL policy transferred from simulation to the real robot. Successful rollouts are then harvested as clean, high-quality demonstrations for downstream VLA training, while the simulation stage further provides a scalable source of additional trajectories at little marginal cost. Experiments on a pick-and-place task demonstrate that the transferred RL policy achieves a high task success rate. Compared with human teleoperation, RDGen produces significantly smoother trajectories and yields superior downstream VLA performance. These results indicate that RL-generated demonstrations can serve as more reliable and consistent supervisory signals for robot policy learning.",
+  "verdict": "DEEP_READ",
+  "recommendation_reason": "Compares RL-generated and human teleoperation demonstrations as supervisory signals; smoother RL rollouts yield better downstream VLA performance. A concrete test case for TRE: equal-ish data volume, different learnable structure quality.",
+  "tags": [
+    "demonstration quality",
+    "data selection"
+  ],
+  "dedup_status": "genuinely_new",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

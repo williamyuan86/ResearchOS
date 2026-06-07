@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "skill": "paper-triage",
+  "project": "bimanual-microassembly-phd",
+  "run_date": "2026-06-02",
+  "candidate_id": "D04",
+  "paper_id": "paper_arxiv_2410_24164",
+  "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+  "verdict": "DEEP_READ",
+  "confidence": 0.88,
+  "reason": "Levine/Finn/Google DeepMind 高引 RSS 2025 VLA 基线；虽然不是微装配专用，但含 dual-arm 与 assembly，是后续所有 VLA 双臂策略比较绕不开的核心基线。",
+  "arxiv_id": "2410.24164",
+  "venue": "RSS 2025",
+  "citation_count": 1976
+}

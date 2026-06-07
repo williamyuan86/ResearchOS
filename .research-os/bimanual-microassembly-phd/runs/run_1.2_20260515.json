@@ -1,0 +1,35 @@
+{
+  "project_id": "proj_bimanual_microassembly_phd",
+  "stage_run_id": "run_1.2_20260515",
+  "timestamp": "2026-05-15T22:00:00Z",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": ["N01","N02","N03","N04","N05","N06","N07","N08","N09","N10"],
+  "completed_paper_ids": ["N01","N02","N03","N04","N05","N06","N07","N08","N09","N10"],
+  "missing_paper_ids": [],
+  "total_papers": 10,
+  "deep_read_count": 6,
+  "skim_only_count": 3,
+  "reject_count": 1,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 10
+  },
+  "verdicts": [
+    {"paper_id":"N01","title":"ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training","arxiv_id":"2509.01819","verdict":"DEEP_READ","triage_score":4,"source":"local_llm"},
+    {"paper_id":"N02","title":"LLM+MAP: Bimanual Robot Task Planning using Large Language Models and Planning Domain Definition Language","arxiv_id":"2503.17309","verdict":"SKIM_ONLY","triage_score":3,"source":"local_llm"},
+    {"paper_id":"N03","title":"BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities","arxiv_id":"2503.05652","verdict":"SKIM_ONLY","triage_score":3,"source":"local_llm"},
+    {"paper_id":"N04","title":"Empowering Embodied Manipulation: A Bimanual-Mobile Robot Manipulation Dataset for Household Tasks","arxiv_id":"2405.18860","verdict":"DEEP_READ","triage_score":4,"source":"local_llm"},
+    {"paper_id":"N05","title":"Learning Variable Compliance Control From a Few Demonstrations for Bimanual Robot with Haptic Feedback Teleoperation System","arxiv_id":"2406.14990","verdict":"DEEP_READ","triage_score":4,"source":"local_llm"},
+    {"paper_id":"N06","title":"Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation","arxiv_id":"2505.13667","verdict":"REJECT","triage_score":3,"source":"local_llm"},
+    {"paper_id":"N07","title":"DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation","arxiv_id":"2505.24853","verdict":"DEEP_READ","triage_score":4,"source":"local_llm"},
+    {"paper_id":"N08","title":"RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation","arxiv_id":"2511.17441","verdict":"SKIM_ONLY","triage_score":3,"source":"local_llm"},
+    {"paper_id":"N09","title":"AnyPos: Automated Task-Agnostic Actions for Bimanual Manipulation","arxiv_id":"2507.12768","verdict":"DEEP_READ","triage_score":4,"source":"local_llm"},
+    {"paper_id":"N10","title":"H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation","arxiv_id":"2507.23523","verdict":"DEEP_READ","triage_score":4,"source":"local_llm"}
+  ],
+  "schema_version": "2.7.0"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "D04",
+  "paper_id": "paper_arxiv_2605_30671",
+  "arxiv_id": "2605.30671",
+  "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+  "authors": [
+    "Varun Nair",
+    "Vidyut Baradwaj",
+    "Jiahang He",
+    "Anya Singh",
+    "Jai Relan",
+    "Cabrel Happi"
+  ],
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "url": "https://arxiv.org/abs/2605.30671",
+  "abstract": "Recovering ego-camera orientation from manipulation video is a prerequisite for disentangling hand motion from camera motion, a key step in imitation learning from egocentric demonstrations. The obvious approach, inferring orientation from scene geometry, fails when hands occlude the frame: VGGT, a 1B-parameter scene reconstruction model, scores worse than a constant predictor on the TACO benchmark. We identify an alternative visual concept that is present precisely when scene geometry is absent: kinematic coupling dynamics, the structured physical relationship between wrist motion and camera orientation imposed by the arm-shoulder-head chain. We find that this concept is compact (4D inter-wrist features outperform 126D full hand keypoints), temporal (requiring a GRU over short windows rather than per-frame retrieval), and physically grounded (transferring zero-shot across datasets because it is rooted in anatomy rather than scene appearance). Trained only on tabletop manipulation, WristCompass transfers zero-shot to Epic Kitchens cooking video, achieving 14.3$^\\circ$ median geodesic error and approaching the performance of a 1B-parameter scene model at 200K GRU parameters.",
+  "verdict": "DEEP_READ",
+  "recommendation_reason": "A compact 4D kinematic-coupling signal beats far larger scene representations and transfers zero-shot across datasets. Valuable example of an efficiently learnable, physically grounded TRE-like feature.",
+  "tags": [
+    "compact learnable physical structure"
+  ],
+  "dedup_status": "genuinely_new",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

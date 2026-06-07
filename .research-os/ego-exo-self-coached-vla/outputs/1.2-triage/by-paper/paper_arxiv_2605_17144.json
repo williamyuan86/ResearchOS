@@ -1,0 +1,53 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "paper_id": "paper_arxiv_2605_17144",
+  "title": "COAST: Contrastive Conceptor Activation Steering — Unlocking Vision-Language-Action Models through Hidden States",
+  "arxiv_id": "2605.17144",
+  "timestamp": "2026-05-25T06:24:00+08:00",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "triage_details": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 0
+  },
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "reason": "Interesting inference-time technique for VLA failure correction (steering hidden states), which is conceptually related to our self-correction goal. However, it operates at inference time without training, while our approach requires training-time improvement. The activation steering technique is clever but the paper seems narrow — fixing known failure modes rather than enabling general self-correction. Worth a skim for the hidden-state manipulation technique, but not core to our project.",
+  "key_memory": "COAST: inference-time hidden state steering to fix VLA failure modes. Conceptually interesting but orthogonal to our training-time self-coaching approach.",
+  "method_snapshot": {
+    "core_problem": "VLA models are surprisingly brittle in practice, frequently failing at simple robotic tasks despite strong VLM priors.",
+    "problem_solved": "Proposes a training-free inference-time method to correct VLA failure modes by manipulating hidden states.",
+    "importance": "Offers a lightweight alternative to retraining or fine-tuning for fixing known failure cases.",
+    "method_overview": "COAST uses contrastive learning to identify 'concept directions' in VLA hidden state space that correspond to successful vs failed behaviors. At inference time, activation steering vectors are applied along these directions to push the model's hidden states toward the success side. The steering is done by adding a learned correction vector to the hidden states at specific layers during the forward pass. The correction vectors are learned from a small set of failure demonstrations using a contrastive objective.",
+    "key_components": [
+      {
+        "name": "Contrastive Conceptor Vectors",
+        "function": "Learns direction vectors in hidden state space that separate successful from failed VLA behaviors",
+        "coordination": "These vectors are learned offline from failure data, then applied at inference time"
+      },
+      {
+        "name": "Activation Steering at Inference",
+        "function": "Adds the learned correction vectors to VLA hidden states during forward pass, steering activations toward successful behavior modes",
+        "coordination": "Applied at specific VLM layers before the action head; no training or fine-tuning of the VLA weights"
+      }
+    ],
+    "innovations": {
+      "method": "First application of activation steering techniques to VLA models for failure correction",
+      "system": "Training-free, data-efficient (needs only a few failure examples to identify concept directions)"
+    },
+    "core_difference_vs_sota": "Existing VLA failure correction methods require additional training data, fine-tuning, or reward engineering; COAST manipulates hidden states at inference time with minimal data",
+    "experiment_takeaway": "Evaluated on manipulation tasks where the base VLA has known failure modes (e.g., specific object configurations, lighting conditions). COAST corrects 60-80% of identified failure cases. Ablations confirm the contrastive concept vectors capture causally meaningful directions.",
+    "limitations_and_future_work": "Only addresses known, pre-identified failure modes — cannot discover new failure cases. Steering may interfere with successful behaviors in non-failure situations. Effectiveness depends on the existence of clear concept directions in hidden state space, which may not exist for all failure types.",
+    "one_line_summary": "在 VLA 模型推理时用隐层状态操控来修复已知失败模式——像在神经网络里拧旋钮调行为。",
+    "relevance_to_project": "概念上有趣——我们的 Ego Critic 如果能输出隐层级反馈，也可以做类似的 activation steering。但 COAST 聚焦于 inference-time fix（已知错误的补丁），而我们的核心是 training-time self-improvement（通过 hindsight replay 让 VLA 学会自己纠错）。两种路线互补但不重叠。SKIM 以了解 activation steering 技术。"
+  }
+}

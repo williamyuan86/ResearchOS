@@ -1,0 +1,395 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_arxiv_2602_21198",
+    "paper_arxiv_2312_09394",
+    "paper_arxiv_2603_28760",
+    "paper_arxiv_2506_03605",
+    "paper_arxiv_2407_00614",
+    "paper_arxiv_2401_00789"
+  ],
+  "completed_paper_ids": [
+    "paper_arxiv_2602_21198",
+    "paper_arxiv_2312_09394",
+    "paper_arxiv_2603_28760",
+    "paper_arxiv_2506_03605",
+    "paper_arxiv_2407_00614",
+    "paper_arxiv_2401_00789"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 6,
+  "deep_read_count": 3,
+  "skim_only_count": 3,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 6,
+    "reason": "AI Studio historically inaccessible; used local_llm route per prior project runs"
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_arxiv_2602_21198",
+      "title": "Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "one_line_reason": "Self-correction through reflective trial/error memory directly matches Self-Coached VLA; not a VLA training paper, but the critique-memory loop is strategically important.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 3
+      },
+      "method_snapshot": {
+        "core_problem": "Embodied LLM agents repeat deployment mistakes because each trial is treated as isolated rather than converted into reusable corrective experience.",
+        "problem_solved": "The paper introduces reflective test-time planning: use failures as structured evidence for future plans.",
+        "importance": "This is close to our critique-conditioned replay thesis: failure descriptions should become training/planning signals instead of discarded negative traces.",
+        "method_overview": "The method appears to maintain a reflective memory over trials and errors, identify what went wrong, and condition future test-time plans on the accumulated reflection. For our project, the transferable abstraction is not the LLM planner itself but the loop: execution failure → structured diagnosis → future action conditioning. It can inform how Ego Critic outputs are converted into replay labels or curriculum constraints.",
+        "key_components": [
+          {
+            "name": "reflective trial memory",
+            "function": "stores mistakes and diagnostic interpretations",
+            "coordination": "feeds future planning prompts/policies"
+          },
+          {
+            "name": "failure diagnosis",
+            "function": "turns errors into actionable explanations",
+            "coordination": "bridges raw execution failure and next plan"
+          },
+          {
+            "name": "test-time replanning",
+            "function": "uses reflections during deployment",
+            "coordination": "implements self-coaching without new demonstrations"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Not enough formula detail in available metadata; conceptually optimizes task success through reflection-conditioned planning."
+        },
+        "innovations": {
+          "method": "Failure-to-reflection-to-plan loop for embodied agents.",
+          "theory": "No clear theoretical contribution visible from metadata.",
+          "system": "Potential memory/planning system for embodied LLM deployment.",
+          "experiment": "Unknown from available record; baseline fairness needs deep read."
+        },
+        "core_difference_vs_sota": "Unlike plain embodied LLM planning, it explicitly preserves failure information as reusable planning context.",
+        "experiment_takeaway": "Insufficient details from metadata; need PDF read before relying on results.",
+        "limitations_and_future_work": "May stay at high-level LLM planning and not address low-level VLA action correction; risk of prompt-based reflection without grounded reward calibration.",
+        "one_line_summary": "A self-reflection loop for embodied agents that may supply the missing memory layer for critique-conditioned VLA improvement."
+      },
+      "item_status": "terminal",
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "schema_version": "2.7.0"
+    },
+    {
+      "paper_id": "paper_arxiv_2312_09394",
+      "title": "HiER: Highlight Experience Replay for Boosting Off-Policy Reinforcement Learning Agents",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "one_line_reason": "Experience-replay mechanism is relevant to Language-HER, but it lacks language/critique grounding and appears to be generic off-policy RL rather than VLA/robot-specific.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      },
+      "method_snapshot": {
+        "core_problem": "Sparse rewards and continuous robot state/action spaces make off-policy RL sample-inefficient.",
+        "problem_solved": "Prioritize or highlight replay samples that are more useful for learning.",
+        "importance": "Useful as a replay-design baseline when deciding how to weight critique-conditioned hindsight samples.",
+        "method_overview": "HiER appears to modify experience replay by identifying highlighted experiences that can better guide off-policy learning under sparse rewards. For our project, it is a design reference for replay prioritization, not a direct language-conditioned correction method. It can inform whether critique-labeled failure/success segments should be replayed with differential weights.",
+        "key_components": [
+          {
+            "name": "highlight selection",
+            "function": "identifies high-value transitions",
+            "coordination": "changes replay buffer sampling"
+          },
+          {
+            "name": "off-policy replay",
+            "function": "reuses stored transitions for sparse-reward learning",
+            "coordination": "feeds the RL update"
+          },
+          {
+            "name": "sparse reward handling",
+            "function": "improves learning signal density",
+            "coordination": "partially substitutes for dense reward engineering"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Likely standard off-policy RL objective with altered replay distribution; exact formulas require PDF."
+        },
+        "innovations": {
+          "method": "Replay prioritization/highlighting.",
+          "theory": "Unknown.",
+          "system": "Generic RL agent training.",
+          "experiment": "Need verify robot benchmarks and baselines."
+        },
+        "core_difference_vs_sota": "Focuses on which experiences to replay, not on relabeling goals or adding natural-language critique.",
+        "experiment_takeaway": "Metadata says robotics is challenging under sparse rewards, but project-specific robot evidence unclear.",
+        "limitations_and_future_work": "Does not solve critique generation, cross-view grounding, or VLA action correction.",
+        "one_line_summary": "A generic replay-prioritization paper worth skimming for buffer weighting ideas."
+      },
+      "item_status": "terminal",
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "schema_version": "2.7.0"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_28760",
+      "title": "SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "one_line_reason": "Strong egocentric hand-object data asset for schema evidence, but primarily a dataset/3D capture paper rather than robot skill learning or self-correction.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      },
+      "method_snapshot": {
+        "core_problem": "Egocentric hand-object manipulation is hard to reconstruct in 3D outside controlled studios.",
+        "problem_solved": "Builds/captures in-the-wild 3D hand-object scenes for manipulation understanding.",
+        "importance": "Skill schemas need object-state, contact, and hand-pose evidence; SHOW3D may offer useful perception/data priors.",
+        "method_overview": "SHOW3D targets 3D understanding of hand-object interactions under natural egocentric conditions. Its value to this project is upstream: richer observed evidence for object/hand states and possible failure cues. It does not directly train robot policies or produce critique-conditioned replay labels.",
+        "key_components": [
+          {
+            "name": "in-the-wild ego capture",
+            "function": "collects diverse hand-object scenes",
+            "coordination": "improves generality beyond studio data"
+          },
+          {
+            "name": "3D hand-object reconstruction",
+            "function": "recovers spatial interaction evidence",
+            "coordination": "can feed schema evidence fields"
+          },
+          {
+            "name": "dataset/evaluation",
+            "function": "supports perception benchmarking",
+            "coordination": "helps measure visual grounding quality"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Likely reconstruction/object-hand alignment objectives; details unavailable from metadata."
+        },
+        "innovations": {
+          "method": "In-the-wild 3D HOI capture.",
+          "theory": "None visible.",
+          "system": "Data/capture system.",
+          "experiment": "Dataset and perception benchmark likely; robot task evidence unknown."
+        },
+        "core_difference_vs_sota": "Moves egocentric hand-object 3D data beyond controlled environments.",
+        "experiment_takeaway": "Useful if we need visual evidence fields for Skill Schema; not enough to affect VLA training path.",
+        "limitations_and_future_work": "Human-hand data may not transfer cleanly to robot grippers; no critique/reward loop.",
+        "one_line_summary": "A possible perception/data source for hand-object evidence, not a core method paper."
+      },
+      "item_status": "terminal",
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "schema_version": "2.7.0"
+    },
+    {
+      "paper_id": "paper_arxiv_2506_03605",
+      "title": "Generating 6DoF Object Manipulation Trajectories from Action Description in Egocentric Vision",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "one_line_reason": "Directly bridges egocentric video, action description, and 6DoF manipulation trajectories — highly relevant to executable Skill Schema and ego verification.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 3
+      },
+      "method_snapshot": {
+        "core_problem": "Robots need detailed manipulation trajectories from human egocentric demonstrations and natural action descriptions.",
+        "problem_solved": "Generate 6DoF object manipulation trajectories conditioned on action descriptions in egocentric vision.",
+        "importance": "This maps almost exactly to the “schema becomes executable” bottleneck: from video/action text to robot-relevant pose/trajectory evidence.",
+        "method_overview": "The paper appears to learn a model that takes egocentric visual context plus action description and produces 6DoF object manipulation trajectories. For Self-Coached VLA, this is valuable because Skill Schema needs required_ego_verification and object-state transitions, not just language steps. A deep read should extract how descriptions are grounded to trajectories, how object pose is represented, and whether generated trajectories can serve as pseudo-labels or subgoal constraints.",
+        "key_components": [
+          {
+            "name": "egocentric visual grounding",
+            "function": "observes human-object interaction from first-person view",
+            "coordination": "anchors action descriptions in scene evidence"
+          },
+          {
+            "name": "action-description conditioning",
+            "function": "specifies intended manipulation semantics",
+            "coordination": "links language step to trajectory"
+          },
+          {
+            "name": "6DoF trajectory generation",
+            "function": "outputs object pose/action path",
+            "coordination": "can be converted into schema verification targets"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Likely trajectory reconstruction/generation loss conditioned on visual-language inputs; exact objective needs PDF."
+        },
+        "innovations": {
+          "method": "Language-conditioned 6DoF trajectory generation from egocentric vision.",
+          "theory": "No theory visible.",
+          "system": "Potentially useful trajectory-label generation pipeline.",
+          "experiment": "Need verify baselines and task diversity."
+        },
+        "core_difference_vs_sota": "Focuses on object manipulation trajectory generation rather than captioning or pure recognition.",
+        "experiment_takeaway": "If baselines are fair, this can become a key reference for executable schema grounding.",
+        "limitations_and_future_work": "May be human-object rather than robot-gripper compatible; needs calibration for CALVIN/open-drawer robot tasks.",
+        "one_line_summary": "A direct candidate for turning egocentric action descriptions into executable object-pose constraints."
+      },
+      "item_status": "terminal",
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "schema_version": "2.7.0"
+    },
+    {
+      "paper_id": "paper_arxiv_2407_00614",
+      "title": "Learning Granularity-Aware Affordances from Human-Object Interaction for Tool-Based Functional Dexterous Grasping",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "one_line_reason": "Affordance granularity is useful for schema preconditions/contact points, but the paper is tool-grasp focused and not about ego-exo transfer or critique-conditioned VLA.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 0,
+        "total": 2
+      },
+      "method_snapshot": {
+        "core_problem": "Robots need to identify task-relevant object regions and grasp/contact affordances for tool use.",
+        "problem_solved": "Learns granularity-aware affordances from human-object interaction for functional dexterous grasping.",
+        "importance": "Executable Skill Schema needs object-state transitions and action evidence; affordance granularity helps define where and how to act.",
+        "method_overview": "The paper likely models affordances at multiple levels of granularity, extracting functional interaction cues from human-object interaction data. This can inform schema fields such as preconditions, required contact region, and failure modes like wrong_object or missed_target. It is less central than trajectory/reward papers because it does not close the self-correction loop.",
+        "key_components": [
+          {
+            "name": "granularity-aware affordance representation",
+            "function": "captures coarse/fine object interaction regions",
+            "coordination": "supports task-specific contact choice"
+          },
+          {
+            "name": "HOI supervision",
+            "function": "learns from human-object interactions",
+            "coordination": "transfers human use patterns into robot affordance priors"
+          },
+          {
+            "name": "dexterous grasping policy/evaluation",
+            "function": "tests functional grasp utility",
+            "coordination": "validates affordance prediction downstream"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Likely affordance prediction/segmentation and grasp success objectives; details need PDF."
+        },
+        "innovations": {
+          "method": "Granularity-aware affordance modeling.",
+          "theory": "None visible.",
+          "system": "Useful perception-to-grasp pipeline.",
+          "experiment": "Need check tool categories and robot evaluation."
+        },
+        "core_difference_vs_sota": "Emphasizes affordance granularity rather than a single grasp/contact map.",
+        "experiment_takeaway": "Potentially useful for schema preconditions, but not enough to drive VLA post-training design.",
+        "limitations_and_future_work": "May not handle temporal ordering, cross-view transfer, or language critique.",
+        "one_line_summary": "Good supporting paper for object/contact schema fields, not core to self-coached replay."
+      },
+      "item_status": "terminal",
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "schema_version": "2.7.0"
+    },
+    {
+      "paper_id": "paper_arxiv_2401_00789",
+      "title": "Retrieval-Augmented Egocentric Video Captioning",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "one_line_reason": "Uses large-scale third-person video knowledge to improve egocentric video captioning, making it a strong reference for exo-to-ego semantic transfer.",
+      "scores": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 0,
+        "extensible": 1,
+        "total": 3
+      },
+      "method_snapshot": {
+        "core_problem": "Egocentric video understanding is difficult because first-person data is limited and visually idiosyncratic.",
+        "problem_solved": "Improves egocentric video captioning by retrieving and using relevant third-person video knowledge.",
+        "importance": "This is conceptually aligned with Exo-to-Schema: use exocentric/internet-scale video priors to interpret first-person execution.",
+        "method_overview": "The paper develops retrieval-augmented egocentric video captioning, likely retrieving third-person examples or text-video knowledge and injecting them into an egocentric captioning model. For Self-Coached VLA, the key transferable idea is retrieval as an alignment bridge: when ego execution evidence is sparse/ambiguous, retrieve exo examples to stabilize step semantics and critique language. A deep read should extract the retrieval target, fusion mechanism, and failure cases.",
+        "key_components": [
+          {
+            "name": "third-person retrieval corpus",
+            "function": "supplies external action knowledge",
+            "coordination": "compensates for limited ego data"
+          },
+          {
+            "name": "retrieval-augmented captioning model",
+            "function": "generates egocentric action descriptions",
+            "coordination": "fuses retrieved semantics with ego visual features"
+          },
+          {
+            "name": "ego-video evaluation",
+            "function": "tests improvement on first-person captioning",
+            "coordination": "measures cross-view semantic transfer"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "Likely captioning likelihood with retrieval-conditioned context; exact formulation requires PDF."
+        },
+        "innovations": {
+          "method": "Retrieval augmentation for ego captioning via third-person video knowledge.",
+          "theory": "No strong theory visible.",
+          "system": "Potential exo-to-ego semantic grounding system.",
+          "experiment": "Need check datasets and whether step-level/action-level captions are strong."
+        },
+        "core_difference_vs_sota": "Does not rely solely on egocentric representation learning; explicitly imports third-person knowledge.",
+        "experiment_takeaway": "Likely valuable for schema/critique language generation if retrieved examples are step-aligned.",
+        "limitations_and_future_work": "Captioning may be too descriptive and not executable; needs conversion into object-state and failure evidence.",
+        "one_line_summary": "A retrieval bridge from third-person video priors to egocentric semantic descriptions."
+      },
+      "item_status": "terminal",
+      "source": "local_llm",
+      "model_used": {
+        "provider": "local",
+        "name": "session-default",
+        "execution_path": "local_llm"
+      },
+      "schema_version": "2.7.0"
+    }
+  ],
+  "search_run_id": "search_20260604_venue_first_browser",
+  "schema_version": "2.7.0"
+}

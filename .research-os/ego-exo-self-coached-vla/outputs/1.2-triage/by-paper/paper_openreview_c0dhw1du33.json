@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_c0dhw1du33",
+  "title": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "Fine-tuning VDM for action is a clear idea but not non-trivial; CALVIN baseline only, no Flow-Matching/ACT comparison",
+  "method_snapshot": {
+    "core_problem": "Uses visual representations inside video diffusion models (VDMs) for action prediction. Fine-tunes p",
+    "problem_solved": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "Fine-tuning VDM for action is a clear idea but not non-trivial; CALVIN baseline only, no Flow-Matching/ACT comparison",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "Fine-tuning VDM for action is a clear idea but not non-trivial; CALVIN baseline only, no Flow-Matching/ACT comparison",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "Fine-tuning VDM for action is a clear idea but not non-trivial; CALVIN baseline only, no Flow-Matching/ACT comparison"
+  }
+}

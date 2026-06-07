@@ -1,0 +1,49 @@
+{
+  "date": "2026-05-20",
+  "run_id": "tre-daily-triage-2026-05-20",
+  "project": "task-relevant-epiplexity",
+  "papers": [
+    {
+      "arxiv_id": "2605.17077",
+      "title": "How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning (DeMiAn)",
+      "verdict": "DEEP_READ",
+      "score": 8,
+      "reason": "Directly studies data quality vs quantity under fixed budget via language density. Compute-performance frontier analysis (generation FLOPs vs policy FLOPs) aligns with TRE's core framing. Coverage of multiple datasets (1M+ manipulation clips, 50K EgoVerse) provides robust empirical validation."
+    },
+    {
+      "arxiv_id": "2605.17144",
+      "title": "COAST: Steering VLA Latent Representations",
+      "verdict": "SKIM_ONLY",
+      "score": 4,
+      "reason": "Inference-time intervention, not about data quality or training signal metrics."
+    },
+    {
+      "arxiv_id": "2605.17486",
+      "title": "DyGRO-VLA: Cross-Task Scaling via Dynamic Grouped Residual Optimization",
+      "verdict": "SKIM_ONLY",
+      "score": 5,
+      "reason": "Info-theoretic principles for cross-task rep, but focused on RL optimization rather than data quality measurement."
+    },
+    {
+      "arxiv_id": "2605.18556",
+      "title": "Key-Gram: Extensible World Knowledge for Embodied Manipulation",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Architecture design for memory-augmented control. Not about data efficiency or TRE."
+    },
+    {
+      "arxiv_id": "2603.07404",
+      "title": "Adaptive Capacity Allocation for VLA Fine-tuning",
+      "verdict": "SKIM_ONLY",
+      "score": 4,
+      "reason": "PEFT rank adaptation study. Model efficiency, not data signal quality."
+    },
+    {
+      "arxiv_id": "2605.17517",
+      "title": "AffordVLA: Injecting Affordance Representations into VLA Models",
+      "verdict": "REJECT",
+      "score": 2,
+      "reason": "Affordance perception injection, not about data efficiency or TRE."
+    }
+  ]
+}

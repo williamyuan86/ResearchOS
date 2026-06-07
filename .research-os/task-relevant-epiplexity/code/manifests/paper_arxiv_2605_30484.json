@@ -1,0 +1,13 @@
+{
+  "paper_id": "paper_arxiv_2605_30484",
+  "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+  "arxiv_id": "2605.30484",
+  "checked_date": "2026-06-02",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

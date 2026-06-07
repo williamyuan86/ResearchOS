@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "paper_id": "paper_arxiv_2602_13865",
+  "paper_id_canonical": "paper_arxiv_2602_13865",
+  "title": "Enabling Option Learning in Sparse Rewards with Hindsight Experience Replay (HERO)",
+  "arxiv_id": "2602.13865",
+  "timestamp": "2026-05-25T06:19:00+08:00",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "triage_details": {
+    "problem_clear": 1,
+    "idea_nontrivial": 0,
+    "baseline_fair": 0,
+    "extensible": 1
+  },
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "reason": "Integrates HER into option-critic for sparse-reward HRL. The HERO idea is conceptually related to our Critique-conditioned Hindsight Replay, but the method is narrow (options learning in tabular/simple envs) and unlikely to transfer directly to VLA fine-tuning. SKIM for the HER integration insight.",
+  "key_memory": "HERO integrates hindsight relabeling into the option-critic framework — useful conceptual reference for how hindsight replay can work at a hierarchical level, but method details likely not directly applicable.",
+  "method_snapshot": {
+    "core_problem": "Hierarchical RL (option-critic) fails in sparse-reward multi-goal environments because actions must link to goals over many timesteps without intermediate feedback.",
+    "problem_solved": "Proposes Hindsight Experience Replay for Options (HERO) to make option-level credit assignment possible under sparse rewards.",
+    "importance": "Addresses a core limitation of option-critic methods in practical sparse-reward settings, but the problem scope is narrow (HRL for multi-goal envs, not VLA).",
+    "method_overview": "HERO extends the Option-Critic architecture by maintaining a replay buffer of option-level transitions (state, option, next_state) and applying hindsight relabeling: failed trajectories are re-labeled with achieved goals as if they were the intended goals. This provides dense option-level supervision even when the original reward is zero. The option-value functions and termination probabilities are then updated using the hindsight-augmented data.",
+    "key_components": [
+      {
+        "name": "Hindsight Relabeling for Options",
+        "function": "Replaces the original multi-goal with the actually achieved goal in option transitions, creating positive examples from failed trajectories",
+        "coordination": "Operates on the option replay buffer before computing updates to option-value functions Q_o(s,o) and intra-option policies π_o"
+      },
+      {
+        "name": "Option-Critic with HER replay buffer",
+        "function": "Standard option-critic update rules applied to hindsight-augmented option transitions",
+        "coordination": "The option replay buffer stores (s, o, g, r, s', g') tuples where g is relabeled goal; Q and termination updates use these"
+      }
+    ],
+    "innovations": {
+      "method": "First integration of hindsight experience replay into the option-critic framework for hierarchical option learning",
+      "theory": "Extends HER's theoretical guarantees (universal approximation of value functions under hindsight relabeling) to the option hierarchy setting"
+    },
+    "core_difference_vs_sota": "Standard option-critic requires engineered dense rewards or hand-crafted subgoal specifications; HERO learns options autonomously from sparse binary rewards via hindsight relabeling",
+    "experiment_takeaway": "Evaluated on multi-goal grid-world and simple robotic environments (FetchReach, FetchPush). HERO learns more meaningful options faster than vanilla OC and MOC under sparse rewards. Ablations confirm the hindsight relabeling of options is the key driver, not other HRL tricks.",
+    "limitations_and_future_work": "Evaluated only in relatively simple simulated environments. Does not address scaling to high-dimensional observations or integration with modern VLA architectures. The option-level hindsight idea is promising but needs significant engineering for real-world VLA self-improvement.",
+    "one_line_summary": "把事后回放的思想应用到分层强化学习的 option 学习上，让稀疏奖励下也能学到有意义的行为基元。",
+    "relevance_to_project": "直接相关于 Critique-conditioned Hindsight Replay 组件。HERO 的思路很吻合：用 hindsight relabeling 来为失败轨迹提供训练信号。但我们的场景更难——我们需要在 VLA 的动作层生成 dense 信号（不只是 option 选择）。SKIM 以汲取概念参考。"
+  }
+}

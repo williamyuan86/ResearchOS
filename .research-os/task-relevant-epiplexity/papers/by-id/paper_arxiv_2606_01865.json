@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_01865",
+  "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+  "authors": "Zhaoting Li et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.01865",
+  "abstract": "Uses paired undesired and corrective action chunks from human interventions as contrastive set supervision for diffusion policies; improves robustness to noisy data and aggregated dataset quality.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Negative/corrective chunks expose high-information failure structure; useful for TRE proxy design around learnable signal quality, not raw successful-demo count.",
+  "added_date": "2026-06-03"
+}

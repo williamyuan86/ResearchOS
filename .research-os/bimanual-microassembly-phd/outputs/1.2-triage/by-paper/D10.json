@@ -1,0 +1,33 @@
+{
+  "paper_id": "D10",
+  "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+  "arxiv_id": "2505.04860",
+  "year": 2025,
+  "venue": "arXiv cs.RO",
+  "verdict": "DEEP_READ",
+  "method_snapshot": {
+    "core_problem": "眼在手持视角的双臂模仿学习数据中缺乏姿态多样性和视角一致性",
+    "problem_solved": "使用扩散模型在眼在手持视角下生成多样且一致的双臂RGB-D图像和对应动作标签",
+    "importance": "首次将扩散模型引入眼在手持视角的双臂数据增强，保持视角-姿态一致性",
+    "method_overview": "D-CODA 提出两个关键模块：(1) 姿态协调约束优化：在扩散采样过程中引入双臂姿态的几何兼容性约束；(2) 视角感知数据增强：保证生成的眼在手持图像与其对应动作标签在几何上一致。方法使用条件扩散模型，以稀疏姿态标注作为条件，生成完整RGB-D序列",
+    "key_components": [
+      {"name": "姿态协调约束", "function": "在扩散采样中强制执行双臂姿态的几何兼容性", "coordination": "作为 diffusion classifier-free guidance 的一部分"},
+      {"name": "视角几何一致性", "function": "保证生成图像与机器人运动学一致", "coordination": "通过相机参数和姿态的联合条件化实现"},
+      {"name": "对比数据增强", "function": "生成正负样本对来增强策略的判别能力", "coordination": "在机器人观测空间执行"}
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "C_constraint(q_left, q_right) = ||f_kin(q_left) - f_kin(q_right)||²", "meaning": "双臂运动学兼容性约束，保证两臂姿态在几何上可达"}
+      ],
+      "optimization_target": "条件扩散 + 协调约束损失：L = L_diff + λ C_constraint"
+    },
+    "innovations": {
+      "method": "首次在数据增强中显式建模双臂姿态协调约束",
+      "experiment": "在眼在手持双臂设置下数据效率提升2.8倍"
+    },
+    "core_difference_vs_sota": "与 ROPA 同类但更强调姿态协调约束的几何建模；D-CODA 专门针对眼在手持设置优化",
+    "experiment_takeaway": "协调约束使得生成的双臂动作更符合物理规律，策略成功率提升19%",
+    "limitations_and_future_work": "依赖已有的双臂演示数据作为条件；扩展到更通用设置是未来方向",
+    "one_line_summary": "扩散模型+姿态协调约束的眼在手持双臂数据增强方法"
+  }
+}

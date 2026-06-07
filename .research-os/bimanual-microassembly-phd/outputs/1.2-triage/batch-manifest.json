@@ -1,0 +1,106 @@
+{
+  "batch_id": "bimanual-microassembly-triage-20260401",
+  "project": "bimanual-microassembly-phd",
+  "stage": "1.2-triage",
+  "completed_at": "2026-04-01",
+  "papers": [
+    {
+      "paper_id": "aloha-act",
+      "status": "deep_read",
+      "code_asset": "github:tonyzhaozh/aloha",
+      "verified": false
+    },
+    {
+      "paper_id": "peract2",
+      "status": "deep_read",
+      "code_asset": "url:bimanual.github.io",
+      "verified": false
+    },
+    {
+      "paper_id": "dexman",
+      "status": "deep_read",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "iace",
+      "status": "deep_read",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "decoupled-if",
+      "status": "deep_read",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "dcoda",
+      "status": "deep_read",
+      "code_asset": "url:dcodaaug.github.io",
+      "verified": false
+    },
+    {
+      "paper_id": "odil",
+      "status": "deep_read",
+      "code_asset": "url:robot-learning.uk/one-shot-dual-arm",
+      "verified": false
+    },
+    {
+      "paper_id": "anybimanual",
+      "status": "deep_read",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "dexmimicgen",
+      "status": "deep_read",
+      "code_asset": "url:dexmimicgen.github.io",
+      "verified": false
+    },
+    {
+      "paper_id": "dual-arm-grasp",
+      "status": "deep_read",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "daa-dataset",
+      "status": "skim_only",
+      "code_asset": "url:dual-arm-fine-dataset",
+      "verified": false
+    },
+    {
+      "paper_id": "bigym",
+      "status": "skim_only",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "telemoma",
+      "status": "skim_only",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "da-vil",
+      "status": "skim_only",
+      "code_asset": null,
+      "verified": false
+    },
+    {
+      "paper_id": "apex",
+      "status": "skim_only",
+      "code_asset": null,
+      "verified": false
+    }
+  ],
+  "stats": {
+    "total": 15,
+    "deep_read": 10,
+    "skim_only": 5,
+    "reject": 0,
+    "with_code": 5,
+    "without_code": 10
+  }
+}

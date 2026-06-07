@@ -1,0 +1,57 @@
+{
+  "project_id": "proj_paper-to-experiment-compiler",
+  "project_name": "paper-to-experiment-compiler",
+  "schema_version": "2.0.0",
+  "orchestrator_version": "2.4.0",
+  "code_schema_version": "1.0.0",
+  "verification_policy": "strict",
+  "language": "zh",
+  "auto_mode": true,
+  "debug_mode": false,
+  "cache_policy": "reuse_if_same_input",
+  "retention_mode": "debug",
+  "current_phase": "DAILY_DISCOVERY",
+  "current_state": "idle",
+  "runtime_state": null,
+  "created_at": "2026-05-20T23:27:00+08:00",
+  "updated_at": "2026-05-20T23:27:00+08:00",
+  "active_graph_backend": "sqlite+neo4j",
+  "loop_counters": {
+    "topic_selection": { "iteration": 0, "max": 3 },
+    "experiment": { "iteration": 0, "max": 2 }
+  },
+  "skill_outputs": {},
+  "decision_log": [
+    {
+      "step": "init",
+      "action": "project_created",
+      "timestamp": "2026-05-20T23:27:00+08:00",
+      "result": "New project initialized for Paper-to-Experiment Compiler (AutoReproduce Kernel). Core focus: ontology-guided executable reproduction, building experiment protocol ontology + failure diagnosis ontology + executable DAG pipeline. Tracking 5 search lines across reproduction benchmarks, autonomous science systems, reproducibility infrastructure, experiment ontologies, and reproduction case studies."
+    }
+  ],
+  "artifact_refs": {
+    "papers_registered": 31,
+    "code_assets": 0,
+    "llm_traces": 0,
+    "cache_hits": 0,
+    "graph_updates": 0,
+    "failures_logged": 0
+  },
+  "stage_verification": {
+    "last_stage_run_id": null,
+    "last_claimed_status": null,
+    "last_verified_status": null,
+    "last_completion_ratio": 0.0,
+    "blocking_items": []
+  },
+  "parsed_input": {
+    "topic": "Paper-to-Experiment Compiler: 把论文中的实验主张编译成可执行、可验证、可诊断的实验任务",
+    "scope": {
+      "core_philosophy": "不要从「论文知识本体→代码实现→自动实验」开始，而要从「实验协议本体→可执行 DAG→自动运行→自动判分→自动诊断失败」开始",
+      "reproduction_levels_target": "L0 (official_code_smoke_test) + L1 (official_code_metric_reproduction)",
+      "paper_count_target": 10,
+      "familiar_directions": ["因果发现", "时间序列", "分类", "具身智能 toy benchmark"]
+    },
+    "target_venue": "NeurIPS Datasets & Benchmarks / Reproducibility workshop / MLSys workshop"
+  }
+}

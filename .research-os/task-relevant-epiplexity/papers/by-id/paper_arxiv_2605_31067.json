@@ -1,0 +1,30 @@
+{
+  "id": "D08",
+  "paper_id": "paper_arxiv_2605_31067",
+  "arxiv_id": "2605.31067",
+  "title": "Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks",
+  "authors": [
+    "Marcel Bartholomeus Prasetyo",
+    "Shrutika Vishal Thengane",
+    "A Manicka Praveen",
+    "Yi Loo",
+    "Malika Meghjani"
+  ],
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "url": "https://arxiv.org/abs/2605.31067",
+  "abstract": "Open-set task execution can significantly benefit from seamlessly switching between coarse and fine scene representations depending on the context and the evolving information as the robot explores the environment. For example, it is often sufficient to start with a coarse scene representation initially and only employ a finer, more granular scene representation when the robot encounters regions which are likely to contain the task relevant objects. Hence, in this work, we propose BiMoSG, a bimodal 3D scene graph generation approach for open-set tasks. BiMoSG employs a \"fast\" mode by default to efficiently generate a coarse 3D scene graph and can switch to a \"slow\" mode for generating a finer open vocabulary 3D scene graph of task relevant objects. We demonstrate that our proposed 3D scene graph generation approach is significantly faster than the open-source state-of-the-art approaches. This allows us to integrate the scene graph generation process with task execution for real-time deployment.",
+  "verdict": "SKIM_ONLY",
+  "recommendation_reason": "Switches between coarse and fine task-relevant scene graphs for runtime efficiency. Useful analogy for task-conditioned compute allocation, but not policy-learning data valuation.",
+  "tags": [
+    "adaptive compute"
+  ],
+  "dedup_status": "genuinely_new",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

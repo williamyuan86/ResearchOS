@@ -1,0 +1,298 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/AXO8XzSoROtWfmUiEcpVVkxbQWg</id>
+  <title>arXiv Query: search_query=all:skill OR all:schema OR all:executable OR all:robot OR all:manipulation&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-05-20T22:19:22Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:skill+OR+(all:schema+OR+(all:executable+OR+(all:robot+OR+all:manipulation)))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>122691</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20174v1</id>
+    <title>Multi-axis Analysis of Image Manipulation Localization</title>
+    <updated>2026-05-19T17:54:33Z</updated>
+    <link href="https://arxiv.org/abs/2605.20174v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20174v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advanced image editing software enables easy creation of highly convincing image manipulations, which has been made even more accessible in recent years due to advances in generative AI. Manipulated images, while often harmless, could spread misinformation, create false narratives, and influence people's opinions on important issues. Despite this growing threat, there is limited research on detecting advanced manipulations across different visual domains. Thus, we introduce Analysis Under Domain-shifts, qualIty, Type, and Size (AUDITS), a comprehensive benchmark designed for studying axes of analysis in image manipulation detection. AUDITS comprises over 530K images from two distinct sources (user and news photos). We curate our dataset to support analysis across multiple axes using recent diffusion-based inpaintings, spanning a diverse range of manipulation types and sizes. We conduct experiments under different types of domain shift to evaluate robustness of existing image manipulation detection methods. Our goal is to drive further research in this area by offering new insights that would help develop more reliable and generalizable image manipulation detection methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:54:33Z</published>
+    <arxiv:comment>28 pages, 5 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Keanu Nichols</name>
+    </author>
+    <author>
+      <name>Divya Appapogu</name>
+    </author>
+    <author>
+      <name>Giscard Biamby</name>
+    </author>
+    <author>
+      <name>Dina Bashkirova</name>
+    </author>
+    <author>
+      <name>Anna Rohrbach</name>
+    </author>
+    <author>
+      <name>Bryan A. Plummer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20157v1</id>
+    <title>SAGE: Scalable Automatic Gating Ensemble for Confident Negative Harvesting in Fraud Detection</title>
+    <updated>2026-05-19T17:46:31Z</updated>
+    <link href="https://arxiv.org/abs/2605.20157v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20157v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Music streaming fraud, where bad actors artificially inflate stream counts to manipulate chart rankings and royalty payments, poses a significant threat to streaming services and legitimate content creators. Traditional fraud detection approaches struggle with a critical challenge: many legitimate edge cases, including super-fans and sleep-music sessions, exhibit activity patterns that closely mimic those of coordinated fraud. We present SAGE, a novel counterfactual-aware negative harvesting approach that combines SimHash-based stratified sampling with a modular gating ensemble for confident negative identification from unlabeled data. Our ensemble architecture employs pluggable statistical gates (currently instantiated with Mahalanobis distance and k-NN density) with configurable voting thresholds enabling adaptive precision-recall trade-offs. This addresses the representation bias problem in Positive-Unlabeled learning by ensuring comprehensive coverage of rare behavioral cohorts through floor-constrained sampling. Evaluation demonstrates strong precision and recall on held-out data. The approach generalizes across fraud detection domains, achieving strong performance on both customer-level and artist-level fraud without modification to the core methodology.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:46:31Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>WSDM Companion '26: Nineteenth ACM International Conference on Web Search and Data Mining, 2026, Pages 34 - 38</arxiv:journal_ref>
+    <author>
+      <name>Sudheer Tubati</name>
+    </author>
+    <author>
+      <name>Amit Goyal</name>
+    </author>
+    <arxiv:doi>10.1145/3779211.3793166</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3779211.3793166" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20136v1</id>
+    <title>Enabling Real-Time Phase Control in Traffic Signal Hardware-in-the-Loop Simulation</title>
+    <updated>2026-05-19T17:20:12Z</updated>
+    <link href="https://arxiv.org/abs/2605.20136v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20136v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advanced Traffic Signal Control (TSC) algorithms require real-time phase control, yet existing Hardware-in-the-Loop Simulation (HILS) testbeds only support pre-programmed timing plans. In this paper, we present the first HILS testbed for real-time phase control. We develop a novel middleware architecture that translates dynamic phase actions (selection, switch, and duration) into commands for NTCIP-compliant commercial hardware controllers. This middleware manages phase transitions, synchronizes signal states, and handles errors without interrupting the hardware's internal operations. Experimental validation demonstrates that the system executes real-time phase commands, handles system conflicts, and achieves a low system internal latency at sub-millisecond on average.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:20:12Z</published>
+    <arxiv:comment>7 pages, 5 figures, accpeted to IEEE ITSC 2026</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Zhiyao Zhang</name>
+    </author>
+    <author>
+      <name>Gergely Zachár</name>
+    </author>
+    <author>
+      <name>William Barbour</name>
+    </author>
+    <author>
+      <name>Matt Bunting</name>
+    </author>
+    <author>
+      <name>Marcos Quiñones-Grueiro</name>
+    </author>
+    <author>
+      <name>Jonathan Sprinkle</name>
+    </author>
+    <author>
+      <name>Dan Work</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20132v1</id>
+    <title>FiLark: a streaming-first software framework for end-to-end exploration, annotation, and algorithm integration in distributed acoustic sensing</title>
+    <updated>2026-05-19T17:17:02Z</updated>
+    <link href="https://arxiv.org/abs/2605.20132v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20132v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed acoustic sensing (DAS) systems generate continuous, ultra-high-channel-count data streams at rates that exceed the capabilities of conventional batch-oriented analysis frameworks. As a result, essential tasks such as interactive exploration of long-duration recordings, scalable event annotation, and real-time algorithm-in-the-loop monitoring remain inadequately supported by workflows built around manually selected data segments and offline processing. This paper presents FiLark (Fiber Lark), a Python framework that applies a \emph{streaming-first} principle uniformly across data access, signal processing, visualization and monitoring for DAS. Instead of operating on manually selected data segments, FiLark presents any DAS sources-including continuous multi-file recordings-as a unified stream and builds all system components around that abstraction. An OpenGL-based ring-buffer renderer enables interactive browsing and visualization of arbitrarily long recordings with constant memory usage. An integrated annotation interface supports event labeling directly within continuous data streams, facilitating the creation of reproducible machine-learning-ready labeled datasets without offline preprocessing. The signal processing library includes temporal, spatial, spectral, and decomposition-based operators, with both CPU implementations and GPU-accelerated variants via PyTorch, alongside stateful chunked execution that preserves processing continuity and application semantics across segment boundaries. A standardized monitor interface further integrates streaming detectors and learning-based models into the visualization workflow. By sharing a common streaming abstraction across all layers, FiLark allows processing configurations and workflows developed interactively to transfer directly to scalable production pipelines without modification.</summary>
+    <category term="physics.geo-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:17:02Z</published>
+    <arxiv:primary_category term="physics.geo-ph"/>
+    <author>
+      <name>Jintao Li</name>
+    </author>
+    <author>
+      <name>Weichang Li</name>
+    </author>
+    <author>
+      <name>Kai Tong</name>
+    </author>
+    <author>
+      <name>Xaingyu Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20085v1</id>
+    <title>Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation</title>
+    <updated>2026-05-19T16:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2605.20085v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20085v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robotic manipulation is often specified through language instructions or task identifiers, yet cluttered environments with similar objects are better handled by spatially indicating what to move and where to place it. Addressing the vision-centric challenge of object and goal specification, we present, to the best of our knowledge, the first formalization of Spatially Prompted Visual Trajectory Prediction (SP-VTP). This novel setting utilizes initial spatial prompts (like bounding boxes or points) to define task objectives, tasking the model with forecasting future end-effector trajectories from egocentric streams. To study this problem, we collect and annotate EgoSPT, a dataset of egocentric spatially prompted manipulation trajectories with first-frame object and target grounding annotations and recovered 3D end-effector motion. SP-VTP is challenging because the task specification is static, while the scene configuration evolves over time. To solve this problem, we propose SPOT(Spatially Prompted Object-Target Policy), which combines a task encoder for first-frame visual and coordinate spatial prompts, an observation encoder for current visual and history context, and a trajectory generator for future end-effector motion. Experiments under strict scene-level splits show that SPOT improves cross-scene trajectory prediction over non-prompted or single-source prompted baselines. Together, EgoSPT and SPOT establish a new spatial prompting problem SP-VTP, as a simple and scalable task condition for egocentric manipulation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:39:30Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yifan Li</name>
+    </author>
+    <author>
+      <name>Xinyu Zhou</name>
+    </author>
+    <author>
+      <name>Yunhao Ge</name>
+    </author>
+    <author>
+      <name>Yu Kong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20072v1</id>
+    <title>Probing Embodied LLMs: When Higher Observation Fidelity Hurts Problem Solving</title>
+    <updated>2026-05-19T16:27:00Z</updated>
+    <link href="https://arxiv.org/abs/2605.20072v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20072v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models are increasingly proposed as cognitive components for robotic systems, yet their opaque decision processes make it difficult to explain success or failure in closed-loop embodied tasks. Following an empirical AI methodology, we study embodied LLM agents behaviorally by varying the information available to the agent and measuring the resulting changes in behavior. Using the Lockbox, a sequential mechanical puzzle with hidden interdependencies, we evaluate LLMs across RGB, RGB-D, and ground-truth symbolic observations in a physical robotic setup and use controlled simulation to probe the resulting behavior. Counterintuitively, agents perform best under raw RGB input and worst under perfect ground-truth observations. In simulation, we probe this effect by randomly flipping perceived action outcomes and find that moderate noise improves performance, peaking at a 40% flip probability with a 2.85-fold success rate increase over the noise-free baseline. Further analysis links this gain to a reduction in repetitive action loops. These findings suggest that success rates alone are insufficient for evaluating LLMs, as measured performance may reflect the interaction between perceptual errors and reasoning failures rather than robust problem solving.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:27:00Z</published>
+    <arxiv:comment>Submitted to From Animals to Animats: The 18th International Conference on the Simulation of Adaptive Behavior (SAB)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Oussama Zenkri</name>
+    </author>
+    <author>
+      <name>Oliver Brock</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20066v1</id>
+    <title>Text-to-SPARQL Generation with Reinforcement Learning: A GRPO-based Approach on DBLP</title>
+    <updated>2026-05-19T16:20:57Z</updated>
+    <link href="https://arxiv.org/abs/2605.20066v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20066v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Knowledge graph question answering seeks to translate natural language questions into executable queries over knowledge graphs, but existing approaches often rely on large models or full supervision in the form of gold query annotations. This study examines whether reinforcement learning with outcome-based rewards can train a small instruction-tuned language model to perform zero-shot Text-to-SPARQL generation in the scholarly domain. Group-Relative Policy Optimization (GRPO) is applied to the Qwen3-1.7B model on DBLP-QuAD, using prompts that combine natural language questions with symbolic hints about entities and relations. Training relies on execution feedback, structural constraints, and answer-level rewards, with an additional variant that incorporates gold-query-based shaping. The resulting models are compared to the unmodified zero-shot baseline and to a supervised DoRA-finetuned baseline across answer-level accuracy, execution accuracy, category-wise scores, and generalization to held-out templates. GRPO substantially improves over the zero-shot baseline and exhibits competitive generalization, while supervised DoRA finetuning achieves higher overall accuracy on the same model scale. Ablation analyses indicate that execution-based rewards account for most gains, with additional shaping yielding limited additional benefit, suggesting that outcome-based reinforcement learning is a viable training strategy when gold queries are unavailable for token-level supervision.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:20:57Z</published>
+    <arxiv:comment>Accepted by NeSy 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jann Pfeifer</name>
+    </author>
+    <author>
+      <name>Debayan Banerjee</name>
+    </author>
+    <author>
+      <name>Ricardo Usbeck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20055v1</id>
+    <title>Towards LLM-Assisted Architecture Recovery for Real-World ROS~2 Systems: An Agent-Based Multi-Level Approach to Hierarchical Structural Architecture Reconstruction</title>
+    <updated>2026-05-19T16:14:33Z</updated>
+    <link href="https://arxiv.org/abs/2605.20055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Explicit software architecture models are essential artifacts for communicating, analyzing, and evolving complex software-intensive systems. In ROS~2-based robotic systems, however, structural (de-)composition and integration semantics are often only implicitly encoded across distributed artifacts such as source code and launch files, making recovery of hierarchical architecture particularly difficult. Existing approaches mainly focus on node-level entities and communication wiring, while providing limited support for recovering hierarchical structural (de-)composition across multiple abstraction levels.
+  In this paper, we extend our previously proposed blueprint-guided LLM-assisted architecture recovery pipeline for ROS~2 systems through two major enhancements: (1) refined prompting to improve the consistency and controllability of architecture synthesis, and (2) a staged recovery strategy based on multi-level intermediate architectural representations that incorporate the atomic ROS node list and launch file dependencies, thereby enabling structurally constrained reconstruction across multiple abstraction levels.
+  The approach is evaluated on a real-world automated product disassembly system based on cooperative robotic arms and heterogeneous ROS~2 artifacts. Compared to our previous work, the considered case study exhibits substantially higher integration complexity and richer functionality. The results demonstrate improved structural consistency, scalability, and robustness of architecture recovery, while also revealing remaining challenges related to dynamic integration semantics in large-scale ROS~2 systems.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:14:33Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Dominique Briechle</name>
+    </author>
+    <author>
+      <name>Raj Chanchad</name>
+    </author>
+    <author>
+      <name>Tobias Geger</name>
+    </author>
+    <author>
+      <name>Ruidi He</name>
+    </author>
+    <author>
+      <name>Dhruv Jajadiya</name>
+    </author>
+    <author>
+      <name>Dhruv Kapadiya</name>
+    </author>
+    <author>
+      <name>Andreas Rausch</name>
+    </author>
+    <author>
+      <name>Meng Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20051v1</id>
+    <title>Hunting Vulnerability Variants in AI Infra: Measurement and Reference-Driven Detection</title>
+    <updated>2026-05-19T16:07:41Z</updated>
+    <link href="https://arxiv.org/abs/2605.20051v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20051v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI infra has become a shared execution layer for model training, deployment, and agent orchestration. Because many projects reimplement similar model-centric workflows, a vulnerability disclosed in one repository can recur as a variant in another repository with a related design. Yet the prevalence and detectability of these variants remain poorly understood. This paper presents a measurement study of vulnerability variants in AI infra. Analyzing 688 GitHub repositories and 251 publicly disclosed vulnerabilities, we find that AI infra projects frequently share overlapping functionality and recurrent vulnerable patterns, creating a concrete basis for cross-repository variants. Building on this finding, we study how to automatically identify such variants from known disclosures. We propose INFRASCOPE, a reference-driven multi-agent framework that extracts transferable vulnerability semantics from known cases and uses them to locate and validate variants in new repositories. Evaluating INFRASCOPE on 20 real-world AI infra repositories, we uncover over 20 vulnerabilities, including 11 acknowledged cases and 4 cases that have been assigned CVEs so far.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:07:41Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Tian Dong</name>
+    </author>
+    <author>
+      <name>Yanjun Chen</name>
+    </author>
+    <author>
+      <name>Shoufeng Zhang</name>
+    </author>
+    <author>
+      <name>Huaien Zhang</name>
+    </author>
+    <author>
+      <name>Yunlong Lyu</name>
+    </author>
+    <author>
+      <name>Keke Lian</name>
+    </author>
+    <author>
+      <name>Dong Zhang</name>
+    </author>
+    <author>
+      <name>Shaofeng Li</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20036v1</id>
+    <title>D$^3$-Subsidy: Online and Sequential Driver Subsidy Decision-Making for Large-Scale Ride-Hailing Market</title>
+    <updated>2026-05-19T15:55:55Z</updated>
+    <link href="https://arxiv.org/abs/2605.20036v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20036v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ride-hailing platforms like DiDi Chuxing operate in highly dynamic environments where balancing driver supply and passenger demand is critical. Although driver-side subsidies serve as a primary lever to align these forces and improve key KPIs like completed rides (\texttt{Rides}) and gross merchandise value (\texttt{GMV}), optimizing them in production requires simultaneously meeting three constraints: (i) responsiveness to stochastic shocks, (ii) strict subsidy-rate caps, and (iii) low-latency execution at city scale. These requirements rule out expensive per-order optimization, calling for a forward-looking, constraint-aware city-level controller for online sequential decision making. To meet these requirements, we introduce D$^3$-Subsidy (Dynamic Driver-side Diffusion-based Subsidy), a hierarchical diffusion-based framework for deployable city-wide subsidy control. To bridge the train-inference gap, D$^3$-Subsidy employs a prefix-conditioned diffusion model that samples plausible future trajectories from immutable historical observations, ensuring the training protocol aligns with the fixed-history nature of online deployment. These generated plans are then decoded by a context-conditioned inverse module into low-dimensional city-level control signals. For scalable execution, we bridge the gap between city-level planning and fine-grained dispatch via a Lagrangian-dual-derived mapping, which embeds subsidy-rate caps directly into order-driver incentives without iterative optimization. Additionally, a multi-city pretraining strategy with parameter-efficient fine-tuning enables robust transfer across heterogeneous cities. Extensive offline evaluations demonstrate that D$^3$-Subsidy improves \texttt{Rides} and \texttt{GMV} while enhancing cap compliance, and a real-world A/B test confirms significant uplift while keeping budget-related violation metrics within operational thresholds.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T15:55:55Z</published>
+    <arxiv:comment>14 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Taijie Chen</name>
+    </author>
+    <author>
+      <name>Rui Su</name>
+    </author>
+    <author>
+      <name>Siyuan Feng</name>
+    </author>
+    <author>
+      <name>Laoming Zhang</name>
+    </author>
+    <author>
+      <name>Hongyang Zhang</name>
+    </author>
+    <author>
+      <name>Haijiao Wang</name>
+    </author>
+    <author>
+      <name>Zhaofeng Ma</name>
+    </author>
+    <author>
+      <name>Jintao Ke</name>
+    </author>
+  </entry>
+</feed>

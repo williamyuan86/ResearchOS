@@ -1,0 +1,40 @@
+{
+  "paper_id": "2506.17335",
+  "title": "LMR-BENCH: Evaluating LLM Agent's Ability on Reproducing Language Modeling Research",
+  "arxiv_id": "2506.17335",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "method_snapshot": {
+    "core_problem": "LLM agents' capability to reproduce code from NLP research papers remains underexplored, especially for the complex reasoning challenges in intellectual synthesis of abstract concepts.",
+    "problem_solved": "Provides a benchmark with code-masked tasks from top NLP venues to evaluate LLM agents' ability to implement missing functions.",
+    "importance": "NLP-specific reproduction benchmark; narrower scope than PaperBench but focused on language modeling research papers.",
+    "method_overview": "28 code reproduction tasks from 23 top NLP papers across 9 categories. Provides papers, code repos with masked functions, and instructions. Evaluates unit test accuracy and LLM-based code correctness.",
+    "key_components": [
+      {
+        "name": "Code-Masked Task Dataset",
+        "function": "28 tasks from 23 top NLP papers with key functions masked out",
+        "coordination": "Coverage of 9 fundamental NLP categories"
+      },
+      {
+        "name": "Evaluation Framework",
+        "function": "Dual evaluation: unit test accuracy + LLM-based code correctness assessment",
+        "coordination": "Measures both functional correctness and code quality"
+      }
+    ],
+    "innovations": {
+      "method": "NLP-focused code reproduction benchmark with code masking",
+      "experiment": "Systematic evaluation of state-of-the-art models on NLP paper reproduction"
+    },
+    "core_difference_vs_sota": "Narrower scope than PaperBench/AutoExperiment; domain-specific to NLP/language modeling research.",
+    "experiment_takeaway": "Even advanced models show persistent limitations in scientific reasoning and code synthesis for NLP paper reproduction.",
+    "limitations_and_future_work": "NLP-only; smaller scale (28 tasks); code masking methodology similar to other benchmarks.",
+    "one_line_summary": "LMR-BENCH tests how well LLM agents can fill in masked code from NLP research papers."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_YbhHz0X2j5",
+  "title": "VidMan: Exploiting Implicit Dynamics from Video Diffusion Model for Effective Robot Manipulation",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "Two-stage video prediction+ID is solid but the baseline comparison is thin (only GR-1); the dual-process framing is interesting but method feels incremental",
+  "method_snapshot": {
+    "core_problem": "Two-stage training: (1) pre-train on OXE for future video prediction, (2) layer-wise self-attention ",
+    "problem_solved": "VidMan: Exploiting Implicit Dynamics from Video Diffusion Model for Effective Robot Manipulation",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "Two-stage video prediction+ID is solid but the baseline comparison is thin (only GR-1); the dual-process framing is interesting but method feels incremental",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "Two-stage video prediction+ID is solid but the baseline comparison is thin (only GR-1); the dual-process framing is interesting but method feels incremental",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "Two-stage video prediction+ID is solid but the baseline comparison is thin (only GR-1); the dual-process framing is interesting but method feels incremental"
+  }
+}

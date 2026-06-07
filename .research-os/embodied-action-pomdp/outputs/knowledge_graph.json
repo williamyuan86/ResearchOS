@@ -1,0 +1,519 @@
+{
+  "version": "1.0",
+  "project": "Action-dependent POMDP for Embodied AI",
+  "created": "2026-03-22T09:45:00+08:00",
+  "language": "zh-CN",
+  "nodes": {
+    "methods": [
+      {
+        "id": "method:POMDP",
+        "name": "POMDP",
+        "type": "method",
+        "category": "decision_theory",
+        "description": "部分可观测马尔可夫决策过程，核心建模动作引起的不完全观测 P(o_t | s_t, a_t)",
+        "properties": {
+          "core_concept": true,
+          "project_anchor": true
+        }
+      },
+      {
+        "id": "method:belief_update",
+        "name": "贝叶斯信念更新",
+        "type": "method",
+        "category": "inference",
+        "description": "基于观测更新信念状态的概率推理过程"
+      },
+      {
+        "id": "method:active_perception",
+        "name": "主动感知",
+        "type": "method",
+        "category": "perception",
+        "description": "通过动作选择主动获取信息，减少状态不确定性"
+      },
+      {
+        "id": "method:world_model",
+        "name": "世界模型",
+        "type": "method",
+        "category": "representation",
+        "description": "学习环境动力学模型，支持长期规划和想象推理"
+      },
+      {
+        "id": "method:causal_inference",
+        "name": "因果推断",
+        "type": "method",
+        "category": "reasoning",
+        "description": "从观测数据中推断因果关系，支持反事实推理"
+      },
+      {
+        "id": "method:TactileVAE",
+        "name": "TactileVAE",
+        "type": "method",
+        "category": "perception",
+        "source_paper": "OmniVTA",
+        "description": "自监督触觉编码器，使用3D标记位移捕捉接触诱导的表面变形"
+      },
+      {
+        "id": "method:双流视觉触觉世界模型",
+        "name": "双流视觉触觉世界模型",
+        "type": "method",
+        "category": "world_model",
+        "source_paper": "OmniVTA",
+        "description": "两流条件生成架构，分别建模视觉和触觉信号的时间演化"
+      },
+      {
+        "id": "method:LTD_Encoder",
+        "name": "LTD Encoder",
+        "type": "method",
+        "category": "perception",
+        "source_paper": "OmniVTA",
+        "description": "Latent Tactile Differential Encoder，捕捉当前触觉观测与预测触觉特征的差异"
+      },
+      {
+        "id": "method:反射控制器",
+        "name": "60Hz反射控制器",
+        "type": "method",
+        "category": "control",
+        "source_paper": "OmniVTA",
+        "description": "基于预测和观测触觉特征生成细粒度校正动作，实现高频闭环修正"
+      },
+      {
+        "id": "method:DRIS",
+        "name": "DRIS",
+        "type": "method",
+        "category": "representation",
+        "source_paper": "ManiDreams",
+        "description": "Domain-Randomized Instance Set，分布式状态表示，bundle多个随机化物理参数的实例"
+      },
+      {
+        "id": "method:TSIP",
+        "name": "TSIP",
+        "type": "method",
+        "category": "dynamics",
+        "source_paper": "ManiDreams",
+        "description": "Task-Specific Intuitive Physics，后端无关的前向动力学预测接口"
+      },
+      {
+        "id": "method:Caging_Constraints",
+        "name": "Caging约束",
+        "type": "method",
+        "category": "constraint",
+        "source_paper": "ManiDreams",
+        "description": "边界约束，限制DRIS不确定性增长，提供任务级安全性保证"
+      },
+      {
+        "id": "method:采样预测约束循环",
+        "name": "采样-预测-约束循环",
+        "type": "method",
+        "category": "planning",
+        "source_paper": "ManiDreams",
+        "description": "采样器提议候选动作，预测器传播分布，约束器评估并返回最佳有效动作"
+      },
+      {
+        "id": "method:diffusion_transformer",
+        "name": "扩散Transformer",
+        "type": "method",
+        "category": "generation",
+        "source_paper": "OmniVTA",
+        "description": "用于短期接触预测的扩散Transformer模型"
+      },
+      {
+        "id": "method:隐式神经表示",
+        "name": "隐式神经表示",
+        "type": "method",
+        "category": "representation",
+        "source_paper": "OmniVTA",
+        "description": "INR解码器，建模连续触觉变形场 d(x) = D_θ(γ(x), Φ(z_t, x))"
+      },
+      {
+        "id": "method:分布式信念状态",
+        "name": "分布式信念状态",
+        "type": "method",
+        "category": "representation",
+        "description": "通过采样多个状态实例表示信念分布，类似粒子滤波"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task:bimanual_manipulation",
+        "name": "双臂操作",
+        "type": "task",
+        "description": "双臂协同操作，焊接场景中的典型任务"
+      },
+      {
+        "id": "task:micro_manipulation",
+        "name": "微尺度装配",
+        "type": "task",
+        "description": "精密装配任务，对精度和力控制要求高"
+      },
+      {
+        "id": "task:long_horizon",
+        "name": "长视距任务",
+        "type": "task",
+        "description": "需要长期规划和多步骤完成的任务"
+      },
+      {
+        "id": "task:contact_rich_manipulation",
+        "name": "接触丰富操作",
+        "type": "task",
+        "description": "涉及持续物理接触的操作任务"
+      },
+      {
+        "id": "task:welding",
+        "name": "双臂焊接",
+        "type": "task",
+        "description": "双臂协同焊接操作，本项目的核心应用场景"
+      },
+      {
+        "id": "task:uncertainty_robust",
+        "name": "不确定性鲁棒操作",
+        "type": "task",
+        "description": "在感知、参数、结构不确定性下保持鲁棒性的操作"
+      }
+    ],
+    "datasets": [
+      {
+        "id": "dataset:OmniViTac",
+        "name": "OmniViTac数据集",
+        "type": "dataset",
+        "description": "大规模视觉触觉动作数据集，21,879轨迹，86任务，100+物体",
+        "source_paper": "OmniVTA"
+      },
+      {
+        "id": "dataset:ManiSkill3",
+        "name": "ManiSkill3",
+        "type": "dataset",
+        "description": "机器人操作技能学习基准",
+        "source_paper": "ManiDreams"
+      },
+      {
+        "id": "dataset:YCB",
+        "name": "YCB物体数据集",
+        "type": "dataset",
+        "description": "标准化物体集合，用于操作任务评估"
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper:OmniVTA",
+        "name": "OmniVTA",
+        "type": "paper",
+        "arXiv": "2603.19201",
+        "title": "Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+        "relevance_score": 9,
+        "core_contribution": "大规模视觉触觉数据集 + 世界模型框架，直接研究 P(o_t|s_t,a_t)"
+      },
+      {
+        "id": "paper:ManiDreams",
+        "name": "ManiDreams",
+        "type": "paper",
+        "arXiv": "2603.18336",
+        "title": "Uncertainty-aware Task-specific Intuitive Physics for Robust Object Manipulation",
+        "relevance_score": 8,
+        "core_contribution": "不确定性感知操作规划框架，分布式信念状态表示"
+      }
+    ],
+    "concepts": [
+      {
+        "id": "concept:action_dependent_observation",
+        "name": "动作依赖观测",
+        "type": "concept",
+        "description": "P(o_t | s_t, a_t) - 动作引起的观测变化，是本项目核心问题"
+      },
+      {
+        "id": "concept:self_occlusion",
+        "name": "自遮挡",
+        "type": "concept",
+        "description": "双臂操作中，机械臂或工具自身遮挡目标区域导致的观测缺失"
+      },
+      {
+        "id": "concept:deformable_object",
+        "name": "可变形物体",
+        "type": "concept",
+        "description": "如电缆、焊缝等具有形变特性的物体"
+      },
+      {
+        "id": "concept:visibility",
+        "name": "可见性",
+        "type": "concept",
+        "description": "感知系统对目标区域的可见程度，受姿态、遮挡影响"
+      },
+      {
+        "id": "concept:causal_state_estimation",
+        "name": "因果状态估计",
+        "type": "concept",
+        "description": "利用因果推断进行状态估计，区分观测变化的因果来源"
+      },
+      {
+        "id": "concept:causal_recovery",
+        "name": "因果恢复",
+        "type": "concept",
+        "description": "在观测缺失时通过因果模型恢复或估计状态"
+      }
+    ]
+  },
+  "edges": [
+    {
+      "id": "edge:1",
+      "source": "method:POMDP",
+      "target": "method:belief_update",
+      "relation": "contains",
+      "description": "POMDP框架包含信念更新机制"
+    },
+    {
+      "id": "edge:2",
+      "source": "method:POMDP",
+      "target": "method:active_perception",
+      "relation": "triggers",
+      "description": "POMDP中的价值函数驱动主动感知动作选择"
+    },
+    {
+      "id": "edge:3",
+      "source": "method:POMDP",
+      "target": "concept:action_dependent_observation",
+      "relation": "models",
+      "description": "POMDP建模动作依赖观测"
+    },
+    {
+      "id": "edge:4",
+      "source": "method:world_model",
+      "target": "method:belief_update",
+      "relation": "enables",
+      "description": "世界模型支持信念状态预测和更新"
+    },
+    {
+      "id": "edge:5",
+      "source": "paper:OmniVTA",
+      "target": "method:TactileVAE",
+      "relation": "proposes",
+      "description": "OmniVTA提出TactileVAE触觉编码器"
+    },
+    {
+      "id": "edge:6",
+      "source": "paper:OmniVTA",
+      "target": "method:双流视觉触觉世界模型",
+      "relation": "proposes",
+      "description": "OmniVTA提出双流世界模型"
+    },
+    {
+      "id": "edge:7",
+      "source": "paper:OmniVTA",
+      "target": "method:LTD_Encoder",
+      "relation": "proposes",
+      "description": "OmniVTA提出LTD Encoder捕捉观测差异"
+    },
+    {
+      "id": "edge:8",
+      "source": "paper:OmniVTA",
+      "target": "method:反射控制器",
+      "relation": "proposes",
+      "description": "OmniVTA提出60Hz反射控制器"
+    },
+    {
+      "id": "edge:9",
+      "source": "paper:OmniVTA",
+      "target": "concept:action_dependent_observation",
+      "relation": "addresses",
+      "description": "OmniVTA直接研究动作如何影响触觉观测"
+    },
+    {
+      "id": "edge:10",
+      "source": "paper:ManiDreams",
+      "target": "method:DRIS",
+      "relation": "proposes",
+      "description": "ManiDreams提出DRIS分布式状态表示"
+    },
+    {
+      "id": "edge:11",
+      "source": "paper:ManiDreams",
+      "target": "method:TSIP",
+      "relation": "proposes",
+      "description": "ManiDreams提出TSIP前向动力学接口"
+    },
+    {
+      "id": "edge:12",
+      "source": "paper:ManiDreams",
+      "target": "method:Caging_Constraints",
+      "relation": "proposes",
+      "description": "ManiDreams提出Caging约束"
+    },
+    {
+      "id": "edge:13",
+      "source": "paper:ManiDreams",
+      "target": "method:采样预测约束循环",
+      "relation": "proposes",
+      "description": "ManiDreams提出采样-预测-约束循环"
+    },
+    {
+      "id": "edge:14",
+      "source": "method:DRIS",
+      "target": "method:分布式信念状态",
+      "relation": "implements",
+      "description": "DRIS实现分布式信念状态表示"
+    },
+    {
+      "id": "edge:15",
+      "source": "method:采样预测约束循环",
+      "target": "method:belief_update",
+      "relation": "implements",
+      "description": "采样-预测-约束循环实现贝叶斯信念更新"
+    },
+    {
+      "id": "edge:16",
+      "source": "method:双流视觉触觉世界模型",
+      "target": "method:world_model",
+      "relation": "is_instance_of",
+      "description": "双流视觉触觉世界模型是世界模型的实例"
+    },
+    {
+      "id": "edge:17",
+      "source": "method:TactileVAE",
+      "target": "method:隐式神经表示",
+      "relation": "uses",
+      "description": "TactileVAE使用隐式神经表示解码器"
+    },
+    {
+      "id": "edge:18",
+      "source": "method:LTD_Encoder",
+      "target": "concept:action_dependent_observation",
+      "relation": "captures",
+      "description": "LTD Encoder捕捉动作引起的观测差异"
+    },
+    {
+      "id": "edge:19",
+      "source": "task:welding",
+      "target": "task:bimanual_manipulation",
+      "relation": "is_instance_of",
+      "description": "焊接是双臂操作的具体实例"
+    },
+    {
+      "id": "edge:20",
+      "source": "task:welding",
+      "target": "concept:self_occlusion",
+      "relation": "suffers_from",
+      "description": "焊接面临自遮挡问题"
+    },
+    {
+      "id": "edge:21",
+      "source": "task:welding",
+      "target": "concept:deformable_object",
+      "relation": "involves",
+      "description": "焊接涉及可变形物体（焊缝、熔融金属）"
+    },
+    {
+      "id": "edge:22",
+      "source": "task:welding",
+      "target": "method:POMDP",
+      "relation": "requires",
+      "description": "焊接任务需要POMDP框架处理不完全观测"
+    },
+    {
+      "id": "edge:23",
+      "source": "task:contact_rich_manipulation",
+      "target": "method:TactileVAE",
+      "relation": "benefits_from",
+      "description": "接触丰富操作可从触觉编码中受益"
+    },
+    {
+      "id": "edge:24",
+      "source": "task:uncertainty_robust",
+      "target": "method:DRIS",
+      "relation": "benefits_from",
+      "description": "不确定性鲁棒操作可从DRIS表示中受益"
+    },
+    {
+      "id": "edge:25",
+      "source": "dataset:OmniViTac",
+      "target": "paper:OmniVTA",
+      "relation": "supports",
+      "description": "OmniViTac数据集支撑OmniVTA方法"
+    },
+    {
+      "id": "edge:26",
+      "source": "dataset:ManiSkill3",
+      "target": "paper:ManiDreams",
+      "relation": "supports",
+      "description": "ManiSkill3基准支撑ManiDreams方法"
+    },
+    {
+      "id": "edge:27",
+      "source": "method:causal_inference",
+      "target": "concept:causal_state_estimation",
+      "relation": "enables",
+      "description": "因果推断支持因果状态估计"
+    },
+    {
+      "id": "edge:28",
+      "source": "method:causal_inference",
+      "target": "concept:causal_recovery",
+      "relation": "enables",
+      "description": "因果推断支持因果恢复"
+    },
+    {
+      "id": "edge:29",
+      "source": "concept:self_occlusion",
+      "target": "concept:action_dependent_observation",
+      "relation": "causes",
+      "description": "自遮挡导致动作依赖的观测缺失"
+    }
+  ],
+  "insights": {
+    "paper_to_project_alignment": [
+      {
+        "paper": "OmniVTA",
+        "alignment": "直接对应 P(o_t|s_t,a_t) 建模",
+        "transfer_to_welding": [
+          "双流世界模型架构可迁移到视觉-传感器融合的焊接状态预测",
+          "60Hz反射控制思想可用于焊接实时校正",
+          "触觉信号处理思想可迁移到焊接传感器信号分析"
+        ]
+      },
+      {
+        "paper": "ManiDreams",
+        "alignment": "提供信念状态表示和不确定性传播机制",
+        "transfer_to_welding": [
+          "DRIS可用于建模焊接中的参数不确定性",
+          "Caging约束可用于焊接安全边界设定",
+          "模块化设计支持sim-to-real迁移"
+        ]
+      }
+    ],
+    "method_gaps": [
+      {
+        "gap": "现有方法缺乏动作-观测因果关系的显式建模",
+        "impact": "无法区分观测变化是源于动作还是环境变化",
+        "addressed_by": "需要引入因果推断机制 (Paper 2)"
+      },
+      {
+        "gap": "世界模型预测范围较短，long-horizon规划能力有限",
+        "impact": "无法支持多步骤焊接任务的完整规划",
+        "addressed_by": "需要层次化规划和因果恢复机制 (Paper 3)"
+      },
+      {
+        "gap": "依赖高频率触觉传感器，焊接场景需要适配",
+        "impact": "无法直接应用于焊接环境",
+        "addressed_by": "需要开发焊接专用传感器融合方案"
+      },
+      {
+        "gap": "当前针对桌面操作，焊接环境极端条件需要额外考虑",
+        "impact": "高温、烟尘、强电磁干扰影响感知可靠性",
+        "addressed_by": "需要设计鲁棒感知和误差恢复机制"
+      }
+    ],
+    "three_paper_framework": {
+      "paper1": {
+        "title": "Visibility-aware Active Perception",
+        "source": "OmniVTA",
+        "focus": "P(o_t|s_t,a_t) 建模，感知-动作关系"
+      },
+      "paper2": {
+        "title": "Causal State Estimation",
+        "source": "ManiDreams",
+        "focus": "信念状态表示，不确定性传播"
+      },
+      "paper3": {
+        "title": "Causal Decision & Recovery",
+        "focus": "因果决策，因果恢复机制，系统集成"
+      }
+    }
+  }
+}

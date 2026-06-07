@@ -1,0 +1,190 @@
+{
+  "total": 16,
+  "already_known_count": 3,
+  "genuinely_new_count": 13,
+  "assets_indexed": {
+    "arxiv": 218,
+    "doi": 0,
+    "title": 230
+  },
+  "already_known": [
+    {
+      "id": "D15",
+      "title": "CUBic: Coordinated Unified Bimanual Perception and Control Framework",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2605.13452",
+      "doi": "",
+      "match_key": "2605_13452",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2605_13452.json",
+      "asset_file": "paper_arxiv_2605_13452.json"
+    },
+    {
+      "id": "D24",
+      "title": "Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation",
+      "year": 2025,
+      "venue": "ICRA 2026 (arXiv preprint)",
+      "arxiv_id": "2505.13667",
+      "doi": "",
+      "match_key": "2505_13667",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2505_13667.json",
+      "asset_file": "paper_arxiv_2505_13667.json"
+    },
+    {
+      "id": "D28",
+      "title": "Learning Bimanual Manipulation via Action Chunking and Inter-Arm Coordination with Transformers",
+      "year": 2025,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2503.13916",
+      "doi": "",
+      "match_key": "2503_13916",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2503_13916.json",
+      "asset_file": "paper_arxiv_2503_13916.json"
+    }
+  ],
+  "genuinely_new": [
+    {
+      "id": "D13",
+      "title": "PGDG: Physically Grounded Data Generation for Robust Bimanual Policy Learning from a Single Demonstration",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2605.21710",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D14",
+      "title": "TAMEn: Tactile-Aware Manipulation Engine for Closed-Loop Data Collection in Contact-Rich Tasks",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2604.07335",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D16",
+      "title": "GLIDE: Planning-Guided Diffusion Policy Learning for Generalizable Contact-Rich Bimanual Manipulation",
+      "year": 2024,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2412.02676",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D17",
+      "title": "COMBO-Grasp: Learning Constraint-Based Manipulation for Bimanual Occluded Grasping",
+      "year": 2025,
+      "venue": "CoRL 2025 (arXiv preprint)",
+      "arxiv_id": "2502.08054",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D18",
+      "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
+      "year": 2025,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2507.00833",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D19",
+      "title": "SafeBimanual: Diffusion-based Trajectory Optimization for Safe Bimanual Manipulation",
+      "year": 2025,
+      "venue": "CoRL 2025 (arXiv preprint)",
+      "arxiv_id": "2508.18268",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D20",
+      "title": "ARMADA: A low-cost and lightweight 6 DoF bimanual arm for dynamic and contact-rich manipulation",
+      "year": 2025,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2502.16908",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D21",
+      "title": "Prompt-to-Product: Generative Assembly via Bimanual Manipulation",
+      "year": 2025,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2508.21063",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D22",
+      "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+      "year": 2025,
+      "venue": "NVIDIA Research / arXiv",
+      "arxiv_id": "2503.14734",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D23",
+      "title": "REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly",
+      "year": 2025,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2502.05086",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D25",
+      "title": "Bimanual XR Specification of Relative and Absolute Assembly Hierarchies for Teleoperation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2603.01495",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D26",
+      "title": "Spacetime Optimal-Transport Attention for Visuo-Haptic Imitation Learning of Contact-Rich Manipulation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2605.20433",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D27",
+      "title": "AnyBimanual: Transferring Unimanual Policy for General Bimanual Manipulation",
+      "year": 2024,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2412.06779",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    }
+  ]
+}

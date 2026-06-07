@@ -1,0 +1,153 @@
+{
+  "project_id": "bimanual-microassembly-phd",
+  "timestamp": "2026-04-14T06:00:00+08:00",
+  "pipeline_stage": "1.2-triage",
+  "status": "completed",
+  "previous_discovery_file": "1.1-discovery-2026-04-14.json",
+  "total_triage_count": 14,
+  "verdicts": {
+    "REJECT": 0,
+    "SKIM_ONLY": 5,
+    "DEEP_READ": 9
+  },
+  "triage_results": [
+    {
+      "paper_id": "paper_arxiv_2604_new_01",
+      "title": "BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination",
+      "verdict": "DEEP_READ",
+      "rationale": "双臂 long-horizon 协调基准，直接对应项目核心方向（双臂微操作的长时序协调问题）。可作为基准对比或方法评估框架。",
+      "key_contribution": "双臂操作长时序协调评估基准，数据集和评测协议",
+      "relevance_score": "high",
+      "relation_to_project": "benchmark/dataset - 可用于评估项目方法"
+    },
+    {
+      "paper_id": "paper_arxiv_2604_new_02",
+      "title": "CRAFT: Video Diffusion for Bimanual Robot Data Generation",
+      "verdict": "SKIM_ONLY",
+      "rationale": "视频扩散生成双臂数据，方法创新性强但与微操作精细控制方法设计关联较弱。可作为数据增强参考。",
+      "key_contribution": "视频扩散先验用于生成双臂操作数据",
+      "relevance_score": "medium",
+      "relation_to_project": "data generation - 旁系参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_03",
+      "title": "SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation",
+      "verdict": "DEEP_READ",
+      "rationale": "可变形物体操作的 scalable 数据生成，直接解决双臂微操作中的数据稀缺问题（线缆、柔性件操作数据）。高度相关。",
+      "key_contribution": "可变形物体操作的合成数据生成 pipeline",
+      "relevance_score": "high",
+      "relation_to_project": "data pipeline - 可直接用于数据收集"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_04",
+      "title": "EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation",
+      "verdict": "DEEP_READ",
+      "rationale": "对称等变策略直接解决双臂协调的归纳偏置问题。等变性是双臂操作天然具备的物理特性，项目可直接借鉴该建模思路。",
+      "key_contribution": "利用对称等变性改善双臂策略泛化",
+      "relevance_score": "high",
+      "relation_to_project": "method - 对称性建模可应用于双臂协调策略"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_05",
+      "title": "MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Language-Conditioned MoE Transformers",
+      "verdict": "SKIM_ONLY",
+      "rationale": "多任务双臂 MoE，关注点是任务间干扰和负迁移。方法学相对工程化，与微操作精细控制核心问题距离中等。",
+      "key_contribution": "稀疏 MoE 解决多任务双臂干扰",
+      "relevance_score": "medium",
+      "relation_to_project": "architecture - 旁系参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_06",
+      "title": "EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models",
+      "verdict": "DEEP_READ",
+      "rationale": "单臂策略组合为双臂策略，能量模型提供了优雅的策略融合框架。项目可借鉴从单臂到双臂的迁移学习思路。",
+      "key_contribution": "能量模型实现单臂到双臂的策略迁移/组合",
+      "relevance_score": "high",
+      "relation_to_project": "method - 策略组合思路可直接参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_07",
+      "title": "Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation",
+      "verdict": "SKIM_ONLY",
+      "rationale": "磁驱动双臂微米操作，平台特殊（磁驱动），与本项目的机械臂平台差异较大。但共享控制策略设计有参考价值。",
+      "key_contribution": "磁驱动平台的共享控制策略",
+      "relevance_score": "low-medium",
+      "relation_to_project": "platform-specific - 磁驱动平台参考价值有限"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_08",
+      "title": "Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning",
+      "verdict": "DEEP_READ",
+      "rationale": "双侧控制+分层 IL，直接涉及双臂协调的分层决策问题。subtask-level 进度率设计对微操作分层规划有直接参考价值。",
+      "key_contribution": "双侧控制的分层模仿学习框架",
+      "relevance_score": "high",
+      "relation_to_project": "method - 分层IL框架可直接参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_09",
+      "title": "Learning Bimanual Cloth Manipulation with Vision-based Tactile Sensing via Single Robotic Arm",
+      "verdict": "DEEP_READ",
+      "rationale": "双臂布料操作+触觉传感，与项目高度相关。触觉感知是微操作精细控制的关键感知模态。",
+      "key_contribution": "触觉感知辅助的双臂布料操作",
+      "relevance_score": "high",
+      "relation_to_project": "perception - 触觉传感方案可借鉴"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_10",
+      "title": "Towards Human-Like Manipulation through RL-Augmented Teleoperation and MoE VLA",
+      "verdict": "SKIM_ONLY",
+      "rationale": "遥操作+RL+MoE VLA 方法路线较为复杂。核心价值在于遥操作数据收集方式，但与项目精细控制方法设计距离中等。",
+      "key_contribution": "遥操作增强的 RL 微调框架",
+      "relevance_score": "medium",
+      "relation_to_project": "data collection - 遥操作数据收集方式参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_11",
+      "title": "DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming",
+      "verdict": "SKIM_ONLY",
+      "rationale": "灵巧手 in-hand 操作+contact-rich，但 drumming 任务与装配操作差异较大。Contact-rich 长期操作的训练策略有参考价值。",
+      "key_contribution": "contact-rich long-horizon 灵巧操作训练范式",
+      "relevance_score": "medium",
+      "relation_to_project": "training paradigm - contact-rich操作训练思路参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_12",
+      "title": "MEM: Multi-Scale Embodied Memory for Vision Language Action Models",
+      "verdict": "SKIM_ONLY",
+      "rationale": "VLA 的多尺度记忆机制对长期微操作任务有价值，但 VLA 路线与项目方法设计（双臂协调+精细控制）距离较远。架构参考。",
+      "key_contribution": "语义+情景+工作记忆的多尺度 VLA 框架",
+      "relevance_score": "medium",
+      "relation_to_project": "architecture - VLA记忆机制旁系参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_13",
+      "title": "Cross-Hand Latent Representation for Vision-Language-Action Models",
+      "verdict": "DEEP_READ",
+      "rationale": "跨手潜在表示直接针对灵巧操作的多模态感知融合。VLA架构对双臂+视觉+语言融合的建模有参考价值。",
+      "key_contribution": "跨手多模态融合的 VLA 表示学习",
+      "relevance_score": "high",
+      "relation_to_project": "representation - VLA多模态表示可参考"
+    },
+    {
+      "paper_id": "paper_arxiv_2603_new_14",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "verdict": "DEEP_READ",
+      "rationale": "精细操作+力敏感+人类偏好对齐，直接对应微操作的核心挑战（力控制+隐式成功标准）。",
+      "key_contribution": "精细操作的力-视觉融合 + 人类偏好对齐",
+      "relevance_score": "high",
+      "relation_to_project": "method - 精细力控制方法可直接参考"
+    }
+  ],
+  "deep_read_count": 9,
+  "deep_read_paper_ids": [
+    "paper_arxiv_2604_new_01",
+    "paper_arxiv_2603_new_03",
+    "paper_arxiv_2603_new_04",
+    "paper_arxiv_2603_new_06",
+    "paper_arxiv_2603_new_08",
+    "paper_arxiv_2603_new_09",
+    "paper_arxiv_2603_new_13",
+    "paper_arxiv_2603_new_14"
+  ],
+  "schema_version": "2.0.0"
+}

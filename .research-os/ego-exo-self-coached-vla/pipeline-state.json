@@ -1,0 +1,407 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "project_name": "Ego-Exo Self-Coached VLA",
+  "schema_version": "2.0.0",
+  "orchestrator_version": "2.4.0",
+  "code_schema_version": "1.0.0",
+  "verification_policy": "strict",
+  "language": "zh",
+  "auto_mode": false,
+  "debug_mode": false,
+  "cache_policy": "reuse_if_same_input",
+  "retention_mode": "debug",
+  "current_phase": "1.2",
+  "current_state": "TRIAGE",
+  "runtime_state": "cron_2026-06-05_executed",
+  "created_at": "2026-05-19T09:20:00+08:00",
+  "active_graph_backend": "sqlite",
+  "loop_counters": {
+    "topic_selection": {
+      "iteration": 0,
+      "max": 3
+    },
+    "experiment": {
+      "iteration": 0,
+      "max": 2
+    }
+  },
+  "skill_outputs": {
+    "paper_discovery": {
+      "last_run": "2026-06-05T07:26:00+08:00",
+      "searches_executed": 39,
+      "papers_identified": 95,
+      "high_priority_candidates": 73,
+      "new_papers_today": 7,
+      "discovery_saturation_noted": false,
+      "concluded": false,
+      "runs": [
+        {
+          "date": "2026-05-20",
+          "searches": 10,
+          "papers": 19,
+          "high_pri": 10
+        },
+        {
+          "date": "2026-05-21",
+          "searches": 10,
+          "papers": 69,
+          "high_pri": 69
+        },
+        {
+          "date": "2026-05-22",
+          "searches": 1,
+          "papers": 0,
+          "high_pri": 0,
+          "note": "arXiv API 429 blocked; Semantic Scholar partial (1/8 queries); zero new papers"
+        },
+        {
+          "date": "2026-05-29",
+          "searches": 6,
+          "papers": 7,
+          "high_pri": 4,
+          "note": "venue-first supplemental; V-TIFA + Hyper-GoalNet + LGR2 + RoboReward + MVR + DeepThinkVLA + zero-shot VLM"
+        },
+        {
+          "date": "2026-06-05",
+          "searches": 12,
+          "papers": 0,
+          "high_pri": 0,
+          "note": "venue-first browser search; OpenReview hits in ego/exo and HER; official CoRL pages mention ReWiND but no original landing page promoted; arXiv not used as primary path"
+        }
+      ]
+    },
+    "paper_triage": {
+      "started_at": "2026-05-23T06:18:00+08:00",
+      "queue_size": 69,
+      "priority_tier_1": 59,
+      "papers_triaged_this_run": 7,
+      "runs": [
+        {
+          "date": "2026-05-23",
+          "run_id": "run_1.2_20260523a",
+          "papers_triaged": 3,
+          "deep_read": 2,
+          "skim_only": 1,
+          "reject": 0,
+          "source": "local_llm",
+          "papers": [
+            {
+              "id": "paper_procvlm",
+              "verdict": "DEEP_READ",
+              "score": 4
+            },
+            {
+              "id": "paper_exo2ego",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_egoexogen",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-05-24",
+          "run_id": "run_1.2_20260524a",
+          "papers_triaged": 5,
+          "deep_read": 3,
+          "skim_only": 2,
+          "reject": 0,
+          "source": "local_llm",
+          "papers": [
+            {
+              "id": "paper_pair_vla",
+              "verdict": "DEEP_READ",
+              "score": 4
+            },
+            {
+              "id": "paper_vla_opd",
+              "verdict": "DEEP_READ",
+              "score": 4
+            },
+            {
+              "id": "paper_sevo",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            },
+            {
+              "id": "paper_deflect",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_look_and_tell",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-05-25",
+          "run_id": "run_1.2_20260525a",
+          "papers_triaged": 7,
+          "deep_read": 4,
+          "skim_only": 3,
+          "reject": 0,
+          "source": "local_llm",
+          "papers": [
+            {
+              "id": "paper_arxiv_2605_05172",
+              "title": "BC → Q: Extracting Q-values from BC for On-Robot RL",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_arxiv_2604_13733",
+              "title": "Jump-Start RL with VLA Regularization",
+              "verdict": "DEEP_READ",
+              "score": 4
+            },
+            {
+              "id": "paper_arxiv_2604_00055",
+              "title": "Generalizable Dense Reward for Long-Horizon Tasks",
+              "verdict": "DEEP_READ",
+              "score": 4
+            },
+            {
+              "id": "paper_arxiv_2605_09948",
+              "title": "LoopVLA: Recurrent Refinement for VLA",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_arxiv_2605_17144",
+              "title": "COAST: Activation Steering for VLA",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            },
+            {
+              "id": "paper_arxiv_2605_16241",
+              "title": "VLA-AD: Offline Semantic Guidance Distillation",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            },
+            {
+              "id": "paper_arxiv_2602_13865",
+              "title": "HERO: HER for Option Learning",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-06-04",
+          "run_id": "run_1.2_20260604a",
+          "papers_triaged": 6,
+          "deep_read": 3,
+          "skim_only": 3,
+          "reject": 0,
+          "source": "local_llm",
+          "papers": [
+            {
+              "id": "paper_arxiv_2602_21198",
+              "title": "Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_arxiv_2312_09394",
+              "title": "HiER: Highlight Experience Replay for Boosting Off-Policy Reinforcement Learning Agents",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            },
+            {
+              "id": "paper_arxiv_2603_28760",
+              "title": "SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            },
+            {
+              "id": "paper_arxiv_2506_03605",
+              "title": "Generating 6DoF Object Manipulation Trajectories from Action Description in Egocentric Vision",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_arxiv_2407_00614",
+              "title": "Learning Granularity-Aware Affordances from Human-Object Interaction for Tool-Based Functional Dexterous Grasping",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            },
+            {
+              "id": "paper_arxiv_2401_00789",
+              "title": "Retrieval-Augmented Egocentric Video Captioning",
+              "verdict": "DEEP_READ",
+              "score": 3
+            }
+          ]
+        },
+        {
+          "date": "2026-06-05",
+          "run_id": "run_1.2_20260605a",
+          "papers_triaged": 7,
+          "deep_read": 5,
+          "skim_only": 2,
+          "reject": 0,
+          "source": "local_llm",
+          "papers": [
+            {
+              "id": "paper_arxiv_2605_30834",
+              "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+              "verdict": "DEEP_READ",
+              "score": 4
+            },
+            {
+              "id": "paper_arxiv_2605_28726",
+              "title": "How VLAs Fail Differently: Black-Box Action Monitoring Reveals Architecture-Specific Failure Signatures",
+              "verdict": "DEEP_READ",
+              "score": 4
+            },
+            {
+              "id": "paper_arxiv_2603_02115",
+              "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_arxiv_2605_30484",
+              "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_arxiv_2603_21669",
+              "title": "PRM-as-a-Judge: A Dense Evaluation Paradigm for Fine-Grained Robotic Auditing",
+              "verdict": "DEEP_READ",
+              "score": 3
+            },
+            {
+              "id": "paper_arxiv_2605_00159",
+              "title": "E2 DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            },
+            {
+              "id": "paper_arxiv_2605_30671",
+              "title": "WristCompass: Kinematic Coupling as a Learnable Visual Concept for Ego-Camera Orientation",
+              "verdict": "SKIM_ONLY",
+              "score": 2
+            }
+          ]
+        }
+      ],
+      "cumulative_verdicts": {
+        "DEEP_READ": 20,
+        "SKIM_ONLY": 16,
+        "REJECT": 0
+      },
+      "last_run": "2026-06-05T07:26:00+08:00"
+    }
+  },
+  "decision_log": [
+    {
+      "timestamp": "2026-05-22T06:20:00+08:00",
+      "event": "discovery_saturation_detected",
+      "detail": "Third daily cron: 0 new papers. ~88 papers accumulated. Recommend transitioning to triage phase.",
+      "source": "cron_2026-05-22"
+    },
+    {
+      "timestamp": "2026-05-23T06:18:00+08:00",
+      "event": "phase_advance",
+      "detail": "DISCOVERY → TRIAGE: 88 papers accumulated, 69 high-priority. Discovery saturation confirmed after 3 runs. Advancing to 1.2 TRIAGE.",
+      "source": "cron_2026-05-23"
+    },
+    {
+      "timestamp": "2026-05-23T06:45:00+08:00",
+      "event": "triage_batch",
+      "detail": "Triaged 3/69 papers: 2 DEEP_READ (ProcVLM, Exo2Ego), 1 SKIM_ONLY (EgoExo-Gen). Local LLM path used (AI Studio proxy broken). 66 remaining.",
+      "source": "run_1.2_20260523a"
+    },
+    {
+      "timestamp": "2026-05-24T06:30:00+08:00",
+      "event": "triage_batch",
+      "detail": "Triaged 5/69 papers: 3 DEEP_READ (PAIR-VLA, VLA-OPD, DEFLECT), 2 SKIM_ONLY (SEVO, Look and Tell). AI Studio still inaccessible. Local LLM path. 61 remaining.",
+      "source": "run_1.2_20260524a"
+    },
+    {
+      "timestamp": "2026-05-25T06:28:00+08:00",
+      "event": "triage_batch",
+      "detail": "Triaged 7/69 papers: 4 DEEP_READ (BC→Q, Jump-Start RL+VLA, Dense Reward, LoopVLA), 3 SKIM_ONLY (COAST, VLA-AD, HERO). AI Studio still broken (proxy issue persists). Local LLM path. 54 remaining.",
+      "source": "run_1.2_20260525a"
+    },
+    {
+      "timestamp": "2026-05-29T06:20:00+08:00",
+      "event": "discovery_venue_first_supplemental",
+      "detail": "Venue-first supplemental discovery: 6 queries across 5 core search lines. Lines 3 (VLM reward) + 4 (HER+language) returned 19 OpenReview papers. V-TIFA + Hyper-GoalNet added to DEEP_READ queue. LGR2 correctly rejected (withdrawn Nov 2025). Triage queue now 73 papers.",
+      "source": "run_1.1_20260529a"
+    },
+    {
+      "timestamp": "2026-06-02T06:34:00+08:00",
+      "event": "discovery_venue_first_zero_results",
+      "detail": "Venue-first supplemental run: 10 OpenReview API queries across 5 core search lines. All 5 lines returned 0 candidates. OpenReview search engine intermittently unavailable (searchUnavailable=true for some queries). Triage queue unchanged at ~54 papers remaining. Feishu announce delivered.",
+      "source": "cron_2026-06-02"
+    },
+    {
+      "timestamp": "2026-06-04T07:00:00+08:00",
+      "event": "daily_discovery_triage_kg_update",
+      "detail": "Venue-first browser search executed across 5 core lines with 10 site queries. Discovery mostly saturated; OpenReview hits surfaced L1/L4/L5 candidates but no arXiv-only candidate promoted. Triaged 6 existing high-relevance queue papers: 3 DEEP_READ, 3 SKIM_ONLY. KG incremental update written.",
+      "source": "cron_2026-06-04"
+    },
+    {
+      "timestamp": "2026-06-05T07:26:00+08:00",
+      "event": "daily_discovery_triage_kg_update",
+      "detail": "Venue-first browser search executed across 5 core lines with 12 actual browser queries. No arXiv-only candidate promoted. Triaged 7 existing queue papers: 5 DEEP_READ, 2 SKIM_ONLY. KG incremental update written.",
+      "source": "cron_2026-06-05"
+    }
+  ],
+  "notification_preference": {
+    "channel": "feishu",
+    "trigger_on": [
+      "DEEP_READ",
+      "REJECT",
+      "partial",
+      "failed",
+      "checkpoint"
+    ],
+    "daily_summary": true
+  },
+  "artifact_refs": {
+    "papers_registered": 73,
+    "code_assets": 0,
+    "llm_traces": 0,
+    "cache_hits": 0,
+    "graph_updates": 2,
+    "failures_logged": 0
+  },
+  "stage_verification": {
+    "last_stage_run_id": "run_1.2_20260605a",
+    "last_claimed_status": "completed",
+    "last_verified_status": "verified_complete",
+    "last_completion_ratio": 1.0,
+    "blocking_items": []
+  },
+  "parsed_input": {
+    "topic": "Ego-Exo Self-Coached VLA: 用第三人称教学视频生成可执行技能图谱（Skill Schema），用第一人称执行视频生成结构化奖励和语言诊断，通过 Critique-conditioned Hindsight Replay 提升 VLA 自我纠错能力",
+    "scope": {
+      "task_domain": "桌面操作任务（倒水、折叠毛巾、装配积木）",
+      "method_focus": "跨视角技能迁移、步骤级完成度评估、语言纠错信号生成",
+      "target_venue": "CoRL / ICRA / RSS"
+    },
+    "source_docs": [
+      "brainstorm.md (自学游泳类比 + 四步闭环框架)",
+      "具身智能方案调研报告.pdf (文献映射与竞品分析)"
+    ],
+    "key_innovations": [
+      "Executable Skill Schema",
+      "Schema-grounded Ego Critic",
+      "Critique-conditioned Hindsight Replay"
+    ],
+    "core_contributions": [
+      "Exo-to-Schema",
+      "Ego Execution Critic",
+      "Critique-conditioned VLA Improvement"
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+[
+  {
+    "openreview_id": "HhBxIQ0CA2",
+    "title": "VISOR: VIsual Spatial Object Reasoning for Language-driven Object Navigation",
+    "venue": "Submitted to ICLR 2026",
+    "authors": "Francesco Taioli, Shiping Yang, Sonia Raychaudhuri, Marco Cristani, Unnat Jain",
+    "abstract": "Language-driven object navigation requires agents to interpret natural language descriptions of target objects, which combine intrinsic and extrinsic attributes for instance recognition and commonsense navigation. Existing methods either (i) use end-to-end trained models with vision–language embeddings, which struggle to generalize beyond training data and lack action-level explainability, or (ii) rely on modular zero-shot pipelines with large language models (LLMs) and open-set object detectors, which suffer from error propagation, high computational cost, and difficulty integrating their reasoning back into the navigation policy.\nTo this end, we propose a compact 3B-parameter Vision–Language–Action (VLA) agent that performs human-like embodied reasoning for both object recognition and action selection, removing the need for stitched multi-model pipelines. Instead of raw embedding matching, our agent employs explicit image-grounded reasoning to directly answer \"Is this the target object?\" and \"Why should I take this action?\" The reasoning process unfolds in three stages: \"think\", \"think summary\", and \"action\", yielding improved explainability, stronger generalization, and more efficient navigation. Code and dataset available upon acceptance.",
+    "year": 2026,
+    "matched_keywords": [
+      "embodied reasoning",
+      "modular",
+      "VLA",
+      "vla"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "Ymz4vuN3ir",
+    "title": "Causal-CoT: Causal Chain-of-Thought for Validated Reasoning",
+    "venue": "ICLR 2026 Conference Desk Rejected Submission",
+    "authors": "Guiyao Tie, Shaohui Zhang, Chenxi Wu, Xueyang Zhou, Daizong Liu",
+    "abstract": "Chain-of-Thought (CoT) prompting enables large language models (LLMs) to expose intermediate reasoning, but the resulting rationales are often unfaithful—skipping premises, confusing relations, or relying on unsupported leaps. We propose Causal-CoT, a framework that integrates causal graph construction, augmentation, and verification into the CoT paradigm. Causal-CoT operates through a three-stage pipeline: (1) DAG-guided CoT constructs an initial causal graph from the problem context; (2) Reflection and Augmentation enriches the graph by adding plausible mediators and contextual variables; and (3) Causal Verification estimates conditional probabilities via prompting and applies do-calculus to compute causal effects. This structured approach transforms linear reasoning into graph-based inference, enabling more faithful and interpretable reasoning. Experiments across seven benchmarks in mathematics, commonsense, and causal reasoning show that Causal-CoT improves reasoning fidelity, mitigates shortcut behaviors, and achieves more stable performance compared to standard CoT. Moreover, Causal-CoT significantly enhances both reasoning fidelity and answer accuracy, effectively suppresses “jump-to-answer” shortcuts, and strikes a favorable balance between accuracy and computational cost.",
+    "year": 2026,
+    "matched_keywords": [
+      "causal",
+      "causal graph",
+      "chain-of-thought",
+      "CoT"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "brqEUN4i2s",
+    "title": "Geometric Constraints as General Interfaces for Robot Manipulation",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "authors": "Weiliang Tang, Jia-Hui Pan, Yun-Hui Liu, Masayoshi Tomizuka, Li Erran Li",
+    "abstract": "We present GeoManip, a framework to enable generalist robots to leverage essential geometric constraints derived from object-part relations for robot manipulation. For example, cutting a carrot typically requires the knife’s blade to be perpendicular to the carrot’s medial axis. By capturing geometric constraints through symbolic language representations and translating them into low-level actions, GeoManip bridges the gap between natural language and robotic execution, boosting the generalizability across diverse, even unseen tasks, objects, and scenarios. Beyond vision-language-action models that require extensive training, GeoManip operates training-free by leveraging large foundational models: a constraint generator to predict stage-specific geometric constraints and a geometry parser to locate the involved object parts. A solver then optimizes trajectories for the inferred constraints from the task descriptions and scenes. Further, GeoManip learns in-context and provides five appealing human-robot interaction features: on-the-fly policy adaptation, learning from human demonstrations, learning from failure cases, long-horizon action planning, and efficient data collection for imitation learning. Extensive evaluations on both simulations and real-world scenarios demonstrate GeoManip’s state-of-the-art performance, with superior out-of-distribution generalization while avoiding costly model training.",
+    "year": 2026,
+    "matched_keywords": [
+      "imitat",
+      "imitation",
+      "vision-language-action",
+      "manipulation",
+      "robot"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "tkLDNUzL80",
+    "title": "Physically Ground Commonsense Knowledge for Articulated Object Manipulation with Analytic Concepts",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "authors": "Jianhua Sun, Jiude Wei, Yuxuan Li, Cewu Lu",
+    "abstract": "We human rely on a wide range of commonsense knowledge to interact with an extensive number and categories of objects in the physical world. Likewise, such commonsense knowledge is also crucial for robots to successfully develop generalized object manipulation skills. While recent advancements in Multi-modal Large Language Models (MLLMs) have showcased their impressive capabilities in acquiring commonsense knowledge and conducting commonsense reasoning, effectively grounding this semantic-level knowledge produced by MLLMs to the physical world to thoroughly guide robots in generalized articulated object manipulation remains a challenge that has not been sufficiently addressed. To this end, we introduce analytic concepts, procedurally defined upon mathematical symbolism that can be directly computed and simulated by machines. By leveraging the analytic concepts as a bridge between the semantic-level knowledge inferred by LLMs and the physical world where real robots operate, we are able to figure out the knowledge of object structure and functionality with physics-informed representations, and then use the physically grounded knowledge to instruct robot control policies for generalized, interpretable and accurate articulated object manipulation. Extensive experiments in both simulation and real-world environments demonstrate the superiority of our approach. Please refer to the appendix for more details, and our codes will be made publicly available.",
+    "year": 2026,
+    "matched_keywords": [
+      "manipulation",
+      "robot"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "ZVECa939aG",
+    "title": "ObjectClear: Complete Object Removal via Object-Effect Attention",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "authors": "Jixin Zhao, Shangchen Zhou, Zhouxia Wang, Peiqing Yang, Chen Change Loy",
+    "abstract": "Object removal requires eliminating not only the target object but also its associated visual effects, such as shadows and reflections. However, diffusion-based inpainting methods often produce artifacts, hallucinate contents, alter background, and struggle to remove object effects accurately. To overcome these limitations, we present a new dataset for OBject-Effect Removal, named OBER, which provides paired images with and without object-effects, along with precise masks for both objects and their effects. The dataset comprises high-quality captured and simulated data, covering diverse objects, effects, and complex multi-object scenes. Building on OBER, we propose a novel framework, ObjectClear, which incorporates an object-effect attention mechanism to guide the model toward the foreground removal regions by learning attention masks, effectively decoupling foreground removal from background reconstruction. Furthermore, the predicted attention map enables an attention-guided fusion strategy at inference, greatly preserving background details. Extensive experiments demonstrate that ObjectClear outperforms existing methods, achieving superior object-effect removal quality and background fidelity, especially in challenging real-world scenarios.",
+    "year": 2026,
+    "matched_keywords": [
+      "attention mask",
+      "attention map",
+      "imitat",
+      "imitation",
+      "mechanism"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "T6T0JUgGFQ",
+    "title": "CTRL&SHIFT: High-quality Geometry-Aware Object Manipulation in Visual Generation",
+    "venue": "ICLR 2026 Poster",
+    "authors": "Penghui Ruan, Bojia Zi, Xianbiao Qi, Youze Huang, Rong Xiao",
+    "abstract": "Object-level manipulation—relocating or reorienting objects in images or videos while preserving scene realism—is central to film post-production, AR, and creative editing. Yet existing methods struggle to jointly achieve three core goals: background preservation, geometric consistency under viewpoint shifts, and user-controllable transformations. Geometry-based approaches offer precise control but require explicit 3D reconstruction and generalize poorly; diffusion-based methods generalize better but lack fine-grained geometric control. We present **Ctrl&Shift**, an end-to-end diffusion framework to achieve geometry-consistent object manipulation without explicit 3D representations. Our key insight is to decompose manipulation into two stages—object removal and reference-guided inpainting under explicit camera pose control—and encode both within a unified diffusion process. To enable precise, disentangled control, we design a multi-task, multi-stage training strategy that separates background, identity, and pose signals across tasks. To improve generalization, we introduce a scalable real-world dataset construction pipeline that generates paired image and video samples with estimated relative camera poses. Extensive experiments demonstrate that **Ctrl&Shift** achieves state-of-the-art results in fidelity, viewpoint consistency, and controllability. *To our knowledge, this is the first framework to unify fine-grained geometric control and real-world generalization for object m",
+    "year": 2026,
+    "matched_keywords": [
+      "object-level",
+      "manipulation"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "Y9b5UuGi9O",
+    "title": "CAI: Caption-Sensitive Attention Intervention for Mitigating Object Hallucination in Large Vision-Language Models",
+    "venue": "Submitted to ICLR 2026",
+    "authors": "Qiming Li, Zekai Ye, Xiaocheng Feng, Weihong Zhong, Libo Qin",
+    "abstract": "Although Large Vision-Language Models (LVLMs) have demonstrated remarkable performance on downstream tasks, they frequently produce contents that deviate from visual information, leading to object hallucination. To tackle this, recent works mostly depend on expensive manual annotations and training cost, or decoding strategies which significantly increase inference time. In this work, we observe that LVLMs' attention to visual information is significantly enhanced when answering caption queries compared to non-caption queries. Inspired by this phenomenon, we propose Caption-sensitive Attention Intervention (CAI), a training-free, plug-and-play hallucination mitigation method that leverages the attention activation pattern corresponding to caption queries to enhance LVLMs' visual perception capability. Specifically, we use probing techniques to identify attention heads that are highly sensitive to caption queries and accurately estimate optimized intervention directions for their outputs. This intervention strengthens LVLM's fine-grained visual perception capabilities, thereby effectively mitigating object hallucination. CAI reduced object hallucination by an average of 6.03% across five widely used LVLMs and five benchmarks including both discriminative and generative tasks, demonstrating state-of-the-art (SOTA) performance while incurring little additional inference cost and preserving other foundational capabilities.",
+    "year": 2026,
+    "matched_keywords": [
+      "attention intervention",
+      "attention head",
+      "attention intervention"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "nX2tVxR1jy",
+    "title": "Instruction Following by Boosting Attention of Large Language Models",
+    "venue": "Submitted to ICLR 2026",
+    "authors": "Vitoria Guardieiro, Avishree Khare, Adam Stein, Eric Wong",
+    "abstract": "Controlling the generation of large language models (LLMs) remains a central challenge to ensure they are both reliable and adaptable. Two common inference-time intervention approaches for this are instruction prompting, which provides natural language guidance, and latent steering, which directly modifies the model's internal activations to guide its behavior. Recently, attention manipulation methods have emerged that can enforce arbitrary user-provided instructions, representing a promising third approach for behavioral control. However, these methods have yet to be systematically compared against established approaches on complex behavioral tasks. Furthermore, existing methods suffer from critical limitations, requiring either computationally expensive head selection or, as we show, risk degrading generation quality by over-focusing on instructions. To address the evaluation gap, we establish a unified benchmark comparing these intervention approaches across 15 diverse behavioral control tasks. To address the technical limitations, we introduce Instruction Attention Boosting (InstABoost), a simple and efficient method that multiplicatively boosts attention to instruction tokens, avoiding the trade-offs of prior work. On our benchmark, InstABoost consistently outperforms or is competitive with all baselines, establishing attention manipulation as a robust method for behavioral control that preserves generation quality.",
+    "year": 2026,
+    "matched_keywords": [
+      "imitat",
+      "imitation",
+      "language guidance",
+      "manipulation"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "72UR53jN7T",
+    "title": "ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Chi-Pin Huang, Yueh-Hua Wu, Min-Hung Chen, Yu-Chiang Frank Wang, Fu-En Yang",
+    "abstract": "Vision-language-action (VLA) reasoning tasks require agents to interpret multimodal instructions, perform long-horizon planning, and act adaptively in dynamic environments. Existing approaches typically train VLA models in an end-to-end fashion, directly mapping inputs to actions without explicit reasoning, which hinders their ability to plan over multiple steps or adapt to complex task variations. In this paper, we propose ThinkAct, a dual-system framework that bridges high-level reasoning with low-level action execution via reinforced visual latent planning. ThinkAct trains a multimodal LLM to generate embodied reasoning plans guided by reinforcing action-aligned visual rewards based on goal completion and trajectory consistency. These reasoning plans are compressed into a visual plan latent that conditions a downstream action model for robust action execution on target environments. Extensive experiments on embodied reasoning and robot manipulation benchmarks demonstrate that ThinkAct enables few-shot adaptation, long-horizon planning, and self-correction behaviors in complex embodied AI tasks.",
+    "year": 2025,
+    "matched_keywords": [
+      "embodied reasoning",
+      "vision-language-action",
+      "VLA",
+      "vla",
+      "manipulation"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "8VyjwyLuSl",
+    "title": "HybridVLA: Collaborative Autoregression and Diffusion in a Unified Vision-Language-Action Model",
+    "venue": "Submitted to NeurIPS 2025",
+    "authors": "Jiaming Liu, Hao Chen, Pengju An, Zhuoyang Liu, Renrui Zhang",
+    "abstract": "A fundamental objective of manipulation policy design is to endow robots to comprehend human instructions, reason about scene cues, and execute generalized actions in dynamic environments. Recent autoregressive vision-language-action (VLA) methods inherit common-sense reasoning capabilities from vision-language models (VLMs) for next action-token prediction. However, these methods quantize actions into discrete bins, which disrupts the continuity required for precise control. In contrast, existing diffusion-based VLA methods incorporate an additional diffusion head to predict continuous actions solely conditioned on feature representations extracted by the VLM, without fully leveraging the VLM’s pretrained reasoning capabilities through token-level generation. To address these limitations, we introduce HybridVLA, a unified framework that absorbs the continuous nature of diffusion-based actions and the contextual reasoning of autoregression within a single large language model. To mitigate interference between the two generation paradigms, we propose a collaborative training recipe that seamlessly incorporates diffusion denoising into the next-token prediction process. With this recipe, we find these two action prediction methods not only reinforce each other but also exhibit varying strength across different tasks. Therefore, we design a collaborative action ensemble mechanism that adaptively fuses both predictions, leading to more robust control. HybridVLA outperforms previo",
+    "year": 2025,
+    "matched_keywords": [
+      "token-level",
+      "imitat",
+      "imitation",
+      "vision-language-action",
+      "VLA"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "3901vVCfo3",
+    "title": "UniPixel: Unified Object Referring and Segmentation for Pixel-Level Visual Reasoning",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Ye Liu, Zongyang Ma, Junfu Pu, Zhongang Qi, Yang Wu",
+    "abstract": "Recent advances in Large Multi-modal Models (LMMs) have demonstrated their remarkable success as general-purpose multi-modal assistants, with particular focuses on holistic image- and video-language understanding. Conversely, less attention has been given to scaling fine-grained pixel-level understanding capabilities, where the models are expected to realize pixel-level alignment between visual signals and language semantics. Some previous studies have applied LMMs to related tasks such as region-level captioning and referring expression segmentation. However, these models are limited to performing either referring or segmentation tasks independently and fail to integrate these fine-grained perception capabilities into visual reasoning. To bridge this gap, we propose UniPixel, a large multi-modal model capable of flexibly comprehending visual prompt inputs and generating mask-grounded responses. Our model distinguishes itself by seamlessly integrating pixel-level perception with general visual understanding capabilities. Specifically, UniPixel processes visual prompts and generates relevant masks on demand, and performs subsequent reasoning conditioning on these intermediate pointers during inference, thereby enabling fine-grained pixel-level reasoning. The effectiveness of our approach has been verified on 10 benchmarks across a diverse set of tasks, including pixel-level referring/segmentation and object-centric understanding in images/videos. A novel PixelQA task that join",
+    "year": 2025,
+    "matched_keywords": [
+      "visual prompt",
+      "object-centric"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "8LO0vLRXpz",
+    "title": "Enhancing LLM Planning for Robotics Manipulation through Hierarchical Procedural Knowledge Graphs",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Jiacong Zhou, Jiaxu Miao, Xianyun Wang, Jun Yu",
+    "abstract": "Large Language Models (LLMs) have shown the promising planning capabilities for robotic manipulation, which advances the development of embodied intelligence significantly. However, existing LLM-driven robotic manipulation approaches excel at simple pick-and-place tasks but are insufficient for complex manipulation tasks due to inaccurate procedural knowledge. Besides, for embodied intelligence, equipping a large scale LLM is energy-consuming and inefficient, which affects its real-world application.\nTo address the above problems, we propose Hierarchical Procedural Knowledge Graphs (\\textbf{HP-KG}) to enhance LLMs for complex robotic planning while significantly reducing the demand for LLM scale in robotic manipulation. \nConsidering that the complex real-world tasks require multiple steps, and each step is composed of robotic-understandable atomic actions, we design a hierarchical knowledge graph structure to model the relationships between tasks, steps, and actions. This design bridges the gap between human instructions and robotic manipulation actions. To construct HP-KG, we develop an automatic knowledge graph construction framework powered by LLM-based multi-agents, which eliminates costly manual efforts while maintaining high-quality graph structures. \nThe resulting HP-KG encompasses over 40k activity steps across more than 6k household tasks, spanning diverse everyday scenarios. Extensive experiments demonstrate that small scale LLMs (7B) enhanced by our HP-KG significa",
+    "year": 2025,
+    "matched_keywords": [
+      "graph structure",
+      "manipulation",
+      "robot"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "wUoK24u4x7",
+    "title": "Pinpointing Attention-Causal Communication in Language Models",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Gabriel Franco, Mark Crovella",
+    "abstract": "The attention mechanism plays a central role in the computations performed by transformer-based models, and understanding the reasons why heads attend to specific tokens can aid in interpretability of language models. Although considerable work has shown that models construct low-dimensional feature representations, little work has explicitly tied low-dimensional features to the attention mechanism itself. In this paper we work to bridge this gap by presenting methods for identifying *attention-causal communication*, meaning low-dimensional features that are written into and read from tokens, and that have a provable causal relationship to attention patterns. The starting point for our method is prior work [1-3] showing that model components make use of low dimensional communication channels that can be exposed by the singular vectors of QK matrices. Our contribution is to provide a rigorous and principled approach to finding those channels and isolating the attention-causal signals they contain. We show that by identifying those signals, we can perform prompt-specific circuit discovery in a single forward pass. Further, we show that signals can uncover unexplored mechanisms at work in the model, including a surprising degree of global coordination across attention heads.",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "attention head",
+      "mechanism"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "nM9j2F7jL3",
+    "title": "Identifying Macro Causal Effects in C-DMGs over DMGs",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Simon Ferreira, Charles K. Assaad",
+    "abstract": "The do-calculus is a sound and complete tool for identifying causal effects in acyclic directed mixed graphs (ADMGs) induced by structural causal models (SCMs). However, in many real-world applications, especially in high-dimensional settings, constructing a fully specified ADMG is often infeasible. This limitation has led to growing interest in partially specified causal representations, particularly through cluster-directed mixed graphs (C-DMGs), which group variables into clusters and offer a more abstract yet practical view of causal dependencies. While these representations can include cycles, recent work has shown that the do-calculus remains sound and complete for identifying macro-level causal effects in C-DMGs over ADMGs under the assumption that all clusters sizes are greater than 1. Nevertheless, real-world systems often exhibit cyclic causal dynamics at the structural level. To account for this, input-output structural causal models (ioSCMs) have been introduced as a generalization of SCMs that allow for cycles. ioSCMs induce another type of graph structure known as a directed mixed graph (DMG). Analogous to the ADMG setting, one can define C-DMGs over DMGs as high-level representations of causal relations among clusters of variables. In this paper, we prove that, unlike in the ADMG setting, the do-calculus is unconditionally sound and complete for identifying macro causal effects in C-DMGs over DMGs. Furthermore, we show that the graphical criteria for non-identi",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "induce",
+      "induced",
+      "graph structure",
+      "imitat"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "F4LhOqhxkk",
+    "title": "Non-Stationary Structural Causal Bandits",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Yeahoon Kwon, Yesong Choe, Soungmin Park, Neil Dhir, Sanghack Lee",
+    "abstract": "We study the problem of sequential decision-making in environments governed by evolving causal mechanisms. Prior work on structural causal bandits--formulations that integrate causal graphs into multi-armed bandit problems to guide intervention selection--has shown that leveraging the causal structure can reduce unnecessary interventions by identifying possibly-optimal minimal intervention sets (POMISs). However, such formulations fall short in dynamic settings where reward distributions may vary over time, as their static, hence myopic, nature focuses on immediate rewards and overlooks the long-term effects of interventions. In this work, we propose a non-stationary structural causal bandit framework that leverages temporal structural causal models to capture evolving dynamics over time. We characterize how interventions propagate over time by developing graphical tools and assumptions, which form the basis for identifying non-myopic intervention strategies. Within this framework, we devise POMIS$^+$, which captures the existence of variables that contribute to maximizing both immediate and long-term rewards. Our framework provides a principled way to reason about temporally-aware interventions by explicitly modeling information propagation across time. Empirical results validate the effectiveness of our approach, demonstrating improved performance over myopic baselines.",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "causal graph",
+      "mechanism"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "Vejx32FeWt",
+    "title": "A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Anjie Liu, Jianhong Wang, Samuel Kaski, Jun Wang, Mengyue Yang",
+    "abstract": "Steering cooperative multi-agent reinforcement learning (MARL) towards desired outcomes is challenging, particularly when the global guidance from a human on the whole multi-agent system is impractical in a large-scale MARL. On the other hand, designing external mechanisms (e.g., intrinsic rewards and human feedback) to coordinate agents mostly relies on empirical studies, lacking a easy-to-use research tool. In this work, we employ multi-agent influence diagrams (MAIDs) as a graphical framework to address the above issues. First, we introduce the concept of MARL interaction paradigms (orthogonal to MARL learning paradigms), using MAIDs to analyze and visualize both unguided self-organization and global guidance mechanisms in MARL. Then, we design a new MARL interaction paradigm, referred to as the targeted intervention paradigm that is applied to only a single targeted agent, so the problem of global guidance can be mitigated. In implementation, we introduce a causal inference technique—referred to as Pre-Strategy Intervention (PSI)—to realize the targeted intervention paradigm. Since MAIDs can be regarded as a special class of causal diagrams, a composite desired outcome that integrates the primary task goal and an additional desired outcome can be achieved by maximizing the corresponding causal effect through the PSI. Moreover, the bundled relevance graph analysis of MAIDs provides a tool to identify whether an MARL learning paradigm is workable under the design of an MARL",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "mechanism"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "7Nxq4RQApu",
+    "title": "Root Cause Analysis of Outliers with Missing Structural Knowledge",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "William Roy Orchard, Nastaran Okati, Sergio Hernan Garrido Mejia, Patrick Blöbaum, Dominik Janzing",
+    "abstract": "The goal of Root Cause Analysis (RCA) is to explain why an anomaly occurred by identifying where the fault originated. Several recent works model the anomalous event as resulting from a change in the causal mechanism at the root cause, i.e., as a soft intervention. RCA is then the task of identifying which causal mechanism changed. In real-world applications, one often has either few or only a single sample from the post-intervention distribution: a severe limitation for most methods, which assume one knows or can estimate the distribution. However, even those that do not are statistically ill-posed due to the need to probe regression models in regions of low probability density. In this paper, we propose simple, efficient methods to overcome both difficulties in the case where there is a single root cause and the causal graph is a polytree. When one knows the causal graph, we give guarantees for a traversal algorithm that requires only marginal anomaly scores and does not depend on specifying an arbitrary anomaly score cut-off. When one does not know the causal graph, we show that the heuristic of identifying root causes as the variables with the highest marginal anomaly scores is causally justified. To this end, we prove that anomalies with small scores are unlikely to cause those with larger scores in polytrees and give upper bounds for the likelihood of causal pathways with non-monotonic anomaly scores.",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "causal graph",
+      "imitat",
+      "imitation",
+      "mechanism"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "opAU0pYlcP",
+    "title": "Near-Optimal Experiment Design in Linear non-Gaussian Cyclic Models",
+    "venue": "NeurIPS 2025 spotlight",
+    "authors": "Ehsan Sharifian, Saber Salehkaleybar, Negar Kiyavash",
+    "abstract": "We study the problem of causal structure learning from a combination of observational and interventional data generated by a linear non-Gaussian structural equation model that might contain cycles. Recent results show that using mere observational data identifies the causal graph only up to a permutation-equivalence class. We obtain a combinatorial characterization of this class by showing that each equivalence class corresponds to a perfect matching in a bipartite graph. This bipartite representation allows us to analyze how interventions modify or constrain the matchings. Specifically, we show that each atomic intervention reveals one edge of the true matching and eliminates all incompatible causal graphs. Consequently, we formalize the optimal experiment design task as an adaptive stochastic optimization problem over the set of equivalence classes with a natural reward function that quantifies how many graphs are eliminated from the equivalence class by an intervention. We show that this reward function is adaptive submodular and provide a greedy policy with a provable near-optimal performance guarantee. A key technical challenge is to efficiently estimate the reward function without having to explicitly enumerate all the graphs in the equivalence class. We propose a sampling-based estimator using random matchings and analyze its bias and concentration behavior. Our simulation results show that performing a small number of interventions guided by our stochastic optimizatio",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "causal graph",
+      "modular"
+    ],
+    "source": "openreview_api"
+  }
+]

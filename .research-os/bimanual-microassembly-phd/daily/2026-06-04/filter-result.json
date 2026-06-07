@@ -1,0 +1,101 @@
+{
+  "total": 8,
+  "already_known_count": 0,
+  "genuinely_new_count": 8,
+  "assets_indexed": {
+    "arxiv": 210,
+    "doi": 0,
+    "title": 220
+  },
+  "already_known": [],
+  "genuinely_new": [
+    {
+      "id": "D01",
+      "title": "VT-Refine: Learning Bimanual Assembly with Visuo-Tactile Feedback via Simulation Fine-Tuning",
+      "year": 2025,
+      "venue": "CoRL 2025 Poster",
+      "arxiv_id": "2510.14930",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D02",
+      "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
+      "year": 2025,
+      "venue": "ICLR 2026 Poster",
+      "arxiv_id": "2511.00091",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D03",
+      "title": "Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation",
+      "year": 2025,
+      "venue": "CoRL 2025 / NeurIPS 2025",
+      "arxiv_id": "2506.14754",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D04",
+      "title": "AURA: Action-Gated Memory for Robot Policies at Constant VRAM",
+      "year": 2026,
+      "venue": "arXiv 2606.02775 (Jun 1, 2026)",
+      "arxiv_id": "2606.02775",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D05",
+      "title": "HAMLET: Switch your Vision-Language-Action Model into a History-Aware Policy",
+      "year": 2025,
+      "venue": "ICLR 2026",
+      "arxiv_id": "2510.00695",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D06",
+      "title": "RAPID Hand: A Robust, Affordable, Perception-Integrated Dexterous Manipulation Platform",
+      "year": 2025,
+      "venue": "CoRL 2025 / NeurIPS 2025",
+      "arxiv_id": "2506.07490",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D07",
+      "title": "Spatially-Grounded Mid-Level Representations for Robot Manipulation",
+      "year": 2026,
+      "venue": "RSS 2026 paper/155",
+      "arxiv_id": "",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D08",
+      "title": "PIN-WM: Learning Physics-INformed World Models for Non-Prehensile Manipulation",
+      "year": 2026,
+      "venue": "RSS 2026 paper/153",
+      "arxiv_id": "",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    }
+  ]
+}

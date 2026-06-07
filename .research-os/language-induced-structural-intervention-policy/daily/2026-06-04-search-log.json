@@ -1,0 +1,127 @@
+{
+  "date": "2026-06-04",
+  "search_lines": {
+    "line1_causal_confusion": [
+      {
+        "kind": "duckduckgo",
+        "query": "site:openreview.net causal confusion imitation learning robot language conditioned",
+        "results_count": 0,
+        "engine_status": "DDG returned no results"
+      },
+      {
+        "kind": "duckduckgo",
+        "query": "site:openreview.net/forum?id= object-aware deconfounding imitation learning natural language",
+        "results_count": 0,
+        "engine_status": "DDG returned no results"
+      },
+      {
+        "kind": "duckduckgo",
+        "query": "language as structural variable robot manipulation",
+        "results_count": 10,
+        "engine_status": "DDG returned 10 results; mostly CAGE / surveys / multimodal fusion"
+      },
+      {
+        "kind": "duckduckgo",
+        "query": "causal attention robot manipulation generalization",
+        "results_count": 10,
+        "engine_status": "DDG returned 10 results; primary hit CAGE (already in graph)"
+      },
+      {
+        "kind": "duckduckgo",
+        "query": "CIVIL AutoFocus-IL OREO causal imitation learning 2026",
+        "results_count": 0,
+        "engine_status": "DDG returned no new direct hits"
+      }
+    ],
+    "line2_venue_tracking": [
+      {
+        "kind": "openreview_ddg",
+        "query": "site:openreview.net language induced causal graph robot",
+        "results_count": 0,
+        "engine_status": "DDG returned no direct hits"
+      },
+      {
+        "kind": "openreview_ddg",
+        "query": "site:openreview.net structural intervention policy language robot",
+        "results_count": 10,
+        "engine_status": "DDG returned 10 results; key: VLA-in-the-Loop (ICLR 2026), Controlling VLA through Sparse Latent (NeurIPS 2025), Ask Before You Act (RSS 2025)"
+      },
+      {
+        "kind": "openreview_api",
+        "query": "VLA+causal+language @ ICLR.cc/2026/Conference",
+        "results_count": 20,
+        "engine_status": "OpenReview API returned 20 ICLR 2026 notes; manual filtering yielded VLA-in-the-Loop, WMPO"
+      },
+      {
+        "kind": "openreview_api",
+        "query": "language+structural+intervention @ ICLR.cc/2026/Conference",
+        "results_count": 20,
+        "engine_status": "OpenReview API returned 20 ICLR 2026 notes; mostly generic intervention work, not LSIP"
+      },
+      {
+        "kind": "neurips_2025",
+        "query": "papers.nips.cc NeurIPS 2025 listing",
+        "results_count": 5823,
+        "engine_status": "Full NeurIPS 2025 list scraped; 105 LSIP-relevant papers identified (VLA, robot, structural terms)"
+      },
+      {
+        "kind": "corl_2025",
+        "query": "github.com/shu1ong/CORL2025-Paper-List",
+        "results_count": 167,
+        "engine_status": "Full CoRL 2025 list scraped; 27 LSIP-relevant papers identified"
+      }
+    ],
+    "line3_author_tracking": [
+      {
+        "kind": "duckduckgo",
+        "query": "Chelsea Finn 2026 robot language",
+        "results_count": 0,
+        "engine_status": "DDG returned no results"
+      },
+      {
+        "kind": "duckduckgo",
+        "query": "Sergey Levine 2026 VLA",
+        "results_count": 0,
+        "engine_status": "DDG returned no results"
+      },
+      {
+        "kind": "duckduckgo",
+        "query": "Yuke Zhu VLA manipulation 2026",
+        "results_count": 0,
+        "engine_status": "DDG returned no results"
+      },
+      {
+        "kind": "duckduckgo",
+        "query": "Haoyu Wu robot manipulation arxiv 2026",
+        "results_count": 0,
+        "engine_status": "DDG returned no results"
+      }
+    ]
+  },
+  "arxiv_supplement": {
+    "kind": "arxiv_listing",
+    "queries": [
+      "https://arxiv.org/list/cs.RO/2026-06 (198 papers, full listing)",
+      "https://arxiv.org/list/cs.AI/2026-06 (856 papers)",
+      "https://arxiv.org/list/cs.LG/2026-06 (768 papers)",
+      "https://arxiv.org/list/cs.CV/2026-06 (510 papers)"
+    ],
+    "filtered_lsip_candidates": 72,
+    "robot_vla_filtered": 16,
+    "abstracts_fetched": 20,
+    "source_coverage_warning": "Primary search engines (Google, DuckDuckGo) rate-limited; used OpenReview API + arXiv listing + NeurIPS/CoRL paper lists for comprehensive coverage"
+  },
+  "dedup": {
+    "script": "../bimanual-microassembly-phd/code/filter_known_papers.py",
+    "input": "daily/2026-06-04-candidates.json (60 candidates)",
+    "output": "daily/2026-06-04-dedup.json",
+    "result": "0 already_known, 60 genuinely_new"
+  },
+  "browser_resource_usage": {
+    "engine": "web-pilot google_search.py (duckduckgo fallback) + arXiv listing curl + OpenReview API + NeurIPS/CoRL official lists",
+    "tabs_opened": 0,
+    "tabs_reused": 0,
+    "transient_pages_opened": 0,
+    "note": "Used direct HTTP / API for all queries; no Playwright/headless browser tabs opened"
+  }
+}

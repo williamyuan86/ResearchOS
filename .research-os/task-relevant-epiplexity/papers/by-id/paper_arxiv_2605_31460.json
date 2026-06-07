@@ -1,0 +1,30 @@
+{
+  "id": "D12",
+  "paper_id": "paper_arxiv_2605_31460",
+  "arxiv_id": "2605.31460",
+  "title": "On-Device Robotic Planning: Eliminating Inference Redundancy for Efficient Decision-Making",
+  "authors": [
+    "Joonhee Lee",
+    "Hyunseung Shin",
+    "Hyunmi Kim",
+    "Pei Zhang",
+    "Jeonggil Ko"
+  ],
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "url": "https://arxiv.org/abs/2605.31460",
+  "abstract": "Reasoning-based robotic policies using large language and vision-language models achieve strong semantic planning capabilities but mostly suffer from a high inference latency that limits practical real-time deployment. In this work, we observe that robotic reasoning workloads contain substantial temporal redundancy, where consecutive observations frequently produce identical actions and subgoals. Based on this insight, we present REIS, a human cognition inspired robotic decision-making framework that minimizes unnecessary reasoning while preserving semantic adaptability. REIS combines lightweight scene gating, KV-steered affordance routing, and deliberative reasoning to accelerate robotic control under embodied constraints. Experiments on ALFRED, and real-world robotic tasks demonstrate that REIS significantly suppresses reasoning overhead while maintaining competitive task performance.",
+  "verdict": "SKIM_ONLY",
+  "recommendation_reason": "Removes temporal inference redundancy for on-device planning. Strong low-compute systems baseline but outside training-data structure valuation.",
+  "tags": [
+    "on-device efficiency"
+  ],
+  "dedup_status": "genuinely_new",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

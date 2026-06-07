@@ -1,0 +1,15 @@
+{
+  "project_id": "proj_paper-to-experiment-compiler",
+  "stage_run_id": "run_1.2_05240631",
+  "timestamp": "2026-05-24T06:31:00+08:00",
+  "claimed_status": "completed",
+  "total_papers": 4,
+  "completed_paper_ids": ["2506.19724", "2508.16671", "2506.17335", "2603.28589"],
+  "missing_paper_ids": [],
+  "verdicts": {
+    "deep_read": ["2506.19724 (AutoExperiment)"],
+    "skim_only": ["2508.16671 (RePro)", "2506.17335 (LMR-BENCH)", "2603.28589 (Medical AI Scientist)"],
+    "reject": []
+  },
+  "schema_version": "2.7.0"
+}

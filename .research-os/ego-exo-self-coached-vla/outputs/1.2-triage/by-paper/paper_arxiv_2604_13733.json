@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "paper_id": "paper_arxiv_2604_13733",
+  "title": "Jump-Start Reinforcement Learning with Vision-Language-Action Regularization",
+  "arxiv_id": "2604.13733",
+  "timestamp": "2026-05-25T06:22:00+08:00",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "triage_details": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1
+  },
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "reason": "Directly addresses the core training paradigm of our project: using VLA models to bootstrap RL fine-tuning via regularization. The jump-start + regularization approach is exactly what our Critique-conditioned Hindsight Replay needs — a method to keep the VLA policy from diverging during self-supervised fine-tuning. This could be the training algorithm we build our Hindsight Replay on top of.",
+  "key_memory": "Jump-Start RL + VLA regularization: VLA as policy initialization + regularizer to prevent divergence during online RL — potential training backbone for our self-coached VLA loop.",
+  "method_snapshot": {
+    "core_problem": "RL fine-tuning of VLA policies for long-horizon tasks suffers from inefficient exploration and catastrophic forgetting — the policy unlearns its pretrained knowledge.",
+    "problem_solved": "Uses the pretrained VLA model as both an initialization (jump-start) and a regularizer to prevent policy divergence during online RL.",
+    "importance": "Tackles the fundamental challenge of VLA self-improvement: how to learn from online interaction without destroying the knowledge already in the pretrained weights.",
+    "method_overview": "The approach has two key components. First, the VLA policy is used to initialize the RL policy (jump-start), providing a strong starting point. Second, during RL training, a KL regularization term between the current policy and the frozen VLA policy prevents the policy from deviating too far from its pretrained knowledge. The RL agent explores around the VLA policy's predictions, gradually improving in regions where the VLA is weak, while the regularization ensures the learned improvements are accretive rather than destructive. The framework can work with various RL algorithms (PPO, SAC) and handles both continuous and discrete action spaces.",
+    "key_components": [
+      {
+        "name": "VLA Policy Initialization (Jump-Start)",
+        "function": "Uses the pretrained VLA policy weights as the initial policy for RL, providing a strong behavioral prior",
+        "coordination": "The initial policy acts as both the starting point and the anchor for KL regularization"
+      },
+      {
+        "name": "VLA Regularization via KL Divergence",
+        "function": "Adds KL(policy || frozen_VLA) to the RL objective, preventing the policy from diverging from its pretrained knowledge",
+        "coordination": "Applied per-timestep during RL update; the frozen VLA serves as a stationary reference distribution"
+      },
+      {
+        "name": "Adaptive Exploration",
+        "function": "Exploration noise is scaled by the agreement between policy and VLA: more exploration where they disagree, less where they agree",
+        "coordination": "Uses the KL divergence value at each state to modulate exploration variance"
+      }
+    ],
+    "innovations": {
+      "method": "First principled framework for VLA-initialized RL with explicit divergence prevention",
+      "theory": "Shows that the KL regularization creates a natural curriculum: the policy first exploits VLA strengths, then gradually improves areas where VLA is weak"
+    },
+    "core_difference_vs_sota": "Existing VLA+RL work either fine-tunes without regularization (leading to catastrophic forgetting) or uses simple L2 weight penalties; this paper's KL-based approach preserves behavioral knowledge more effectively",
+    "experiment_takeaway": "Evaluated on simulated and real manipulation tasks. Jump-Start + VLA regularization significantly outperforms both pure VLA fine-tuning and standard RL from scratch. KL regularization is crucial — without it, the policy unlearns its pretrained skills within 50k steps.",
+    "limitations_and_future_work": "Requires a pretrained VLA model as the anchor; if the pretrained VLA is poor, the regularization can be harmful. The KL constraint may limit the policy's ability to discover fundamentally new strategies. Only evaluated with ground-truth reward signals, not learned rewards.",
+    "one_line_summary": "用预训练 VLA 给 RL 做初始化和约束——像有师父盯着你做事，你可以在尝试新动作时不会把基本功忘掉。",
+    "relevance_to_project": "核心相关！这篇直接解决了我们关键技术问题：怎么让 VLA 在自我纠错训练中不忘记原有能力。我们的 Critique-conditioned Hindsight Replay 需要一个训练框架，Jump-Start + VLA Regularization 就是现成的选择。而且它可以和我们的 learned reward/critique 信号结合（这篇目前用 ground-truth reward）。DEEP_READ，作为训练框架的候选方案。"
+  }
+}

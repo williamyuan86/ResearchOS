@@ -1,0 +1,998 @@
+{
+  "timestamp": "2026-05-21T06:24:16.387629",
+  "total_unique": 69,
+  "papers": [
+    {
+      "arxiv_id": "2407.00614",
+      "title": "Learning Granularity-Aware Affordances from Human-Object Interaction for Tool-Based Functional Dexterous Grasping",
+      "published": "2024-06-30",
+      "authors": [
+        "Fan Yang",
+        "Wenrui Chen",
+        "Kailun Yang",
+        "Haoran Lin",
+        "Dongsheng Luo"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "To enable robots to use tools, the initial step is teaching robots to employ dexterous gestures for touching specific areas precisely where tasks are performed. Affordance features of objects serve as a bridge in the functional interaction between agents and objects. However, leveraging these afford",
+      "search_query": "csro-ego-exo"
+    },
+    {
+      "arxiv_id": "2605.13775",
+      "title": "RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data",
+      "published": "2026-05-13",
+      "authors": [
+        "Harold Haodong Chen",
+        "Sirui Chen",
+        "Yingjie Xu",
+        "Wenhang Ge",
+        "Ying-Cong Chen"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "The scalability of robotic manipulation is fundamentally bottlenecked by the scarcity of task-aligned physical interaction data. While vision-language models (VLMs) and video generation models (VGMs) hold promise for autonomous data synthesis, they suffer from semantic-spatial misalignment and physi",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.13105",
+      "title": "What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models",
+      "published": "2026-05-13",
+      "authors": [
+        "Yuanfang Peng",
+        "Jingjing Fu",
+        "Chuheng Zhang",
+        "Li Zhao",
+        "Jiang Bian"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Reinforcement learning (RL) fine-tuning has shown promise for Vision-Language-Action (VLA) models in robotic manipulation, but deployment-time visual shifts pose practical challenges. A key difficulty is that standard task rewards supervise task success, but offer limited guidance on whether a visua",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.11479",
+      "title": "Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation",
+      "published": "2026-05-12",
+      "authors": [
+        "Hao Wang",
+        "Joshua Bowden",
+        "Colton Crosby",
+        "Somil Bansal"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Policy evaluation is a fundamental component of the development and deployment pipeline for robotic policies. In modern manipulation systems, this problem is particularly challenging: rewards are often sparse, task progression of evaluation rollouts are often non-monotonic as the policies exhibit re",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.08774",
+      "title": "ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation",
+      "published": "2026-05-09",
+      "authors": [
+        "Youhe Feng",
+        "Hansen Shi",
+        "Haoyang Li",
+        "Xinlei Guo",
+        "Yang Wang"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Long-horizon robotic manipulation requires dense feedback that reflects how a task advances through its procedural stages, not merely whether the final outcome is successful. Existing reward models often rely on trajectory-level success labels or time-based interpolation, which can conflate elapsed ",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.03821",
+      "title": "RoboAlign-R1: Distilled Multimodal Reward Alignment for Robot Video World Models",
+      "published": "2026-05-05",
+      "authors": [
+        "Hao Wu",
+        "Yuqi Li",
+        "Yuan Gao",
+        "Fan Xu",
+        "Fan Zhang"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Existing robot video world models are typically trained with low-level objectives such as reconstruction and perceptual similarity, which are poorly aligned with the capabilities that matter most for robot decision making, including instruction following, manipulation success, and physical plausibil",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.00416",
+      "title": "Learning while Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies",
+      "published": "2026-05-01",
+      "authors": [
+        "Yi Wang",
+        "Xinchen Li",
+        "Pengwei Xie",
+        "Pu Yang",
+        "Buqing Nie"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Generalist robot policies increasingly benefit from large-scale pretraining, but offline data alone is insufficient for robust real-world deployment. Deployed robots encounter distribution shifts, long-tail failures, task variations, and human correction opportunities that fixed demonstration datase",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2604.27472",
+      "title": "PRTS: A Primitive Reasoning and Tasking System via Contrastive Representations",
+      "published": "2026-04-30",
+      "authors": [
+        "Yang Zhang",
+        "Jiangyuan Zhao",
+        "Chenyou Fan",
+        "Fangzheng Yan",
+        "Tian Li"
+      ],
+      "category": "cs.AI",
+      "abstract_snippet": "Vision-Language-Action (VLA) models advance robotic control via strong visual-linguistic priors. However, existing VLAs predominantly frame pretraining as supervised behavior cloning, overlooking the fundamental nature of robot learning as a goal-reaching process that requires understanding temporal",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2604.13733",
+      "title": "Jump-Start Reinforcement Learning with Vision-Language-Action Regularization",
+      "published": "2026-04-15",
+      "authors": [
+        "Angelo Moroncelli",
+        "Roberto Zanetti",
+        "Marco Maccarini",
+        "Loris Roveda"
+      ],
+      "category": "cs.LG",
+      "abstract_snippet": "Reinforcement learning (RL) enables high-frequency, closed-loop control for robotic manipulation, but scaling to long-horizon tasks with sparse or imperfect rewards remains difficult due to inefficient exploration and poor credit assignment. Vision-Language-Action (VLA) models leverage large-scale m",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2604.05595",
+      "title": "Uncovering Linguistic Fragility in Vision-Language-Action Models via Diversity-Aware Red Teaming",
+      "published": "2026-04-07",
+      "authors": [
+        "Baoshun Tong",
+        "Haoran He",
+        "Ling Pan",
+        "Yang Liu",
+        "Liang Lin"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-Language-Action (VLA) models have achieved remarkable success in robotic manipulation. However, their robustness to linguistic nuances remains a critical, under-explored safety concern, posing a significant safety risk to real-world deployment. Red teaming, or identifying environmental scenar",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2604.00055",
+      "title": "Generalizable Dense Reward for Long-Horizon Robotic Tasks",
+      "published": "2026-03-31",
+      "authors": [
+        "Silong Yong",
+        "Stephen Sheng",
+        "Carl Qi",
+        "Xiaojie Wang",
+        "Evan Sheehan"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Existing robotic foundation policies are trained primarily via large-scale imitation learning. While such models demonstrate strong capabilities, they often struggle with long-horizon tasks due to distribution shift and error accumulation. While reinforcement learning (RL) can finetune these models,",
+      "search_query": "csro-vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.11151",
+      "title": "RankQ: Offline-to-Online Reinforcement Learning via Self-Supervised Action Ranking",
+      "published": "2026-05-11",
+      "authors": [
+        "Andrew Choi",
+        "Wei Xu"
+      ],
+      "category": "cs.AI",
+      "abstract_snippet": "Offline-to-online reinforcement learning (RL) improves sample efficiency by leveraging pre-collected datasets prior to online interaction. A key challenge, however, is learning an accurate critic in large state--action spaces with limited dataset coverage. To mitigate harmful updates from value over",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2605.11048",
+      "title": "ForceFlow: Learning to Feel and Act via Contact-Driven Flow Matching",
+      "published": "2026-05-11",
+      "authors": [
+        "Shuoheng Zhang",
+        "Yifu Yuan",
+        "Hongyao Tang",
+        "Yan Zheng",
+        "Qiaojun Yu"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Existing imitation learning methods enable robots to interact autonomously with the physical environment. However, contact-rich manipulation tasks remain a significant challenge due to complex contact dynamics that demand high-precision force feedback and control. Although recent efforts have attemp",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2605.09948",
+      "title": "LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models",
+      "published": "2026-05-11",
+      "authors": [
+        "Boyang Shen",
+        "Kaixiang Yang",
+        "Hao Wang",
+        "Qiuyu Yu",
+        "Qiang Xie"
+      ],
+      "category": "cs.AI",
+      "abstract_snippet": "Current Vision-Language-Action (VLA) models typically treat the deepest representation of a vision-language backbone as universally optimal for action prediction. However, robotic manipulation is composed of many frequent closed-loop spatial adjustments, for which excessive abstraction may waste com",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2605.07381",
+      "title": "Escaping the Diversity Trap in Robotic Manipulation via Anchor-Centric Adaptation",
+      "published": "2026-05-08",
+      "authors": [
+        "Yanzhe Chen",
+        "Kevin Yuchen Ma",
+        "Qi Lv",
+        "Yiqi Lin",
+        "Zechen Bai"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "While Vision-Language-Action (VLA) models offer broad general capabilities, deploying them on specific hardware requires real-world adaptation to bridge the embodiment gap. Since robot demonstrations are costly, this adaptation must often occur under a strict data budget. In this work, we identify a",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2605.05172",
+      "title": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+      "published": "2026-05-06",
+      "authors": [
+        "Lakshita Dodeja",
+        "Ondrej Biza",
+        "Shivam Vats",
+        "Stephen Hart",
+        "Stefanie Tellex"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Behavior Cloning (BC) has emerged as a highly effective paradigm for robot learning. However, BC lacks a self-guided mechanism for online improvement after demonstrations have been collected. Existing offline-to-online learning methods often cause policies to replace previously learned good actions ",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2605.01529",
+      "title": "Good in Bad (GiB): Sifting Through End-user Demonstrations for Learning a Better Policy",
+      "published": "2026-05-02",
+      "authors": [
+        "Noushad Sojib",
+        "Ola Ghattas",
+        "Momotaz Begum"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Imitation learning offers a promising framework for enabling robots to acquire diverse skills from human users. However, most imitation learning algorithms assume access to high-quality demonstrations an unrealistic expectation when collecting data from non-expert users, whose demonstrations often c",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2604.16683",
+      "title": "Rewind-IL: Online Failure Detection and State Respawning for Imitation Learning",
+      "published": "2026-04-17",
+      "authors": [
+        "Gehan Zheng",
+        "Sanjay Seenivasan",
+        "Matthew Johnson-Roberson",
+        "Weiming Zhi"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Imitation learning has enabled robots to acquire complex visuomotor manipulation skills from demonstrations, but deployment failures remain a major obstacle, especially for long-horizon action-chunked policies. Once execution drifts off the demonstration manifold, these policies often continue produ",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2603.27012",
+      "title": "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation",
+      "published": "2026-03-27",
+      "authors": [
+        "Hao Li",
+        "Long Yin Chung",
+        "Jack Goler",
+        "Ryan Zhang",
+        "Xiaochi Xie"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Underwater robotic grasping is difficult due to degraded, highly variable imagery and the expense of collecting diverse underwater demonstrations. We introduce a system that (i) autonomously collects successful underwater grasp demonstrations via a self-supervised data collection pipeline and (ii) t",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2603.26666",
+      "title": "VLA-OPD: Bridging Offline SFT and Online RL for Vision-Language-Action Models via On-Policy Distillation",
+      "published": "2026-03-27",
+      "authors": [
+        "Zhide Zhong",
+        "Haodong Yan",
+        "Junfeng Li",
+        "Junjie He",
+        "Tianran Zhang"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Although pre-trained Vision-Language-Action (VLA) models exhibit impressive generalization in robotic manipulation, post-training remains crucial to ensure reliable performance during deployment. However, standard offline Supervised Fine-Tuning (SFT) suffers from distribution shifts and catastrophic",
+      "search_query": "csro-self-improve"
+    },
+    {
+      "arxiv_id": "2605.06747",
+      "title": "HumanNet: Scaling Human-centric Video Learning to One Million Hours",
+      "published": "2026-05-07",
+      "authors": [
+        "Yufan Deng",
+        "Daquan Zhou"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "Progress in embodied intelligence increasingly depends on scalable data infrastructure. While vision and language have scaled with internet corpora, learning physical interaction remains constrained by the lack of large, diverse, and richly annotated human activity data. We present HumanNet, a one-m",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2603.28760",
+      "title": "SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild",
+      "published": "2026-03-30",
+      "authors": [
+        "Patrick Rim",
+        "Kevin Harris",
+        "Braden Copple",
+        "Shangchen Han",
+        "Xu Xie"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "Accurate 3D understanding of human hands and objects during manipulation remains a significant challenge for egocentric computer vision. Existing hand-object interaction datasets are predominantly captured in controlled studio settings, which limits both environmental diversity and the ability of mo",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2512.23864",
+      "title": "Learning to Feel the Future: DreamTacVLA for Contact-Rich Manipulation",
+      "published": "2025-12-29",
+      "authors": [
+        "Guo Ye",
+        "Zexi Zhang",
+        "Xu Zhao",
+        "Shang Wu",
+        "Haoran Lu"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-Language-Action (VLA) models have shown remarkable generalization by mapping web-scale knowledge to robotic control, yet they remain blind to physical contact. Consequently, they struggle with contact-rich manipulation tasks that require reasoning about force, texture, and slip. While some ap",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2512.23649",
+      "title": "RoboMirror: Understand Before You Imitate for Video to Humanoid Locomotion",
+      "published": "2025-12-29",
+      "authors": [
+        "Zhe Li",
+        "Cheng Chi",
+        "Boan Zhu",
+        "Yangyang Wei",
+        "Shuanghao Bai"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Humans learn locomotion through visual observation, interpreting visual content first before imitating actions. However, state-of-the-art humanoid locomotion systems rely on either curated motion capture trajectories or sparse text commands, leaving a critical gap between visual understanding and co",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2510.22672",
+      "title": "Look and Tell: A Dataset for Multimodal Grounding Across Egocentric and Exocentric Views",
+      "published": "2025-10-26",
+      "authors": [
+        "Anna Deichler",
+        "Jonas Beskow"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "We introduce Look and Tell, a multimodal dataset for studying referential communication across egocentric and exocentric perspectives. Using Meta Project Aria smart glasses and stationary cameras, we recorded synchronized gaze, speech, and video as 25 participants instructed a partner to identify in",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2509.25097",
+      "title": "Curriculum Imitation Learning of Distributed Multi-Robot Policies",
+      "published": "2025-09-29",
+      "authors": [
+        "Jesús Roche",
+        "Eduardo Sebastián",
+        "Eduardo Montijano"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Learning control policies for multi-robot systems (MRS) remains a major challenge due to long-term coordination and the difficulty of obtaining realistic training data. In this work, we address both limitations within an imitation learning framework. First, we shift the typical role of Curriculum Le",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2509.18757",
+      "title": "MV-UMI: A Scalable Multi-View Interface for Cross-Embodiment Learning",
+      "published": "2025-09-23",
+      "authors": [
+        "Omar Rayyan",
+        "John Abanes",
+        "Mahmoud Hafez",
+        "Anthony Tzes",
+        "Fares Abu-Dakka"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Recent advances in imitation learning have shown great promise for developing robust robot manipulation policies from demonstrations. However, this promise is contingent on the availability of diverse, high-quality datasets, which are not only challenging and costly to collect but are often constrai",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2509.18626",
+      "title": "The Case for Negative Data: From Crash Reports to Counterfactuals for Reasonable Driving",
+      "published": "2025-09-23",
+      "authors": [
+        "Jay Patrikar",
+        "Apoorva Sharma",
+        "Sushant Veer",
+        "Boyi Li",
+        "Sebastian Scherer"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Learning-based autonomous driving systems are trained mostly on incident-free data, offering little guidance near safety-performance boundaries. Real crash reports contain precisely the contrastive evidence needed, but they are hard to use: narratives are unstructured, third-person, and poorly groun",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2509.13903",
+      "title": "PhysicalAgent: Towards General Cognitive Robotics with Foundation World Models",
+      "published": "2025-09-17",
+      "authors": [
+        "Artem Lykov",
+        "Jeffrin Sam",
+        "Hung Khang Nguyen",
+        "Vladislav Kozlovskiy",
+        "Yara Mahmoud"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "We introduce PhysicalAgent, an agentic framework for robotic manipulation that integrates iterative reasoning, diffusion-based video generation, and closed-loop execution. Given a textual instruction, our method generates short video demonstrations of candidate trajectories, executes them on the rob",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2509.05314",
+      "title": "ManipDreamer3D : Synthesizing Plausible Robotic Manipulation Video with Occupancy-aware 3D Trajectory",
+      "published": "2025-08-29",
+      "authors": [
+        "Ying Li",
+        "Xiaobao Wei",
+        "Xiaowei Chi",
+        "Yuming Li",
+        "Zhongyu Zhao"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Data scarcity continues to be a major challenge in the field of robotic manipulation. Although diffusion models provide a promising solution for generating robotic manipulation videos, existing methods largely depend on 2D trajectories, which inherently face issues with 3D spatial ambiguity. In this",
+      "search_query": "csro-ego-exo-xview"
+    },
+    {
+      "arxiv_id": "2105.05484",
+      "title": "Learning a Skill-sequence-dependent Policy for Long-horizon Manipulation Tasks",
+      "published": "2021-05-12",
+      "authors": [
+        "Zhihao Li",
+        "Zhenglong Sun",
+        "Jionglong SU",
+        "Jiaming Zhang"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "In recent years, the robotics community has made substantial progress in robotic manipulation using deep reinforcement learning (RL). Effectively learning of long-horizon tasks remains a challenging topic. Typical RL-based methods approximate long-horizon tasks as Markov decision processes and only ",
+      "search_query": "csro-skill-schema"
+    },
+    {
+      "arxiv_id": "2011.06985",
+      "title": "Robotic self-representation improves manipulation skills and transfer learning",
+      "published": "2020-11-13",
+      "authors": [
+        "Phuong D. H. Nguyen",
+        "Manfred Eppe",
+        "Stefan Wermter"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Cognitive science suggests that the self-representation is critical for learning and problem-solving. However, there is a lack of computational methods that relate this claim to cognitively plausible robots and reinforcement learning. In this paper, we bridge this gap by developing a model that lear",
+      "search_query": "csro-skill-schema"
+    },
+    {
+      "arxiv_id": "1909.13874",
+      "title": "Efficient Bimanual Manipulation Using Learned Task Schemas",
+      "published": "2019-09-30",
+      "authors": [
+        "Rohan Chitnis",
+        "Shubham Tulsiani",
+        "Saurabh Gupta",
+        "Abhinav Gupta"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "We address the problem of effectively composing skills to solve sparse-reward tasks in the real world. Given a set of parameterized skills (such as exerting a force or doing a top grasp at a location), our goal is to learn policies that invoke these skills to efficiently solve such tasks. Our insigh",
+      "search_query": "csro-skill-schema"
+    },
+    {
+      "arxiv_id": "2602.21198",
+      "title": "Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs",
+      "published": "2026-02-24",
+      "authors": [
+        "Yining Hong",
+        "Huang Huang",
+        "Manling Li",
+        "Li Fei-Fei",
+        "Leonidas Guibas"
+      ],
+      "category": "cs.LG",
+      "abstract_snippet": "Embodied LLMs endow robots with high-level task reasoning, but they cannot reflect on what went wrong or why, turning deployment into a sequence of independent trials where mistakes repeat rather than accumulate into experience. Drawing upon human reflective practitioners, we introduce Reflective Te",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2602.13865",
+      "title": "Enabling Option Learning in Sparse Rewards with Hindsight Experience Replay",
+      "published": "2026-02-14",
+      "authors": [
+        "Gabriel Romio",
+        "Mateus Begnini Melchiades",
+        "Bruno Castro da Silva",
+        "Gabriel de Oliveira Ramos"
+      ],
+      "category": "cs.AI",
+      "abstract_snippet": "Hierarchical Reinforcement Learning (HRL) frameworks like Option-Critic (OC) and Multi-updates Option Critic (MOC) have introduced significant advancements in learning reusable options. However, these methods underperform in multi-goal environments with sparse rewards, where actions must be linked t",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2510.10332",
+      "title": "Towards Safe Maneuvering of Double-Ackermann-Steering Robots with a Soft Actor-Critic Framework",
+      "published": "2025-10-11",
+      "authors": [
+        "Kohio Deflesselle",
+        "Mélodie Daniel",
+        "Aly Magassouba",
+        "Miguel Aranda",
+        "Olivier Ly"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "We present a deep reinforcement learning framework based on Soft Actor-Critic (SAC) for safe and precise maneuvering of double-Ackermann-steering mobile robots (DASMRs). Unlike holonomic or simpler non-holonomic robots such as differential-drive robots, DASMRs face strong kinematic constraints that ",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2507.08366",
+      "title": "Intelligent Control of Spacecraft Reaction Wheel Attitude Using Deep Reinforcement Learning",
+      "published": "2025-07-11",
+      "authors": [
+        "Ghaith El-Dalahmeh",
+        "Mohammad Reza Jabbarpour",
+        "Bao Quoc Vo",
+        "Ryszard Kowalczyk"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Reliable satellite attitude control is essential for the success of space missions, particularly as satellites increasingly operate autonomously in dynamic and uncertain environments. Reaction wheels (RWs) play a pivotal role in attitude control, and maintaining control resilience during RW faults i",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2506.12676",
+      "title": "Goal-based Self-Adaptive Generative Adversarial Imitation Learning (Goal-SAGAIL) for Multi-goal Robotic Manipulation Tasks",
+      "published": "2025-06-15",
+      "authors": [
+        "Yingyi Kuang",
+        "Luis J. Manso",
+        "George Vogiatzis"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Reinforcement learning for multi-goal robot manipulation tasks poses significant challenges due to the diversity and complexity of the goal space. Techniques such as Hindsight Experience Replay (HER) have been introduced to improve learning efficiency for such tasks. More recently, researchers have ",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2505.01966",
+      "title": "A Goal-Oriented Reinforcement Learning-Based Path Planning Algorithm for Modular Self-Reconfigurable Satellites",
+      "published": "2025-05-04",
+      "authors": [
+        "Bofei Liu",
+        "Dong Ye",
+        "Zunhao Yao",
+        "Zhaowei Sun"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Modular self-reconfigurable satellites refer to satellite clusters composed of individual modular units capable of altering their configurations. The configuration changes enable the execution of diverse tasks and mission objectives. Existing path planning algorithms for reconfiguration often suffer",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2504.11247",
+      "title": "Next-Future: Sample-Efficient Policy Learning for Robotic-Arm Tasks",
+      "published": "2025-04-15",
+      "authors": [
+        "Fikrican Özgür",
+        "René Zurbrügg",
+        "Suryansh Kumar"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Hindsight Experience Replay (HER) is widely regarded as the state-of-the-art algorithm for achieving sample-efficient multi-goal reinforcement learning (RL) in robotic manipulation tasks with binary rewards. HER facilitates learning from failed attempts by replaying trajectories with redefined goals",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2503.23908",
+      "title": "MAER-Nav: Bidirectional Motion Learning Through Mirror-Augmented Experience Replay for Robot Navigation",
+      "published": "2025-03-31",
+      "authors": [
+        "Shanze Wang",
+        "Mingao Tan",
+        "Zhibo Yang",
+        "Biao Huang",
+        "Xiaoyu Shen"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Deep Reinforcement Learning (DRL) based navigation methods have demonstrated promising results for mobile robots, but suffer from limited action flexibility in confined spaces. Conventional DRL approaches predominantly learn forward-motion policies, causing robots to become trapped in complex enviro",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2503.15895",
+      "title": "CONTHER: Human-Like Contextual Robot Learning via Hindsight Experience Replay and Transformers without Expert Demonstrations",
+      "published": "2025-03-20",
+      "authors": [
+        "Maria Makarova",
+        "Qian Liu",
+        "Dzmitry Tsetserukou"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "This paper presents CONTHER, a novel reinforcement learning algorithm designed to efficiently and rapidly train robotic agents for goal-oriented manipulation tasks and obstacle avoidance. The algorithm uses a modified replay buffer inspired by the Hindsight Experience Replay (HER) approach to artifi",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2312.09394",
+      "title": "HiER: Highlight Experience Replay for Boosting Off-Policy Reinforcement Learning Agents",
+      "published": "2023-12-14",
+      "authors": [
+        "Dániel Horváth",
+        "Jesús Bujalance Martín",
+        "Ferenc Gábor Erdős",
+        "Zoltán Istenes",
+        "Fabien Moutarde"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Even though reinforcement-learning-based algorithms achieved superhuman performance in many domains, the field of robotics poses significant challenges as the state and action spaces are continuous, and the reward function is predominantly sparse. Furthermore, on many occasions, the agent is devoid ",
+      "search_query": "csro-hindsight-critique"
+    },
+    {
+      "arxiv_id": "2506.03605",
+      "title": "Generating 6DoF Object Manipulation Trajectories from Action Description in Egocentric Vision",
+      "published": "2025-06-04",
+      "authors": [
+        "Tomoya Yoshida",
+        "Shuhei Kurita",
+        "Taichi Nishimura",
+        "Shinsuke Mori"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "Learning to use tools or objects in common scenes, particularly handling them in various ways as instructed, is a key challenge for developing interactive robots. Training models to generate such manipulation trajectories requires a large and diverse collection of detailed manipulation demonstration",
+      "search_query": "cscv-ego-exo-video"
+    },
+    {
+      "arxiv_id": "2504.11732",
+      "title": "EgoExo-Gen: Ego-centric Video Prediction by Watching Exo-centric Videos",
+      "published": "2025-04-16",
+      "authors": [
+        "Jilan Xu",
+        "Yifei Huang",
+        "Baoqi Pei",
+        "Junlin Hou",
+        "Qingqiu Li"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "Generating videos in the first-person perspective has broad application prospects in the field of augmented reality and embodied intelligence. In this work, we explore the cross-view video prediction task, where given an exo-centric video, the first frame of the corresponding ego-centric video, and ",
+      "search_query": "cscv-ego-exo-video"
+    },
+    {
+      "arxiv_id": "2503.09143",
+      "title": "Exo2Ego: Exocentric Knowledge Guided MLLM for Egocentric Video Understanding",
+      "published": "2025-03-12",
+      "authors": [
+        "Haoyu Zhang",
+        "Qiaohui Chu",
+        "Meng Liu",
+        "Haoxiang Shi",
+        "Yaowei Wang"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "AI personal assistants, deployed through robots or wearables, require embodied understanding to collaborate effectively with humans. However, current Multimodal Large Language Models (MLLMs) primarily focus on third-person (exocentric) vision, overlooking the unique challenges of first-person (egoce",
+      "search_query": "cscv-ego-exo-video"
+    },
+    {
+      "arxiv_id": "2401.00789",
+      "title": "Retrieval-Augmented Egocentric Video Captioning",
+      "published": "2024-01-01",
+      "authors": [
+        "Jilan Xu",
+        "Yifei Huang",
+        "Junlin Hou",
+        "Guo Chen",
+        "Yuejie Zhang"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "Understanding human actions from videos of first-person view poses significant challenges. Most prior approaches explore representation learning on egocentric videos only, while overlooking the potential benefit of exploiting existing large-scale third-person videos. In this paper, (1) we develop Eg",
+      "search_query": "cscv-ego-exo-video"
+    },
+    {
+      "arxiv_id": "2605.19294",
+      "title": "DEFLECT: Delay-Robust Execution via Flow-matching Likelihood-Estimated Counterfactual Tuning for VLA Policies",
+      "published": "2026-05-19",
+      "authors": [
+        "Yixiang Zhu",
+        "Yonghao Chen",
+        "Rui Meng",
+        "Jingyu Guo",
+        "Jiaxiang Zou"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-Language-Action (VLA) policies are typically deployed with asynchronous inference: the robot executes a previously predicted action chunk while the model computes the next one. This creates a prediction-execution misalignment: the chunk is conditioned on the observation taken before inference",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.17144",
+      "title": "Contrastive Conceptor Activation Steering (COAST): Unlocking Vision-Language-Action Models through Hidden States",
+      "published": "2026-05-16",
+      "authors": [
+        "Miranda Muqing Miao",
+        "Subin Kim",
+        "Brandon Yang",
+        "Lyle Ungar"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-Language-Action (VLA) models leverage powerful perceptual priors from web-scale Vision-Language Model (VLM) pre-training, yet they remain surprisingly brittle in practice, frequently failing at simple robotic tasks. To mitigate this, we propose Contrastive Conceptor Activation Steering (COAST",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.16241",
+      "title": "Offline Semantic Guidance for Efficient Vision-Language-Action Policy Distillation",
+      "published": "2026-05-15",
+      "authors": [
+        "Jin Shi",
+        "Brady Zhang",
+        "Yishun Lu"
+      ],
+      "category": "cs.CV",
+      "abstract_snippet": "Billion-parameter Vision-Language-Action (VLA) policies have recently shown impressive performance in robotic manipulation, yet their size and inference cost remain major obstacles for real-time closed-loop control. We introduce \\textbf{VLA-AD}, a distillation framework that uses a Vision-Language M",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.15975",
+      "title": "Learning Bilevel Policies over Symbolic World Models for Long-Horizon Planning",
+      "published": "2026-05-15",
+      "authors": [
+        "Dillon Z. Chen",
+        "Till Hofmann",
+        "Toryn Q. Klassen",
+        "Sheila A. McIlraith"
+      ],
+      "category": "cs.AI",
+      "abstract_snippet": "We tackle the challenge of building embodied AI agents that can reliably solve long-horizon planning problems. Imitation learning from demonstrations has shown itself to be effective in training robots to solve a diversity of complex tasks requiring fine motor control and manipulation over low-level",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.15298",
+      "title": "PhysBrain 1.0 Technical Report",
+      "published": "2026-05-14",
+      "authors": [
+        "Shijie Lian",
+        "Bin Yu",
+        "Xiaopeng Lin",
+        "Changti Wu",
+        "Hang Yuan"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-language-action models have advanced rapidly, but robot trajectories alone provide limited coverage for learning broad physical understanding. PhysBrain 1.0 studies a complementary route: converting large-scale human egocentric video into structured physical commonsense supervision before rob",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.14712",
+      "title": "IntentVLA: Short-Horizon Intent Modeling for Aliased Robot Manipulation",
+      "published": "2026-05-14",
+      "authors": [
+        "Shijie Lian",
+        "Bin Yu",
+        "Xiaopeng Lin",
+        "Zhaolong Shen",
+        "Laurence Tianruo Yang"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Robot imitation data are often multimodal: similar visual-language observations may be followed by different action chunks because human demonstrators act with different short-horizon intents, task phases, or recent context. Existing frame-conditioned VLA policies infer each chunk from the current o",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.13548",
+      "title": "AttenA+: Rectifying Action Inequality in Robotic Foundation Models",
+      "published": "2026-05-13",
+      "authors": [
+        "Daojie Peng",
+        "Fulong Ma",
+        "Jiahang Cao",
+        "Qiang Zhang",
+        "Xupeng Xie"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Existing robotic foundation models, while powerful, are predicated on an implicit assumption of temporal homogeneity: treating all actions as equally informative during optimization. This \"flat\" training paradigm, inherited from language modeling, remains indifferent to the underlying physical hiera",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.13119",
+      "title": "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models",
+      "published": "2026-05-13",
+      "authors": [
+        "Zixing Lei",
+        "Changxing Liu",
+        "Yichen Xiong",
+        "Minhao Xiong",
+        "Yuanzhuo Ding"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-language-action (VLA) models are effective robot action executors, but they remain limited on long-horizon tasks due to the dual burden of extended closed-loop planning and diverse physical operations. We therefore propose VLAs-as-Tools, a strategy that distributes this burden across a high-l",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.12236",
+      "title": "TMRL: Diffusion Timestep-Modulated Pretraining Enables Exploration for Efficient Policy Finetuning",
+      "published": "2026-05-12",
+      "authors": [
+        "Matthew M. Hong",
+        "Jesse Zhang",
+        "Anusha Nagabandi",
+        "Abhishek Gupta"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Fine-tuning pre-trained robot policies with reinforcement learning (RL) often inherits the bottlenecks introduced by pre-training with behavioral cloning (BC), which produces narrow action distributions that lack the coverage necessary for downstream exploration. We present a unified framework that ",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.12160",
+      "title": "Premover: Fast Vision-Language-Action Control by Acting Before Instructions Are Complete",
+      "published": "2026-05-12",
+      "authors": [
+        "Joonha Park",
+        "Jiseung Jeong",
+        "Taesik Gong"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-Language-Action (VLA) policies are typically evaluated as if the user had finished typing or speaking before the robot begins acting. In real deployment, however, users take several seconds to enter a request, leaving the policy idle for a substantial fraction of the interaction. We introduce",
+      "search_query": "csai-vla-training"
+    },
+    {
+      "arxiv_id": "2605.11114",
+      "title": "SEVO: Semantic-Enhanced Virtual Observation for Robust VLA Manipulation via Active Illumination and Data-Centric Collection",
+      "published": "2026-05-11",
+      "authors": [
+        "Tianchonghui Fang",
+        "Yuan Zhuang",
+        "Fei Miao"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-Language-Action (VLA) and imitation-learning policies trained via community toolchains on low-cost hardware frequently fail when deployed outside the training environment. Existing evaluations, including the original ACT and SmolVLA benchmarks, demonstrate high success rates under controlled,",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2603.20679",
+      "title": "Enhancing Vision-Based Policies with Omni-View and Cross-Modality Knowledge Distillation for Mobile Robots",
+      "published": "2026-03-21",
+      "authors": [
+        "Kai Li",
+        "Shiyu Zhao"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Vision-based policies are widely applied in robotics for tasks such as manipulation and locomotion. On lightweight mobile robots, however, they face a trilemma of limited scene transferability, restricted onboard computation resources, and sensor hardware cost. To address these issues, we propose a ",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2603.02139",
+      "title": "Rethinking Camera Choice: An Empirical Study on Fisheye Camera Properties in Robotic Manipulation",
+      "published": "2026-03-02",
+      "authors": [
+        "Han Xue",
+        "Nan Min",
+        "Xiaotong Liu",
+        "Wendi Chen",
+        "Yuan Fang"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "The adoption of fisheye cameras in robotic manipulation, driven by their exceptionally wide Field of View (FoV), is rapidly outpacing a systematic understanding of their downstream effects on policy learning. This paper presents the first comprehensive empirical study to bridge this gap, rigorously ",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2602.18803",
+      "title": "Learning to Localize Reference Trajectories in Image-Space for Visual Navigation",
+      "published": "2026-02-21",
+      "authors": [
+        "Finn Lukas Busch",
+        "Matti Vahs",
+        "Quantao Yang",
+        "Jesús Gerardo Ortega Peimbert",
+        "Yixi Cai"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "We present LoTIS, a model for visual navigation that provides robot-agnostic image-space guidance by localizing a reference RGB trajectory in the robot's current view, without requiring camera calibration, poses, or robot-specific training. Instead of predicting actions tied to specific robots, we p",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2511.09302",
+      "title": "UMIGen: A Unified Framework for Egocentric Point Cloud Generation and Cross-Embodiment Robotic Imitation Learning",
+      "published": "2025-11-12",
+      "authors": [
+        "Yan Huang",
+        "Shoujie Li",
+        "Xingting Li",
+        "Wenbo Ding"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Data-driven robotic learning faces an obvious dilemma: robust policies demand large-scale, high-quality demonstration data, yet collecting such data remains a major challenge owing to high operational costs, dependence on specialized hardware, and the limited spatial generalization capability of cur",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2510.15530",
+      "title": "VO-DP: Semantic-Geometric Adaptive Diffusion Policy for Vision-Only Robotic Manipulation",
+      "published": "2025-10-17",
+      "authors": [
+        "Zehao Ni",
+        "Yonghao He",
+        "Lingfeng Qian",
+        "Jilei Mao",
+        "Fa Fu"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "In the context of imitation learning, visuomotor-based diffusion policy learning is one of the main directions in robotic manipulation. Most of these approaches rely on point clouds as observation inputs and construct scene representations through point clouds feature learning, which enables them to",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2509.19102",
+      "title": "FUNCanon: Learning Pose-Aware Action Primitives via Functional Object Canonicalization for Generalizable Robotic Manipulation",
+      "published": "2025-09-23",
+      "authors": [
+        "Hongli Xu",
+        "Lei Zhang",
+        "Xiaoyue Hu",
+        "Boyang Zhong",
+        "Kaixin Bai"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "General-purpose robotic skills from end-to-end demonstrations often leads to task-specific policies that fail to generalize beyond the training distribution. Therefore, we introduce FunCanon, a framework that converts long-horizon manipulation tasks into sequences of action chunks, each defined by a",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2507.04633",
+      "title": "PRISM: Pointcloud Reintegrated Inference via Segmentation and Cross-attention for Manipulation",
+      "published": "2025-07-07",
+      "authors": [
+        "Daqi Huang",
+        "Zhehao Cai",
+        "Yuzhi Hao",
+        "Zechen Li",
+        "Chee-Meng Chew"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Robust imitation learning for robot manipulation requires comprehensive 3D perception, yet many existing methods struggle in cluttered environments. Fixed camera view approaches are vulnerable to perspective changes, and 3D point cloud techniques often limit themselves to keyframes predictions, redu",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2505.09577",
+      "title": "VTLA: Vision-Tactile-Language-Action Model with Preference Learning for Insertion Manipulation",
+      "published": "2025-05-14",
+      "authors": [
+        "Chaofan Zhang",
+        "Peng Hao",
+        "Xiaoge Cao",
+        "Xiaoshuai Hao",
+        "Shaowei Cui"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "While vision-language models have advanced significantly, their application in language-conditioned robotic manipulation is still underexplored, especially for contact-rich tasks that extend beyond visually dominant pick-and-place scenarios. To bridge this gap, we introduce Vision-Tactile-Language-A",
+      "search_query": "csro-imitation-crossview"
+    },
+    {
+      "arxiv_id": "2605.19924",
+      "title": "RoHIL: Robust Human-in-the-Loop Robotic Reinforcement Learning Against Illumination Variations",
+      "published": "2026-05-19",
+      "authors": [
+        "Shuoqin Zhang",
+        "Yixin Xiong",
+        "Xiru Gao",
+        "Kai Liu",
+        "Ke Wang"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Human-in-the-loop reinforcement learning systems achieve near-perfect success on the workstation where they are trained, but collapse when the same robot is moved to a workstation a few meters away due to shifts in the visual input distribution caused by new lamp positions and window light. Re-colle",
+      "search_query": "csro-reward-model"
+    },
+    {
+      "arxiv_id": "2605.07794",
+      "title": "NoiseGate: Learning Per-Latent Timestep Schedules as Information Gating in World Action Models",
+      "published": "2026-05-08",
+      "authors": [
+        "Wen Huang",
+        "Haoran Sun",
+        "Yongjian Guo",
+        "Yunxuan Ma",
+        "Haoran Li"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "World Action Models (WAMs) are an emerging family of policies that tie robot action generation to future-observation modeling. In this work, we focus on the joint video--action modeling paradigm, where actions and imagined future observations are co-generated along a shared denoising or flow traject",
+      "search_query": "csro-reward-model"
+    },
+    {
+      "arxiv_id": "2604.25126",
+      "title": "HANDFUL: Sequential Grasp-Conditioned Dexterous Manipulation with Resource Awareness",
+      "published": "2026-04-28",
+      "authors": [
+        "Ethan Foong",
+        "Yunshuang Li",
+        "Hao Jiang",
+        "Gaurav S. Sukhatme",
+        "Daniel Seita"
+      ],
+      "category": "cs.RO",
+      "abstract_snippet": "Dexterous robot hands offer rich opportunities for multifunctional manipulation, where a robot must execute multiple skills in sequence while maintaining control over previously grasped objects. Most prior work in dexterous manipulation focuses on single-object, single-skill tasks. In contrast, our ",
+      "search_query": "csro-reward-model"
+    }
+  ]
+}

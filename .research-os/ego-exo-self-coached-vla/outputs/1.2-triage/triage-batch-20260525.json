@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "batch_id": "20260525",
+  "timestamp": "2026-05-25T06:26:00+08:00",
+  "trigger": "daily_cron_2026-05-25",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_arxiv_2602_13865",
+    "paper_arxiv_2604_00055",
+    "paper_arxiv_2605_09948",
+    "paper_arxiv_2604_13733",
+    "paper_arxiv_2605_05172",
+    "paper_arxiv_2605_17144",
+    "paper_arxiv_2605_16241"
+  ],
+  "completed_paper_ids": [
+    "paper_arxiv_2602_13865",
+    "paper_arxiv_2604_00055",
+    "paper_arxiv_2605_09948",
+    "paper_arxiv_2604_13733",
+    "paper_arxiv_2605_05172",
+    "paper_arxiv_2605_17144",
+    "paper_arxiv_2605_16241"
+  ],
+  "missing_paper_ids": [],
+  "total_papers_in_batch": 7,
+  "total_queue_remaining_before": 61,
+  "total_queue_remaining_after": 54,
+  "deep_read_count": 4,
+  "skim_only_count": 3,
+  "reject_count": 0,
+  "source": "local_llm",
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 7,
+    "notes": "AI Studio path skipped (consistent proxy/login issues from previous runs). All 7 papers processed via local session model. Batch focused on VLA self-improvement / reward learning papers."
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_arxiv_2602_13865",
+      "title": "HERO: Enabling Option Learning in Sparse Rewards with Hindsight Experience Replay",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_arxiv_2604_00055",
+      "title": "Generalizable Dense Reward for Long-Horizon Robotic Tasks",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_arxiv_2605_09948",
+      "title": "LoopVLA: Learning Sufficiency in Recurrent Refinement for VLA",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_arxiv_2604_13733",
+      "title": "Jump-Start RL with Vision-Language-Action Regularization",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_arxiv_2605_05172",
+      "title": "BC → Q: Extracting Q-values from Behavior Cloning for On-Robot RL",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_arxiv_2605_17144",
+      "title": "COAST: Contrastive Conceptor Activation Steering for VLA",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm"
+    },
+    {
+      "paper_id": "paper_arxiv_2605_16241",
+      "title": "VLA-AD: Offline Semantic Guidance for VLA Policy Distillation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm"
+    }
+  ]
+}

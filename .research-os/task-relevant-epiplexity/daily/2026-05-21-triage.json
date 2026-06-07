@@ -1,0 +1,174 @@
+{
+  "date": "2026-05-21",
+  "run_id": "tre-daily-triage-2026-05-21",
+  "project": "task-relevant-epiplexity",
+  "total_candidates": 24,
+  "deep_read_count": 2,
+  "skim_only_count": 15,
+  "reject_count": 7,
+  "triage_method": "arXiv direct search + listings (Brave API unavailable)",
+  "papers": [
+    {
+      "arxiv_id": "2605.11554",
+      "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance",
+      "year": 2026,
+      "venue": "arXiv cs.LG",
+      "verdict": "DEEP_READ",
+      "score": 8,
+      "reason": "Directly references epiplexity and constructs a formal counterexample showing task-agnostic structure proxies (like total epiplexity) can fail to track task-relevant structure for OOD prediction. This EXACTLY motivates the need for Task-Relevant Epiplexity (TRE). Shows that a 'proxy for total learned structure can fail to track the task-relevant structure that drives OOD performance'. Essential reading for TRE framing."
+    },
+    {
+      "arxiv_id": "2603.07875",
+      "title": "Choose What to Observe: Task-Aware Semantic-Geometric Representations for Visuomotor Policy",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "verdict": "DEEP_READ",
+      "score": 7,
+      "reason": "Implements the TRE philosophy in practice: a task-aware observation interface that canonicalizes visual input (SAM3 segmentation + Depth Anything 3) based on task-relevant entities, discarding nuisance factors. L0 representation (segmentation + semantic coloring) and L1 (depth injection) provide increasing task-relevance. Directly aligns with 'choose what to observe under compute/observation budget'. Evaluated on RoboMimic and ManiSkill. March 2026 paper, likely missed in earlier scans."
+    },
+    {
+      "arxiv_id": "2605.20072",
+      "title": "Probing Embodied LLMs: When Higher Observation Fidelity Hurts Problem Solving",
+      "year": 2026,
+      "venue": "arXiv (SAB 2026)",
+      "verdict": "SKIM_ONLY",
+      "score": 5,
+      "reason": "Shows more observation fidelity doesn't always help embodied LLM performance. Interesting framing for TRE but focused on LLM reasoning, not policy learning data quality."
+    },
+    {
+      "arxiv_id": "2605.19580",
+      "title": "PAPO-VLA: Planning-Aware Policy Optimization for VLA Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 4,
+      "reason": "Partitions action sequences into planning vs execution for targeted optimization. Action-level importance differentiation is tangentially related to TRE."
+    },
+    {
+      "arxiv_id": "2605.19678",
+      "title": "RoVLA: Multi-Consistency Constraints for Robust VLA",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Consistency-based robustness method for VLA policies, not about data quality."
+    },
+    {
+      "arxiv_id": "2605.19294",
+      "title": "DEFLECT: Delay-Robust Execution for VLA Policies",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Execution delay robustness, not about data quality."
+    },
+    {
+      "arxiv_id": "2605.19138",
+      "title": "COBALT: Crowdsourcing Robot Learning via Cloud-Based Teleoperation",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 4,
+      "reason": "Data collection scaling approach, interesting for data-centric view but not about quality metrics."
+    },
+    {
+      "arxiv_id": "2605.19919",
+      "title": "Beyond Action Residuals: Bottleneck Latent Reinforcement Learning for Robot Policy Steering",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Latent bottleneck for policy improvement, not data quality."
+    },
+    {
+      "arxiv_id": "2605.11114",
+      "title": "SEVO: Semantic-Enhanced Virtual Observation for Robust VLA Manipulation",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 4,
+      "reason": "Data-centric but focuses on engineering data diversity (appearance coverage), not measuring task-relevant structure."
+    },
+    {
+      "arxiv_id": "2605.08168",
+      "title": "Understanding Asynchronous Inference Methods for VLA Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Inference latency comparison, not training signal quality."
+    },
+    {
+      "arxiv_id": "2603.24060",
+      "title": "SOMA: Strategic Orchestration and Memory-Augmented System for VLA Robustness",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Inference-time adaptation, not data quality."
+    },
+    {
+      "arxiv_id": "2603.19233",
+      "title": "Not All Features Are Created Equal: A Mechanistic Study of VLA Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 5,
+      "reason": "Valuable mechanistic evidence that not all features/inputs matter equally, but focuses on VLA internals understanding, not data quality measurement."
+    },
+    {
+      "arxiv_id": "2604.21241",
+      "title": "CorridorVLA: Explicit Spatial Constraints via Sparse Anchors",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Spatial anchor constraint for action generation, not data quality."
+    },
+    {
+      "arxiv_id": "2604.05656",
+      "title": "SnapFlow: One-Step Action Generation for Flow-Matching VLAs",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "Inference optimization via self-distillation, not training quality."
+    },
+    {
+      "arxiv_id": "2603.07404",
+      "title": "LoRA-SP: Adaptive Capacity Allocation for VLA Fine-tuning",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 3,
+      "reason": "PEFT rank/method efficiency, not data quality."
+    },
+    {
+      "arxiv_id": "2508.00697",
+      "title": "LightDP: On-Device Diffusion Transformer Policy for Efficient Robot Manipulation",
+      "year": 2025,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 4,
+      "reason": "On-device efficiency via pruning + consistency distillation. Model efficiency, not data quality."
+    },
+    {
+      "arxiv_id": "2602.05463",
+      "title": "Thermodynamic Limits of Physical Intelligence",
+      "year": 2026,
+      "venue": "arXiv",
+      "verdict": "SKIM_ONLY",
+      "score": 5,
+      "reason": "References epiplexity in thermodynamic/embodied context and proposes bits-per-joule metrics. Interesting framing for compute-bounded intelligence but focuses on physical thermodynamics, not robot learning data quality."
+    }
+  ],
+  "reject_papers": [
+    {"arxiv_id": "2605.19986", "title": "MetaFine: Beyond Binary Success for Manipulation Evaluation", "reason": "Evaluation framework"},
+    {"arxiv_id": "2605.19771", "title": "BeyondDrive: Scalable Autonomous Driving", "reason": "Autonomous driving"},
+    {"arxiv_id": "2605.19524", "title": "SafeAlign-VLA for Driving Safety", "reason": "Driving safety"},
+    {"arxiv_id": "2605.07306", "title": "BioProVLA-Agent for Bio Lab Automation", "reason": "Bio lab automation, domain-specific"},
+    {"arxiv_id": "2603.11383", "title": "Vision-Based Hand Shadowing for Robotic Manipulation", "reason": "Teleoperation pipeline, not learning efficiency"},
+    {"arxiv_id": "2602.16511", "title": "Visual Goal-In-Context for Humanoid Fall Safety", "reason": "Humanoid fall recovery, not data efficiency"},
+    {"arxiv_id": "2503.11372", "title": "BEVDiffLoc: LiDAR Localization", "reason": "Autonomous driving localization"}
+  ]
+}

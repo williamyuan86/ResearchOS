@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.0.0",
+  "skill_version": "2.7.0",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "paper_id": "paper_arxiv_2604_00055",
+  "paper_id_canonical": "paper_arxiv_2604_00055",
+  "title": "Generalizable Dense Reward for Long-Horizon Robotic Tasks",
+  "arxiv_id": "2604.00055",
+  "timestamp": "2026-05-25T06:20:00+08:00",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "triage_details": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1
+  },
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "reason": "Directly relevant: our Schema-grounded Ego Critic needs dense progress rewards for long-horizon manipulation tasks. A generalizable reward function that can be learned from video demonstrations and transferred across tasks would be a natural fit for our exo-to-schema pipeline and as an alternative reward source for our hindsight replay loop.",
+  "key_memory": "Generalizable dense reward from video demos — could be a key building block for the Ego Critic to produce step-level progress signals. Read for technique comparison with our procedure-grounded approach.",
+  "method_snapshot": {
+    "core_problem": "Robotic foundation policies trained via imitation learning suffer from distribution shift and error accumulation in long-horizon tasks. RL can fix this, but dense reward engineering is expensive and task-specific.",
+    "problem_solved": "Learns a generalizable dense reward function from video demonstrations that can serve as a drop-in reward signal for RL fine-tuning across different tasks and embodiments.",
+    "importance": "Removes the biggest practical bottleneck in applying RL to improve VLA policies: the need for per-task reward engineering.",
+    "method_overview": "The paper proposes a reward model trained via temporal alignment: given a video demonstration of successful task execution, the model learns to assign dense per-timestep scores indicating progress toward task completion. The key is to learn a task-agnostic notion of progress that transfers across embodiments. The reward model conditions on visual observations and optionally language instructions, producing a scalar progress signal at each timestep. The model is trained using a contrastive objective that aligns partial trajectories with full demonstrations, and can be applied to reward any downstream policy via RL fine-tuning.",
+    "key_components": [
+      {
+        "name": "Temporal Progress Reward Model",
+        "function": "Maps (observation, language instruction) → scalar progress score [0,1] indicating fraction of task completed",
+        "coordination": "Output serves as dense reward for any downstream RL algorithm (PPO, SAC, etc.)"
+      },
+      {
+        "name": "Cross-task Contrastive Alignment",
+        "function": "Trains the reward model to align partial trajectories with full demonstrations across different tasks using contrastive learning",
+        "coordination": "Provides the training signal for the reward model; key to generalization across tasks"
+      },
+      {
+        "name": "Cross-embodiment Transfer",
+        "function": "Reward model learned in one embodiment can be applied to score trajectories from a different embodiment",
+        "coordination": "Enables training reward models from diverse video data (human demonstrations, robot data) and applying them broadly"
+      }
+    ],
+    "innovations": {
+      "method": "Learns a generalizable dense progress reward directly from video, without hand-crafted features or task-specific code",
+      "experiment": "Demonstrates cross-task and cross-embodiment transfer of the learned reward function"
+    },
+    "core_difference_vs_sota": "Existing dense reward approaches are task-specific (parse task graphs, detect object states per task), while this work learns a single reward model that generalizes across tasks and embodiments",
+    "experiment_takeaway": "Evaluated on RL fine-tuning of various manipulation policies across multiple tasks and robot platforms. The learned dense reward significantly outperforms sparse reward baselines and matches or exceeds hand-engineered dense rewards, while being applicable zero-shot to new tasks.",
+    "limitations_and_future_work": "Reward model quality depends on the diversity of training demonstrations. May struggle with extremely long-horizon tasks or tasks requiring precise reward timing at sub-step granularity. The scalar progress score lacks the structured, multi-faceted feedback our Skill Schema approach provides.",
+    "one_line_summary": "从视频演示中学会自动给机器人任务打分——每个时间步告诉你离完成还差多少。",
+    "relevance_to_project": "核心相关！这正好是 Schema-grounded Ego Critic 需要的能力——用视频/视觉输入产生密集的进度奖励。我们的方法是通过 Skill Schema 提供结构化反馈（多维度），而这篇提供的是标量连续奖励。两种思路互补：可以作为我们 Ego Critic 的 baseline 或辅助奖励来源。需要精读以比较技术路线。"
+  }
+}

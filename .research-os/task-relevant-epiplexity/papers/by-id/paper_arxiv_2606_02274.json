@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_02274",
+  "title": "Dexterity-BEV: Aligning 3D World and Actions for Generalizable Robot Policies Learning",
+  "authors": "Huayi Zhou, Wei Gao, Dekun Lu, Ruiji Liu, Zhanqi Zhang et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.02274",
+  "abstract": "3D aligned vertex map/spectrum input representation and shared coordinate action alignment for generalizable manipulation policies.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "SKIM_ONLY",
+  "triage_reason": "Good VLA generalization baseline via 3D alignment, but not central to compute-bounded data valuation.",
+  "added_date": "2026-06-03"
+}

@@ -1,0 +1,350 @@
+{
+  "date": "2026-05-28",
+  "task": "tre-daily-discovery",
+  "status": "completed",
+  "total_candidates": 9,
+  "truly_new": 9,
+  "deep_read": 2,
+  "skim_only": 5,
+  "reject": 2,
+  "search_routes": [
+    "arXiv cs.RO recent (60 papers scanned)",
+    "arXiv: epiplexity (4 results)",
+    "arXiv: learnable information robot (multiple results)",
+    "arXiv: sample efficient robot low compute (multiple results)",
+    "arXiv: compute budget robot policy (multiple results)",
+    "arXiv: OOD generalization robot training data (multiple results)",
+    "arXiv: curriculum robot manipulation data selection",
+    "OpenReview epiplexity robot learning (blocked - missing term error)",
+    "DBLP epiplexity robot learning (temporarily unavailable)"
+  ],
+  "source_coverage_warnings": [
+    "OpenReview returned 'Missing search term or query' error for all direct searches - browser-based search required",
+    "DBLP refine-by-author/venue temporarily unavailable due to browser privacy settings",
+    "Google Search API returned 429 (rate limited) - used web_fetch and browser as fallback",
+    "All venue-specific official proceedings searches (NeurIPS/CoRL/RSS) could not be executed due to search API blocking"
+  ],
+  "arxiv_2601_03220_followups": [
+    {
+      "id": "C08",
+      "arxiv_id": "2605.11554",
+      "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance",
+      "verdict": "DEEP_READ",
+      "note": "Directly tests epiplexity as OOD proxy; shows 'proxy for total learned structure can fail to track task-relevant structure'. Directly relevant to TRE's core claim."
+    }
+  ],
+  "key_followups_tracked": {
+    "ado": false,
+    "self_play_lig": false,
+    "smolvla_lightdp": false,
+    "green_vla": false,
+    "epiplexity_proxy_counterexample": true
+  },
+  "genuinely_new_papers": [
+    {
+      "id": "C01",
+      "arxiv_id": "2605.28812",
+      "title": "Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation",
+      "authors": "Jiahe Pan et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "verdict": "SKIM_ONLY",
+      "reason": "Physics-grounded tactile representation (CoP) for sim-to-real transfer in dexterous manipulation. Not about data structure measurement or sample efficiency under compute budget."
+    },
+    {
+      "id": "C02",
+      "arxiv_id": "2605.28736",
+      "title": "Imitation Learning for Robot Assistance in Open Surgery: A Multi-Policy Evaluation on Suture Following",
+      "authors": "Xucheng Wang et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "verdict": "SKIM_ONLY",
+      "reason": "Multi-policy benchmark (ACT, Diffusion Policy, SmolVLA, π0) for surgical imitation learning. Shows π0 data efficiency but not about measuring task-relevant structure."
+    },
+    {
+      "id": "C03",
+      "arxiv_id": "2605.28654",
+      "title": "Integrated Exploration-Aware UAV Route Optimization and Path Planning",
+      "authors": "Jimin Choi et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "verdict": "REJECT",
+      "reason": "UAV route optimization under uncertain hazard information. Not robot manipulation or policy learning."
+    },
+    {
+      "id": "C04",
+      "arxiv_id": "2605.28486",
+      "title": "Vision-Language-Action Model for Bimanual Magnetically Actuated Microrobot Manipulation",
+      "authors": "Dandan Zhang et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO / MARSS 2026",
+      "verdict": "SKIM_ONLY",
+      "reason": "Mag-VLA with LoRA fine-tuning for magnetic microrobot manipulation. Efficiency via LoRA but not measuring task-relevant structure density in data."
+    },
+    {
+      "id": "C05",
+      "arxiv_id": "2605.28330",
+      "title": "Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty",
+      "authors": "B... et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO / IROS 2026",
+      "verdict": "REJECT",
+      "reason": "Chance-constrained MPPI for collision risk calibration in navigation. Not about data efficiency or task-relevant information."
+    },
+    {
+      "id": "C06",
+      "arxiv_id": "2605.28033",
+      "title": "How Should We Teach Robots? A Comparison of Kinesthetic, Joystick, and Gesture-Based Teaching",
+      "authors": "Petr Vanc et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO / CAL 2026",
+      "verdict": "REJECT",
+      "reason": "User study comparing teaching modalities for manipulation. Not about data selection, efficiency, or task-relevant information."
+    },
+    {
+      "id": "C07",
+      "arxiv_id": "2605.28442",
+      "title": "Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments",
+      "authors": "Julia Hindel et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "verdict": "SKIM_ONLY",
+      "reason": "COTRATE: self-supervised online traversability estimation with diversity-aware replay. Robot-agnostic learning efficiency but not about data structure quality under compute budget."
+    },
+    {
+      "id": "C08",
+      "arxiv_id": "2605.11554",
+      "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance",
+      "authors": "Hongmin Li",
+      "year": 2026,
+      "venue": "arXiv cs.LG",
+      "verdict": "DEEP_READ",
+      "reason": "Tests whether epiplexity-style proxies track task-relevant structure for OOD probe accuracy. Finds proxy for total structure can FAIL to track task-relevant structure - a direct challenge/relevant to TRE's core thesis."
+    },
+    {
+      "id": "C09",
+      "arxiv_id": "2605.12084",
+      "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+      "authors": "Youwei Yu et al.",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "verdict": "DEEP_READ",
+      "reason": "QoEED: eigenspace analysis of Fisher information matrix to identify observable subspace for exploration. Directly addresses 'which information is learnable/identifiable' in high-dimensional robots - foundational to TRE proxy design."
+    }
+  ],
+  "verdicts": [
+    {
+      "paper_id": "paper_arXiv_2605_28812",
+      "title": "Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Contact-rich manipulation tasks (peg-in-hole, ball balancing) suffer from sim-to-real gap when using raw tactile data.",
+        "problem_solved": "Preserves dense contact information via physics-grounded Center-of-Pressure (CoP) representation while maintaining robustness for sim-to-real transfer.",
+        "importance": "Zero-shot sim-to-real transfer on a multi-fingered hand for contact-rich tasks without ground-truth force measurements.",
+        "method_overview": "Proposes CoP (Center-of-Pressure) tactile representation grounded in physical principles. Uses differentiable dynamics for sensor calibration to estimate taxel orientations. Conditions policies on CoP features.",
+        "key_components": [
+          {"name": "CoP Representation", "function": "Physics-grounded tactile feature preserving dense contact info", "coordination": "Conditions policy; emerges to encode task-relevant physical properties"},
+          {"name": "Differentiable Dynamics Calibration", "function": "Estimates taxel orientations without ground-truth force data", "coordination": "Enables CoP estimation in real deployment"}
+        ],
+        "math_summary": {
+          "important_formulas": [{"formula": "CoP = f(Σᵢ fᵢ·xᵢ / Σᵢ fᵢ)", "meaning": "Center of pressure from taxel forces and positions"}],
+          "optimization_target": "Physics-calibrated force/torque matching for taxel orientation estimation"
+        },
+        "innovations": {
+          "method": "Physics-grounded CoP as tactile representation for sim-to-real transfer",
+          "theory": "Differentiable dynamics for calibration without ground-truth forces",
+          "experiment": "Zero-shot sim-to-real on multi-fingered hand; ablation on CoP vs raw-taxel vs binary-contact"
+        },
+        "core_difference_vs_sota": "Not about data quality measurement; focuses on representation design for sim-to-real transfer.",
+        "experiment_takeaway": "CoP-conditioned policies encode emergent task-relevant physical properties (e.g., object mass).",
+        "limitations_and_future_work": "Limited to contact-rich tasks; does not address what demonstration data is most valuable.",
+        "one_line_summary": "Physics-grounded tactile representation (CoP) enables zero-shot sim-to-real for contact-rich dexterous manipulation."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_28736",
+      "title": "Imitation Learning for Robot Assistance in Open Surgery: A Multi-Policy Evaluation on Suture Following",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "General-purpose imitation learning hasn't been evaluated for surgeon-robot collaborative assistance in open surgery.",
+        "problem_solved": "First benchmark of general-purpose IL policies (ACT, Diffusion Policy, SmolVLA, π0) for suture following in open surgery.",
+        "importance": "Establishes feasibility of IL for surgical assistance; π0 achieves 92% stitch completion in surgeon-robot trial.",
+        "method_overview": "Collects 160 teleoperated demonstrations (32,374 frames). Benchmarks 4 architecturally diverse IL policies across 28 models × 3 clinical dimensions (dataset size, viewpoint, background variation).",
+        "key_components": [
+          {"name": "Multi-Policy Benchmark", "function": "Compare ACT, Diffusion Policy, SmolVLA, π0 on surgical suture following", "coordination": "All evaluated under same conditions"},
+          {"name": "Clinical Dimensions Analysis", "function": "Dataset size, camera viewpoint, background variation effects", "coordination": "Identify key factors for clinical translation"}
+        ],
+        "innovations": {
+          "method": "First IL benchmark for surgical robot assistance",
+          "experiment": "π0 with pretrained vision-language backbone shows superior data efficiency and robustness"
+        },
+        "core_difference_vs_sota": "Not measuring what makes some demonstrations more informative than others; compares policy architectures on fixed datasets.",
+        "experiment_takeaway": "π0 achieves strongest results; depth perception and end-effector design are key for clinical translation.",
+        "one_line_summary": "Multi-policy benchmark for imitation learning in surgical assistance; π0 shows best data efficiency with 92% stitch completion."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_28654",
+      "title": "Integrated Exploration-Aware UAV Route Optimization and Path Planning",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 1,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "UAVs must allocate limited flight endurance between visiting reported hazard locations and gathering new information.",
+        "one_line_summary": "UAV route optimization framework for hazard monitoring with online replanning under uncertain hazard information."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_28486",
+      "title": "Vision-Language-Action Model for Bimanual Magnetically Actuated Microrobot Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Magnetic microrobot control is challenging due to indirect actuation, limited sensing, and nonlinear magnetic interactions.",
+        "problem_solved": "Mag-VLA: VLA model for bimanual magnetic microrobot manipulation using LoRA fine-tuning of Qwen2.5-VL-7B.",
+        "importance": "Hierarchical VLA modeling provides promising framework for magnetic microrobot manipulation with 90% approach success.",
+        "method_overview": "Adapts Qwen2.5-VL-7B via LoRA. Introduces motion-aware phase classifier and phase-conditioned ACT decoder for temporally coherent multi-step control.",
+        "key_components": [
+          {"name": "Mag-VLA (LoRA fine-tuning)", "function": "Adapt Qwen2.5-VL-7B for magnetic microrobot tasks", "coordination": "Process visual + language → coordinated dual-arm actions"},
+          {"name": "Phase-conditioned ACT Decoder", "function": "Temporally coherent multi-step control via action chunking", "coordination": "Phase classifier conditions action generation"},
+          {"name": "Bimanual Coordination", "function": "Dynamic magnetic field construction via two robotic arms", "coordination": "Enables microrobot reorientation infeasible for single arm"}
+        ],
+        "innovations": {
+          "method": "First VLA for magnetic microrobot manipulation with bimanual coordination",
+          "system": "LoRA fine-tuning + phase-conditioned ACT for hierarchical control"
+        },
+        "core_difference_vs_sota": "Efficiency via LoRA and hierarchical phase conditioning, not via measuring task-relevant structure density in demonstrations.",
+        "one_line_summary": "Mag-VLA with LoRA fine-tuning and phase-conditioned ACT for bimanual magnetic microrobot manipulation."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_28330",
+      "title": "Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 1,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Chance-constrained MPPI assumes well-calibrated upstream uncertainties, but in practice estimators are miscalibrated causing systematic safety failures.",
+        "one_line_summary": "DUCCT-MPPI: Joint integration of localization and dynamic obstacle prediction uncertainty for risk-aware robot navigation planning."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_28033",
+      "title": "How Should We Teach Robots? A Comparison of Kinesthetic, Joystick, and Gesture-Based Teaching",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 1,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Robot teaching modalities have different usability and performance trade-offs but haven't been systematically compared.",
+        "one_line_summary": "User study comparing kinesthetic, joystick, and gesture teaching; kinesthetic yields lowest workload and highest success on contact-rich tasks."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_28442",
+      "title": "Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Existing traversability estimation relies on handcrafted proprioceptive scores (not robot-agnostic) or clusters prior data (not online-learnable).",
+        "problem_solved": "COTRATE: online continual traversability estimation from unlabeled robot experience with minimal memory overhead.",
+        "importance": "Robot-agnostic traversability learning with online adaptation; knowledge transfer across different robot platforms.",
+        "method_overview": "Proprioceptive+inertial terrain assessment → supervise visual traversability network via alignment loss. Diversity-aware feature selection for replay memory. ~50K images across 2 platforms × 11 terrains.",
+        "key_components": [
+          {"name": "Online Terrain Assessment Module", "function": "Robot-agnostic proprioceptive/inertial traversability scoring", "coordination": "Supervises visual network via alignment loss"},
+          {"name": "Diversity-Aware Feature Selection", "function": "Compact replay memory preserving performance", "coordination": "Mitigates forgetting in continual learning"},
+          {"name": "Cross-Platform Knowledge Transfer", "function": "Learned representations transfer across robot kinematics", "coordination": "Evaluated on 2 different robotic platforms"}
+        ],
+        "innovations": {
+          "method": "First online robot-agnostic traversability estimation from unlabeled experience",
+          "experiment": "50K images across 2 platforms × 11 outdoor terrains; navigation benchmarks in 3 environments"
+        },
+        "core_difference_vs_sota": "Not about measuring task-relevant structure density in demonstrations; focuses on learned terrain assessment.",
+        "one_line_summary": "COTRATE: self-supervised online robot-agnostic traversability estimation with cross-platform transfer."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_11554",
+      "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Epiplexity and similar structure proxies are used to explain why one pretraining corpus transfers better than another — but can the proxy actually track what matters for the downstream task?",
+        "problem_solved": "Shows that a proxy for total learned structure can fail to track the task-relevant structure that drives OOD performance, even in a controlled setting. Gives a formal construction + empirical demonstration.",
+        "importance": "Identifies a boundary condition on strong proxy-based explanations. Directly relevant to TRE: if epiplexity-style proxies don't track task-relevant structure, TRE's core claim needs stronger justification.",
+        "method_overview": "Controlled construction where (1) formal structure quantity, (2) its operational proxy, and (3) task-relevant structure separate. Instantiated in synthetic sequence-model experiment: OOD accuracy ranking reverses proxy ranking in 2/3 seeds.",
+        "key_components": [
+          {"name": "Controlled Formal Construction", "function": "Separates structure proxy from task-relevant structure in theory", "coordination": "Provides mathematical basis for counterexample"},
+          {"name": "Synthetic Sequence Model Experiment", "function": "Empirically demonstrates proxy ranking reversal under fixed pretraining-and-probing", "coordination": "Primary all-sample evaluation shows ranking reversal"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "Epi(D) ≥ 0", "meaning": "Epiplexity of dataset D is non-negative (learnable structure)"},
+            {"formula": "Acc_probe(D) vs Acc_probe(D') ≠ f(Epi(D), Epi(D'))", "meaning": "Probe accuracy ranking can disagree with epiplexity ranking"}
+          ],
+          "optimization_target": "Fixed pretraining-and-probing setup: pretrain on D/D', probe on downstream task, compare rankings"
+        },
+        "innovations": {
+          "method": "First controlled counterexample showing structure proxy failure in OOD explanation",
+          "theory": "Distinguishes 'total learned structure' from 'task-relevant learned structure'",
+          "experiment": "Synthetic sequence model with 2/3 seeds showing reversed ranking"
+        },
+        "core_difference_vs_sota": "Unlike prior work assuming proxy correctness, this paper shows proxy-based OOD explanations can fail systematically. Implies TRE must distinguish task-relevant from total structure.",
+        "experiment_takeaway": "A proxy for total learned structure can fail to track task-relevant structure driving OOD performance — boundary on strong proxy-based explanations.",
+        "limitations_and_future_work": "Does not reject structure-based explanations in general; identifies the specific failure mode. Future work should design task-specific structure measures.",
+        "one_line_summary": "Proves that epiplexity-style proxies for total learned structure can fail to track the task-relevant structure that actually drives OOD performance, even in controlled settings."
+      }
+    },
+    {
+      "paper_id": "paper_arXiv_2605_12084",
+      "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "Information-theoretic exploration objectives aim to collect data that reduces uncertainty in model parameters, but in high-dimensional robots, many parameter directions are weakly observable or unidentifiable — making it unclear what information the data can actually reveal.",
+        "problem_solved": "QoEED: Quasi-Optimal Experimental Design — identifies observable subspace via eigenspace analysis of Fisher information matrix, selects identifiable parameter directions, and modifies exploration to emphasize these while suppressing nuisance effects.",
+        "importance": "Provides principled method for distinguishing learnable (identifiable) information from unlearnable (nuisance) information in high-dimensional robotic systems. Directly foundational to how TRE should be estimated.",
+        "method_overview": "(1) Eigenspace analysis of Fisher information matrix to find observable subspace and identifiable directions. (2) Exploration objective modification to emphasize identifiable directions while suppressing non-critical parameters. Constant-factor approximation guarantee under bounded nuisance influence.",
+        "key_components": [
+          {"name": "Fisher Information Eigenspace Analysis", "function": "Identifies observable subspace and selects identifiable parameter directions", "coordination": "Output feeds into modified exploration objective"},
+          {"name": "QoEED Exploration Objective", "function": "Emphasizes identifiable directions; suppresses nuisance effects from non-critical parameters", "coordination": "Constant-factor approximation to ideal information objective"},
+          {"name": "Identifiable Direction Selection", "function": "Separates learnable from unlearnable parameter directions", "coordination": "35.23% improvement in navigation/manipulation tasks from this selection"},
+          {"name": "Nuisance Suppression", "function": "Suppresses effects of non-critical parameters on information measures", "coordination": "21.98% improvement from nuisance suppression"}
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {"formula": "F(θ) = E[∇_θ log p(x|θ) ∇_θ log p(x|θ)^T]", "meaning": "Fisher information matrix for parameter θ"},
+            {"formula": "QoEED = argmax_{exp} Σᵢ λᵢ · I(θᵢ; z | exp)", "meaning": "QoEED maximizes weighted sum of Fisher-aligned information gains"},
+            {"formula": "I(θᵢ; z | exp) = information gain about identifiable direction θᵢ from exploration exp", "meaning": "Identifiable direction information gain"}
+          ],
+          "optimization_target": "Maximize information about identifiable parameters under bounded nuisance influence"
+        },
+        "innovations": {
+          "method": "First information-theoretic exploration objective with principled identifiable/unidentifiable parameter separation",
+          "theory": "Fisher information eigenspace analysis + constant-factor approximation guarantee",
+          "experiment": "35.23% improvement from identifiable-direction selection; 21.98% from nuisance suppression; integrated with RL policy optimization"
+        },
+        "core_difference_vs_sota": "Unlike generic information gain or uncertainty exploration, QoEED explicitly separates identifiable from unidentifiable parameters and suppresses nuisance directions. Directly relevant to distinguishing task-relevant (identifiable) from total structure.",
+        "experiment_takeaway": "Fisher eigenspace analysis is critical for robot exploration. Identifiable-direction selection yields 35% improvement; nuisance suppression yields 22% improvement. Integrated with model-based RL improves policy performance over baselines.",
+        "limitations_and_future_work": "Assumes bounded nuisance influence and limited coupling between critical and nuisance directions. Future: tighten approximation bounds; extend to policy learning (beyond exploration).",
+        "one_line_summary": "QoEED uses Fisher information eigenspace analysis to identify which information is learnable in high-dimensional robots and modifies exploration to emphasize identifiable structure, yielding 35%+ improvements."
+      }
+    }
+  ]
+}

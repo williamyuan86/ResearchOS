@@ -1,0 +1,36 @@
+{
+  "date": "2026-06-05",
+  "project": "task-relevant-epiplexity",
+  "nodes_added": {
+    "papers": 10,
+    "methods": 11,
+    "problems": 6,
+    "edges": 23,
+    "tre_connections": 10
+  },
+  "totals_after": {
+    "papers": 29,
+    "methods": 53,
+    "problems": 60,
+    "edges": 129,
+    "tre_connections": 29
+  },
+  "deep_read_papers_added": [
+    {"arxiv_id": "2606.02735", "tre_connection": "TRE_structural_proxy"},
+    {"arxiv_id": "2606.03598", "tre_connection": "TRE_density_proxy"},
+    {"arxiv_id": "2605.25889", "tre_connection": "TRE_information_theoretic"},
+    {"arxiv_id": "2603.07875", "tre_connection": "TRE_observation_gating"},
+    {"arxiv_id": "2605.12084", "tre_connection": "TRE_information_theoretic"},
+    {"arxiv_id": "2603.19233", "tre_connection": "TRE_internals_audit"},
+    {"arxiv_id": "2606.03188", "tre_connection": "TRE_structural_proxy"},
+    {"arxiv_id": "2606.03240", "tre_connection": "TRE_compact_signal"},
+    {"arxiv_id": "2606.03134", "tre_connection": "TRE_data_quality_instrumentation"},
+    {"arxiv_id": "2606.02636", "tre_connection": "TRE_data_allocation_warning"}
+  ],
+  "highlights": [
+    "D03 (2605.25889 Capability & Robustness Bound) is the single most TRE-relevant paper today: DPI-derived information-theoretic bound for VLA, validated on SmolVLA / OpenVLA-OFT / OpenVLA, with label-free diagnostics.",
+    "D04 (2603.07875 Choose What to Observe) is the cleanest operationalization of the TRE observation-side proxy.",
+    "D05 (2605.12084 Learning What Matters) and the original epiplexity paper (2601.03220) anchor the information-theoretic side of TRE.",
+    "D02 (2606.03598 PHASER) and D09 (2606.03134 False-Success Detection) give us two practical TRE-style data/instrumentation papers to anchor the next deep-analysis round."
+  ]
+}

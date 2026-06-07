@@ -1,0 +1,15 @@
+line,category,query,status,highlights
+line_1_epiplexity_robot,openreview,"site:openreview.net ""task-relevant information"" robot data efficiency",executed,Task-Oriented Hierarchical Object Decomposition | The Value of Sensory Information to a Robot | Early Fusion Helps Vision Language Action Models | SpinVLA
+line_1_epiplexity_robot,openreview,"site:openreview.net ""learnable information"" robot manipulation",executed,Self-Improvement of Large Language Models (learnable-information follow-up; non-robot)
+line_1_epiplexity_robot,official_proceedings,"site:proceedings.mlr.press ""MDL"" robot policy learning",executed,Robust Policies via Mid-Level Visual Representations | Causal Curiosity | Curiosity-Bottleneck
+line_1_epiplexity_robot,official_proceedings,"site:roboticsconference.org ""data complexity"" robot imitation learning",executed_no_match,
+line_2_sample_efficiency_curriculum,openreview_forum,"site:openreview.net/forum?id= ""data filtering"" imitation learning robot",executed,Selecting Data for Robot Imitation Learning with Datamodels (DataMIL) | ALOHA Unleashed | SARM | Learning to Discern | X-Diffusion
+line_2_sample_efficiency_curriculum,openreview,"site:openreview.net ""OOD generalization"" robot training data",executed,Fidelity-Aware Data Composition for Robust Robot Learning (CIFT) | Interventional Data Generation for Robust and Data-Efficient Robot Imitation Learning
+line_2_sample_efficiency_curriculum,official_proceedings,site:corl.org curriculum learning robot manipulation data selection,executed_no_match,
+line_2_sample_efficiency_curriculum,official_proceedings,"site:proceedings.mlr.press ""sample efficient"" robot learning low compute",executed,DayDreamer | HYDRA | UniFolding
+line_3_small_model_efficiency,openreview,"site:openreview.net ""small model"" robot learning efficient",executed,BAKU | Robo-DM
+line_3_small_model_efficiency,openreview_forum,"site:openreview.net/forum?id= ""SmolVLA"" OR ""LightDP"" robot efficiency",executed,Fast Visuomotor Policy for Robotic Manipulation | VITA-E | NanoVLA | LeRobot
+line_3_small_model_efficiency,official_proceedings,site:proceedings.mlr.press robot foundation model efficiency training data,executed,PLEX | Theia | ARM4R | VIMA
+line_4_team_tracking,openreview,site:openreview.net NVIDIA robot learning efficiency data,executed,Cosmos Policy | Robo-DM | Using Temperature Sampling to Effectively Train Robot Imitation Learning Policies | Self-Improving Vision-Language-Action Models with Data
+line_4_team_tracking,official_proceedings,site:proceedings.mlr.press Stanford Berkeley robot policy efficiency data,executed,The Effectiveness of Fine-Tuning in Robotic Reinforcement Learning | Decentralized Sharing and Valuation of Fleet Robotic Data
+supplement_latest,arxiv_supplement,https://arxiv.org/list/cs.RO/new,executed,91 cs.RO entries parsed; latest-preprint supplement only

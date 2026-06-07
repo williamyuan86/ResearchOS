@@ -1,0 +1,64 @@
+{
+  "paper_id": "paper_arxiv_2603_26666",
+  "arxiv_id": "2603.26666",
+  "title": "VLA-OPD: Bridging Offline SFT and Online RL for Vision-Language-Action Models via On-Policy Distillation",
+  "verdict": "DEEP_READ",
+  "item_status": "terminal",
+  "triage_score": 4,
+  "source": "local_llm",
+  "model_used": "session-default",
+  "timestamp": "2026-05-24T06:30:00+08:00",
+  "method_snapshot": {
+    "core_problem": "VLA post-training faces a dilemma: offline SFT is efficient but suffers from distribution shift and catastrophic forgetting, while online RL provides robustness but struggles with sparse rewards and poor sample efficiency.",
+    "problem_solved": "VLA-OPD bridges this gap by using an expert teacher to provide dense, token-level supervision on the student's self-generated trajectories via a Reverse-KL distillation objective.",
+    "importance": "This is a fundamental bottleneck for any VLA self-improvement pipeline: you need a training signal that is both dense (unlike episodic rewards) and robust to distribution shift (unlike offline behavioral cloning). VLA-OPD's paradigm is directly applicable to Critique-conditioned Hindsight Replay.",
+    "method_overview": "The student VLA policy interacts with the environment to collect on-policy trajectories. For each trajectory, a frozen expert teacher (typically the pre-trained VLA or a stronger model) provides dense, per-token action supervision. The student is trained with a Reverse-KL objective: KL(π_student || π_teacher), which is mode-seeking and avoids the entropy explosion of Forward-KL or the premature collapse of Hard Cross-Entropy. The bounded mode-seeking property filters out the teacher's epistemic uncertainty on out-of-distribution states while maintaining action diversity.",
+    "key_components": [
+      {
+        "name": "On-Policy Trajectory Collection",
+        "function": "Student policy rolls out in the environment, generating self-experienced trajectories that reflect deployment-time state distribution.",
+        "coordination": "Produces the state distribution on which distillation occurs; enables active error correction on policy-induced states."
+      },
+      {
+        "name": "Expert Teacher (Frozen VLA)",
+        "function": "Provides dense, token-level action supervision on each state visited by the student, without requiring external reward signals.",
+        "coordination": "Can be the pre-trained VLA checkpoint (before SFT) or a stronger model; serves as the oracle for 'correct' actions."
+      },
+      {
+        "name": "Reverse-KL Distillation Objective",
+        "function": "KL(student || teacher) — a mode-seeking divergence that avoids mode-covering explosion. Filters out the teacher's epistemic uncertainty on OOD states.",
+        "coordination": "Replaces both the environmental reward signal and the standard behavioral cloning loss; provides stable training signal throughout post-training."
+      },
+      {
+        "name": "Gentle Alignment Schedule",
+        "function": "Gradual annealing of distillation weight combined with replay buffer of pre-training data to prevent catastrophic forgetting of pre-trained capabilities.",
+        "coordination": "Ensures that on-policy distillation improves task performance without sacrificing the general capabilities acquired during pre-training."
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "KL(π_s || π_t) = Σ π_s(a|s) * log(π_s(a|s) / π_t(a|s))", "meaning": "Reverse-KL divergence — student action distribution seeks to stay within the teacher's high-probability region (mode-seeking), rather than covering all teacher modes (Forward-KL) or collapsing to a single mode (Hard-CE)."},
+        {"formula": "L_total = KL(π_s(a|s_on) || π_t(a|s_on)) + β * E_{(s,a)~D_pretrain}[ -log π_s(a|s) ]", "meaning": "Total loss: on-policy distillation on student's self-experienced states + gentle regularization on pre-training data to prevent forgetting."},
+        {"formula": "Forward-KL: KL(π_t || π_s) — mode-covering (explosion); Reverse-KL: KL(π_s || π_t) — mode-seeking (stable)", "meaning": "Key asymmetry: Forward-KL encourages the student to account for all modes of the teacher (entropy explosion), while Reverse-KL lets the student focus on the most confident teacher predictions."}
+      ],
+      "optimization_target": "Reverse-KL minimization (mode-seeking) between student and teacher action distributions on student's on-policy states, with pre-training data regularization."
+    },
+    "innovations": {
+      "method": "First use of Reverse-KL distillation as primary training signal for VLA post-training, replacing both sparse rewards and behavioral cloning.",
+      "theory": "Identifies that mode-seeking (Reverse-KL) is the correct divergence for VLA distillation because it naturally filters teacher uncertainty on OOD states while maintaining action diversity.",
+      "system": "Simple framework requiring only a frozen teacher checkpoint and on-policy data; no reward engineering, no human feedback, no complex MDP formulation.",
+      "experiment": "Validated on LIBERO and RoboTwin2.0; demonstrates simultaneous improvement over SFT (robustness) and RL (sample efficiency) baselines."
+    },
+    "core_difference_vs_sota": "Existing VLA post-training uses either behavioral cloning (SFT) which collapses under distribution shift, or RL with sparse rewards which requires massive exploration. VLA-OPD's Reverse-KL on-policy distillation provides the first bridge: it gives dense supervision like SFT but on the correct (on-policy) distribution like RL, without needing hand-designed rewards.",
+    "experiment_takeaway": "VLA-OPD significantly improves sample efficiency over RL (fewer environment interactions needed) and robustness over SFT (better OOD generalization) on both LIBERO and RoboTwin2.0. Reverse-KL is strictly superior to Forward-KL and Hard-CE for VLA distillation — both in training stability and final performance.",
+    "limitations_and_future_work": "Requires a frozen expert teacher that is at least as capable as the student; teacher quality bounds student improvement. On-policy collection is still expensive compared to pure offline methods. The gentle alignment schedule needs careful tuning. Future work could extend to multiple teachers or iterative self-distillation.",
+    "one_line_summary": "VLA-OPD replaces sparse rewards and offline cloning with on-policy Reverse-KL distillation — the student learns by watching a teacher's responses on states the student actually visits."
+  },
+  "scoring_detail": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1
+  },
+  "relevance_notes": "**CRITICAL relevance to Critique-conditioned Hindsight Replay**: VLA-OPD's paradigm of using an expert teacher to provide dense, token-level supervision on self-generated trajectories is the closest existing framework to our Critique-conditioned Hindsight Replay. The key insight — that on-policy distillation with a mode-seeking objective bridges the SFT-RL gap — directly informs how we should design the critic-guided hindsight replay signal. The Reverse-KL choice is also instructive for our critic formulation."
+}

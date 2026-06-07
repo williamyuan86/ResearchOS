@@ -1,0 +1,7 @@
+search_run_id,search_run_id_display,query,source,raw_count,after_dedup_count,new_papers_count,reused_from_library_count
+search_20260407_a3f2b1c0,search_20260407_001,bimanual manipulation robot learning diffusion policy arXiv 2025 2026,searxng,8,6,6,0
+search_20260407_002,search_20260407_002,dual-arm robot assembly manipulation ICRA IROS NeurIPS 2025 2026,searxng,6,5,5,0
+search_20260407_003,search_20260407_003,deformable object manipulation robot cloth cable柔性体 arXiv 2025 2026,searxng,5,4,4,0
+search_20260407_004,search_20260407_004,site:arxiv.org bimanual manipulation robot fine motor 2026,searxng,3,2,2,0
+search_20260407_005,search_20260407_005,VLBiMan ICLR 2026 generalizable bimanual,searxng,2,2,2,0
+search_20260407_006,search_20260407_006,HackerNews robotics AI ML papers,HN_direct,0,0,0,0

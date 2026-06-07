@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0.0",
+  "project": "bimanual-microassembly-phd",
+  "run_date": "2026-06-06",
+  "counts": {
+    "DEEP_READ": 4,
+    "SKIM_ONLY": 2,
+    "REJECT": 1
+  },
+  "deep_read": [
+    {
+      "id": "D02",
+      "title": "InstructVLA: Vision-Language-Action Instruction Tuning: From Understanding to Manipulation",
+      "arxiv_id": "2507.17520",
+      "venue": "ICLR 2026 Poster",
+      "citations": 0,
+      "openreview_id": "tsxwloasw5",
+      "authors": ["Shuai Yang", "Hao Li", "Bin Wang", "Yilun Chen", "Yang Tian", "Tai Wang", "Hanqing Wang", "Feng Zhao", "Yiyi Liao", "Jiangmiao Pang"],
+      "year": 2026,
+      "reason": "上海 AI Lab 出品的 VLA Instruction Tuning 范式，提出 VLA-IT 多模态联合训练保留 VLM 推理能力同时生成动作；ICLR 2026 Poster。650K VLA-IT 数据集 + SimplerEnv-Instruct 80 任务基准 +33.3% 相对 SpatialVLA 提升。对微装配中长视域、推理驱动双臂策略很关键。",
+      "method": "Mixture-of-Experts Vision-Language-Action Model + VLA-IT 训练范式",
+      "datasets": ["SimplerEnv", "SimplerEnv-Instruct (新 80 任务)", "650K VLA-IT"],
+      "tasks": ["InstructVLA: bimanual pick-place", "closed-loop high-level instruction following", "multimodal reasoning + action generation"]
+    },
+    {
+      "id": "D05",
+      "title": "Sim2Real VLA: Zero-Shot Generalization of Synthesized Skills to Realistic Manipulation",
+      "openreview_id": "H4SyKHjd4c",
+      "venue": "ICLR 2026 Poster",
+      "authors": ["Runyi Zhao", "Sheng Xu", "Ruixing Jin", "Yueci Deng", "Yunxin Tai", "Kui Jia", "Guiliang Liu"],
+      "year": 2026,
+      "reason": "Kui Jia 实验室（CUHK-SZ）出品，ICLR 2026 Poster；专门解决 VLA 的 sim-to-real 难题，用 dual-system（高层 affordance chain + 低层 tokenized action space）+ 自动化数据生成 pipeline，bimanual + dexterous + long-horizon 三类任务一致优于 VLA baseline。对微装配中合成数据驱动的双臂策略有直接借鉴价值。",
+      "method": "Dual-System VLA: high-level planner (chain-of-affordances) + low-level actor (tokenized action)",
+      "datasets": ["synthetic DexScale-style data", "real-world bimanual/dexterous suites"],
+      "tasks": ["bimanual pouring", "dexterous long-horizon assembly", "zero-shot sim2real"]
+    },
+    {
+      "id": "D06",
+      "title": "MoMaGen: Generating Demonstrations under Soft and Hard Constraints for Multi-Step Bimanual Mobile Manipulation",
+      "arxiv_id": "2510.18316",
+      "venue": "ICLR 2026 Poster",
+      "openreview_id": "bGPDviEtZ1",
+      "authors": ["Chengshu Li", "Mengdi Xu", "Arpit Bahety", "Hang Yin", "Yunfan Jiang", "Huang Huang", "Josiah Wong", "Sujay Garlanka", "Cem Gokmen", "Ruohan Zhang", "Weiyu Liu", "Jiajun Wu", "Roberto Martín-Martín", "Li Fei-Fei"],
+      "year": 2026,
+      "reason": "李飞飞实验室 (Stanford) 出品，ICLR 2026 Poster；将受约束优化 (reachability hard, visibility soft) 用于 bimanual mobile manipulation 自动数据生成；40 demos 即可 fine-tune 到真实机器人。对微装配中 constrained data scaling 有方法论价值。",
+      "method": "Constrained-optimization data generation (hard reachability + soft visibility) extending X-Gen paradigm",
+      "datasets": ["MoMaGen synthetic dataset (4 multi-step tasks)"],
+      "tasks": ["bimanual mobile pick", "multi-step bimanual mobile manipulation", "single-source-demo + 40 real demo fine-tune"]
+    },
+    {
+      "id": "D07",
+      "title": "BiDemoSyn: One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation",
+      "openreview_id": "BOENl7Bk49",
+      "venue": "Submitted ICLR 2026 Rejected",
+      "authors": ["Huayi Zhou", "Kui Jia"],
+      "year": 2026,
+      "reason": "Kui Jia 实验室（与 BiNoMaP 同组），ICLR 2026 Rejected 但技术内容强：单次真实示例 + invariant/variant coordination block 分解 + 视觉引导对齐 + 轻量轨迹优化，生成数千个 dual-arm 演示，无需 teleop 也无需 sim。与微装配场景直接对齐：contact-rich bimanual 演示数据难获取。",
+      "method": "Invariant/variant block decomposition + vision-guided alignment + lightweight trajectory optimization",
+      "datasets": ["6 dual-arm tasks (+ 2 long-horizon extensions)"],
+      "tasks": ["dual-arm contact-rich synthesis", "one-shot bimanual demonstration scaling", "DP3 / EquiBot policy training"]
+    }
+  ],
+  "skim_only": [
+    {
+      "id": "D10",
+      "title": "Your Own Mobile Manipulator for Generalizable Robotics",
+      "arxiv_id": "2602.11150",
+      "reason": "硬件平台 paper（<10K USD bimanual mobile manipulator），与微装配的方法学杠杆有限，标记 SKIM 供硬件参考。",
+      "year": 2026
+    },
+    {
+      "id": "D12",
+      "title": "DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming",
+      "reason": "Sadigh 实验室 ICRA 2026 workshop paper，bimanual dexterous + long-horizon 方法学与本项目相关，但任务（drumming）与微装配无直接迁移，标记 SKIM。",
+      "year": 2026
+    }
+  ],
+  "reject": [
+    {
+      "id": "D11",
+      "title": "Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation",
+      "reason": "单臂 robosuite 任务，in-context code-rewriting 与 bimanual 微装配 gap 较大，标记 REJECT。",
+      "year": 2026
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "paper_id": "paper_arxiv_2504_08232",
+  "title": "CATCH-FORM-ACTer: Compliance-Aware Tactile Control and Hybrid Deformation Regulation-Based Action Transformer for Viscoelastic Object Manipulation",
+  "authors": "Hongjun Ma, Weichang Li, Jingwei Zhang, Shenlai He, Xiaoyan Deng",
+  "venue": "arXiv:2504.08232",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2504.08232",
+  "abstract": "Automating contact-rich manipulation of viscoelastic objects with rigid tools. CATCH-FORM-ACTer combines compliance-aware tactile control with hybrid deformation regulation. Uses Action Transformer for contact-rich manipulation of deformable/viscoelastic objects.",
+  "relevance_score": 70,
+  "source": "online",
+  "citation_count": 0,
+  "open_source_code": {
+    "available": false,
+    "reproducibility_status": "not_found"
+  }
+}

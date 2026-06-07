@@ -1,0 +1,278 @@
+{
+  "total_papers": 17,
+  "deep_read_count": 6,
+  "skim_only_count": 7,
+  "reject_count": 4,
+  "verdicts": [
+    {
+      "id": "D01",
+      "arxiv_id": "2604.19522",
+      "title": "GenerativeMPC: VLM-RAG-guided Whole-Body MPC with Virtual Impedance for Bimanual Mobile Manipulation",
+      "verdict": "SKIM_ONLY",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 0,
+      "total": 3,
+      "reason": "VLM-RAG引导的MPC用于双臂移动操作，思路有趣但偏向系统层面，与微操作项目直接相关度一般"
+    },
+    {
+      "id": "D02",
+      "arxiv_id": "2603.26660",
+      "title": "Ruka-v2: Tendon Driven Open-Source Dexterous Hand",
+      "verdict": "SKIM_ONLY",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "开源灵巧手硬件平台，对数据采集有价值但非方法创新论文，SKIM_ONLY"
+    },
+    {
+      "id": "D03",
+      "arxiv_id": "2603.25725",
+      "title": "SoftMimicGen: Data Generation for Deformable Object Manipulation",
+      "verdict": "DEEP_READ",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "可变形物体操作数据生成，与微操作高度相关，扩散模型生成数据是前沿方向",
+      "method_snapshot": {
+        "core_problem": "可变形物体操作的机器人学习数据稀缺问题",
+        "problem_solved": "通过扩散模型从少量人类演示生成大规模训练数据",
+        "method_overview": "提出SoftMimicGen，使用扩散模型生成可变形物体操作轨迹数据",
+        "key_innovations": [
+          "扩散模型轨迹生成",
+          "物理仿真数据增强",
+          "跨物体泛化"
+        ],
+        "limitations": "生成数据的物理真实性依赖仿真环境质量"
+      }
+    },
+    {
+      "id": "D04",
+      "arxiv_id": "2603.22263",
+      "title": "DexDrummer: In-Hand Dexterous Robot Drumming",
+      "verdict": "DEEP_READ",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "灵巧手内操作+长时间接触任务，与微操作核心问题高度相关，接触力控制是关键技术",
+      "method_snapshot": {
+        "core_problem": "灵巧手长时间内操作任务（如敲鼓）的精细力控制",
+        "problem_solved": "通过接触丰富的长程任务演示灵巧手控制策略",
+        "method_overview": "DexDrummer研究灵巧手敲鼓任务，涉及接触力学和力矩控制",
+        "key_innovations": [
+          "接触丰富的灵巧操作",
+          "长程任务规划",
+          "力/位置混合控制"
+        ],
+        "limitations": "单一任务泛化能力待验证"
+      }
+    },
+    {
+      "id": "D05",
+      "arxiv_id": "2603.13315",
+      "title": "Bi-HIL: Bilateral Control Hierarchical Imitation Learning",
+      "verdict": "SKIM_ONLY",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "双臂遥操作+层次化模仿学习，bilaterial control是微操作常用方法，有参考价值"
+    },
+    {
+      "id": "D06",
+      "arxiv_id": "2603.12772",
+      "title": "PVI: Plug-in Visual Injection for Vision-Language-Action Models",
+      "verdict": "REJECT",
+      "pc": 1,
+      "in_": 0,
+      "bf": 1,
+      "ext": 0,
+      "total": 2,
+      "reason": "通用的VLA视觉注入方法，不专门针对双臂或微操作，与项目相关度低"
+    },
+    {
+      "id": "D07",
+      "arxiv_id": "2603.12243",
+      "title": "HandelBot: Piano Playing via Dexterous Robot Policies",
+      "verdict": "SKIM_ONLY",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 0,
+      "total": 3,
+      "reason": "弹钢琴的灵巧手策略，但任务过于专一（音乐表演），与工程微操作有一定距离"
+    },
+    {
+      "id": "D08",
+      "arxiv_id": "2603.09051",
+      "title": "Cutting the Cord: GPU-Accelerated Bimanual Mobile Manipulation",
+      "verdict": "REJECT",
+      "pc": 1,
+      "in_": 0,
+      "bf": 1,
+      "ext": 0,
+      "total": 2,
+      "reason": "低成本GPU加速双臂移动操作系统，非算法/方法论文，与本研究直接相关度低"
+    },
+    {
+      "id": "D09",
+      "arxiv_id": "2603.08961",
+      "title": "FAME: Force-Adaptive RL for Humanoid Manipulation",
+      "verdict": "REJECT",
+      "pc": 1,
+      "in_": 0,
+      "bf": 1,
+      "ext": 0,
+      "total": 2,
+      "reason": "人形机器人force-adaptive RL，非双臂微操作核心方向，与项目差异较大"
+    },
+    {
+      "id": "D10",
+      "arxiv_id": "2603.08541",
+      "title": "EquiBim: Symmetry-Equivariant Policy for Bimanual Manipulation",
+      "verdict": "DEEP_READ",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "等变对称性学习用于双臂操作，利用双臂间的几何约束提升策略泛化，与微操作高度相关",
+      "method_snapshot": {
+        "core_problem": "双臂操作中左右臂间的几何对称性未被有效利用",
+        "problem_solved": "通过等变神经网络编码双臂对称性，实现更高效的策略学习",
+        "method_overview": "EquiBim将等变约束引入双臂操作策略学习，利用双臂空间对称性减少学习复杂度",
+        "key_innovations": [
+          "等变神经网络",
+          "双臂对称性建模",
+          "几何约束集成"
+        ],
+        "limitations": "依赖双臂严格对称的假设，实际机器人可能存在不对称误差"
+      }
+    },
+    {
+      "id": "D11",
+      "arxiv_id": "2603.08122",
+      "title": "Towards Human-Like Manipulation through RL-Augmented Teleoperation and MoE VLA",
+      "verdict": "SKIM_ONLY",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "MoE+VLA用于类人操作，模仿学习+强化学习增强，有参考价值但非微操作专精"
+    },
+    {
+      "id": "D12",
+      "arxiv_id": "2603.07663",
+      "title": "DAISS: Dual-Arm Robotic Ultrasound",
+      "verdict": "REJECT",
+      "pc": 1,
+      "in_": 0,
+      "bf": 1,
+      "ext": 0,
+      "total": 2,
+      "reason": "医疗超声引导双臂手术，任务专一，与通用微操作研究差异较大"
+    },
+    {
+      "id": "D13",
+      "arxiv_id": "2603.07165",
+      "title": "RoTri-Diff: Triadic Interaction Diffusion for Bimanual Manipulation",
+      "verdict": "DEEP_READ",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "三方交互扩散模型用于双臂操作，机器人-物体-工具三角关系建模，与微操作中工具使用高度相关",
+      "method_snapshot": {
+        "core_problem": "双臂操作中物体与工具的协调控制问题",
+        "problem_solved": "通过三向交互图建模机器人物体工具关系，扩散模型生成协调动作",
+        "method_overview": "RoTri-Diff提出机器人-物体-工具三向交互扩散模型，用于需要工具使用的双臂操作",
+        "key_innovations": [
+          "三向交互建模",
+          "扩散轨迹生成",
+          "工具使用泛化"
+        ],
+        "limitations": "需要预先知道工具-物体关系，零样本工具使用能力有限"
+      }
+    },
+    {
+      "id": "D14",
+      "arxiv_id": "2603.06987",
+      "title": "Foundational World Models Detect Bimanual Failures",
+      "verdict": "SKIM_ONLY",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "世界模型检测双臂操作失败，对错误检测和安全控制有参考价值"
+    },
+    {
+      "id": "D15",
+      "arxiv_id": "2603.06538",
+      "title": "Unified Learning of Temporal Task Structure for Bimanual Robot Manipulation",
+      "verdict": "DEEP_READ",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "统一的时序任务结构与动作时序学习，直接对应微操作中的任务规划问题，非常相关",
+      "method_snapshot": {
+        "core_problem": "双臂操作中长程任务的时序结构建模问题",
+        "problem_solved": "统一学习任务结构与动作执行时序，实现更好的长程操作",
+        "method_overview": "提出统一框架同时建模任务的高层结构和低层动作时序",
+        "key_innovations": [
+          "时序结构统一学习",
+          "层次化动作规划",
+          "时序一致性建模"
+        ],
+        "limitations": "计算复杂度较高，实时性挑战"
+      }
+    },
+    {
+      "id": "D16",
+      "arxiv_id": "2603.03243",
+      "title": "HoMMI: Whole-Body Mobile Manipulation from Human Demonstrations",
+      "verdict": "SKIM_ONLY",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 0,
+      "total": 3,
+      "reason": "全身移动操作从人类演示学习，与双臂微操作有一定距离"
+    },
+    {
+      "id": "D17",
+      "arxiv_id": "2603.01436",
+      "title": "PhysGraph: Graph-Transformer for Bimanual Hand-Tool-Object Manipulation",
+      "verdict": "DEEP_READ",
+      "pc": 1,
+      "in_": 1,
+      "bf": 1,
+      "ext": 1,
+      "total": 4,
+      "reason": "物理启发的图Transformer用于灵巧手-工具-物体操作，将物理约束嵌入策略网络，与微操作直接相关",
+      "method_snapshot": {
+        "core_problem": "灵巧手使用工具进行双臂操作时的物理建模问题",
+        "problem_solved": "将物理先验（力/力矩/接触）嵌入图神经网络结构",
+        "method_overview": "PhysGraph使用图结构建模机器人-手-工具-物体的关系，图Transformer聚合物理约束特征",
+        "key_innovations": [
+          "物理约束图神经网络",
+          "工具使用建模",
+          "力/力矩感知"
+        ],
+        "limitations": "仿真到真实迁移需要额外适配"
+      }
+    }
+  ]
+}

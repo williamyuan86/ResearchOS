@@ -1,0 +1,1072 @@
+{
+  "search_batch_id": "discovery_iter2_1774157724",
+  "search_queries": [
+    "causal robot manipulation",
+    "active perception robot",
+    "occlusion aware manipulation",
+    "world model robot",
+    "POMDP manipulation",
+    "counterfactual policy",
+    "action conditioned vision",
+    "failure recovery robot",
+    "bimanual assembly",
+    "partial observability robot"
+  ],
+  "total_papers_found": 244,
+  "paper_id_list": [
+    "2403.01622v1",
+    "2103.16772v2",
+    "2403.14488v4",
+    "2504.06538v2",
+    "2410.14974v2",
+    "2403.00470v1",
+    "2010.04296v2",
+    "2305.04866v4",
+    "2111.02936v1",
+    "1905.04411v1",
+    "2308.06203v2",
+    "2602.06572v1",
+    "2410.03132v5",
+    "2507.22380v1",
+    "2508.09822v4",
+    "2603.00110v1",
+    "2209.10149v1",
+    "2601.21998v1",
+    "1905.09683v2",
+    "2510.20884v1",
+    "2211.05551v3",
+    "2502.00835v4",
+    "2201.11824v1",
+    "2506.23068v3",
+    "2203.16437v3",
+    "2410.10550v1",
+    "2004.00689v1",
+    "2505.21457v1",
+    "2006.08967v1",
+    "1906.03022v3",
+    "2509.24733v1",
+    "2003.06734v1",
+    "1910.02445v3",
+    "2309.10620v2",
+    "2510.01607v1",
+    "2601.08325v1",
+    "2309.07720v1",
+    "2012.01788v3",
+    "2601.13639v1",
+    "1701.04693v1",
+    "2512.01188v1",
+    "2109.02744v1",
+    "2603.12193v1",
+    "2309.15616v1",
+    "2404.00769v4",
+    "2511.04199v1",
+    "2407.01468v4",
+    "2105.04261v1",
+    "2602.01266v1",
+    "2409.13837v1",
+    "2505.16547v3",
+    "2205.11719v2",
+    "2602.01731v1",
+    "2309.07510v5",
+    "2412.13157v1",
+    "2011.03334v4",
+    "2603.12665v1",
+    "2505.22159v3",
+    "2310.17914v1",
+    "1912.10637v3",
+    "2109.11103v2",
+    "2410.07078v3",
+    "2503.07497v2",
+    "2211.00960v1",
+    "2509.03889v1",
+    "2508.05186v5",
+    "2511.01501v1",
+    "2312.13469v1",
+    "2507.17085v2",
+    "2603.10352v1",
+    "2411.18369v3",
+    "2504.19341v1",
+    "2512.16724v1",
+    "2510.00814v1",
+    "2603.05355v2",
+    "1711.10137v2",
+    "2602.02454v1",
+    "2506.00613v3",
+    "2603.09030v2",
+    "2510.07092v1",
+    "2508.17600v2",
+    "2410.12822v2",
+    "2511.22505v2",
+    "2601.17507v1",
+    "2602.01780v4",
+    "2308.10901v1",
+    "2406.18915v3",
+    "1806.05157v1",
+    "2511.08585v4",
+    "2111.06389v2",
+    "2505.13934v2",
+    "2401.12202v2",
+    "1809.07731v1",
+    "2509.19958v1",
+    "2312.11460v3",
+    "2601.20540v1",
+    "1910.11215v2",
+    "2406.09455v1",
+    "2310.12862v1",
+    "2507.02864v2",
+    "1402.0649v2",
+    "2212.04554v1",
+    "2010.13565v1",
+    "1802.04205v4",
+    "1801.04099v3",
+    "2207.09713v1",
+    "2603.04705v1",
+    "2508.11204v1",
+    "1605.00169v1",
+    "2209.10342v1",
+    "2409.18775v1",
+    "2001.07679v1",
+    "2502.20606v3",
+    "2506.00285v1",
+    "2509.11225v1",
+    "2208.02673v1",
+    "2411.05474v2",
+    "2409.14435v1",
+    "2303.07828v2",
+    "2410.20496v3",
+    "1705.06243v1",
+    "1907.09014v3",
+    "2103.16732v1",
+    "2012.11547v1",
+    "2005.14406v1",
+    "2012.04426v1",
+    "2307.13192v1",
+    "2003.11919v3",
+    "2409.09577v2",
+    "2212.01925v1",
+    "2506.02793v2",
+    "2512.24096v2",
+    "1811.06272v1",
+    "2208.05142v3",
+    "2204.00308v1",
+    "1705.08926v3",
+    "1302.4929v1",
+    "2006.11654v3",
+    "2007.15419v1",
+    "1905.05824v3",
+    "2004.14507v2",
+    "2206.10479v3",
+    "2601.00885v1",
+    "2602.06475v1",
+    "1905.11583v1",
+    "2303.06227v1",
+    "2501.05278v1",
+    "2503.16544v1",
+    "1712.03553v7",
+    "2412.08052v1",
+    "2510.23190v1",
+    "2602.05049v1",
+    "2603.15618v2",
+    "2003.12424v2",
+    "2601.15197v5",
+    "2008.00380v1",
+    "2507.13231v4",
+    "2411.19650v1",
+    "2511.12405v1",
+    "2404.05439v1",
+    "2503.10631v3",
+    "2510.17439v3",
+    "2602.04208v1",
+    "2510.17038v1",
+    "1712.08002v1",
+    "2503.19757v2",
+    "2503.09527v2",
+    "2509.06951v2",
+    "2511.14396v5",
+    "2603.16086v1",
+    "2505.01713v1",
+    "2512.11865v1",
+    "2512.11218v1",
+    "2301.06443v2",
+    "2507.16815v2",
+    "2409.14674v1",
+    "2305.08351v1",
+    "2601.07821v1",
+    "2209.01260v1",
+    "2602.10289v2",
+    "2409.03966v1",
+    "2404.06129v2",
+    "1909.02778v1",
+    "2603.05641v1",
+    "2307.08274v1",
+    "2509.17666v1",
+    "2208.11845v1",
+    "2101.01625v1",
+    "2502.16899v1",
+    "1508.03000v1",
+    "2503.06060v1",
+    "2603.13528v1",
+    "2404.00756v1",
+    "2111.14972v1",
+    "2308.15044v2",
+    "2504.07266v1",
+    "2011.09407v2",
+    "2602.03603v1",
+    "2510.01642v2",
+    "2104.04109v1",
+    "2510.04696v2",
+    "2510.14930v2",
+    "2506.06221v2",
+    "2508.21063v1",
+    "2603.01495v1",
+    "2203.13733v2",
+    "1509.04806v1",
+    "2603.10459v1",
+    "2411.09942v3",
+    "2502.16908v2",
+    "2206.00528v2",
+    "1807.11345v1",
+    "2601.01651v1",
+    "2509.07953v1",
+    "2602.11150v1",
+    "2504.07939v1",
+    "2509.07957v1",
+    "2508.05342v2",
+    "2410.07912v1",
+    "2302.00741v1",
+    "2602.05441v1",
+    "2506.13428v2",
+    "2010.09170v5",
+    "2211.01991v2",
+    "2202.10432v1",
+    "2408.14336v1",
+    "1701.07790v2",
+    "2107.07599v1",
+    "2011.11836v2",
+    "1910.10034v1",
+    "2108.00677v2",
+    "2503.05972v1",
+    "1701.07851v1",
+    "2402.05703v1",
+    "2305.12795v2",
+    "2506.20049v2",
+    "2208.06494v1",
+    "2302.02121v2",
+    "1405.6341v1",
+    "2602.21331v1",
+    "2510.22740v1",
+    "2402.18002v2",
+    "2109.07752v3",
+    "2011.04222v1"
+  ],
+  "triage_candidates": {
+    "HIGH": [
+      "2403.01622v1",
+      "2103.16772v2",
+      "2403.14488v4",
+      "2504.06538v2",
+      "2410.14974v2",
+      "2403.00470v1",
+      "2010.04296v2",
+      "2305.04866v4",
+      "2111.02936v1",
+      "2308.06203v2",
+      "2602.06572v1",
+      "2507.22380v1",
+      "2601.21998v1",
+      "1905.09683v2",
+      "2510.20884v1",
+      "2211.05551v3",
+      "2502.00835v4",
+      "2506.23068v3",
+      "2203.16437v3",
+      "2505.21457v1",
+      "2509.24733v1",
+      "2003.06734v1",
+      "2309.10620v2",
+      "2510.01607v1",
+      "2601.08325v1",
+      "2309.07720v1",
+      "2601.13639v1",
+      "2512.01188v1",
+      "2109.02744v1",
+      "2603.12193v1"
+    ],
+    "MEDIUM": [
+      "1905.04411v1",
+      "2410.03132v5",
+      "2508.09822v4",
+      "2603.00110v1",
+      "2209.10149v1",
+      "2201.11824v1",
+      "2012.01788v3",
+      "2505.16547v3",
+      "2205.11719v2",
+      "2602.01731v1",
+      "2309.07510v5",
+      "2412.13157v1",
+      "2011.03334v4",
+      "2603.12665v1",
+      "2505.22159v3",
+      "2310.17914v1",
+      "1912.10637v3",
+      "2109.11103v2",
+      "2410.07078v3",
+      "2503.07497v2",
+      "2211.00960v1",
+      "2508.05186v5",
+      "2511.01501v1",
+      "2312.13469v1",
+      "2507.17085v2",
+      "2603.10352v1",
+      "2411.18369v3",
+      "2504.19341v1",
+      "2512.16724v1",
+      "2510.00814v1",
+      "2603.05355v2",
+      "2602.02454v1",
+      "2506.00613v3",
+      "2510.07092v1",
+      "2508.17600v2",
+      "2410.12822v2",
+      "2511.22505v2",
+      "2601.17507v1",
+      "2602.01780v4",
+      "2308.10901v1",
+      "2505.13934v2",
+      "2509.19958v1",
+      "2601.20540v1",
+      "2406.09455v1",
+      "1402.0649v2",
+      "2212.04554v1",
+      "2010.13565v1",
+      "1802.04205v4",
+      "2207.09713v1",
+      "2508.11204v1"
+    ],
+    "LOW": [
+      "2410.10550v1",
+      "2004.00689v1",
+      "2006.08967v1",
+      "1906.03022v3",
+      "1910.02445v3",
+      "1701.04693v1",
+      "2309.15616v1",
+      "2407.01468v4",
+      "2105.04261v1",
+      "2409.13837v1",
+      "1711.10137v2",
+      "2406.18915v3",
+      "1806.05157v1",
+      "2511.08585v4",
+      "2111.06389v2",
+      "2401.12202v2",
+      "1809.07731v1",
+      "2312.11460v3",
+      "1910.11215v2",
+      "2310.12862v1"
+    ]
+  },
+  "papers_detail": [
+    {
+      "arxiv_id": "2403.01622v1",
+      "title": "A Human-Centered Approach for Bootstrapping Causal Graph Creation",
+      "url": "http://arxiv.org/abs/2403.01622v1",
+      "summary": "Causal inference, a cornerstone in disciplines such as economics, genomics, and medicine, is increasingly being recognized as fundamental to advancing the field of robotics. In particular, the ability",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2103.16772v2",
+      "title": "Causal Reasoning in Simulation for Structure and Transfer Learning of Robot Manipulation Policies",
+      "url": "http://arxiv.org/abs/2103.16772v2",
+      "summary": "We present CREST, an approach for causal reasoning in simulation to learn the relevant state space for a robot manipulation policy. Our approach conducts interventions using internal models, which are",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2403.14488v4",
+      "title": "COBRA-PPM: A Causal Bayesian Reasoning Architecture Using Probabilistic Programming for Robot Manipulation Under Uncertainty",
+      "url": "http://arxiv.org/abs/2403.14488v4",
+      "summary": "Manipulation tasks require robots to reason about cause and effect when interacting with objects. Yet, many data-driven approaches lack causal semantics and thus only consider correlations. We introdu",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2504.06538v2",
+      "title": "OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning",
+      "url": "http://arxiv.org/abs/2504.06538v2",
+      "summary": "We present OPAL (Operant Physical Agent with Language), a novel vision-language-action architecture that introduces topological constraints to flow matching for robotic control. To do so, we further i",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2410.14974v2",
+      "title": "CAGE: Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2410.14974v2",
+      "summary": "Generalization in robotic manipulation remains a critical challenge, particularly when scaling to new environments with limited demonstrations. This paper introduces CAGE, a novel robotic manipulation",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2403.00470v1",
+      "title": "Autonomous Robotic Arm Manipulation for Planetary Missions using Causal Machine Learning",
+      "url": "http://arxiv.org/abs/2403.00470v1",
+      "summary": "Autonomous robotic arm manipulators have the potential to make planetary exploration and in-situ resource utilization missions more time efficient and productive, as the manipulator can handle the obj",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2010.04296v2",
+      "title": "CausalWorld: A Robotic Manipulation Benchmark for Causal Structure and Transfer Learning",
+      "url": "http://arxiv.org/abs/2010.04296v2",
+      "summary": "Despite recent successes of reinforcement learning (RL), it remains a challenge for agents to transfer learned skills to related environments. To facilitate research addressing this problem, we propos",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2305.04866v4",
+      "title": "Causal Policy Gradient for Whole-Body Mobile Manipulation",
+      "url": "http://arxiv.org/abs/2305.04866v4",
+      "summary": "Developing the next generation of household robot helpers requires combining locomotion and interaction capabilities, which is generally referred to as mobile manipulation (MoMa). MoMa tasks are diffi",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2111.02936v1",
+      "title": "Causal versus Marginal Shapley Values for Robotic Lever Manipulation Controlled using Deep Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2111.02936v1",
+      "summary": "We investigate the effect of including domain knowledge about a robotic system's causal relations when generating explanations. To this end, we compare two methods from explainable artificial intellig",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "1905.04411v1",
+      "title": "Learning Robotic Manipulation through Visual Planning and Acting",
+      "url": "http://arxiv.org/abs/1905.04411v1",
+      "summary": "Planning for robotic manipulation requires reasoning about the changes a robot can affect on objects. When such interactions can be modelled analytically, as in domains with rigid objects, efficient p",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2308.06203v2",
+      "title": "Towards a Causal Probabilistic Framework for Prediction, Action-Selection & Explanations for Robot Block-Stacking Tasks",
+      "url": "http://arxiv.org/abs/2308.06203v2",
+      "summary": "Uncertainties in the real world mean that is impossible for system designers to anticipate and explicitly design for all scenarios that a robot might encounter. Thus, robots designed like this are fra",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2602.06572v1",
+      "title": "The Law of Task-Achieving Body Motion: Axiomatizing Success of Robot Manipulation Actions",
+      "url": "http://arxiv.org/abs/2602.06572v1",
+      "summary": "Autonomous agents that perform everyday manipulation actions need to ensure that their body motions are semantically correct with respect to a task request, causally effective within their environment",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2410.03132v5",
+      "title": "Autoregressive Action Sequence Learning for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2410.03132v5",
+      "summary": "Designing a universal policy architecture that performs well across diverse robots and task configurations remains a key challenge. In this work, we address this by representing robot actions as seque",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2507.22380v1",
+      "title": "Improving Generalization Ability of Robotic Imitation Learning by Resolving Causal Confusion in Observations",
+      "url": "http://arxiv.org/abs/2507.22380v1",
+      "summary": "Recent developments in imitation learning have considerably advanced robotic manipulation. However, current techniques in imitation learning can suffer from poor generalization, limiting performance e",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2508.09822v4",
+      "title": "Physical Autoregressive Model for Robotic Manipulation without Action Pretraining",
+      "url": "http://arxiv.org/abs/2508.09822v4",
+      "summary": "The scarcity of manipulation data has motivated the use of pretrained large models from other modalities in robotics. In this work, we build upon autoregressive video generation models to propose a Ph",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2603.00110v1",
+      "title": "Learning Physics from Pretrained Video Models: A Multimodal Continuous and Sequential World Interaction Models for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2603.00110v1",
+      "summary": "The scarcity of large-scale robotic data has motivated the repurposing of foundation models from other modalities for policy learning. In this work, we introduce PhysGen (Learning Physics from Pretrai",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2209.10149v1",
+      "title": "Goal-Aware Generative Adversarial Imitation Learning from Imperfect Demonstration for Robotic Cloth Manipulation",
+      "url": "http://arxiv.org/abs/2209.10149v1",
+      "summary": "Generative Adversarial Imitation Learning (GAIL) can learn policies without explicitly defining the reward function from demonstrations. GAIL has the potential to learn policies with high-dimensional ",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2601.21998v1",
+      "title": "Causal World Modeling for Robot Control",
+      "url": "http://arxiv.org/abs/2601.21998v1",
+      "summary": "This work highlights that video world modeling, alongside vision-language pre-training, establishes a fresh and independent foundation for robot learning. Intuitively, video world models provide the a",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "1905.09683v2",
+      "title": "From semantics to execution: Integrating action planning with reinforcement learning for robotic causal problem-solving",
+      "url": "http://arxiv.org/abs/1905.09683v2",
+      "summary": "Reinforcement learning is an appropriate and successful method to robustly perform low-level robot control under noisy conditions. Symbolic action planning is useful to resolve causal dependencies and",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2510.20884v1",
+      "title": "ROPES: Robotic Pose Estimation via Score-Based Causal Representation Learning",
+      "url": "http://arxiv.org/abs/2510.20884v1",
+      "summary": "Causal representation learning (CRL) has emerged as a powerful unsupervised framework that (i) disentangles the latent generative factors underlying high-dimensional data, and (ii) learns the cause-an",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2211.05551v3",
+      "title": "Causal Counterfactuals for Improving the Robustness of Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2211.05551v3",
+      "summary": "Reinforcement learning (RL) is used in various robotic applications. RL enables agents to learn tasks autonomously by interacting with the environment. The more critical the tasks are, the higher the ",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2502.00835v4",
+      "title": "CAIMAN: Causal Action Influence Detection for Sample-efficient Loco-manipulation",
+      "url": "http://arxiv.org/abs/2502.00835v4",
+      "summary": "Enabling legged robots to perform non-prehensile loco-manipulation is crucial for enhancing their versatility. Learning behaviors such as whole-body object pushing often requires sophisticated plannin",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2201.11824v1",
+      "title": "Empirical Estimates on Hand Manipulation are Recoverable: A Step Towards Individualized and Explainable Robotic Support in Everyday Activities",
+      "url": "http://arxiv.org/abs/2201.11824v1",
+      "summary": "A key challenge for robotic systems is to figure out the behavior of another agent. The capability to draw correct inferences is crucial to derive human behavior from examples.   Processing correct in",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2506.23068v3",
+      "title": "Curious Causality-Seeking Agents Learn Meta Causal World",
+      "url": "http://arxiv.org/abs/2506.23068v3",
+      "summary": "When building a world model, a common assumption is that the environment has a single, unchanging underlying causal rule, like applying Newton's laws to every situation. In reality, what appears as a ",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2203.16437v3",
+      "title": "Weakly supervised causal representation learning",
+      "url": "http://arxiv.org/abs/2203.16437v3",
+      "summary": "Learning high-level causal representations together with a causal model from unstructured low-level data such as pixels is impossible from observational data alone. We prove under mild assumptions tha",
+      "source_query": "causal robot manipulation"
+    },
+    {
+      "arxiv_id": "2410.10550v1",
+      "title": "Users' Perception on Appropriateness of Robotic Coaching Assistant's Disclosure Behaviors",
+      "url": "http://arxiv.org/abs/2410.10550v1",
+      "summary": "Social robots have emerged as valuable contributors to individuals' well-being coaching. Notably, their integration into long-term human coaching trials shows particular promise, emphasizing a complem",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2004.00689v1",
+      "title": "Robots in the Danger Zone: Exploring Public Perception through Engagement",
+      "url": "http://arxiv.org/abs/2004.00689v1",
+      "summary": "Public perceptions of Robotics and Artificial Intelligence (RAI) are important in the acceptance, uptake, government regulation and research funding of this technology. Recent research has shown that ",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2505.21457v1",
+      "title": "Active-O3: Empowering Multimodal Large Language Models with Active Perception via GRPO",
+      "url": "http://arxiv.org/abs/2505.21457v1",
+      "summary": "Active vision, also known as active perception, refers to the process of actively selecting where and how to look in order to gather task-relevant information. It is a critical component of efficient ",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2006.08967v1",
+      "title": "Robot Perception enables Complex Navigation Behavior via Self-Supervised Learning",
+      "url": "http://arxiv.org/abs/2006.08967v1",
+      "summary": "Learning visuomotor control policies in robotic systems is a fundamental problem when aiming for long-term behavioral autonomy. Recent supervised-learning-based vision and motion perception systems, h",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "1906.03022v3",
+      "title": "Active inference body perception and action for humanoid robots",
+      "url": "http://arxiv.org/abs/1906.03022v3",
+      "summary": "Providing artificial agents with the same computational models of biological systems is a way to understand how intelligent behaviours may emerge. We present an active inference body perception and ac",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2509.24733v1",
+      "title": "APREBot: Active Perception System for Reflexive Evasion Robot",
+      "url": "http://arxiv.org/abs/2509.24733v1",
+      "summary": "Reliable onboard perception is critical for quadruped robots navigating dynamic environments, where obstacles can emerge from any direction under strict reaction-time constraints. Single-sensor system",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2003.06734v1",
+      "title": "Active Perception and Representation for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2003.06734v1",
+      "summary": "The vast majority of visual animals actively control their eyes, heads, and/or bodies to direct their gaze toward different parts of their environment. In contrast, recent applications of reinforcemen",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "1910.02445v3",
+      "title": "Enhanced Human-Machine Interaction by Combining Proximity Sensing with Global Perception",
+      "url": "http://arxiv.org/abs/1910.02445v3",
+      "summary": "The raise of collaborative robotics has led to wide range of sensor technologies to detect human-machine interactions: at short distances, proximity sensors detect nontactile gestures virtually occlus",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2309.10620v2",
+      "title": "Perceptual Factors for Environmental Modeling in Robotic Active Perception",
+      "url": "http://arxiv.org/abs/2309.10620v2",
+      "summary": "Accurately assessing the potential value of new sensor observations is a critical aspect of planning for active perception. This task is particularly challenging when reasoning about high-level scene ",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2510.01607v1",
+      "title": "ActiveUMI: Robotic Manipulation with Active Perception from Robot-Free Human Demonstrations",
+      "url": "http://arxiv.org/abs/2510.01607v1",
+      "summary": "We present ActiveUMI, a framework for a data collection system that transfers in-the-wild human demonstrations to robots capable of complex bimanual manipulation. ActiveUMI couples a portable VR teleo",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2601.08325v1",
+      "title": "ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2601.08325v1",
+      "summary": "Recent advances in robot manipulation have leveraged pre-trained vision-language models (VLMs) and explored integrating 3D spatial signals into these models for effective action prediction, giving ris",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2309.07720v1",
+      "title": "Heuristic Satisficing Inferential Decision Making in Human and Robot Active Perception",
+      "url": "http://arxiv.org/abs/2309.07720v1",
+      "summary": "Inferential decision-making algorithms typically assume that an underlying probabilistic model of decision alternatives and outcomes may be learned a priori or online. Furthermore, when applied to rob",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2012.01788v3",
+      "title": "Object SLAM-Based Active Mapping and Robotic Grasping",
+      "url": "http://arxiv.org/abs/2012.01788v3",
+      "summary": "This paper presents the first active object mapping framework for complex robotic manipulation and autonomous perception tasks. The framework is built on an object SLAM system integrated with a simult",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2601.13639v1",
+      "title": "A General One-Shot Multimodal Active Perception Framework for Robotic Manipulation: Learning to Predict Optimal Viewpoint",
+      "url": "http://arxiv.org/abs/2601.13639v1",
+      "summary": "Active perception in vision-based robotic manipulation aims to move the camera toward more informative observation viewpoints, thereby providing high-quality perceptual inputs for downstream tasks. Mo",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "1701.04693v1",
+      "title": "Incremental Learning for Robot Perception through HRI",
+      "url": "http://arxiv.org/abs/1701.04693v1",
+      "summary": "Scene understanding and object recognition is a difficult to achieve yet crucial skill for robots. Recently, Convolutional Neural Networks (CNN), have shown success in this task. However, there is sti",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2512.01188v1",
+      "title": "Real-World Reinforcement Learning of Active Perception Behaviors",
+      "url": "http://arxiv.org/abs/2512.01188v1",
+      "summary": "A robot's instantaneous sensory observations do not always reveal task-relevant state information. Under such partial observability, optimal behavior typically involves explicitly acting to gain the m",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2109.02744v1",
+      "title": "Active Perception with Neural Networks",
+      "url": "http://arxiv.org/abs/2109.02744v1",
+      "summary": "Active perception has been employed in many domains, particularly in the field of robotics. The idea of active perception is to utilize the input data to predict the next action that can help robots t",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2603.12193v1",
+      "title": "SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics",
+      "url": "http://arxiv.org/abs/2603.12193v1",
+      "summary": "Active perception and manipulation are crucial for robots to interact with complex scenes. Existing methods struggle to unify semantic-driven active perception with robust, viewpoint-invariant executi",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2309.15616v1",
+      "title": "Perception for Humanoid Robots",
+      "url": "http://arxiv.org/abs/2309.15616v1",
+      "summary": "Purpose of Review: The field of humanoid robotics, perception plays a fundamental role in enabling robots to interact seamlessly with humans and their surroundings, leading to improved safety, efficie",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2404.00769v4",
+      "title": "An Active Perception Game for Robust Information Gathering",
+      "url": "http://arxiv.org/abs/2404.00769v4",
+      "summary": "Active perception approaches select future viewpoints by using some estimate of the information gain. An inaccurate estimate can be detrimental in critical situations, e.g., locating a person in distr",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2511.04199v1",
+      "title": "GraspView: Active Perception Scoring and Best-View Optimization for Robotic Grasping in Cluttered Environments",
+      "url": "http://arxiv.org/abs/2511.04199v1",
+      "summary": "Robotic grasping is a fundamental capability for autonomous manipulation, yet remains highly challenging in cluttered environments where occlusion, poor perception quality, and inconsistent 3D reconst",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2407.01468v4",
+      "title": "Active Shadowing (ASD): Manipulating Perception of Robotic Behaviors via Implicit Virtual Communication",
+      "url": "http://arxiv.org/abs/2407.01468v4",
+      "summary": "Explicit communication is often valued for its directness in presenting information but requires attention during exchange, resulting in cognitive interruptions. On the other hand, implicit communicat",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2105.04261v1",
+      "title": "Neuroscience-inspired perception-action in robotics: applying active inference for state estimation, control and self-perception",
+      "url": "http://arxiv.org/abs/2105.04261v1",
+      "summary": "Unlike robots, humans learn, adapt and perceive their bodies by interacting with the world. Discovering how the brain represents the body and generates actions is of major importance for robotics and ",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2602.01266v1",
+      "title": "Reinforcement Learning for Active Perception in Autonomous Navigation",
+      "url": "http://arxiv.org/abs/2602.01266v1",
+      "summary": "This paper addresses the challenge of active perception within autonomous navigation in complex, unknown environments. Revisiting the foundational principles of active perception, we introduce an end-",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2409.13837v1",
+      "title": "Adaptive Robot Perception in Construction Environments using 4D BIM",
+      "url": "http://arxiv.org/abs/2409.13837v1",
+      "summary": "Human Activity Recognition (HAR) is a pivotal component of robot perception for physical Human Robot Interaction (pHRI) tasks. In construction robotics, it is vital that robots have an accurate and ro",
+      "source_query": "active perception robot"
+    },
+    {
+      "arxiv_id": "2505.16547v3",
+      "title": "Find the Fruit: Zero-Shot Sim2Real RL for Occlusion-Aware Plant Manipulation",
+      "url": "http://arxiv.org/abs/2505.16547v3",
+      "summary": "Autonomous harvesting in the open presents a complex manipulation problem. In most scenarios, an autonomous system has to deal with significant occlusion and require interaction in the presence of lar",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2205.11719v2",
+      "title": "Safe, Occlusion-Aware Manipulation for Online Object Reconstruction in Confined Spaces",
+      "url": "http://arxiv.org/abs/2205.11719v2",
+      "summary": "Recent work in robotic manipulation focuses on object retrieval in cluttered spaces under occlusion. Nevertheless, the majority of efforts lack an analysis of conditions for the completeness of the ap",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2602.01731v1",
+      "title": "Uncertainty-Aware Non-Prehensile Manipulation with Mobile Manipulators under Object-Induced Occlusion",
+      "url": "http://arxiv.org/abs/2602.01731v1",
+      "summary": "Non-prehensile manipulation using onboard sensing presents a fundamental challenge: the manipulated object occludes the sensor's field of view, creating occluded regions that can lead to collisions. W",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2309.07510v5",
+      "title": "Learning Environment-Aware Affordance for 3D Articulated Object Manipulation under Occlusions",
+      "url": "http://arxiv.org/abs/2309.07510v5",
+      "summary": "Perceiving and manipulating 3D articulated objects in diverse environments is essential for home-assistant robots. Recent studies have shown that point-level affordance provides actionable priors for ",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2412.13157v1",
+      "title": "Learning Visuotactile Estimation and Control for Non-prehensile Manipulation under Occlusions",
+      "url": "http://arxiv.org/abs/2412.13157v1",
+      "summary": "Manipulation without grasping, known as non-prehensile manipulation, is essential for dexterous robots in contact-rich environments, but presents many challenges relating with underactuation, hybrid-d",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2011.03334v4",
+      "title": "Occlusion-Aware Search for Object Retrieval in Clutter",
+      "url": "http://arxiv.org/abs/2011.03334v4",
+      "summary": "We address the manipulation task of retrieving a target object from a cluttered shelf. When the target object is hidden, the robot must search through the clutter for retrieving it. Solving this task ",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2603.12665v1",
+      "title": "TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation",
+      "url": "http://arxiv.org/abs/2603.12665v1",
+      "summary": "Vision-Language-Action (VLA) models have demonstrated significant advantages in robotic manipulation. However, their reliance on vision and language often leads to suboptimal performance in tasks invo",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2505.22159v3",
+      "title": "ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation",
+      "url": "http://arxiv.org/abs/2505.22159v3",
+      "summary": "Vision-Language-Action (VLA) models have advanced general-purpose robotic manipulation by leveraging pretrained visual and linguistic representations. However, they struggle with contact-rich tasks th",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2310.17914v1",
+      "title": "3D-Aware Visual Question Answering about Parts, Poses and Occlusions",
+      "url": "http://arxiv.org/abs/2310.17914v1",
+      "summary": "Despite rapid progress in Visual question answering (VQA), existing datasets and models mainly focus on testing reasoning in 2D. However, it is important that VQA models also understand the 3D structu",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "1912.10637v3",
+      "title": "GrabAR: Occlusion-aware Grabbing Virtual Objects in AR",
+      "url": "http://arxiv.org/abs/1912.10637v3",
+      "summary": "Existing augmented reality (AR) applications often ignore occlusion between real hands and virtual objects when incorporating virtual objects in our views. The challenges come from the lack of accurat",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2109.11103v2",
+      "title": "Unseen Object Amodal Instance Segmentation via Hierarchical Occlusion Modeling",
+      "url": "http://arxiv.org/abs/2109.11103v2",
+      "summary": "Instance-aware segmentation of unseen objects is essential for a robotic system in an unstructured environment. Although previous works achieved encouraging results, they were limited to segmenting th",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2410.07078v3",
+      "title": "FlowBotHD: History-Aware Diffuser Handling Ambiguities in Articulated Objects Manipulation",
+      "url": "http://arxiv.org/abs/2410.07078v3",
+      "summary": "We introduce a novel approach for manipulating articulated objects which are visually ambiguous, such doors which are symmetric or which are heavily occluded. These ambiguities can cause uncertainty o",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2503.07497v2",
+      "title": "Force Aware Branch Manipulation To Assist Agricultural Tasks",
+      "url": "http://arxiv.org/abs/2503.07497v2",
+      "summary": "This study presents a methodology to safely manipulate branches to aid various agricultural tasks. Humans in a real agricultural environment often manipulate branches to perform agricultural tasks eff",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2211.00960v1",
+      "title": "Ambiguity-Aware Multi-Object Pose Optimization for Visually-Assisted Robot Manipulation",
+      "url": "http://arxiv.org/abs/2211.00960v1",
+      "summary": "6D object pose estimation aims to infer the relative pose between the object and the camera using a single image or multiple images. Most works have focused on predicting the object pose without assoc",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2509.03889v1",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "url": "http://arxiv.org/abs/2509.03889v1",
+      "summary": "Manipulating clothing is challenging due to complex configurations, variable material dynamics, and frequent self-occlusion. Prior systems often flatten garments or assume visibility of key features. ",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2508.05186v5",
+      "title": "Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2508.05186v5",
+      "summary": "Recent vision-language-action (VLA) models for multi-task robot manipulation often rely on fixed camera setups and shared visual encoders, which limit their performance under occlusions and during cro",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2511.01501v1",
+      "title": "SE(3)-PoseFlow: Estimating 6D Pose Distributions for Uncertainty-Aware Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2511.01501v1",
+      "summary": "Object pose estimation is a fundamental problem in robotics and computer vision, yet it remains challenging due to partial observability, occlusions, and object symmetries, which inevitably lead to po",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2312.13469v1",
+      "title": "Neural feels with neural fields: Visuo-tactile perception for in-hand manipulation",
+      "url": "http://arxiv.org/abs/2312.13469v1",
+      "summary": "To achieve human-level dexterity, robots must infer spatial awareness from multimodal sensing to reason over contact interactions. During in-hand manipulation of novel objects, such spatial awareness ",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2507.17085v2",
+      "title": "Deformable Cluster Manipulation via Whole-Arm Policy Learning",
+      "url": "http://arxiv.org/abs/2507.17085v2",
+      "summary": "Manipulating clusters of deformable objects presents a substantial challenge with widespread applicability, but requires contact-rich whole-arm interactions. A potential solution must address the limi",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2603.10352v1",
+      "title": "Adaptive Manipulation Potential and Haptic Estimation for Tool-Mediated Interaction",
+      "url": "http://arxiv.org/abs/2603.10352v1",
+      "summary": "Achieving human-level dexterity in contact-rich, tool-mediated manipulation remains a significant challenge due to visual occlusion and the underdetermined nature of haptic sensing. This paper introdu",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2411.18369v3",
+      "title": "G3Flow: Generative 3D Semantic Flow for Pose-aware and Generalizable Object Manipulation",
+      "url": "http://arxiv.org/abs/2411.18369v3",
+      "summary": "Recent advances in imitation learning for 3D robotic manipulation have shown promising results with diffusion-based policies. However, achieving human-level dexterity requires seamless integration of ",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2504.19341v1",
+      "title": "PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies",
+      "url": "http://arxiv.org/abs/2504.19341v1",
+      "summary": "Achieving robust dexterous manipulation in unstructured domestic environments remains a significant challenge in robotics. Even with state-of-the-art robot learning methods, haptic-oblivious control s",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2512.16724v1",
+      "title": "VERM: Leveraging Foundation Models to Create a Virtual Eye for Efficient 3D Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2512.16724v1",
+      "summary": "When performing 3D manipulation tasks, robots have to execute action planning based on perceptions from multiple fixed cameras. The multi-camera setup introduces substantial redundancy and irrelevant ",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2510.00814v1",
+      "title": "RTFF: Random-to-Target Fabric Flattening Policy using Dual-Arm Manipulator",
+      "url": "http://arxiv.org/abs/2510.00814v1",
+      "summary": "Robotic fabric manipulation in garment production for sewing, cutting, and ironing requires reliable flattening and alignment, yet remains challenging due to fabric deformability, effectively infinite",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "2603.05355v2",
+      "title": "OmniDP: Beyond-FOV Large-Workspace Humanoid Manipulation with Omnidirectional 3D Perception",
+      "url": "http://arxiv.org/abs/2603.05355v2",
+      "summary": "The deployment of humanoid robots for dexterous manipulation in unstructured environments remains challenging due to perceptual limitations that constrain the effective workspace. In scenarios where p",
+      "source_query": "occlusion aware manipulation"
+    },
+    {
+      "arxiv_id": "1711.10137v2",
+      "title": "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+      "url": "http://arxiv.org/abs/1711.10137v2",
+      "summary": "Recently, model-free reinforcement learning algorithms have been shown to solve challenging problems by learning from extensive interaction with the environment. A significant issue with transferring ",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2602.02454v1",
+      "title": "World-Gymnast: Training Robots with Reinforcement Learning in a World Model",
+      "url": "http://arxiv.org/abs/2602.02454v1",
+      "summary": "Robot learning from interacting with the physical world is fundamentally bottlenecked by the cost of physical interaction. The two alternatives, supervised finetuning (SFT) from expert demonstrations ",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2506.00613v3",
+      "title": "WorldGym: World Model as An Environment for Policy Evaluation",
+      "url": "http://arxiv.org/abs/2506.00613v3",
+      "summary": "Evaluating robot control policies is difficult: real-world testing is costly, and handcrafted simulators require manual effort to improve in realism and generality. We propose a world-model-based poli",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2603.09030v2",
+      "title": "PlayWorld: Learning Robot World Models from Autonomous Play",
+      "url": "http://arxiv.org/abs/2603.09030v2",
+      "summary": "Action-conditioned video models offer a promising path to building general-purpose robot simulators that can improve directly from data. Yet, despite training on large-scale robot datasets, current st",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2510.07092v1",
+      "title": "Generative World Modelling for Humanoids: 1X World Model Challenge Technical Report",
+      "url": "http://arxiv.org/abs/2510.07092v1",
+      "summary": "World models are a powerful paradigm in AI and robotics, enabling agents to reason about the future by predicting visual observations or compact latent states. The 1X World Model Challenge introduces ",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2508.17600v2",
+      "title": "GWM: Towards Scalable Gaussian World Models for Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2508.17600v2",
+      "summary": "Training robot policies within a learned world model is trending due to the inefficiency of real-world interactions. The established image-based world models and policies have shown prior success, but",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2410.12822v2",
+      "title": "AVID: Adapting Video Diffusion Models to World Models",
+      "url": "http://arxiv.org/abs/2410.12822v2",
+      "summary": "Large-scale generative models have achieved remarkable success in a number of domains. However, for sequential decision-making problems, such as robotics, action-labelled data is often scarce and ther",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2511.22505v2",
+      "title": "RealD$^2$iff: Bridging Real-World Gap in Robot Manipulation via Depth Diffusion",
+      "url": "http://arxiv.org/abs/2511.22505v2",
+      "summary": "Robot manipulation in the real world is fundamentally constrained by the visual sim2real gap, where depth observations collected in simulation fail to reflect the complex noise patterns inherent to re",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2601.17507v1",
+      "title": "MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions",
+      "url": "http://arxiv.org/abs/2601.17507v1",
+      "summary": "Humanoid robot loco-manipulation remains constrained by the semantic-physical gap. Current methods face three limitations: Low sample efficiency in reinforcement learning, poor generalization in imita",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2602.01780v4",
+      "title": "DDP-WM: Disentangled Dynamics Prediction for Efficient World Models",
+      "url": "http://arxiv.org/abs/2602.01780v4",
+      "summary": "World models are essential for autonomous robotic planning. However, the substantial computational overhead of existing dense Transformerbased models significantly hinders real-time deployment. To add",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2308.10901v1",
+      "title": "Structured World Models from Human Videos",
+      "url": "http://arxiv.org/abs/2308.10901v1",
+      "summary": "We tackle the problem of learning complex, general behaviors directly in the real world. We propose an approach for robots to efficiently learn manipulation skills using only a handful of real-world i",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2406.18915v3",
+      "title": "Manipulate-Anything: Automating Real-World Robots using Vision-Language Models",
+      "url": "http://arxiv.org/abs/2406.18915v3",
+      "summary": "Large-scale endeavors like and widespread community efforts such as Open-X-Embodiment have contributed to growing the scale of robot demonstration data. However, there is still an opportunity to impro",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "1806.05157v1",
+      "title": "Robot Design: Formalisms, Representations, and the Role of the Designer",
+      "url": "http://arxiv.org/abs/1806.05157v1",
+      "summary": "The objective of this paper is to distill the following essential idea from the RSS 2016 Workshop on Minimality and Design Automation and the RSS 2017 Workshop on Minimality and Trade-offs in Automate",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2511.08585v4",
+      "title": "Simulating the Visual World with Artificial Intelligence: A Roadmap",
+      "url": "http://arxiv.org/abs/2511.08585v4",
+      "summary": "The landscape of video generation is shifting, from a focus on generating visually appealing clips to building virtual environments that support interaction and maintain physical plausibility. These d",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2111.06389v2",
+      "title": "Full-Body Visual Self-Modeling of Robot Morphologies",
+      "url": "http://arxiv.org/abs/2111.06389v2",
+      "summary": "Internal computational models of physical bodies are fundamental to the ability of robots and animals alike to plan and control their actions. These \"self-models\" allow robots to consider outcomes of ",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2505.13934v2",
+      "title": "RLVR-World: Training World Models with Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2505.13934v2",
+      "summary": "World models predict state transitions in response to actions and are increasingly developed across diverse modalities. However, standard training objectives such as maximum likelihood estimation (MLE",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2401.12202v2",
+      "title": "OK-Robot: What Really Matters in Integrating Open-Knowledge Models for Robotics",
+      "url": "http://arxiv.org/abs/2401.12202v2",
+      "summary": "Remarkable progress has been made in recent years in the fields of vision, language, and robotics. We now have vision models capable of recognizing objects based on language queries, navigation system",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "1809.07731v1",
+      "title": "Benchmarking Reinforcement Learning Algorithms on Real-World Robots",
+      "url": "http://arxiv.org/abs/1809.07731v1",
+      "summary": "Through many recent successes in simulation, model-free reinforcement learning has emerged as a promising approach to solving continuous control robotic tasks. The research community is now able to re",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2509.19958v1",
+      "title": "Generalist Robot Manipulation beyond Action Labeled Data",
+      "url": "http://arxiv.org/abs/2509.19958v1",
+      "summary": "Recent advances in generalist robot manipulation leverage pre-trained Vision-Language Models (VLMs) and large-scale robot demonstrations to tackle diverse tasks in a zero-shot manner. A key challenge ",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2312.11460v3",
+      "title": "Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response",
+      "url": "http://arxiv.org/abs/2312.11460v3",
+      "summary": "Robust locomotion control depends on accurate state estimations. However, the sensors of most legged robots can only provide partial and noisy observations, making the estimation particularly challeng",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2601.20540v1",
+      "title": "Advancing Open-source World Models",
+      "url": "http://arxiv.org/abs/2601.20540v1",
+      "summary": "We present LingBot-World, an open-sourced world simulator stemming from video generation. Positioned as a top-tier world model, LingBot-World offers the following features. (1) It maintains high fidel",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "1910.11215v2",
+      "title": "RoboNet: Large-Scale Multi-Robot Learning",
+      "url": "http://arxiv.org/abs/1910.11215v2",
+      "summary": "Robot learning has emerged as a promising tool for taming the complexity and diversity of the real world. Methods based on high-capacity models, such as deep networks, hold the promise of providing ef",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2406.09455v1",
+      "title": "Pandora: Towards General World Model with Natural Language Actions and Video States",
+      "url": "http://arxiv.org/abs/2406.09455v1",
+      "summary": "World models simulate future states of the world in response to different actions. They facilitate interactive content creation and provides a foundation for grounded, long-horizon reasoning. Current ",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2310.12862v1",
+      "title": "Fine-Tuning Generative Models as an Inference Method for Robotic Tasks",
+      "url": "http://arxiv.org/abs/2310.12862v1",
+      "summary": "Adaptable models could greatly benefit robotic agents operating in the real world, allowing them to deal with novel and varying conditions. While approaches such as Bayesian inference are well-studied",
+      "source_query": "world model robot"
+    },
+    {
+      "arxiv_id": "2507.02864v2",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "url": "http://arxiv.org/abs/2507.02864v2",
+      "summary": "Robots must integrate multiple sensory modalities to act effectively in the real world. Yet, learning such multimodal policies at scale remains challenging. Simulation offers a viable solution, but wh",
+      "source_query": "world model robot"
+    }
+  ]
+}

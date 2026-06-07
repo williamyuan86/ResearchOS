@@ -1,0 +1,30 @@
+{
+  "id": "D09",
+  "paper_id": "paper_arxiv_2605_31110",
+  "arxiv_id": "2605.31110",
+  "title": "Building Generalization Into Behavior Generation Via Adaptive Compositions of Regularities",
+  "authors": [
+    "Aravind Battaje",
+    "Malte Bernhard",
+    "Vito Mengers",
+    "Oliver Brock"
+  ],
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "url": "https://arxiv.org/abs/2605.31110",
+  "abstract": "Generalization in robotics requires prior knowledge about how the world is structured, yet this structure changes from one situation to the next. This paper investigates the proposition that generalization arises from adaptively composing regularities -- predictable relationships within the robot-environment system -- into situation-appropriate structures for behavior generation. We examine this proposition by analyzing the mechanism in AICON (Active InterCONnect), a framework representing regularities as interacting processes in a differentiable network, where sensory feedback realizes composition and gradient descent generates behavior. To isolate adaptive composition as the key mechanism, we study a simple simulated problem in which all relevant regularities can be identified. We expose the resulting model to a wide range of novel conditions not considered during design, and we find that it generates context-appropriate behavior in all but one case, where encoded regularities are provably insufficient. Ablations reveal that the network automatically modulates which regularities influence behavior based on their informativeness. These results suggest that adaptive composition of regularities constitutes a powerful inductive bias for building generalization into behavior generation.",
+  "verdict": "DEEP_READ",
+  "recommendation_reason": "Generalization emerges from adaptive composition of predictable regularities; ablations modulate which structures matter by informativeness. Conceptually close to the reusable-structure core of TRE, though demonstrated in simple simulation.",
+  "tags": [
+    "regularities",
+    "generalization"
+  ],
+  "dedup_status": "genuinely_new",
+  "open_source_code": {
+    "available": false,
+    "repo_url": null,
+    "official": "unknown",
+    "reproducibility_status": "missing",
+    "notes": "Code repo not systematically verified in this venue-first daily scan; negative manifest recorded pending deep read."
+  }
+}

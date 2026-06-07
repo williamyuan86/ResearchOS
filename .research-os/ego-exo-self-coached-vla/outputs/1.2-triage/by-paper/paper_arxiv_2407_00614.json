@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "paper_id": "paper_arxiv_2407_00614",
+  "title": "Learning Granularity-Aware Affordances from Human-Object Interaction for Tool-Based Functional Dexterous Grasping",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "one_line_reason": "Affordance granularity is useful for schema preconditions/contact points, but the paper is tool-grasp focused and not about ego-exo transfer or critique-conditioned VLA.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 0,
+    "total": 2
+  },
+  "method_snapshot": {
+    "core_problem": "Robots need to identify task-relevant object regions and grasp/contact affordances for tool use.",
+    "problem_solved": "Learns granularity-aware affordances from human-object interaction for functional dexterous grasping.",
+    "importance": "Executable Skill Schema needs object-state transitions and action evidence; affordance granularity helps define where and how to act.",
+    "method_overview": "The paper likely models affordances at multiple levels of granularity, extracting functional interaction cues from human-object interaction data. This can inform schema fields such as preconditions, required contact region, and failure modes like wrong_object or missed_target. It is less central than trajectory/reward papers because it does not close the self-correction loop.",
+    "key_components": [
+      {
+        "name": "granularity-aware affordance representation",
+        "function": "captures coarse/fine object interaction regions",
+        "coordination": "supports task-specific contact choice"
+      },
+      {
+        "name": "HOI supervision",
+        "function": "learns from human-object interactions",
+        "coordination": "transfers human use patterns into robot affordance priors"
+      },
+      {
+        "name": "dexterous grasping policy/evaluation",
+        "function": "tests functional grasp utility",
+        "coordination": "validates affordance prediction downstream"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Likely affordance prediction/segmentation and grasp success objectives; details need PDF."
+    },
+    "innovations": {
+      "method": "Granularity-aware affordance modeling.",
+      "theory": "None visible.",
+      "system": "Useful perception-to-grasp pipeline.",
+      "experiment": "Need check tool categories and robot evaluation."
+    },
+    "core_difference_vs_sota": "Emphasizes affordance granularity rather than a single grasp/contact map.",
+    "experiment_takeaway": "Potentially useful for schema preconditions, but not enough to drive VLA post-training design.",
+    "limitations_and_future_work": "May not handle temporal ordering, cross-view transfer, or language critique.",
+    "one_line_summary": "Good supporting paper for object/contact schema fields, not core to self-coached replay."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

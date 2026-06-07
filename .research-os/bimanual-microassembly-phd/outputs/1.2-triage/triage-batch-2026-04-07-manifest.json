@@ -1,0 +1,25 @@
+{
+  "batch_id": "triage-batch-2026-04-07",
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260407",
+  "timestamp": "2026-04-07T06:00:00+08:00",
+  "search_run_id": "search_20260407_001",
+  "total_candidates": 11,
+  "deep_read": [
+    {"paper_id": "paper_arxiv_2603_08541", "title": "EquiBim"},
+    {"paper_id": "paper_arxiv_2602_16675", "title": "Cloth WM Scaling"},
+    {"paper_id": "paper_arxiv_2602_01939", "title": "Bimanual Active Perception"},
+    {"paper_id": "paper_arxiv_2509_21723", "title": "VLBiMan"},
+    {"paper_id": "paper_arxiv_2603_25725", "title": "SoftMimicGen"}
+  ],
+  "skim_only": [
+    {"paper_id": "paper_arxiv_2503_10743", "title": "KStar Diffuser"},
+    {"paper_id": "paper_arxiv_2503_13916", "title": "Bimanual IACE"},
+    {"paper_id": "paper_arxiv_2507_12768", "title": "AnyPos"},
+    {"paper_id": "paper_arxiv_2506_19842", "title": "ManiGaussian++"}
+  ],
+  "reject": [
+    {"paper_id": "paper_arxiv_2603_09051", "title": "Cutting the Cord"},
+    {"paper_id": "paper_arxiv_2512_05107", "title": "STARE-VLA"}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "run_20260529_daily",
+  "timestamp": "2026-05-29T06:00:00+08:00",
+  "project": "bimanual-microassembly-phd",
+  "cron_id": "878910b3-f928-45ad-a4d3-c6bc6cf968e6",
+  "stage": "1.1-discovery + 1.2-triage",
+  "claimed_status": "completed",
+  "candidates_total": 6,
+  "deep_read_count": 3,
+  "skim_only_count": 3,
+  "reject_count": 0,
+  "genuinely_new_count": 3,
+  "already_known_count": 3,
+  "de-duplicated_by": "filter_known_papers.py arXiv ID exact match",
+  "new_papers": [
+    {"id": "C02", "arxiv_id": "2605.12228", "verdict": "SKIM_ONLY"},
+    {"id": "C03", "arxiv_id": "2605.09989", "verdict": "SKIM_ONLY"},
+    {"id": "C04", "arxiv_id": "2603.03596", "verdict": "SKIM_ONLY"}
+  ],
+  "already_known_papers": [
+    {"id": "C01", "arxiv_id": "2605.16257", "verdict": "DEEP_READ"},
+    {"id": "C05", "arxiv_id": "2605.28726", "verdict": "DEEP_READ"},
+    {"id": "C06", "arxiv_id": "2605.12247", "verdict": "DEEP_READ"}
+  ],
+  "browser_resource_report": {
+    "cleanup_status": "completed",
+    "tabs_closed": 2,
+    "tabs_after": 0,
+    "reused_existing_tabs": false,
+    "leaked_tabs_detected": false,
+    "notes": ["OpenReview 429 blocked; switched to arXiv direct", "proceedings.mlr.press 404; arXiv fallback used"]
+  },
+  "artifacts_created": [
+    "candidates_2026-05-29.json",
+    "triage_2026-05-29.md",
+    "REPORT_2026-05-29.md",
+    "search_20260529_daily.csv",
+    "paper_arxiv_2605_16257.json",
+    "paper_arxiv_2605_28726.json",
+    "paper_arxiv_2605_12247.json",
+    "paper_arxiv_2605_12228.json",
+    "paper_arxiv_2605_09989.json",
+    "paper_arxiv_2603_03596.json",
+    "bimanual-microassembly-phd-graph-20260529.json",
+    "run_20260529_daily.json"
+  ],
+  "search_source_coverage_warning": "OpenReview/official proceedings queries blocked by Google 429; arXiv used as primary source this run"
+}

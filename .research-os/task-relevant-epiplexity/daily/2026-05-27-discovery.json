@@ -1,0 +1,53 @@
+{
+  "date": "2026-05-27",
+  "task": "tre-daily-discovery",
+  "status": "completed",
+  "total_candidates": 11,
+  "truly_new": 9,
+  "deep_read": 3,
+  "skim_only": 6,
+  "reject": 0,
+  "search_routes": [
+    "epiplexity robot learning compute-bounded (arXiv)",
+    "learnable information robot manipulation (arXiv)",
+    "sample efficient robot learning low compute (arXiv)",
+    "curriculum learning robot data efficiency (arXiv)"
+  ],
+  "arxiv_2601_03220_followups": [
+    {
+      "id": "C01",
+      "arxiv_id": "2605.11554",
+      "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance",
+      "verdict": "DEEP_READ",
+      "note": "Tests epiplexity as OOD proxy; finds proxy for total structure can fail to track task-relevant structure"
+    },
+    {
+      "id": "C04",
+      "arxiv_id": "2602.05463",
+      "title": "Thermodynamic Limits of Physical Intelligence",
+      "verdict": "DEEP_READ",
+      "note": "Proposes Thermodynamic Epiplexity per Joule; aligns operational epiplexity with compute-bounded MDL epiplexity"
+    }
+  ],
+  "key_followups_tracked": {
+    "ado": false,
+    "self_play_lig": false,
+    "smolvla_lightdp": false,
+    "green_vla": true
+  },
+  "genuinely_new_papers": [
+    {"id": "C01", "arxiv_id": "2605.11554", "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance", "authors": "Hongmin Li", "year": 2026, "venue": "arXiv cs.LG", "verdict": "DEEP_READ"},
+    {"id": "C02", "arxiv_id": "2605.12084", "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration", "authors": "Youwei Yu et al.", "year": 2026, "venue": "arXiv cs.RO", "verdict": "DEEP_READ"},
+    {"id": "C04", "arxiv_id": "2602.05463", "title": "Thermodynamic Limits of Physical Intelligence", "authors": "Koichi Takahashi, Yusuke Hayashi", "year": 2026, "venue": "arXiv cs.LG", "verdict": "DEEP_READ"},
+    {"id": "C05", "arxiv_id": "2604.24018", "title": "Betting for Sim-to-Real Performance Evaluation", "authors": "Zaid Mahboob et al.", "year": 2026, "venue": "RSS 2026", "verdict": "SKIM_ONLY"},
+    {"id": "C06", "arxiv_id": "2604.04618", "title": "Biologically Inspired Event-Based Perception and Sample-Efficient Learning for High-Speed Table Tennis Robots", "authors": "Ziqi Wang et al.", "year": 2026, "venue": "arXiv cs.RO", "verdict": "SKIM_ONLY"},
+    {"id": "C07", "arxiv_id": "2603.23679", "title": "Learning What Can Be Picked: Active Reachability Estimation for Efficient Robotic Fruit Harvesting", "authors": "Nur Afsa Syeda et al.", "year": 2026, "venue": "arXiv cs.RO", "verdict": "SKIM_ONLY"},
+    {"id": "C08", "arxiv_id": "2602.00919", "title": "Green-VLA: Staged Vision-Language-Action Model for Generalist Robots", "authors": "I. Apanasevich et al.", "year": 2026, "venue": "arXiv cs.RO", "verdict": "SKIM_ONLY"},
+    {"id": "C09", "arxiv_id": "2605.19138", "title": "COBALT: Crowdsourcing Robot Learning via Cloud-Based Teleoperation with Smartphones", "authors": "Ayush Agarwal et al.", "year": 2026, "venue": "arXiv cs.RO", "verdict": "SKIM_ONLY"},
+    {"id": "C11", "arxiv_id": "2601.22965", "title": "Self-Imitated Diffusion Policy for Efficient and Robust Visual Navigation", "authors": "Runhua Zhang et al.", "year": 2026, "venue": "arXiv cs.RO", "verdict": "SKIM_ONLY"}
+  ],
+  "already_known": [
+    {"id": "C03", "arxiv_id": "2605.07794", "reason": "noiseGate already in registry"},
+    {"id": "C10", "arxiv_id": "2605.13775", "reason": "RoboEvolve already in registry"}
+  ]
+}

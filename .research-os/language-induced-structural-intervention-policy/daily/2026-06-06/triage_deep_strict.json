@@ -1,0 +1,65 @@
+[
+  {
+    "openreview_id": "kCrE9uvxlo",
+    "title": "DeepThinkVLA: Enhancing Reasoning Capability of Vision-Language-Action Models",
+    "venue": "Submitted to ICLR 2026",
+    "authors": "Cheng Yin, Yankai Lin, Wang Xu, Sikyuen Tam, Xiangrui Zeng",
+    "abstract": "Enabling Vision-Language-Action (VLA) models to \"think before acting\" via Chain-of-Thought (CoT) is a promising path to overcoming the data-hungry nature of end-to-end robot policies. However, progress is stalled by a fundamental conflict: existing models use a single autoregressive decoder for both sequential CoT reasoning and high-dimensional, parallelizable robot actions. This architectural mismatch degrades motor control and fails to forge a strong causal link between thought and action. We introduce DeepThinkVLA, which resolves this conflict through a tightly integrated architecture and training strategy. Architecturally, our hybrid-attention decoder generates sequential CoT with causal attention and then switches to bidirectional attention for fast, parallel decoding of action vectors. This design is complemented by a two-stage training pipeline: we first use Supervised Fine-Tuning (SFT) to teach the model foundational reasoning, then apply Reinforcement Learning (RL) with task-success rewards to causally align the full reasoning-action sequence with desired outcomes. This synergy leads to state-of-the-art performance, achieving a 97.0\\% success rate on the LIBERO benchmark \\textcolor{red}{and demonstrating robust generalization on the high-fidelity RoboTwin 2.0 benchmark, outperforming the strongest baseline by 21.4\\%.}. Our ablations confirm the design's effectiveness: the hybrid architecture alone outperforms standard decoders by 15.5\\%, and the final RL stage provid",
+    "year": 2026,
+    "matched_keywords": [
+      "causal",
+      "chain-of-thought",
+      "CoT",
+      "vision-language-action",
+      "VLA"
+    ],
+    "source": "openreview_api",
+    "triage": "DEEP_READ"
+  },
+  {
+    "openreview_id": "cdhk58Z761",
+    "title": "Adversarial Object Hallucination Attacks in Video-Language Models via Intermediate Feature Alignment",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "authors": "Lu Zhang, Liang Zeng",
+    "abstract": "Video Large Language Models (Vid-LLMs) have rapidly advanced video understanding, yet their robustness against semantic adversarial manipulation, especially object hallucination, remains largely unexplored. We introduce Adversarial Object Hallucination (AOH), a novel attack that compels Vid-LLMs to ``see\" non-existent objects in videos by injecting visually imperceptible perturbations. Unlike prior attacks limited to inputs or outputs of videos, AOH directly manipulates intermediate connector features, aligning them with representations from a target video to induce controllable hallucinations. To systematically assess this threat, we curate a benchmark of 535 clean/target video pairs with high-quality VQA annotations. Extensive experiments show that AOH poses a severe threat to state-of-the-art Vid-LLMs, achieving highly effective attacks with alarming \\emph{cross-scale transferability}: adversarial examples optimized on smaller models transfer even more strongly to larger counterparts of the same architecture, amplifying attack impact while reducing adversarial cost. Further analyses reveal that perturbations encode semantic object contours, while Grad-CAM highlights their covert influence. These findings expose a severe and previously overlooked vulnerability in Vid-LLMs, raising urgent concerns about their secure deployment and providing a foundation for future adversarial research in video-language modeling.",
+    "year": 2026,
+    "matched_keywords": [
+      "induce",
+      "manipulation"
+    ],
+    "source": "openreview_api",
+    "triage": "DEEP_READ"
+  },
+  {
+    "openreview_id": "Fg9HufTI0K",
+    "title": "CogVLA: Cognition-Aligned Vision-Language-Action Models via Instruction-Driven Routing & Sparsification",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Wei Li, Renshan Zhang, Rui Shao, Jie He, Liqiang Nie",
+    "abstract": "Recent Vision-Language-Action (VLA) models built on pre-trained Vision-Language Models (VLMs) require extensive post-training, resulting in high computational overhead that limits scalability and deployment. Existing sparsification strategies—such as Mixture-of-Depths, layer skipping, and early exit—fall short by neglecting the semantic coupling across vision-language-action modalities, and focusing narrowly on intra-LLM computation while overlooking end-to-end coherence from perception to control. To address these challenges, we propose **CogVLA**, a Cognition-Aligned Vision-Language-Action framework that leverages instruction-driven routing and sparsification to improve both efficiency and performance. CogVLA draws inspiration from human multimodal coordination and introduces a 3-stage progressive architecture. 1) **Encoder-FiLM based Aggregation Routing (EFA-Routing)** injects instruction information into the vision encoder to selectively aggregate and compress dual-stream visual tokens, forming a instruction-aware latent representation. 2) Building upon this compact visual encoding, **LLM-FiLM based Pruning Routing (LFP-Routing)** introduces action intent into the language model by pruning instruction-irrelevant visually grounded tokens, thereby achieving token-level sparsity. 3) To ensure that compressed perception inputs can still support accurate and coherent action generation, we introduce **V‑L‑A Coupled Attention (CAtten)**, which combines causal vision-language att",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "token-level",
+      "vision-language-action",
+      "VLA",
+      "vla"
+    ],
+    "source": "openreview_api",
+    "triage": "DEEP_READ"
+  },
+  {
+    "openreview_id": "yThwhNCaZN",
+    "title": "KG-BiLM: Knowledge Graph Embedding via Bidirectional Language Models",
+    "venue": "Submitted to NeurIPS 2025",
+    "authors": "Zirui Chen, Xin Wang, Zhao Li, Wenbin Guo, Dongxiao He",
+    "abstract": "Recent advances in knowledge representation learning (KRL) highlight the urgent necessity to unify symbolic knowledge graphs (KGs) with language models (LMs) for richer semantic understanding. However, existing approaches typically prioritize either graph structure or textual semantics, leaving a gap: a unified framework that simultaneously captures global KG connectivity, nuanced linguistic context, and discriminative reasoning semantics. To bridge this gap, we introduce KG-BiLM, a bidirectional LM framework that fuses structural cues from KGs with the semantic expressiveness of generative transformers. KG-BiLM incorporates three key components: (i) Bidirectional Knowledge Attention, which removes the causal mask to enable full interaction among all tokens and entities; (ii) Knowledge-Masked Prediction, which encourages the model to leverage both local semantic contexts and global graph connectivity; and (iii) Contrastive Graph Semantic Aggregation, which preserves KG structure via contrastive alignment of sampled sub-graph representations. Extensive experiments on standard benchmarks demonstrate that KG-BiLM outperforms strong baselines in link prediction, especially on large-scale graphs with complex multi-hop relations—validating its effectiveness in unifying structural information and textual semantics.",
+    "year": 2025,
+    "matched_keywords": [
+      "causal",
+      "causal mask",
+      "graph structure"
+    ],
+    "source": "openreview_api",
+    "triage": "DEEP_READ"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_00537",
+  "title": "PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking",
+  "authors": "Junnan Nie, Jiayi Li, Jiachen Zhang, Junyi Lao, Chenghao Liu, Tianle Zhang, Songfang Huang",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.00537",
+  "abstract": "Training-free test-time selection of action-chunk execution horizon from phase-dependent kinematic structure; improves RoboTwin2.0 and real ALOHA/Franka success.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Phase-dependent kinematic structure extracted from predicted chunks is a compact task-relevant control signal; useful TRE feature family.",
+  "added_date": "2026-06-03"
+}

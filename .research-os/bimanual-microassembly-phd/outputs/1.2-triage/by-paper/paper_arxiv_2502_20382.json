@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "skill": "paper-triage",
+  "project": "bimanual-microassembly-phd",
+  "run_date": "2026-06-02",
+  "candidate_id": "D03",
+  "paper_id": "paper_arxiv_2502_20382",
+  "title": "Physics-Driven Data Generation for Contact-Rich Manipulation via Trajectory Optimization",
+  "verdict": "DEEP_READ",
+  "confidence": 0.88,
+  "reason": "官方 RSS 2025 接触丰富数据生成；显式覆盖 bimanual iiwa arms，对双臂微装配的数据稀缺、跨本体复用和接触物理一致性很有价值。",
+  "arxiv_id": "2502.20382",
+  "venue": "RSS 2025",
+  "citation_count": 25
+}

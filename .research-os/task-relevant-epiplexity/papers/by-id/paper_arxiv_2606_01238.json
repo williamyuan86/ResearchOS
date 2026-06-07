@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_01238",
+  "title": "Training-Free Imitation Learning with Closed-Form Diffusion Policies",
+  "authors": "Raghav Mishra et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.01238",
+  "abstract": "Closed-form score from demonstrations enables training-free diffusion policies with real-time CPU inference and inference-time editing/augmentation of neural diffusion policies.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "SKIM_ONLY",
+  "triage_reason": "Highly relevant to low-compute imitation learning, but less directly about task-relevant data valuation.",
+  "added_date": "2026-06-03"
+}

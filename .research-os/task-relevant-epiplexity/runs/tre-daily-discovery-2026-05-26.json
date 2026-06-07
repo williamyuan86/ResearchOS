@@ -1,0 +1,16 @@
+{
+  "date": "2026-05-26",
+  "task": "tre-daily-discovery",
+  "status": "completed",
+  "total_candidates": 16,
+  "truly_new": 16,
+  "deep_read": 0,
+  "skim_only": 16,
+  "reject": 0,
+  "arxiv_2601_03220_followups": [],
+  "key_followups_tracked": {
+    "ado": false,
+    "self_play_lig": false,
+    "smolvla_lightdp": false
+  }
+}

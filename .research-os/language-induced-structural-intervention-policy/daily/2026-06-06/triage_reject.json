@@ -1,0 +1,261 @@
+[
+  {
+    "title": "Policy Adaptation via Language Optimization: Decomposing Tasks for Few-Shot Imitation",
+    "authors": "Vivek Myers, Chunyuan Zheng, Oier Mees, Kuan Fang, Sergey Levine",
+    "openreview_id": "false",
+    "venue": "CoRL 2025",
+    "year": 2025,
+    "matched_keywords": [
+      "imitat",
+      "imitation"
+    ],
+    "source": "corl_2025_proceedings"
+  },
+  {
+    "title": "Leveraging Locality to Boost Sample Efficiency in Robotic Manipulation",
+    "authors": "Tong Zhang, Yingdong Hu, Jiacheng You, Yang Gao",
+    "openreview_id": "nVJm2RdPDu",
+    "venue": "CoRL 2025",
+    "year": 2025,
+    "matched_keywords": [
+      "manipulation",
+      "robot"
+    ],
+    "source": "corl_2025_proceedings"
+  },
+  {
+    "title": "KOI: Accelerating Online Imitation Learning via Hybrid Key-state Guidance",
+    "authors": "Jingxian Lu, Wenke Xia, Dong Wang, Zhigang Wang, Bin Zhao, Di Hu, Xuelong Li",
+    "openreview_id": "gvdXE7ikHI",
+    "venue": "CoRL 2025",
+    "year": 2025,
+    "matched_keywords": [
+      "imitat",
+      "imitation"
+    ],
+    "source": "corl_2025_proceedings"
+  },
+  {
+    "arxiv_id": "2606.00054",
+    "title": "From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data",
+    "authors": "Feng, Z, Li, Q, Liang, H, Yang, R, Shen, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "vision-language-action",
+      "manipulation",
+      "robot"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.00113",
+    "title": "World Models for Robotic Manipulation: A Survey",
+    "authors": "Wang, F, Wang, Z, Pei, G, Zhang, M, Liang, C",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "world model",
+      "manipulation",
+      "robot"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.00252",
+    "title": "HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads",
+    "authors": "Liu, S, Yao, S, Huang, D, Li, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "imitat",
+      "imitation"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.00730",
+    "title": "Infeasible optimization problems and the hierarchical augmented Lagrangian method in imitation learning",
+    "authors": "Andrews, R, Carpentier, J, Sathya, A",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "imitat",
+      "imitation"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.00773",
+    "title": "SafeVLA-Bench: A Benchmark for the Success-Safety Gap in Vision-Language-Action Models",
+    "authors": "Fan, J, Xu, W, Sokolsky, O, Lee, I, Kong, F",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "vision-language-action",
+      "VLA",
+      "vla"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.00966",
+    "title": "Threading Optimization for Vision-Language-Action Model Inference in Low-Cost Smart Agricultural Manipulation",
+    "authors": "Truongcao, K, Nhu, C, An, Z, Nguyen, P, Cai, S",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "vision-language-action",
+      "manipulation"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.03127",
+    "title": "TTT-VLA: Test-Time Latent Prompt Optimization for Vision-Language-Action Models",
+    "authors": "Zhang, W, Li, J, Yang, S, Chen, S, Liu, J",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "vision-language-action",
+      "VLA",
+      "vla"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.04233",
+    "title": "What Are We Actually Benchmarking in Robot Manipulation?",
+    "authors": "Jiang, T, Tan, X, Wheeler, S, Sun, L, Ayalew, T W",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "manipulation",
+      "robot"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.06049",
+    "title": "L-SDPPO: Policy Optimization of Spiking Diffusion Policy for Intra-vehicular Robotic Manipulation",
+    "authors": "Zhang, L, Zhou, D, Sun, G, Zheng, Y, Hu, Y",
+    "subjects": "Robotics (cs.RO)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "manipulation",
+      "robot"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "arxiv_id": "2606.01600",
+    "title": "RoboTrustBench: Benchmarking the Trustworthiness of Video World Models for Robotic Manipulation",
+    "authors": "Li, H, Wang, J, Mei, Z, Majumdar, A, Chen, J",
+    "subjects": "Computer Vision and Pattern Recognition (cs.CV)",
+    "venue": "arXiv:cs.RO 2026-06",
+    "year": 2026,
+    "matched_keywords": [
+      "world model",
+      "manipulation",
+      "robot"
+    ],
+    "source": "arxiv_cs_ro_2026_06"
+  },
+  {
+    "openreview_id": "31EjDFwFEe",
+    "title": "VLA-Risk: Benchmarking Vision-Language-Action Models with Physical Robustness",
+    "venue": "Submitted to ICLR 2026",
+    "authors": "Yanchi Ru, Zhengyue Zhao, YingziYingzi Ma, Xiaogeng Liu, Chaowei Xiao",
+    "abstract": "Vision-Language-Action (VLA) models have recently demonstrated impressive capabilities in unifying visual perception, natural language understanding, and physical action execution. Despite these advances, they introduce new attack surfaces and vulnerabilities across both instruction execution and visual understanding. While several studies have begun to investigate such weaknesses via adversarial attacks, the field still lacks a unified benchmark to systematically evaluate risk accross different modalities. To address this gap, we present VLA-Risk, a benchmark for assessing the risks of VLA models across different input modalities (e.g. image and instruction) and along three fundamental task dimensions: object, action, and space. VLA-Risk spans 296 scenarios and 3784 episodes, covering diverse settings such as simple manipulation, semantic reasoning, and autonomous driving. By structuring attacks around these dimensions, VLA-Risk provides a principled framework for analyzing vulnerabilities and guiding the development of safer and more robust embodied agents. Extensive empirical evaluation further shows that the current state-of-the-art VLA models face substantial challenges under our attack tasks.",
+    "year": 2026,
+    "matched_keywords": [
+      "vision-language-action",
+      "VLA",
+      "vla",
+      "manipulation"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "qE2FyvRvuF",
+    "title": "WMPO: World Model-based Policy Optimization for Vision-Language-Action Models",
+    "venue": "ICLR 2026 Poster",
+    "authors": "Fangqi Zhu, YAN Zhengyang, Zicong Hong, Quanxin Shou, Xiao Ma",
+    "abstract": "Vision-Language-Action (VLA) models have shown strong potential for general-purpose robotic manipulation, but their reliance on expert demonstrations limits their ability to learn from failures and perform self-corrections. \nReinforcement learning (RL) addresses these through self-improving interactions with the physical environment, but suffers from high sample complexity on real robots.\nWe introduce World-Model-based Policy Optimization (WMPO), a principled framework for on-policy VLA RL without interacting with the real environment.\nIn contrast to widely used latent world models, \nWMPO focuses on pixel-based predictions that align the \"imagined\" trajectories with the VLA features pretrained with web-scale images.\nCrucially, WMPO enables the policy to perform on-policy GRPO that provides stronger performance than the often-used off-policy methods.\nExtensive experiments in both simulation and real-robot settings demonstrate that WMPO (i) substantially improves sample efficiency, (ii) achieves stronger overall performance, (iii) exhibits emergent behaviors such as self-correction, and (iv) demonstrates robust generalization and lifelong learning capabilities.",
+    "year": 2026,
+    "matched_keywords": [
+      "vision-language-action",
+      "VLA",
+      "vla",
+      "world model",
+      "world-model"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "btZe07mnyy",
+    "title": "Point-It-Out: Benchmarking Embodied Reasoning for Vision Language Models in Multi-Stage  Visual Grounding",
+    "venue": "Submitted to ICLR 2026",
+    "authors": "Haotian Xue, Yunhao Ge, Yu Zeng, Max Li, Ming-Yu Liu",
+    "abstract": "Vision-Language Models (VLMs) have demonstrated impressive world knowledge across a wide range of tasks, making them promising candidates for embodied reasoning applications. However, existing benchmarks primarily evaluate the embodied reasoning ability of VLMs through multiple-choice questions based on image annotations -- for example, selecting which trajectory better describes an event in the image. In this work, we introduce the Point-It-Out (PIO) benchmark, a novel benchmark designed to systematically assess the embodied reasoning abilities of VLMs through precise visual grounding. We propose a hierarchical evaluation protocol spanning three stages (S1: referred-object localization, S2: task-driven pointing, and S3: visual trace generation), with data collected from critical domains for embodied intelligence, including indoor, kitchen, driving, and robotic manipulation scenarios. Extensive experiments with over ten state-of-the-art VLMs reveal several interesting findings. For example, strong general-purpose models such as GPT-4o, while excelling on many benchmarks (e.g., language, perception, and reasoning), underperform compared to some open-source models in precise visual grounding; models such as MoLMO perform well in S1 and S2 but struggle in S3, where requires grounding combined with trajectory planning.",
+    "year": 2026,
+    "matched_keywords": [
+      "embodied reasoning",
+      "manipulation",
+      "robot"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "CUx9KieuW9",
+    "title": "Robobench: A Comprehensive Evaluation Benchmark For Multimodal Large Language Models as Embodied Brain",
+    "venue": "Submitted to ICLR 2026",
+    "authors": "Yulin Luo, Chun-Kai Fan, Menghang Dong, Jiayu Shi, Mengdi Zhao",
+    "abstract": "Building robots that can perceive, reason, and act in dynamic, unstructured environments remains a core challenge. Recent embodied systems often adopt a dual-system paradigm, where System 2 handles high-level reasoning while System 1 executes low-level control. \nSystematic evaluation of System 2 is thus crucial for advancing embodied intelligence.\nYet existing benchmarks emphasize execution success, or when focusing System 2, suffer from incomplete evaluation dimensions and limited task realism, offering only partial assessment of embodied cognition abilities.\nTo bridge this gap, we introduce RoboBench, the first benchmark that systematically evaluates multimodal large language models (MLLMs) as embodied brains. RoboBench defines five critical dimensions—instruction comprehension, perception reasoning, generalized planning, affordance reasoning, and failure analysis—spanning 15 abilities, 26 tasks, and over 7,000 QA pairs. To ensure realism, we design task settings across diverse embodiments (single-arm, dual-arm, mobile manipulation), objects with rich physical and semantic attributes, multi-view scenes with occlusion and closed-loop feedback, sourced from large-scale real robotic datasets and curated in-house. For planning, RoboBench proposes a DAG-based evaluation framework capturing action–object dependencies and execution-order variations, enabling more faithful assessment of long-horizon reasoning than prior multiple-choice, BLEU, or generic LLM-based metrics.\nExperimen",
+    "year": 2026,
+    "matched_keywords": [
+      "manipulation",
+      "robot"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "SELYlDHZk2",
+    "title": "EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Yantai Yang, Yuhao Wang, Zichen Wen, Luo Zhongwei, Chang Zou",
+    "abstract": "Vision-Language-Action (VLA) models, particularly diffusion-based architectures, demonstrate transformative potential for embodied intelligence but are severely hampered by high computational and memory demands stemming from extensive inherent and inference-time redundancies. While existing acceleration efforts often target isolated inefficiencies, such piecemeal solutions typically fail to holistically address the varied computational and memory bottlenecks across the entire VLA pipeline, thereby limiting practical deployability.  We introduce EfficientVLA, a structured and training-free inference acceleration framework that systematically eliminates these barriers by cohesively exploiting multifaceted redundancies. EfficientVLA synergistically integrates three targeted strategies: (1) pruning of functionally inconsequential layers from the language module, guided by an analysis of inter-layer redundancies; (2) optimizing the visual processing pathway through a task-aware strategy that selects a compact, diverse set of visual tokens, balancing task-criticality with informational coverage; and (3) alleviating temporal computational redundancy within the iterative diffusion-based action head by strategically caching and reusing key intermediate features.\nWe apply our method to a standard VLA model CogACT, yielding a $1.93\\times$ inference speedup and reduces FLOPs to 28.9%, with only a 0.6% success rate drop in the SIMPLER benchmark.",
+    "year": 2025,
+    "matched_keywords": [
+      "vision-language-action",
+      "VLA",
+      "vla"
+    ],
+    "source": "openreview_api"
+  },
+  {
+    "openreview_id": "dlQ1iUpQNf",
+    "title": "Human-assisted Robotic Policy Refinement via Action Preference Optimization",
+    "venue": "NeurIPS 2025 poster",
+    "authors": "Wenke Xia, Yichu Yang, Hongtao Wu, Xiao Ma, Tao Kong",
+    "abstract": "Establishing a reliable and iteratively refined robotic system is essential for deploying real-world applications. \n    While Vision-Language-Action (VLA) models are widely recognized as the foundation model for such robotic deployment, their reliance on offline expert demonstrations critically limits their capacity for post-deployment refinement. \n    To mitigate this limitation, we introduce Action Preference Optimization (APO), a method designed to refine VLA models by human-assisted preference alignment gathered through interaction with environments.\n    This method begins with a human-robot collaboration framework for reliable failure correction and interaction trajectory collection through human intervention.  \n    However, directly leveraging these interaction trajectories for preference optimization is non-trivial due to the challenges of irreversible robotic actions and token distribution mismatch. To solve this, APO proposes an adaptive reweighting algorithm with binary desirability signals derived from interaction, empowering VLA models effectively suppress failure-prone actions while enhancing corrective action adaptation.\n    Ultimately, APO equips VLA models with the crucial capability to learn from failure, paving the way for their iterative refinement and reliable deployment in dynamic environments.\n    The experiments conducted in simulation and real-world scenarios prove superior generalization and robustness of our human-assisted framework across a variety ",
+    "year": 2025,
+    "matched_keywords": [
+      "imitat",
+      "imitation",
+      "vision-language-action",
+      "VLA",
+      "vla"
+    ],
+    "source": "openreview_api"
+  }
+]

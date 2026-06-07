@@ -1,0 +1,40 @@
+{
+  "batch_id": "run_1.2_20260417",
+  "project_id": "bimanual-microassembly-phd",
+  "timestamp": "2026-04-17T06:00:00+08:00",
+  "search_run_id": "search_20260417_bimanual",
+  "total_candidates": 9,
+  "deep_read_count": 4,
+  "skim_only_count": 5,
+  "reject_count": 0,
+  "deep_read_papers": [
+    {
+      "paper_id": "paper_2603_15469",
+      "title": "RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly",
+      "arxiv_id": "2603.15469",
+      "key_method": "Dual-arm coordination benchmark with assembly task taxonomy"
+    },
+    {
+      "paper_id": "paper_2603_15265",
+      "title": "MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Language-Conditioned MoE Transformers",
+      "arxiv_id": "2603.15265",
+      "key_method": "Sparse MoE + ACT fusion for multi-task bimanual imitation learning"
+    },
+    {
+      "paper_id": "paper_2603_20236",
+      "title": "EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models",
+      "arxiv_id": "2603.20236",
+      "key_method": "EBM-based composition of unimanual policies into bimanual coordination"
+    },
+    {
+      "paper_id": "paper_2603_10158",
+      "title": "Cross-Hand Latent Representation for Vision-Language-Action Models",
+      "arxiv_id": "2603.10158",
+      "key_method": "Cross-hand contrastive learning for dexterous VLA coordination"
+    }
+  ],
+  "skim_only_papers": [
+    "paper_2604_12509", "paper_2603_10609", "paper_2603_09298",
+    "paper_2604_01985", "paper_2604_05831"
+  ]
+}

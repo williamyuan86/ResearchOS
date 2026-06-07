@@ -1,0 +1,62 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260604a",
+  "timestamp": "2026-06-04T07:00:00+08:00",
+  "paper_id": "paper_arxiv_2603_28760",
+  "title": "SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "one_line_reason": "Strong egocentric hand-object data asset for schema evidence, but primarily a dataset/3D capture paper rather than robot skill learning or self-correction.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 0,
+    "extensible": 0,
+    "total": 2
+  },
+  "method_snapshot": {
+    "core_problem": "Egocentric hand-object manipulation is hard to reconstruct in 3D outside controlled studios.",
+    "problem_solved": "Builds/captures in-the-wild 3D hand-object scenes for manipulation understanding.",
+    "importance": "Skill schemas need object-state, contact, and hand-pose evidence; SHOW3D may offer useful perception/data priors.",
+    "method_overview": "SHOW3D targets 3D understanding of hand-object interactions under natural egocentric conditions. Its value to this project is upstream: richer observed evidence for object/hand states and possible failure cues. It does not directly train robot policies or produce critique-conditioned replay labels.",
+    "key_components": [
+      {
+        "name": "in-the-wild ego capture",
+        "function": "collects diverse hand-object scenes",
+        "coordination": "improves generality beyond studio data"
+      },
+      {
+        "name": "3D hand-object reconstruction",
+        "function": "recovers spatial interaction evidence",
+        "coordination": "can feed schema evidence fields"
+      },
+      {
+        "name": "dataset/evaluation",
+        "function": "supports perception benchmarking",
+        "coordination": "helps measure visual grounding quality"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "Likely reconstruction/object-hand alignment objectives; details unavailable from metadata."
+    },
+    "innovations": {
+      "method": "In-the-wild 3D HOI capture.",
+      "theory": "None visible.",
+      "system": "Data/capture system.",
+      "experiment": "Dataset and perception benchmark likely; robot task evidence unknown."
+    },
+    "core_difference_vs_sota": "Moves egocentric hand-object 3D data beyond controlled environments.",
+    "experiment_takeaway": "Useful if we need visual evidence fields for Skill Schema; not enough to affect VLA training path.",
+    "limitations_and_future_work": "Human-hand data may not transfer cleanly to robot grippers; no critique/reward loop.",
+    "one_line_summary": "A possible perception/data source for hand-object evidence, not a core method paper."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

@@ -1,0 +1,46 @@
+{
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260516",
+  "timestamp": "2026-05-17T06:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": ["D01","D02","D03","D04","D05","D06","D07","D08","D09","D10","D11","D12","D13","D14","D15","D16","D17","D18","D19","D20","D21"],
+  "completed_paper_ids": ["D01","D02","D03","D04","D05","D06","D07","D08","D09","D10","D11","D12","D13","D14","D15","D16","D17","D18","D19","D20","D21"],
+  "missing_paper_ids": [],
+  "total_papers": 21,
+  "deep_read_count": 13,
+  "skim_only_count": 8,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 21
+  },
+  "verdicts": [
+    {"paper_id":"D01","title":"Rethinking Bimanual Robotic Manipulation: Learning with Decoupled Interaction Framework","arxiv_id":"2503.09186","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"解耦交互框架对双臂协调有新见解"},
+    {"paper_id":"D02","title":"ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation","arxiv_id":"2509.19454","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"RGB-D数据增强; ICRA 2026已收录"},
+    {"paper_id":"D03","title":"Bimanual Robot Manipulation via Multi-Agent In-Context Learning","arxiv_id":"2604.20348","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"LLM多Agent协调双臂; 已在资产中"},
+    {"paper_id":"D04","title":"Benchmarking Generalizable Bimanual Manipulation: RoboTwin Dual-Arm Challenge","arxiv_id":"2506.23351","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"CVPR 2025挑战赛; benchmark新论文"},
+    {"paper_id":"D05","title":"Generalist Bimanual Manipulation via Foundation Video Diffusion Models","arxiv_id":"2507.12898","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"750K演示视频基础模型双臂; 新工作"},
+    {"paper_id":"D06","title":"Learning Coordinated Bimanual Manipulation Policies","arxiv_id":"2503.23271","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"人类预测策略注入; 基线欠公平"},
+    {"paper_id":"D07","title":"Vidar: Embodied Video Diffusion Model for Generalist Bimanual Manipulation","arxiv_id":"2507.12898","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"视频扩散双臂; 与D05同系列新版本"},
+    {"paper_id":"D08","title":"DexMimicGen: Automated Data Generation for Bimanual Dexterous Robot Manipulation","arxiv_id":"2410.24185","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"自动数据生成; 人形双臂遥操作数据"},
+    {"paper_id":"D09","title":"Large Pre-Trained Models for Bimanual Manipulation in 3D","arxiv_id":"2509.20579","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"3D预训练+体素策略+语义先验"},
+    {"paper_id":"D10","title":"D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation","arxiv_id":"2505.04860","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"扩散增强; 眼在手上双臂IL"},
+    {"paper_id":"D11","title":"UniBiDex: A Unified Teleoperation Framework for Robotic Bimanual Dexterous Manipulation","arxiv_id":"2601.04629","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"VR+leader-follower统一遥操作框架"},
+    {"paper_id":"D12","title":"Learning to Plan & Schedule with Reinforcement-Learned Bimanual Robot Manipulation","arxiv_id":"2510.25634","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"规划调度+RL双臂; 扩展性一般"},
+    {"paper_id":"D13","title":"TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation","arxiv_id":"2505.12748","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"遥操作benchmark; 仿真器中心"},
+    {"paper_id":"D14","title":"You Only Teach Once: Learn One-Shot Bimanual Robotic Manipulation from Video Demonstrations","arxiv_id":"2501.14208","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"单次视频教学; 单次泛化能力存疑"},
+    {"paper_id":"D15","title":"EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation","arxiv_id":"2603.08541","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"对称性等变先验引入双臂策略"},
+    {"paper_id":"D16","title":"Stabilize to Act: Learning to Coordinate for Bimanual Manipulation","arxiv_id":"2309.01087","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"2023年早期工作; 方法偏经典"},
+    {"paper_id":"D17","title":"Beyond Sight: Finetuning Generalist Robot Policies with Heterogeneous Sensors via Language Grounding","arxiv_id":"2501.04693","verdict":"DEEP_READ","triage_score":4,"source":"local_llm","reason":"异构传感器+语言基础; Finn/Levine/Abbeel"},
+    {"paper_id":"D18","title":"How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference","arxiv_id":"2603.03280","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"精细操作人类偏好对齐; 应用较窄"},
+    {"paper_id":"D19","title":"D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping","arxiv_id":"2603.01151","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"可微real2sim2real; 灵巧 grasping专项"},
+    {"paper_id":"D20","title":"Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching","arxiv_id":"2602.15827","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"人形运动匹配; 非双臂协调核心"},
+    {"paper_id":"D21","title":"DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos","arxiv_id":"2602.06949","verdict":"SKIM_ONLY","triage_score":2,"source":"local_llm","reason":"世界模型; baseline公平性不明确"}
+  ],
+  "schema_version": "2.7.0"
+}

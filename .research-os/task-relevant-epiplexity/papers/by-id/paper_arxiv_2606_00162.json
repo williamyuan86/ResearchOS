@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_00162",
+  "title": "Modeling Robotics Dataset Construction as an Artifact-Based Build Process",
+  "authors": "Leon Pohl et al.",
+  "year": 2026,
+  "venue": "CASE 2026 / arXiv cs.RO",
+  "arxiv_id": "2606.00162",
+  "abstract": "Bagzel models ROS-bag-to-ML dataset construction as dependency graph build process, improving warm/incremental dataset generation runtime up to 386x/7.21x.",
+  "source": "arXiv cs.RO supplement; accepted CASE 2026",
+  "tre_verdict": "SKIM_ONLY",
+  "triage_reason": "Useful dataset pipeline infrastructure for compute budgets, but not a TRE proxy paper.",
+  "added_date": "2026-06-03"
+}

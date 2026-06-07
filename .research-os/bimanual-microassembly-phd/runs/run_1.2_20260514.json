@@ -1,0 +1,43 @@
+{
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260514",
+  "timestamp": "2026-05-14T06:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_arxiv_2604_05831", "paper_arxiv_2509_19454", "paper_arxiv_2603_03243",
+    "paper_arxiv_2603_08390", "paper_arxiv_2604_20348", "paper_arxiv_2603_06538",
+    "paper_arxiv_2410_07864", "paper_arxiv_2604_20444", "paper_arxiv_2602_10105"
+  ],
+  "completed_paper_ids": [
+    "paper_arxiv_2604_05831", "paper_arxiv_2509_19454", "paper_arxiv_2603_03243",
+    "paper_arxiv_2603_08390", "paper_arxiv_2604_20348", "paper_arxiv_2603_06538",
+    "paper_arxiv_2410_07864", "paper_arxiv_2604_20444", "paper_arxiv_2602_10105"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 9,
+  "deep_read_count": 3,
+  "skim_only_count": 5,
+  "reject_count": 1,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 9
+  },
+  "verdicts": [
+    {"paper_id": "paper_arxiv_2604_05831", "verdict": "SKIM_ONLY", "reason": "benchmark paper evaluating existing methods on long-horizon coordination"},
+    {"paper_id": "paper_arxiv_2509_19454", "verdict": "DEEP_READ", "reason": "ICRA 2026; SD-based RGB-D data augmentation for bimanual IL"},
+    {"paper_id": "paper_arxiv_2603_03243", "verdict": "SKIM_ONLY", "reason": "mobile manipulation with base+bimanual; less relevant to fixed-base micro-assembly"},
+    {"paper_id": "paper_arxiv_2603_08390", "verdict": "REJECT", "reason": "3D human animation/HOI generation, not robot control"},
+    {"paper_id": "paper_arxiv_2604_20348", "verdict": "DEEP_READ", "reason": "LLM multi-agent ICL for bimanual coordination; already in assets"},
+    {"paper_id": "paper_arxiv_2603_06538", "verdict": "DEEP_READ", "reason": "unified temporal structure learning for bimanual; already in assets"},
+    {"paper_id": "paper_arxiv_2410_07864", "verdict": "DEEP_READ", "reason": "ICLR 2025; 1B diffusion foundation model for bimanual; genuinely new"},
+    {"paper_id": "paper_arxiv_2604_20444", "verdict": "SKIM_ONLY", "reason": "vision-tactile dataset for bimanual; data asset paper"},
+    {"paper_id": "paper_arxiv_2602_10105", "verdict": "SKIM_ONLY", "reason": "bimanual dex manipulation from limited demos; related to ALOHA lineage"}
+  ],
+  "genuinely_new_papers": ["paper_arxiv_2410_07864", "paper_arxiv_2604_20444", "paper_arxiv_2602_10105", "paper_arxiv_2509_19454"],
+  "schema_version": "2.7.0"
+}

@@ -1,0 +1,3725 @@
+{
+  "schema_version": "2.0.0",
+  "project": "language-induced-structural-intervention-policy",
+  "last_updated": "2026-06-05T06:27:59.816328",
+  "nodes": {
+    "2605.12369_GuidedVLA": {
+      "id": "2605.12369_GuidedVLA",
+      "title": "GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
+      "authors": [
+        "Xiaosong Jia",
+        "Bowen Yang",
+        "Zuhao Ge",
+        "Xian Nie",
+        "Yuchen Zhou",
+        "Cunxin Fan"
+      ],
+      "year": 2026,
+      "venue": "RSS 2026",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2605.12369",
+      "triage": "DEEP_READ",
+      "method": "GuidedVLA: treats action decoder as assembly of functional components; individual attention heads supervised by manually defined auxiliary signals to capture distinct factors. Instantiates three specialized heads: object grounding, spatial geometry, temporal skill logic.",
+      "problems_addressed": [
+        "VLA spurious correlation overfitting",
+        "visual shortcuts",
+        "OOD generalization"
+      ],
+      "relation_to_lsip": "Direct structural competitor: GuidedVLA also uses auxiliary signals to guide attention head specialization — same target as LSIP LanguageCausalGraph edge-level intervention, but GuidedVLA uses manually defined signals (not language as structural variable). RSS 2026 venue makes this urgent Level 1 competitor.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2604.18000_BeTTER": {
+      "id": "2604.18000_BeTTER",
+      "title": "Unmasking the Illusion of Embodied Reasoning in Vision-Language-Action Models",
+      "authors": [
+        "Haiweng Xu",
+        "Sipeng Zheng",
+        "Hao Luo",
+        "Wanpeng Zhang",
+        "Ziheng Xi",
+        "Zongqing Lu"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2604.18000",
+      "triage": "SKIM_ONLY",
+      "method": "BeTTER: diagnostic benchmark applying targeted causal interventions (spatial layout shifts, temporal extrapolation) with kinematic isolation to expose VLA failures.",
+      "problems_addressed": [
+        "VLA reasoning illusion",
+        "OOD generalization",
+        "architectural bottleneck diagnosis"
+      ],
+      "relation_to_lsip": "BeTTER directly motivates LSIP: its causal intervention reveals VLA structural failures — exactly the problem LSIP addresses by making language an explicit structural control variable.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2603.11811_RADAR": {
+      "id": "2603.11811_RADAR",
+      "title": "RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset",
+      "authors": [
+        "Yongzhong Wang",
+        "Keyu Zhu",
+        "Yong Zhong",
+        "Liqiong Wang",
+        "Jinyu Yang",
+        "Feng Zheng"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO (submitted to IROS 2026)",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2603.11811",
+      "triage": "SKIM_ONLY",
+      "method": "VLM + GNN for causal scene understanding; different from LSIP which uses language as structural variable within policy.",
+      "problems_addressed": [
+        "data acquisition bottleneck",
+        "autonomous reset",
+        "long-horizon manipulation"
+      ],
+      "relation_to_lsip": "Could complement LSIP as data generation engine; different core approach.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2408.01147_ASTRA": {
+      "id": "2408.01147_ASTRA",
+      "title": "Astra: Efficient Transformer Architecture and Contrastive Dynamics Learning for Embodied Instruction Following",
+      "authors": [
+        "Yueen Ma",
+        "Dafeng Chi",
+        "Shiguang Wu",
+        "Yuecheng Liu",
+        "Yuzheng Zhuang",
+        "Irwin King"
+      ],
+      "year": 2026,
+      "venue": "EMNLP 2025 (main)",
+      "venue_rank": "top-tier",
+      "arxiv_id": "2408.01147",
+      "triage": "SKIM_ONLY",
+      "method": "Efficient VLA via custom transformer architecture + contrastive dynamics learning",
+      "problems_addressed": [
+        "VLA efficiency",
+        "embodied instruction following",
+        "data efficiency"
+      ],
+      "relation_to_lsip": "VLA efficiency work; orthogonally related to LSIP.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2507.22380": {
+      "id": "2507.22380",
+      "title": "Improving Generalization Ability of Robotic Imitation Learning by Resolving Causal Confusion in Observations",
+      "authors": [
+        "Yifei Chen",
+        "Yuzhe Zhang",
+        "Giovanni D'orro",
+        "Nicholas Lawrance",
+        "Brendan Tidd"
+      ],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2507.22380",
+      "triage": "DEEP_READ",
+      "method": "Identifies causal confusion in observations and proposes methods to resolve it; extends ACT backbone with causal intervention",
+      "problems_addressed": [
+        "causal confusion",
+        "OOD generalization"
+      ],
+      "relation_to_lsip": "Direct competitor on same problem; ACT backbone comparison relevant; causal confusion methodology directly comparable",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "NeurIPS2019_deHaan": {
+      "id": "NeurIPS2019_deHaan",
+      "title": "Causal Confusion in Imitation Learning",
+      "authors": [
+        "Pim de Haan",
+        "Dinesh Jayaraman",
+        "Sergey Levine"
+      ],
+      "year": 2019,
+      "venue": "NeurIPS 2019",
+      "venue_rank": "top-tier",
+      "arxiv_id": "1905.11979",
+      "triage": "DEEP_READ",
+      "method": "Identifies causal misidentification problem in imitation learning; proposes solution via learning correct causal model with environment interaction or expert queries",
+      "problems_addressed": [
+        "causal confusion",
+        "causal misidentification",
+        "distribution shift"
+      ],
+      "relation_to_lsip": "Foundational work; all causal confusion IL methods reference this; must compare",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2504.17959_CIVIL": {
+      "id": "2504.17959_CIVIL",
+      "title": "CIVIL: Causal and Intuitive Visual Imitation Learning",
+      "authors": [
+        "Yinlong Dai",
+        "Robert Ramirez Sanchez",
+        "Ryan Jeronimus",
+        "Shahabedin Sagheb",
+        "Cara M. Nunez",
+        "Heramb Nemlekar",
+        "Dylan P. Losey"
+      ],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2504.17959",
+      "triage": "SKIM_ONLY",
+      "method": "Uses language-enhanced data to filter visual observations and extract causally informative features",
+      "problems_addressed": [
+        "causal confusion",
+        "visual imitation learning",
+        "OOD generalization"
+      ],
+      "relation_to_lsip": "CIVIL uses language→saliency mask; LSIP uses language as structural variable; must compare",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2507.19647_GABRIL": {
+      "id": "2507.19647_GABRIL",
+      "title": "GABRIL: Gaze-Based Regularization for Mitigating Causal Confusion in Imitation Learning",
+      "authors": [
+        "Amin Banayeeanzade",
+        "Fatemeh Bahrani",
+        "Yutai Zhou",
+        "Erdem Bıyık"
+      ],
+      "year": 2025,
+      "venue": "IROS 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2507.19647",
+      "triage": "SKIM_ONLY",
+      "method": "Gaze-based regularization for mitigating causal confusion; improves representation learning",
+      "problems_addressed": [
+        "causal confusion",
+        "representation learning"
+      ],
+      "relation_to_lsip": "Gaze-based structural supervision vs language-as-structural-variable; can compare",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2507.17309": {
+      "id": "2507.17309",
+      "title": "Confounded Causal Imitation Learning with Instrumental Variables",
+      "authors": [],
+      "year": 2025,
+      "venue": "arXiv:cs.LG",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2507.17309",
+      "triage": "SKIM_ONLY",
+      "method": "Uses instrumental variables for causal IL with confounders",
+      "problems_addressed": [
+        "hidden confounders",
+        "causal identification"
+      ],
+      "relation_to_lsip": "Theoretical causal IL; different from LSIP structural intervention approach",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2502.07656": {
+      "id": "2502.07656",
+      "title": "A Unifying Framework for Causal Imitation Learning with Hidden Confounders",
+      "authors": [],
+      "year": 2025,
+      "venue": "arXiv:cs.LG",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2502.07656",
+      "triage": "SKIM_ONLY",
+      "method": "Unifying framework covering two types of hidden confounders; uses trajectory history as IV",
+      "problems_addressed": [
+        "hidden confounders",
+        "causal identification",
+        "counterfactual reasoning"
+      ],
+      "relation_to_lsip": "Theoretical framework; shared problem domain of causal confusion in IL",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2511.18617_AutoFocus_IL": {
+      "id": "2511.18617_AutoFocus_IL",
+      "title": "AutoFocus-IL: VLM-based Saliency Maps for Data-Efficient Visual Imitation Learning",
+      "authors": [],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2511.18617",
+      "triage": "SKIM_ONLY",
+      "method": "VLM-based saliency maps for data-efficient visual imitation learning",
+      "problems_addressed": [
+        "data efficiency",
+        "saliency supervision",
+        "OOD generalization"
+      ],
+      "relation_to_lsip": "VLM prompt→saliency supervision; no language as structural variable; must compare",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2410.14974_CAGE": {
+      "id": "2410.14974_CAGE",
+      "title": "CAGE: Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+      "authors": [],
+      "year": 2024,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2410.14974",
+      "triage": "SKIM_ONLY",
+      "method": "Causal attention mechanism for manipulation; temporal token dependency constraint",
+      "problems_addressed": [
+        "data efficiency",
+        "OOD generalization",
+        "causal attention"
+      ],
+      "relation_to_lsip": "Causal attention is temporal dimension, not language-induced; must compare",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2110.14118_OREO": {
+      "id": "2110.14118_OREO",
+      "title": "OREO: Object-aware Regularization for Addressing Causal Confusion in Imitation Learning",
+      "authors": [
+        "Jongjin Park",
+        "Younggyo Seo",
+        "Chang Liu",
+        "Li Zhao",
+        "Tao Qin",
+        "Jinwoo Shin",
+        "Tie-Yan Liu"
+      ],
+      "year": 2021,
+      "venue": "NeurIPS 2021",
+      "venue_rank": "top-tier",
+      "arxiv_id": "2110.14118",
+      "triage": "SKIM_ONLY",
+      "method": "Object-aware regularization; random object dropout; addresses causal confusion",
+      "problems_addressed": [
+        "causal confusion",
+        "OOD generalization"
+      ],
+      "relation_to_lsip": "Object dropout cannot express edge-level semantic constraints; must compare",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2501.09747_FAST": {
+      "id": "2501.09747_FAST",
+      "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+      "authors": [],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2501.09747",
+      "triage": "SKIM_ONLY",
+      "method": "Efficient action tokenization for VLA",
+      "problems_addressed": [
+        "action tokenization efficiency",
+        "VLA efficiency"
+      ],
+      "relation_to_lsip": "VLA action efficiency; orthogonally related to LSIP structural intervention",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "RSS2025_ECoT": {
+      "id": "RSS2025_ECoT",
+      "title": "Robotic Control via Embodied Chain-of-Thought Reasoning",
+      "authors": [],
+      "year": 2025,
+      "venue": "RSS 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": null,
+      "triage": "SKIM_ONLY",
+      "method": "Embodied chain-of-thought reasoning for robotic control",
+      "problems_addressed": [
+        "reasoning",
+        "chain-of-thought",
+        "robot control"
+      ],
+      "relation_to_lsip": "Chain-of-thought reasoning; different from LSIP structural intervention",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2409.13607_RECON": {
+      "id": "2409.13607_RECON",
+      "title": "RECON: Reducing Causal Confusion with Human-Placed Markers",
+      "authors": [
+        "Robert Ramirez Sanchez",
+        "Heramb Nemlekar",
+        "Shahabedin Sagheb",
+        "Cara M. Nunez",
+        "Dylan P. Losey"
+      ],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2409.13607",
+      "triage": "SKIM_ONLY",
+      "method": "Human-placed lightweight beacons → beacon tracking → task-relevant state embedding; reduces demonstration requirements",
+      "problems_addressed": [
+        "causal confusion",
+        "demonstration efficiency",
+        "OOD generalization"
+      ],
+      "relation_to_lsip": "Same causal confusion problem; marker-based differs from LSIP language-as-structural-variable; cannot express edge-level semantic constraints",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2601.21998": {
+      "id": "2601.21998",
+      "title": "Causal World Modeling for Robot Control (LingBot-VA)",
+      "authors": [],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2601.21998",
+      "triage": "SKIM_ONLY",
+      "method": "Causal world modeling for robot control",
+      "problems_addressed": [
+        "world modeling",
+        "causal representation"
+      ],
+      "relation_to_lsip": "Causal world modeling; related to LanguageCausalGraph concept",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2509.23155": {
+      "id": "2509.23155",
+      "title": "LAGEA: Language Guided Embodied Agents for Robotic Manipulation",
+      "authors": [],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2509.23155",
+      "triage": "SKIM_ONLY",
+      "method": "Language guided embodied agents",
+      "problems_addressed": [
+        "language guidance",
+        "embodied agents"
+      ],
+      "relation_to_lsip": "Language-conditioned manipulation; different from LSIP structural variable approach",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2509.07957": {
+      "id": "2509.07957",
+      "title": "Graph-Fused Vision-Language-Action for Policy Reasoning in Multi-Arm Robotic Manipulation (GF-VLA)",
+      "authors": [],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2509.07957",
+      "triage": "SKIM_ONLY",
+      "method": "Graph-fused VLA for multi-arm manipulation",
+      "problems_addressed": [
+        "multi-arm manipulation",
+        "graph representation"
+      ],
+      "relation_to_lsip": "Graph representation; different from LanguageCausalGraph edge-level intervention",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2403.14488": {
+      "id": "2403.14488",
+      "title": "COBRA-PPM: A Causal Bayesian Reasoning Architecture Using Probabilistic Programming for Robot Manipulation Under Uncertainty",
+      "authors": [],
+      "year": 2024,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2403.14488",
+      "triage": "SKIM_ONLY",
+      "method": "Causal Bayesian reasoning with probabilistic programming",
+      "problems_addressed": [
+        "uncertainty",
+        "causal reasoning",
+        "robot manipulation"
+      ],
+      "relation_to_lsip": "Causal reasoning architecture; theoretical framework different from LSIP",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2303.01310": {
+      "id": "2303.01310",
+      "title": "Learning Language-Conditioned Deformable Object Manipulation with Graph Dynamics",
+      "authors": [
+        "Yuhong Deng",
+        "Kai Mo",
+        "Chongkun Xia",
+        "Xueqian Wang"
+      ],
+      "year": 2024,
+      "venue": "ICRA 2024",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2303.01310",
+      "triage": "SKIM_ONLY",
+      "method": "Language instruction for deformable object tasks; graph dynamics",
+      "problems_addressed": [
+        "deformable object manipulation",
+        "multi-task generalization"
+      ],
+      "relation_to_lsip": "Graph dynamics for objects; problem domain different (object dynamics vs attention topology)",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2603.29090_HCLSM": {
+      "id": "2603.29090_HCLSM",
+      "title": "HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling",
+      "authors": [
+        "Jaber Jaber",
+        "Osama Jaber"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.LG",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2603.29090",
+      "triage": "SKIM_ONLY",
+      "method": "Hierarchical causal latent state machines: slot attention + spatial broadcast decoding for object decomposition; GNN for causal structure learning via interaction patterns; hierarchical three-level temporal engine (SSM for physics + sparse transformer for events + compressed transformer for abstract goals).",
+      "problems_addressed": [
+        "object-centric world modeling",
+        "causal structure learning",
+        "temporal dynamics hierarchy"
+      ],
+      "relation_to_lsip": "Causal world modeling via GNN - related concept to LanguageCausalGraph but without language-as-structural-variable. World model component, not policy intervention approach. Different target (world modeling vs attention topology intervention).",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.02812_StructuredVLA": {
+      "id": "2604.02812_StructuredVLA",
+      "title": "Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision",
+      "authors": [
+        "Alessandro Adami",
+        "Tommaso Tubaldo",
+        "Marco Todescato",
+        "Ruggero Carli",
+        "Pietro Falco"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2604.02812",
+      "triage": "SKIM_ONLY",
+      "method": "VLM synthesizes Behavior Tree policies from visual observations + language instructions + system specs. Neuro-symbolic approach with synthetic supervision pipeline. Structured interpretable policies transfer to physical robots.",
+      "problems_addressed": [
+        "opaque end-to-end VLA policies",
+        "interpretable robot control",
+        "synthetic supervision scalability"
+      ],
+      "relation_to_lsip": "Uses language for task specification but as output format (Behavior Tree generation), not as internal structural variable controlling attention topology. Different paradigm: symbolic policy vs attention-level intervention. No edge-level semantic constraint.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.10677_LIDEA": {
+      "id": "2604.10677_LIDEA",
+      "title": "LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment",
+      "authors": [
+        "Yifu Xu",
+        "Bokai Lin",
+        "Xinyu Zhan",
+        "Hongjie Fang",
+        "Yong-Lu Li",
+        "Cewu Lu",
+        "Lixin Yang"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2604.10677",
+      "triage": "SKIM_ONLY",
+      "method": "Dual-stage transitive distillation pipeline: 2D implicit feature alignment in shared latent space + 3D embodiment-agnostic geometric alignment. Human video → robot policy with 80% demo replacement. OOD robustness via geometric decoupling.",
+      "problems_addressed": [
+        "embodiment gap in cross-domain imitation",
+        "data efficiency for robot learning",
+        "OOD generalization from human videos"
+      ],
+      "relation_to_lsip": "Addresses OOD generalization but via embodiment gap bridging (feature + geometry alignment), not via language-induced structural intervention. Not about causal confusion in IL. Different problem framing.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.05812": {
+      "id": "2605.05812",
+      "title": "Long-Horizon Q-Learning: Accurate Value Learning via n-Step Inequalities",
+      "authors": [
+        "Armaan A. Abraham",
+        "Lucy Xiaoyang Shi",
+        "Chelsea Finn"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.LG",
+      "arxiv_id": "2605.05812",
+      "triage": "SKIM_ONLY",
+      "method": "Long-horizon Q-learning with n-step inequalities. Addresses bootstrapping error propagation in TD updates.",
+      "problems_addressed": [
+        "value estimation",
+        "long-horizon RL",
+        "bootstrapping brittleness"
+      ],
+      "relation_to_lsip": "RL value learning work; not language-induced structural intervention.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.15483": {
+      "id": "2604.15483",
+      "title": "π_0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+      "authors": [
+        "Physical Intelligence et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2604.15483",
+      "triage": "SKIM_ONLY",
+      "method": "Physical Intelligence's steerable robotic foundation model. Language instructions + cross-embodiment generalization + multi-stage kitchen tasks.",
+      "problems_addressed": [
+        "generalist robot control",
+        "cross-embodiment",
+        "multi-stage tasks"
+      ],
+      "relation_to_lsip": "Uses language for instruction following, not as structural variable within policy. Steerability is via model weights, not runtime attention intervention.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2602.13193": {
+      "id": "2602.13193",
+      "title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
+      "authors": [
+        "William Chen",
+        "Sergey Levine et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2602.13193",
+      "triage": "SKIM_ONLY",
+      "method": "Hierarchical VLA: VLMs reason over high-level commands → separate low-level policies. Steerable grounding of VLM knowledge in robot behaviors.",
+      "problems_addressed": [
+        "VLM grounding",
+        "hierarchical control",
+        "embodied reasoning"
+      ],
+      "relation_to_lsip": "Hierarchical approach differs from LSIP's flat attention-level intervention. Steerable but via separate policy layers, not language-induced structural variable.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.01985": {
+      "id": "2604.01985",
+      "title": "World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry",
+      "authors": [
+        "Yuejiang Liu",
+        "Chelsea Finn et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2604.01985",
+      "triage": "SKIM_ONLY",
+      "method": "World model robustness via forward-inverse asymmetry. Reliable over broad range of suboptimal actions.",
+      "problems_addressed": [
+        "world model robustness",
+        "policy evaluation",
+        "out-of-distribution actions"
+      ],
+      "relation_to_lsip": "World model component, not policy structural intervention. Related to WAM but different focus.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2601.04052": {
+      "id": "2601.04052",
+      "title": "Stable Language Guidance for Vision-Language-Action Models",
+      "authors": [
+        "Zhihao Zhan et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2601.04052",
+      "triage": "SKIM_ONLY",
+      "method": "Addresses 'modality collapse' where visual priors overwhelm sparse linguistic signals. Improves VLA robustness to linguistic perturbations.",
+      "problems_addressed": [
+        "VLA brittleness",
+        "linguistic perturbations",
+        "modality collapse"
+      ],
+      "relation_to_lsip": "Addresses language being overwhelmed by visual priors — closely related to motivation for LSIP. However, does not use language as structural variable; rather improves language signal robustness.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.06481": {
+      "id": "2605.06481",
+      "title": "OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation",
+      "authors": [
+        "Yushan Liu et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2605.06481",
+      "triage": "SKIM_ONLY",
+      "method": "Object-addressable WAM: makes world representation addressable so action decoder can refer to specific objects under scene shifts.",
+      "problems_addressed": [
+        "instruction following",
+        "scene shift robustness",
+        "object reference"
+      ],
+      "relation_to_lsip": "Object-addressable representation is conceptually related to object-token attention but not language-induced structural intervention.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2603.03596": {
+      "id": "2603.03596",
+      "title": "MEM: Multi-Scale Embodied Memory for Vision Language Action Models",
+      "authors": [
+        "Marcel Torne et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "arxiv_id": "2603.03596",
+      "triage": "SKIM_ONLY",
+      "method": "Multi-scale memory: long-term semantic + short-term episodic for VLA. Multi-stage real-world tasks.",
+      "problems_addressed": [
+        "long-horizon memory",
+        "multi-stage tasks",
+        "semantic abstraction"
+      ],
+      "relation_to_lsip": "Memory mechanism for VLA, not structural intervention.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2511.08214_PGS": {
+      "id": "2511.08214_PGS",
+      "title": "Prioritizing Perception-Guided Self-Supervision: A New Paradigm for Causal Modeling in End-to-End Autonomous Driving",
+      "authors": [
+        "Yi Huang",
+        "Zhan Qu",
+        "Lihui Jiang",
+        "Bingbing Liu",
+        "Hongbo Zhang"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_rank": "top-tier",
+      "arxiv_id": "2511.08214",
+      "triage": "SKIM_ONLY",
+      "triage_notes": "Perception-guided self-supervision for causal confusion in AD. Uses perception outputs as supervisory signal, not language as structural variable. Related problem space but different approach from LSIP.",
+      "method": "PGS: uses perception outputs (lane centerlines, agent motion predictions) as primary supervisory signals to model causal relationships. Aligns decision-making module inputs/outputs with perception results via positive/negative self-supervision.",
+      "problems_addressed": [
+        "causal confusion",
+        "imitation learning noise",
+        "OOD generalization in AD"
+      ],
+      "relation_to_lsip": "Same problem (causal confusion in imitation learning) but uses perception guidance rather than language as structural control variable. Different mechanism.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2505.16394_Raw2Drive": {
+      "id": "2505.16394_Raw2Drive",
+      "title": "Raw2Drive: Reinforcement Learning with Aligned World Models for End-to-End Autonomous Driving in CARLA v2",
+      "authors": [
+        "Zhenjie Yang",
+        "Xiaosong Jia",
+        "Qifeng Li",
+        "Xue Yang",
+        "Maoqing Yao",
+        "Junchi Yan"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_rank": "top-tier",
+      "arxiv_id": "2505.16394",
+      "triage": "SKIM_ONLY",
+      "triage_notes": "RL with aligned world models mitigates imitation causal confusion. Different from LSIP - world model correction vs language structural intervention.",
+      "method": "Raw2Drive: RL with aligned world models for end-to-end AD. Addresses causal confusion via world model alignment.",
+      "problems_addressed": [
+        "causal confusion",
+        "imitation learning limitations",
+        "closed-loop degradation"
+      ],
+      "relation_to_lsip": "Same problem motivation but different solution path (world models vs language structural intervention).",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2508.11537_MultiPark": {
+      "id": "2508.11537_MultiPark",
+      "title": "MultiPark: Multimodal Parking Transformer with Next-Segment Prediction",
+      "authors": [
+        "Han Zheng",
+        "Zikang Zhou",
+        "Guli Zhang",
+        "Zhepei Wang",
+        "Kaixuan Wang",
+        "Peiliang Li",
+        "Shaojie Shen",
+        "Ming Yang",
+        "Tong Qin"
+      ],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2508.11537",
+      "triage": "REJECT",
+      "triage_notes": "Imitation learning for parking but not focused on causal confusion or language structural intervention.",
+      "node_type": "paper"
+    },
+    "2512.13636_MindDrive": {
+      "id": "2512.13636_MindDrive",
+      "title": "MindDrive: A Vision-Language-Action Model for Autonomous Driving via Online Reinforcement Learning",
+      "authors": [
+        "Haoyu Fu",
+        "Diankun Zhang",
+        "Zongchuang Zhao",
+        "Jianfeng Cui",
+        "Hongwei Xie",
+        "Bing Wang",
+        "Guang Chen",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO (v1 Dec 2025)",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2512.13636",
+      "triage": "SKIM_ONLY",
+      "triage_notes": "VLA for AD with online RL to address imitation causal confusion. Language used as instruction input, not as structural control variable for attention topology.",
+      "method": "MindDrive: VLA paradigm relying on imitation learning; introduces online RL to address causal confusion.",
+      "problems_addressed": [
+        "VLA imitation learning",
+        "causal confusion",
+        "closed-loop degradation"
+      ],
+      "relation_to_lsip": "Language as instruction input vs language as structural variable. Different abstraction level.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2307.15980_InitialStateInterventions": {
+      "id": "2307.15980_InitialStateInterventions",
+      "title": "Initial State Interventions for Deconfounded Imitation Learning",
+      "authors": [
+        "Samuel Pfrommer",
+        "Yatong Bai",
+        "Hyunin Lee",
+        "Somayeh Sojoudi"
+      ],
+      "year": 2023,
+      "venue": "CDC 2023",
+      "venue_rank": "control-conference",
+      "arxiv_id": "2307.15980",
+      "triage": "SKIM_ONLY",
+      "triage_notes": "Causal confusion addressed via initial state interventions. Theoretical framework, not language-driven. Useful reference for causal confusion taxonomy.",
+      "method": "Initial state interventions for deconfounded imitation learning.",
+      "problems_addressed": [
+        "causal confusion",
+        "confounding",
+        "distribution shift"
+      ],
+      "relation_to_lsip": "Theoretically related to LSIP causal intervention concept but no language component.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2310.20650_StateAwareIL_AD": {
+      "id": "2310.20650_StateAwareIL_AD",
+      "title": "Addressing Limitations of State-Aware Imitation Learning for Autonomous Driving",
+      "authors": [
+        "Luca Cultrera",
+        "Federico Becattini",
+        "Lorenzo Seidenari",
+        "Pietro Pala",
+        "Alberto Del Bimbo"
+      ],
+      "year": 2023,
+      "venue": "IEEE Trans. Intell. Vehicles",
+      "venue_rank": "journal",
+      "arxiv_id": "2310.20650",
+      "triage": "REJECT",
+      "triage_notes": "Conditional imitation learning for AD - not causal confusion focus, not language structural intervention.",
+      "node_type": "paper"
+    },
+    "2502.13144_RAD": {
+      "id": "2502.13144_RAD",
+      "title": "RAD: Training an End-to-End Driving Policy via Large-Scale 3DGS-based Reinforcement Learning",
+      "authors": [
+        "Hao Gao",
+        "Shaoyu Chen",
+        "Bo Jiang",
+        "Bencheng Liao",
+        "Yiang Shi",
+        "Xiaoyang Guo",
+        "Yuechuan Pu",
+        "Haoran Yin",
+        "Xiangyu Li",
+        "Xinbang Zhang",
+        "Ying Zhang",
+        "Wenyu Liu",
+        "Qian Zhang",
+        "Xinggang Wang"
+      ],
+      "year": 2025,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2502.13144",
+      "triage": "SKIM_ONLY",
+      "triage_notes": "RL-based end-to-end driving with 3DGS. Addresses imitation limitations but no language structural intervention.",
+      "method": "RAD: 3DGS-based RL for end-to-end driving policy.",
+      "problems_addressed": [
+        "imitation learning limitations",
+        "RL for AD"
+      ],
+      "relation_to_lsip": "Different approach - RL world model vs language structural intervention.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2504.06584_CAFE_AD": {
+      "id": "2504.06584_CAFE_AD",
+      "title": "CAFE-AD: Cross-Scenario Adaptive Feature Enhancement for Trajectory Planning in Autonomous Driving",
+      "authors": [
+        "Junrui Zhang",
+        "Chenjie Wang",
+        "Jie Peng",
+        "Haoyu Li",
+        "Jianmin Ji",
+        "Yu Zhang",
+        "Yanyong Zhang"
+      ],
+      "year": 2025,
+      "venue": "ICRA 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2504.06584",
+      "triage": "REJECT",
+      "triage_notes": "Feature enhancement for AD imitation learning - not causal confusion focus, not language structural.",
+      "node_type": "paper"
+    },
+    "2010.14876_CopycatAgents": {
+      "id": "2010.14876_CopycatAgents",
+      "title": "Fighting Copycat Agents in Behavioral Cloning from Observation Histories",
+      "authors": [
+        "Chuan Wen",
+        "Jierui Lin",
+        "Trevor Darrell",
+        "Dinesh Jayaraman",
+        "Yang Gao"
+      ],
+      "year": 2020,
+      "venue": "NeurIPS 2020",
+      "venue_rank": "top-tier",
+      "arxiv_id": "2010.14876",
+      "triage": "SKIM_ONLY",
+      "triage_notes": "Addresses copycat/overfitting problem in behavioral cloning from observations. Related to causal confusion but earlier work (2020). No language component.",
+      "method": "Fighting copycat agents via regularization and auxiliary tasks in behavioral cloning.",
+      "problems_addressed": [
+        "copycat problem",
+        "behavioral cloning overfitting",
+        "spurious correlations"
+      ],
+      "relation_to_lsip": "Related foundational work for causal confusion problem taxonomy. Historical reference.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.04967_UA_TOM": {
+      "id": "2604.04967_UA_TOM",
+      "title": "Belief Dynamics for Detecting Behavioral Shifts in Safe Collaborative Manipulation",
+      "authors": [
+        "Devashri Naik",
+        "Divake Kumar",
+        "Nastaran Darabi",
+        "Amit Ranjan Trivedi"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2604.04967",
+      "triage": "SKIM_ONLY",
+      "method": "UA-TOM: lightweight belief-tracking module augmenting frozen VLA backbone with selective state-space dynamics, causal attention, and prediction-error signals. Achieves 85.7% regime-switch detection rate at +-3 steps.",
+      "problems_addressed": [
+        "regime-switch detection",
+        "collaborative manipulation safety",
+        "behavioral shift detection"
+      ],
+      "relation_to_lsip": "Causal attention used as detection signal (temporal, not language-induced); LSIP LanguageCausalGraph could provide earlier structural prediction of behavior switches. Different problem domain (collaborative safety vs IL causal confusion).",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2603.13782_NavigationHeads": {
+      "id": "2603.13782_NavigationHeads",
+      "title": "Your Vision-Language-Action Model Already Has Attention Heads For Path Deviation Detection",
+      "authors": [
+        "Jaehwan Jeong",
+        "Evelyn Zhu",
+        "Jinying Lin",
+        "Emmanuel Jaimes",
+        "Tuan-Anh Vu",
+        "Jungseock Joo",
+        "Sangpil Kim",
+        "M. Khalid Jawed"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2603.13782",
+      "triage": "SKIM_ONLY",
+      "method": "Discovers Navigation Heads in frozen VLA that naturally capture spatiotemporal causality. Monitor 3 heads for 44.6% deviation detection at 11.7% false-positive rate. Triggers lightweight RL policy for shortest-path rollback.",
+      "problems_addressed": [
+        "VLA visual-reasoning hallucinations",
+        "path deviation detection",
+        "trajectory recovery"
+      ],
+      "relation_to_lsip": "Attention topology analysis shares methodology with LSIP (analyzing/understanding attention heads). Key difference: passive discovery (which heads are naturally causal) vs active construction (language drives causal graph and intervenes on topology). Language as instruction input, not structural variable.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2506.19850_UnifiedVLA": {
+      "id": "2506.19850_UnifiedVLA",
+      "title": "Unified Vision-Language-Action Model",
+      "authors": [
+        "Yuqi Wang",
+        "Xinghang Li",
+        "Wenxuan Wang",
+        "Junbo Zhang",
+        "Yingyan Li",
+        "Yuntao Chen",
+        "Xinlong Wang",
+        "Zhaoxiang Zhang"
+      ],
+      "year": 2025,
+      "venue": "arXiv:cs.CV (technical report)",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2506.19850",
+      "triage": "SKIM_ONLY",
+      "method": "Technical report on unified VLA framework (limited details available).",
+      "problems_addressed": [
+        "VLA unification",
+        "general vision-language-action modeling"
+      ],
+      "relation_to_lsip": "General VLA research, not structural intervention. Different abstraction level from LSIP.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.06222_TrustImagination": {
+      "id": "2605.06222_TrustImagination",
+      "title": "When to Trust Imagination: Adaptive Action Execution for World Action Models",
+      "authors": [
+        "Rui Wang",
+        "Yue Zhang",
+        "Jiehong Lin",
+        "Kuncheng Luo",
+        "Jianan Wang",
+        "Zhongrui Wang",
+        "Xiaojuan Qi"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.06222",
+      "triage": "SKIM_ONLY",
+      "method": "FFDC (Future Forward Dynamics Causal Attention): lightweight verifier for adaptive WAM action chunk sizes based on prediction-observation consistency.",
+      "problems_addressed": [
+        "WAM action execution",
+        "future-reality mismatch",
+        "adaptive action chunking"
+      ],
+      "relation_to_lsip": "Uses causal attention (FFDC) with language instructions for adaptive WAM execution. Not about structural policy intervention — more about execution-time verification.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.11135_AIM": {
+      "id": "2604.11135_AIM",
+      "title": "AIM: Intent-Aware Unified World Action Modeling with Spatial Value Maps",
+      "authors": [
+        "Liaoyuan Fan",
+        "Jiayu Chen",
+        "Kangkang Zhou",
+        "Shawn K. K. Zhou",
+        "Hao Wang",
+        "Wei Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2604.11135",
+      "triage": "SKIM_ONLY",
+      "method": "AIM: intent-causal attention routing through spatial value maps for world action modeling. Self-distillation RL stage after pretraining.",
+      "problems_addressed": [
+        "WAM action decoding",
+        "structural mismatch in video-to-action",
+        "long-horizon manipulation"
+      ],
+      "relation_to_lsip": "Uses intent-causal attention as structural routing mechanism — conceptually related to LSIP's LanguageCausalGraph edge-level intervention, but fixed causal graph (not language-induced). WAM paradigm, not IL.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.17601_SingleDemo": {
+      "id": "2605.17601_SingleDemo",
+      "title": "From a Single Demonstration to a General Policy for Contact-Rich Manipulation",
+      "authors": [
+        "Xing Li",
+        "Oliver Brock"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.17601",
+      "triage": "SKIM_ONLY",
+      "method": "LfD framework using environmental constraints as inductive bias for one-shot generalization in contact-rich manipulation.",
+      "problems_addressed": [
+        "one-shot LfD generalization",
+        "contact-rich manipulation",
+        "behavioral cloning data efficiency"
+      ],
+      "relation_to_lsip": "Addresses IL generalization but through environmental constraints (not language). No causal confusion analysis or structural policy intervention. Related only in shared IL generalization challenge.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2512.08931_Astra": {
+      "id": "2512.08931_Astra",
+      "title": "Astra: General Interactive World Model with Autoregressive Denoising",
+      "authors": [
+        "Yixuan Zhu",
+        "Jiaqi Feng",
+        "Yuanhan Zhang",
+        "Zheng Wang",
+        "Wenzhao Zheng",
+        "Yuncong Yang",
+        "Jiwen Lu"
+      ],
+      "year": 2025,
+      "venue": "ICLR 2026",
+      "venue_rank": "top-ml",
+      "arxiv_id": "2512.08931",
+      "triage": "SKIM_ONLY",
+      "method": "Astra: autoregressive denoising architecture with temporal causal attention for interactive world modeling. Action-aware adapter + mixture of action experts.",
+      "problems_addressed": [
+        "interactive world modeling",
+        "long-horizon video prediction",
+        "heterogeneous action control"
+      ],
+      "relation_to_lsip": "Uses temporal causal attention for world model. Not directly related to LSIP — general world model, not IL or causal confusion.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2508.06742_CSD": {
+      "id": "2508.06742_CSD",
+      "title": "Learning Causal Structure Distributions for Robust Planning",
+      "authors": [
+        "Alejandro Murillo-Gonzalez",
+        "Junhong Xu",
+        "Lantao Liu"
+      ],
+      "year": 2025,
+      "venue": "RA-L 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2508.06742",
+      "triage": "SKIM_ONLY",
+      "method": "CSD: estimates causal structure distribution → samples causal graphs → informs latent-space representations in encoder-multidecoder model for robust dynamics prediction and planning.",
+      "problems_addressed": [
+        "causal graph uncertainty",
+        "dynamics robustness",
+        "sample efficiency"
+      ],
+      "relation_to_lsip": "Causal graph distribution sampling shares conceptual overlap with LanguageCausalGraph. Key difference: no language component, used for dynamics/planning not policy attention intervention. Distribution over graphs could inform uncertainty-aware LCGraph design.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2506.23068_MetaCW": {
+      "id": "2506.23068_MetaCW",
+      "title": "Curious Causality-Seeking Agents Learn Meta Causal World",
+      "authors": [
+        "Zhiyu Zhao",
+        "Haoxuan Li",
+        "Haifeng Zhang",
+        "Jun Wang",
+        "Francesco Faccio",
+        "Jürgen Schmidhuber",
+        "Mengyue Yang"
+      ],
+      "year": 2025,
+      "venue": "arXiv:cs.LG",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2506.23068",
+      "triage": "SKIM_ONLY",
+      "method": "Meta-Causal Graph: single graph composed of multiple causal subgraphs triggered by meta states. Curiosity-driven intervention policy discovers causal relationships and refines the graph.",
+      "problems_addressed": [
+        "causal structure discovery",
+        "world model adaptability",
+        "context-dependent causal mechanisms"
+      ],
+      "relation_to_lsip": "Closest concept to LanguageCausalGraph: meta states trigger different causal subgraphs, analogous to language instructions activating different causal structures. Key gap: no language component, used for world modeling not policy intervention. Language could serve as meta state trigger. Worth deeper tracking.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2410.11792_OKAMI": {
+      "id": "2410.11792_OKAMI",
+      "title": "OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation",
+      "authors": [
+        "Jinhan Li",
+        "Yifeng Zhu",
+        "Yuqi Xie",
+        "Zhenyu Jiang",
+        "Mingyo Seo",
+        "Georgios Pavlakos",
+        "Yuke Zhu"
+      ],
+      "year": 2024,
+      "venue": "CoRL 2024 (Oral)",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2410.11792",
+      "triage": "SKIM_ONLY",
+      "method": "OKAMI: object-aware retargeting from single RGB-D video. Open-world vision models identify task-relevant objects. Body+hand motion retargeting separately.",
+      "problems_addressed": [
+        "video imitation",
+        "object-aware retargeting",
+        "data efficiency"
+      ],
+      "relation_to_lsip": "Object-aware approach related to LSIP's object-token attention but at vision-level, not policy attention topology. Yuke Zhu group work - tracks group's language+imitation research direction.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2603.22574_GIFT": {
+      "id": "2603.22574_GIFT",
+      "title": "GIFT: Generalizing Intent for Flexible Test-Time Rewards",
+      "authors": [
+        "Fin Amin",
+        "Nathaniel Dennler",
+        "Andreea Bobu"
+      ],
+      "year": 2026,
+      "venue": "ICRA 2026",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2603.22574",
+      "triage": "SKIM_ONLY",
+      "method": "GIFT: LM infers high-level intent from demonstrations by contrasting preferred/non-preferred behaviors. Intent-conditioned similarity maps test states to training states for reward generalization.",
+      "problems_addressed": [
+        "reward spurious correlation",
+        "reward generalization",
+        "intent inference"
+      ],
+      "relation_to_lsip": "Uses language to handle spurious correlation but in reward learning, not policy structural intervention. Intent-conditioned similarity parallels LSIP's language-as-structural-variable but at reward level.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.16886_COIN": {
+      "id": "2604.16886_COIN",
+      "title": "COIN: Chain Of Interaction Benchmark",
+      "authors": [
+        "Xianhao Wang",
+        "Xiaojian Ma",
+        "Haozhe Hu",
+        "Rongpeng Su",
+        "Yutian Cheng",
+        "Zhou Ziheng",
+        "Hangxin Liu",
+        "Lei Liu",
+        "Bin Li",
+        "Qing Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2604.16886",
+      "triage": "SKIM_ONLY",
+      "method": "COIN-50 benchmark: 50 interactive causally-dependent tasks. Evaluates CodeAsPolicy, VLA, H-VLA. Mobile AR teleoperation system for data collection.",
+      "problems_addressed": [
+        "interactive causal reasoning evaluation",
+        "VLA limitations",
+        "embodied reasoning gap"
+      ],
+      "relation_to_lsip": "Potential evaluation benchmark for LSIP. Key finding: visual-motor execution gap in causal reasoning tasks directly motivates LSIP's structural intervention approach. Not a method paper.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2603.04910_VPWEM": {
+      "id": "2603.04910_VPWEM",
+      "title": "VPWEM: Non-Markovian Visuomotor Policy with Working and Episodic Memory",
+      "authors": [
+        "Yuheng Lei",
+        "Zhixuan Liang",
+        "Hongyuan Zhang",
+        "Ping Luo"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2603.04910",
+      "triage": "SKIM_ONLY",
+      "method": "VPWEM: Transformer contextual memory compressor converts out-of-window observations into fixed episodic memory tokens. Self-attention over past summary + cross-attention over historical observation cache.",
+      "problems_addressed": [
+        "non-Markovian tasks",
+        "spurious correlation overfitting",
+        "long-horizon memory"
+      ],
+      "relation_to_lsip": "Addresses spurious correlation in imitation learning (same problem domain) but via memory compression architecture, not language structural intervention. >20% improvement over DP/VLA on MIKASA.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2603.04845_DRAIL": {
+      "id": "2603.04845_DRAIL",
+      "title": "DRAIL: Dual-Region Augmentation for Imitation Learning in Agricultural Manipulation",
+      "authors": [
+        "Shun Hattori et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2603.04845",
+      "triage": "SKIM_ONLY",
+      "method": "DRAIL: task-relevant vs irrelevant region separation. Domain-knowledge-driven augmentation for relevant region, aggressive randomization for irrelevant region.",
+      "problems_addressed": [
+        "spurious background correlation",
+        "visual domain gap",
+        "IL generalization"
+      ],
+      "relation_to_lsip": "Spurious correlation via data augmentation. Different mechanism from LSIP. Domain-specific (agriculture).",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.00321_EmbodiedInterpretability": {
+      "id": "2605.00321_EmbodiedInterpretability",
+      "node_type": "paper",
+      "title": "Embodied Interpretability: Linking Causal Understanding to Generalization in Vision-Language-Action Models",
+      "authors": [
+        "Hanxin Zhang",
+        "Mingshuo Xu",
+        "Abdulqader Dhafer",
+        "Shigang Yue",
+        "Hongbiao Dong"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "arxiv_id": "2605.00321",
+      "abstract": "VLA policies often fail under distribution shift. Proposes Interventional Significance Score (ISS), an interventional masking procedure for estimating causal influence of visual features on action decisions.",
+      "triage": "DEEP_READ",
+      "discovery_date": "2026-05-24",
+      "method": "ISS (Interventional Significance Score)",
+      "addresses": [
+        "spurious correlation",
+        "causal confusion in VLA",
+        "distribution shift"
+      ]
+    },
+    "2602.15010_BPP": {
+      "id": "2602.15010_BPP",
+      "node_type": "paper",
+      "title": "BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames",
+      "authors": [
+        "Max Sobol Mark",
+        "Jacky Liang",
+        "Maria Attarian",
+        "Chuyuan Fu",
+        "Debidatta Dwibedi"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "arxiv_id": "2602.15010",
+      "abstract": "Addresses spurious correlations in long-context robot IL. Proposes bottlenecked attention mechanism to focus on key history frames rather than naively conditioning on all past observations.",
+      "triage": "DEEP_READ",
+      "discovery_date": "2026-05-24",
+      "method": "BPP (Bottlenecked Policy)",
+      "addresses": [
+        "spurious correlation",
+        "long-context overfitting",
+        "attention bottleneck"
+      ]
+    },
+    "2505.13888_InSpire": {
+      "id": "2505.13888_InSpire",
+      "node_type": "paper",
+      "title": "InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning",
+      "authors": [
+        "Ji Zhang",
+        "Shihan Wu",
+        "Xu Luo",
+        "Hao Wu",
+        "Lianli Gao"
+      ],
+      "year": 2025,
+      "venue": "arXiv",
+      "arxiv_id": "2505.13888",
+      "abstract": "Existing VLAs spuriously correlate task-irrelevant visual features with actions. InSpire addresses this with intrinsic spatial reasoning for better generalization.",
+      "triage": "DEEP_READ",
+      "discovery_date": "2026-05-24",
+      "method": "InSpire (Intrinsic Spatial Reasoning)",
+      "addresses": [
+        "spurious correlation",
+        "VLA generalization",
+        "visual shortcut learning"
+      ]
+    },
+    "2603.10126_AR_VLA": {
+      "type": "paper",
+      "properties": {
+        "title": "True Autoregressive Action Expert for Vision-Language-Action Models",
+        "authors": "Yutong Hu, Jan-Niklas Zaech, Nikola Nikolov, Yidi Yao, Sourish Dey, Sachin Chitta, Alexander Shrivastava",
+        "year": 2026,
+        "venue": "RSS 2026",
+        "arxiv_id": "2603.10126",
+        "triage": "SKIM_ONLY",
+        "abstract_summary": "Proposes standalone AR Action Expert that generates actions as continuous causal sequence conditioned on refreshable vision-language prefixes. Addresses frequency mismatch between fast control and slow reasoning via re-anchoring mechanism.",
+        "relevance": "Causal sequence generation in VLA, structured action prediction, but focus is autoregressive prediction rather than language-induced structural intervention.",
+        "added_date": "2026-05-25"
+      }
+    },
+    "2605.22812_GesVLA": {
+      "type": "paper",
+      "properties": {
+        "title": "Gesture-Aware Vision-Language-Action Model Embedded Representations",
+        "authors": "Wenxuan Guo, et al.",
+        "year": 2026,
+        "venue": "arXiv",
+        "arxiv_id": "2605.22812",
+        "triage": "SKIM_ONLY",
+        "abstract_summary": "Introduces gesture as parallel instruction modality for spatial disambiguation in VLA. Dual-VLM architecture, gesture features in latent space for reasoning and action generation.",
+        "relevance": "Related to multi-modal instruction for robot manipulation, but feature focus is gesture grounding rather than language-induced structural intervention.",
+        "added_date": "2026-05-25"
+      }
+    },
+    "2603.04861_ReCouPLe": {
+      "id": "2603.04861_ReCouPLe",
+      "title": "Causally Robust Reward Learning from Reason-Augmented Preference Feedback",
+      "authors": [
+        "Minjune Hwang",
+        "Yigit Korkmaz",
+        "Daniel Seita",
+        "Erdem Bıyık"
+      ],
+      "year": 2026,
+      "venue": "ICLR 2026",
+      "venue_rank": "top-ml",
+      "arxiv_id": "2603.04861",
+      "triage": "DEEP_READ",
+      "method": "ReCouPLe: treats natural language rationales as guiding projection axes in embedding space to disentangle causal from spurious reward features",
+      "problems_addressed": [
+        "causal confusion",
+        "spurious correlation",
+        "reward overfitting"
+      ],
+      "relation_to_lsip": "Language rationale as causal decomposition axis — conceptually bridges to LSIP language-as-structural-variable. Closest semantic match found to date.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2510.10125_CtrlWorld": {
+      "id": "2510.10125_CtrlWorld",
+      "title": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation",
+      "authors": [
+        "Yanjiang Guo",
+        "Lucy Xiaoyang Shi",
+        "Jianyu Chen",
+        "Chelsea Finn"
+      ],
+      "year": 2025,
+      "venue": "ICLR 2026 Workshop",
+      "venue_rank": "workshop",
+      "arxiv_id": "2510.10125",
+      "triage": "SKIM_ONLY",
+      "method": "Ctrl-World: controllable multi-view video-diffusion world model with pose-conditioned memory retrieval and frame-level action conditioning",
+      "problems_addressed": [
+        "policy evaluation",
+        "data efficiency",
+        "long-horizon consistency"
+      ],
+      "relation_to_lsip": "World model component — could serve as simulation engine for LSIP LanguageCausalGraph validation. Different paradigm (world model vs policy structural intervention).",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.17077_DeMiAn": {
+      "id": "2605.17077_DeMiAn",
+      "title": "How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning",
+      "authors": [],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.17077",
+      "triage": "SKIM_ONLY",
+      "method": "DeMiAn: VLM-generated dense language annotations along 4 aspects (physical motion, scene composition, arm pose, reasoning) for robot demonstration augmentation",
+      "problems_addressed": [
+        "data efficiency",
+        "annotation sparsity",
+        "OOD generalization"
+      ],
+      "relation_to_lsip": "Dense language annotations as training signal — related to LSIP concept but at data augmentation level, not runtime structural intervention in policy",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2604.17880_STpi": {
+      "id": "2604.17880_STpi",
+      "title": "ST-π: Structured SpatioTemporal VLA for Robotic Manipulation",
+      "authors": [],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2604.17880",
+      "triage": "SKIM_ONLY",
+      "method": "ST-pi: blockwise causal attention structure across action prompts; LLM generates chunk-level action steps with semantic/spatial/temporal intent",
+      "problems_addressed": [
+        "long-horizon manipulation",
+        "OOD generalization",
+        "temporal causal dependencies"
+      ],
+      "relation_to_lsip": "Blockwise causal attention structure is closest temporal/mechanism-level match — but at action-sequence level, not object-token attention topology. Key baseline for step-level mechanism comparison.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.30350_DynaFLIP": {
+      "id": "2605.30350_DynaFLIP",
+      "title": "Rethinking Robotics Perception via Tri-Modal-Dynamics Guided Representation",
+      "authors": [
+        "Jusuk Lee et al."
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.30350",
+      "triage": "DEEP_READ",
+      "method": "DynaFLIP: image-language-3D flow triplet pre-training with simplex volume minimization; trains visual encoder to encode action-effect dynamics; dynamics-aware representations as reusable backbones for any downstream policy.",
+      "problems_addressed": [
+        "VLA visual encoder lack motion understanding",
+        "OOD generalization in robot manipulation",
+        "action-irrelevant visual shortcuts"
+      ],
+      "relation_to_lsip": "DynaFLIP shows that structured supervisory signals (here: flow-based dynamics) can push action-relevant structure INTO the visual encoder. LSIP proposes language as an alternative structured signal. The competition point: which signal is more interpretable and controllable? Both converge on 'structured perception' as the key to generalization.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2605.29407_PhaseLearned": {
+      "id": "2605.29407_PhaseLearned",
+      "title": "Phase-Conditioned Imitation Learning with Autonomous Failure Recovery for Robust Deformable Object Manipulation",
+      "authors": [
+        "Kai Tang et al."
+      ],
+      "year": 2026,
+      "venue": "IEEE/ASME Transactions on Mechatronics (accepted)",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "2605.29407",
+      "triage": "DEEP_READ",
+      "method": "FiLM-conditioned ACT encoder + multi-modal phase predictor (vision+force+pose) + closed-loop hierarchical architecture. Uses task phase as structural control variable to modulate feature extraction and produce phase-specific behaviors.",
+      "problems_addressed": [
+        "state aliasing in imitation learning",
+        "failure recovery in deformable object manipulation",
+        "phase ambiguity in multi-step tasks"
+      ],
+      "relation_to_lsip": "Closest existing work to LSIP's architecture: uses FiLM-based feature modulation (equivalent to structural intervention) conditioned on task phase (analogous to LSIP's step-level language). Key difference: Phase-Learned uses implicit learned phase variables; LSIP proposes language as explicit, human-interpretable structural variable. This validates the core LSIP hypothesis that step-level conditioning improves manipulation robustness.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2605.30484_ELAN4D": {
+      "id": "2605.30484_ELAN4D",
+      "title": "ELAN4D: Embodiment-Centric 4D Supervision for Vision-Language-Action Models via Plug-and-Play Adaptation",
+      "authors": [
+        "Zeyuan He",
+        "Bowen Yang",
+        "Zhirui Fang",
+        "Keru Zhou",
+        "Lei Jiang",
+        "Jingjing Qian",
+        "Fan Mo",
+        "Junchi Yan"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.30484",
+      "triage": "DEEP_READ",
+      "method": "ELAN4D adds plug-and-play embodiment-centric 4D supervision to VLA policies using future robot keypoint tracks derived from forward kinematics; a lightweight track decoder injects predictive spatio-temporal supervision into the action expert and is removed at inference.",
+      "problems_addressed": [
+        "VLA reactive action regression",
+        "OOD perturbation generalization",
+        "lack of future dynamics modeling"
+      ],
+      "relation_to_lsip": "High-value structural competitor: like LSIP, it adds a removable auxiliary structural signal to constrain internal policy representations. It uses embodiment/future-keypoint tracks rather than step-level language and causal graph masks.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2605.30695_PrimitiveSubspaces": {
+      "id": "2605.30695_PrimitiveSubspaces",
+      "title": "Primitive Subspaces Mediate Few-Shot Transfer in VLAs",
+      "authors": [
+        "Anya Singh",
+        "Cabrel Happi",
+        "Jai Relan",
+        "Varun Nair",
+        "Vidyut Baradwaj"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.30695",
+      "triage": "DEEP_READ",
+      "method": "Primitive-aware VLA training with primitive-segmented episodes and primitive-specific language prompts; ablates primitive-decodable hidden-state subspace and shows a 32pp degradation, indicating causally necessary primitive representations for few-shot transfer.",
+      "problems_addressed": [
+        "few-shot VLA transfer",
+        "sub-skill compositionality",
+        "causal role of primitive representations"
+      ],
+      "relation_to_lsip": "Directly relevant to LSIP: step/primitive-level language prompts induce a hidden-state subspace that is causally necessary for transfer. This is close evidence for LSIP language-as-structural-variable framing, though it does not build explicit LanguageCausalGraph or edge-level attention masks.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2605.31286_DeMaVLA": {
+      "id": "2605.31286_DeMaVLA",
+      "title": "DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation",
+      "authors": [
+        "Taiyi Su",
+        "Jian Zhu",
+        "Tianjian Wang",
+        "Youzhang He",
+        "Zitai Huang",
+        "Jianjun Zhang",
+        "Chong Ma",
+        "Hanyang Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.31286",
+      "triage": "SKIM_ONLY",
+      "method": "VLA foundation model for deformable-object manipulation; VLM backbone plus action expert with flow matching, 5000 hours real-world dual-arm demonstrations and DAgger-style corrective trajectories.",
+      "problems_addressed": [
+        "generalizable deformable manipulation",
+        "task interference in mixed VLA training",
+        "real-world data scaling"
+      ],
+      "relation_to_lsip": "Relevant as a deformable-manipulation VLA baseline and data-scaling competitor, but not a causal/structural language intervention method.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.30834_HideSeek": {
+      "id": "2605.30834_HideSeek",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "authors": [
+        "Seongheon Park",
+        "Wendi Li",
+        "Changdae Oh",
+        "Samuel Yeh",
+        "Zsolt Kira",
+        "Michael Hagenow",
+        "Sharon Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.30834",
+      "triage": "SKIM_ONLY",
+      "method": "Coarsely supervised VLA failure detection via inter-trajectory and intra-trajectory contrastive objectives to localize failure-indicative actions from trajectory-level labels.",
+      "problems_addressed": [
+        "VLA runtime failure detection",
+        "localized failure signals",
+        "execution reliability"
+      ],
+      "relation_to_lsip": "Useful diagnostic complement: can evaluate whether LSIP edge-level/step-level interventions reduce localized failure signals, but method is monitoring not intervention.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2605.31110_AICONRegularities": {
+      "id": "2605.31110_AICONRegularities",
+      "title": "Building Generalization Into Behavior Generation Via Adaptive Compositions of Regularities",
+      "authors": [
+        "Aravind Battaje",
+        "Malte Bernhard",
+        "Vito Mengers",
+        "Oliver Brock"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2605.31110",
+      "triage": "SKIM_ONLY",
+      "method": "AICON represents regularities as interacting processes in a differentiable network; sensory feedback composes regularities and gradient descent generates behavior.",
+      "problems_addressed": [
+        "robot generalization",
+        "adaptive structural composition",
+        "behavior generation"
+      ],
+      "relation_to_lsip": "Conceptually relevant to LSIP graph composition: generalization via adaptive composition of regularities, but no language-conditioned policy or attention topology intervention.",
+      "must_compare": false,
+      "node_type": "paper"
+    },
+    "2606.00229_ContinuousReasoningVLA": {
+      "id": "2606.00229_ContinuousReasoningVLA",
+      "title": "Continuous Reasoning for Vision-Language-Action",
+      "authors": [
+        "Yueh-Hua Wu",
+        "Tatsuya Matsushima",
+        "Kei Ota"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.00229",
+      "triage": "DEEP_READ",
+      "method": "Predicts structured continuous thoughts as a shared Gaussian latent reasoning interface; EMA teacher self-verification checks that another model instance can consume the reasoning to improve action prediction.",
+      "problems_addressed": [
+        "continuous_reasoning_control_granularity"
+      ],
+      "relation_to_lsip": "Direct conceptual competitor/support: reframes language-like reasoning inside VLA as a shareable, verifiable internal medium, close to LSIP's “language as structural control variable,” but latent-continuous rather than explicit LanguageCausalGraph/edge mask.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.01072_SceneGraphIL": {
+      "id": "2606.01072_SceneGraphIL",
+      "title": "Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs",
+      "authors": [
+        "Jianing Qian",
+        "Qinhe Peng",
+        "Emmanuel Panov",
+        "Leonor Fermoselle",
+        "Dinesh Jayaraman",
+        "Bernadette Bucher",
+        "Tarik Kelestemur"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.01072",
+      "triage": "DEEP_READ",
+      "method": "Maintains a dynamic scene graph capturing object-centric relationships and temporal evolution as explicit structured memory for imitation learning.",
+      "problems_addressed": [
+        "partial_observability_long_horizon_il"
+      ],
+      "relation_to_lsip": "Direct structural-memory competitor: explicit graph improves IL generalization, but graph is perception/memory-driven rather than language-induced policy-internal intervention.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.00145_CaB": {
+      "id": "2606.00145_CaB",
+      "title": "Completion at the Boundary (CaB): Deployable Switching with Completion-Aware Control under Limited Calibration",
+      "authors": [
+        "Yusuke Sano",
+        "Takeshi Itoga"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.00145",
+      "triage": "DEEP_READ",
+      "method": "Predicts Boundary-Phase Tokens (Before/Hit/After), converts them into auditable switching decisions, and conditions action generation for boundary-stable handoffs.",
+      "problems_addressed": [
+        "instruction_completion_boundary"
+      ],
+      "relation_to_lsip": "Strong step-level mechanism competitor: treats completion/switching as an intervention over instruction context; complements LSIP’s step-level language graph by focusing on when/how phase transitions happen.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.02486_AHEAD": {
+      "id": "2606.02486_AHEAD",
+      "title": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation",
+      "authors": [
+        "Shahram Najam Syed",
+        "Arthur Jakobsson",
+        "Haoran Hao",
+        "Jeffrey Ichnowski"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.02486",
+      "triage": "DEEP_READ",
+      "method": "Frozen-VLA wrapper forecasting future patch tokens in latent space with per-token velocity/acceleration; uses language-and-motion saliency mask before frozen action decoding.",
+      "problems_addressed": [
+        "dynamic_scene_latency_vla"
+      ],
+      "relation_to_lsip": "Direct mask/topology competitor: uses language-and-motion saliency over patch tokens for future-token intervention; LSIP should compare graph edge masks vs saliency mask over future visual tokens.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.00515_PaCoVLA": {
+      "id": "2606.00515_PaCoVLA",
+      "title": "PaCo-VLA: Passivity-Shielded Compliance Prior for Contact-Rich Vision-Language-Action Manipulation",
+      "authors": [
+        "Haofan Cao",
+        "Zhaoyang Li",
+        "Zhichao You",
+        "Liang Guo",
+        "Tianrui Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.00515",
+      "triage": "DEEP_READ",
+      "method": "Recasts VLA outputs as task-level compliance proposals (semantic bindings, task stages, admittance schedules), guarded by a high-frequency passivity shield and evaluated via causal isolation.",
+      "problems_addressed": [
+        "contact_semantic_control_gap"
+      ],
+      "relation_to_lsip": "Contact-rich structural-control competitor: not language graph, but very relevant for LSIP’s “language variable should not directly command motors; it should constrain lower-level mechanisms” story.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.01955_WALLWM": {
+      "id": "2606.01955_WALLWM",
+      "title": "WALL-WM: Carving World Action Modeling at the Event Joints",
+      "authors": [
+        "Shalfun Li",
+        "Victor Yao",
+        "Charles Yang",
+        "Truth Qu",
+        "Regis Cheng"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.01955",
+      "triage": "DEEP_READ",
+      "method": "Event-grounded VLA/WAM pretraining using semantically coherent action events as atomic units instead of fixed-length chunks; supports event mode and chunk mode inference.",
+      "problems_addressed": [
+        "event_granularity_mismatch"
+      ],
+      "relation_to_lsip": "Strong event/step-level competitor: argues semantic events are the right atomic unit; LSIP can position LanguageCausalGraph as executable event/step structure rather than only event-caption pretraining.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.02027_WorldTaskFactorization": {
+      "id": "2606.02027_WorldTaskFactorization",
+      "title": "World-Task Factorization for Robot Learning",
+      "authors": [
+        "Eduardo Sebastián",
+        "Adrian Pfisterer",
+        "Vito Mengers",
+        "Oliver Brock",
+        "Amanda Prorok"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.02027",
+      "triage": "DEEP_READ",
+      "method": "Structurally factorizes policies into world factors and task factors; instantiates factorization with AICON, a differentiable graph of recursive estimators and interconnections.",
+      "problems_addressed": [
+        "world_task_entanglement"
+      ],
+      "relation_to_lsip": "High-level structural-factorization competitor/support: gives theoretical framing for why structural factorization matters; LSIP’s language graph can be framed as task-factor intervention over object-token world factors.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "vla_structural_intervention": {
+      "id": "vla_structural_intervention",
+      "name": "LSIP Language-Induced Structural Intervention Policy",
+      "description": "Step-level language as structural control variable, generating executable LanguageCausalGraph, edge-level communication mask on object-token attention topology, step-level mechanism switching.",
+      "node_type": "project_anchor"
+    },
+    "2606.03127_TTTVLA": {
+      "id": "2606.03127_TTTVLA",
+      "title": "TTT-VLA: Test-Time Latent Prompt Optimization for Vision-Language-Action Models",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.03127",
+      "triage": "DEEP_READ",
+      "method": "TTT-VLA: test-time training for VLA via optimizing a latent prompt, making the steering interface itself learnable. Replaces external guidance with a learnable latent prompt that can be optimized at deployment to handle distribution shifts.",
+      "problems_addressed": [
+        "VLA distribution shift at deployment",
+        "prompt-based steering limited by external guidance",
+        "test-time adaptation for VLA"
+      ],
+      "relation_to_lsip": "Direct TTT-VLA-steering competitor: it makes prompt/learned-latent the test-time steering interface. LSIP must clarify that LanguageCausalGraph is a structural policy-internal intervention object, not an optimizable prompt for test-time alignment. Risk: TTT-VLA could be reframed by reviewers as \"structural latent-prompt intervention\" — LSIP must keep the line that it is a policy-internal graph + edge-level mask, not a steerable latent prompt.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.03598_PHASER": {
+      "id": "2606.03598_PHASER",
+      "title": "PHASER: Phase-Aware and Semantic Experience Replay for Vision-Language-Action Models",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.03598",
+      "triage": "DEEP_READ",
+      "method": "PHASER: phase-aware + semantic experience replay for VLA continual learning. Aligns replay sampling with the temporal characteristics of manipulation trajectories (phase) and semantic content to mitigate catastrophic forgetting of previously learned skills.",
+      "problems_addressed": [
+        "VLA catastrophic forgetting during continual learning",
+        "naive uniform sampling in experience replay",
+        "temporal/semantic structure of manipulation trajectories"
+      ],
+      "relation_to_lsip": "Phase-structure competitor. PHASER shows that phase + semantic structure helps VLA retain old skills; LSIP needs to argue that language-induced structural intervention (not just replay timing) is what enables auditable step-level mechanism switching. Useful as a comparison for the \"step-level phase / mechanism\" argument.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.03847_DenoisingAdaptiveChunking": {
+      "id": "2606.03847_DenoisingAdaptiveChunking",
+      "title": "Denoising Tells When to Replan: Denoising-Variance Adaptive Chunking for Flow-Based Robot Policies",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.03847",
+      "triage": "DEEP_READ",
+      "method": "Denoising-Variance Adaptive Chunking: shows the denoising process of flow-based policies contains an intrinsic signal (denoising variance) that tells when to replan. Adaptive execution horizon from intrinsic denoising uncertainty.",
+      "problems_addressed": [
+        "fixed execution horizon in flow-based action chunking",
+        "free-space vs interaction phase mismatch in replanning",
+        "intrinsic signal for adaptive horizon"
+      ],
+      "relation_to_lsip": "Phase/replan competitor. It uses intrinsic denoising variance as the switch signal; LSIP uses language-induced step events. Useful as a baseline for \"intrinsic-vs-language-induced switching signal\" comparison. Pairs naturally with PACE (2606.00537) — same author family likely, but the signal source is fundamentally different.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "2606.01865_SetSupervisedDP": {
+      "id": "2606.01865_SetSupervisedDP",
+      "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2026,
+      "venue": "arXiv:cs.RO",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.01865",
+      "triage": "DEEP_READ",
+      "method": "Set-Supervised Diffusion Policy: reformulates corrective-action supervision as a set-level signal over candidate action chunks rather than point-wise BC loss. Uses the natural \"undesired action set vs corrective action\" structure in human-intervention demonstrations.",
+      "problems_addressed": [
+        "distributional shift in diffusion policies",
+        "human-in-the-loop corrective actions wasted by standard BC loss",
+        "set/relational supervision over action chunks"
+      ],
+      "relation_to_lsip": "Supervision-shape competitor. It shows corrective action sets (intervention data) encode structural relational info beyond point-wise supervision. LSIP must position LanguageCausalGraph as policy-internal structural induction, not just a set-level supervision reweighting of corrective actions.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "YvsUD8C9QS_MechInterpVLA": {
+      "id": "YvsUD8C9QS_MechInterpVLA",
+      "title": "Mechanistic Interpretability for Steering Vision-Language-Action Models",
+      "authors": [
+        "Bear Häon"
+      ],
+      "year": 2025,
+      "venue": "CoRL 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "",
+      "openreview_id": "YvsUD8C9QS",
+      "triage": "DEEP_READ",
+      "method": "Mechanistic interpretability methods adapted to VLA models to produce interpretable internal mechanisms, and to use those mechanisms to steer VLA behavior in an auditable way. Argues that classical robotics has explicit kinematics/dynamics/control models; VLA does not, and mechanistic interpretability can fill that gap.",
+      "problems_addressed": [
+        "VLA black-box behavior",
+        "lack of mechanistic insight into VLA internals",
+        "steerable VLA in absence of classical models"
+      ],
+      "relation_to_lsip": "Closest conceptual competitor so far. It also steers VLA via internal structure (mechanistic). LSIP must argue that LanguageCausalGraph + edge-level communication mask is a different object: language-induced (not emergent-from-pretraining), counterfactually testable, and object-token-level. The risk: reviewers may see LSIP as a sub-class of mechanistic-interp steering. Defensive line: LSIP starts from language as a structural variable, while mechanistic interp discovers structure after the fact.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "Ict1OjU9gl_ObjectAgentTokenVLA": {
+      "id": "Ict1OjU9gl_ObjectAgentTokenVLA",
+      "title": "Focusing on What Matters: Object-Agent-centric Tokenization for Vision Language Action models",
+      "authors": [
+        "Rokas Bendikas"
+      ],
+      "year": 2025,
+      "venue": "CoRL 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "",
+      "openreview_id": "Ict1OjU9gl",
+      "triage": "DEEP_READ",
+      "method": "Object-Agent-centric Tokenization: tokenizes visual inputs into object-centric + agent-centric tokens (rather than dense patch tokens) before feeding VLM/VLA. Targets efficient VLA training by removing irrelevant background tokens.",
+      "problems_addressed": [
+        "VLA computational cost from VLM-style tokenization",
+        "irrelevant background tokens in VLA",
+        "object-centric vs patch token trade-off"
+      ],
+      "relation_to_lsip": "Object-token attention topology competitor. It changes the object-token attention topology via tokenization; LSIP changes it via edge-level mask at runtime. Different mechanisms, but both claim object-centric attention is the lever. Risk: Object-Agent-centric is a static tokenization choice; LSIP is dynamic edge-level intervention. LSIP must show counterfactual edge intervention beats static object-centric tokenization.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "FwLMCbs47K_CausalDiffusionPolicy": {
+      "id": "FwLMCbs47K_CausalDiffusionPolicy",
+      "title": "CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion",
+      "authors": [
+        "Jiahua Ma"
+      ],
+      "year": 2025,
+      "venue": "CoRL 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "",
+      "openreview_id": "FwLMCbs47K",
+      "triage": "DEEP_READ",
+      "method": "CDP: Causal Diffusion Policy. Combines causal structure (causal priors over observations/timesteps) with diffusion policy to make autoregressive visuomotor policy robust under data quality degradation and partial observability.",
+      "problems_addressed": [
+        "data quality degradation in robot demonstrations",
+        "partial observability in real-time inference",
+        "causal prior over observation sequence"
+      ],
+      "relation_to_lsip": "Causal-prior competitor. CDP uses causal priors in the observation stream; LSIP uses language as the causal structural variable on the policy graph. Both claim \"causal\" helps. Defensive line: LSIP's causal graph is explicit, language-induced, and edge-level intervention; CDP's causal prior is implicit in the diffusion denoising order. Different intervention objects.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "kXhOmN3x18_ControlVLA": {
+      "id": "kXhOmN3x18_ControlVLA",
+      "title": "ControlVLA: Few-shot Object-centric Adaptation for Pre-trained Vision-Language-Action Models",
+      "authors": [
+        "Puhao Li"
+      ],
+      "year": 2025,
+      "venue": "CoRL 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "",
+      "openreview_id": "kXhOmN3x18",
+      "triage": "DEEP_READ",
+      "method": "ControlVLA: bridges pre-trained VLA with object-centric representations via ControlNet-style architecture. Zero-initializes a set of projection layers that gradually adapt pre-trained manipulation policies to specific tasks with few demonstrations (10-20).",
+      "problems_addressed": [
+        "few-shot VLA adaptation",
+        "object-centric conditions for pre-trained VLA",
+        "avoiding catastrophic forgetting of pre-trained knowledge"
+      ],
+      "relation_to_lsip": "Object-centric adaptation competitor. ControlVLA conditions VLA on object-centric features; LSIP would condition VLA on a LanguageCausalGraph. Different control surface, similar few-shot motivation. Useful for few-shot OOD generalization experiments.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "o0LBjJxUeS_LongContextDP": {
+      "id": "o0LBjJxUeS_LongContextDP",
+      "title": "Learning Long-Context Diffusion Policies via Past-Token Prediction",
+      "authors": [
+        "Marcel Torne Villasevil"
+      ],
+      "year": 2025,
+      "venue": "CoRL 2025",
+      "venue_rank": "top-robotics",
+      "arxiv_id": "",
+      "openreview_id": "o0LBjJxUeS",
+      "triage": "DEEP_READ",
+      "method": "Past-Token Prediction for long-context diffusion policy. Re-frames long-context training by predicting past tokens (auxiliary objective) so the policy learns to use historical observations to overcome spurious correlations, reducing memory cost at long horizons.",
+      "problems_addressed": [
+        "long-context imitation learning cost",
+        "spurious correlations from long observation history",
+        "memory-efficient training of long-context policies"
+      ],
+      "relation_to_lsip": "Long-context token-prediction competitor. Past-token prediction is an auxiliary training signal over the policy-internal token sequence; LSIP's edge mask is a runtime intervention on attention. Pairs naturally as a baseline in long-horizon experiments; LSIP should also run \"with/without past-token prediction\" to isolate the effect of edge mask.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "0418973_ESCA": {
+      "id": "0418973_ESCA",
+      "title": "ESCA: Contextualizing Embodied Agents via Scene-Graph Generation",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_rank": "top-ml",
+      "arxiv_id": "",
+      "openreview_id": "",
+      "neurips_hash": "0418973e545b932939302cb605d06f43",
+      "triage": "DEEP_READ",
+      "method": "ESCA: enables MLLM-based embodied agents to capture fine-grained links between low-level visual tokens and high-level semantic concepts by generating scene graphs as intermediate representation. Uses scene-graph tokens to ground the agent in a structured understanding of the environment.",
+      "problems_addressed": [
+        "fine-grained semantic grounding for embodied MLLMs",
+        "low-level to high-level link in embodied reasoning",
+        "scene-graph tokens as intermediate representation"
+      ],
+      "relation_to_lsip": "Scene-graph-as-structural-medium competitor. ESCA uses scene graph as intermediate for MLLM-based agents; LSIP uses LanguageCausalGraph as structural medium for VLA. Similar graph philosophy, different source (perception memory vs. step-level language) and different intervention site (LLM reasoning vs VLA attention edge).",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "66d092_CoC_VLA": {
+      "id": "66d092_CoC_VLA",
+      "title": "CoC-VLA: Delving into Adversarial Domain Transfer for Explainable Autonomous Driving via Chain-of-Causality Visual-Language-Action Model",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_rank": "top-ml",
+      "arxiv_id": "",
+      "openreview_id": "",
+      "neurips_hash": "66d09284cfb6f125fe888f71dc14f35e",
+      "triage": "DEEP_READ",
+      "method": "CoC-VLA: introduces Chain-of-Causality reasoning for autonomous-driving VLA, focused on explainable adversarial domain transfer. Treats causality as a reasoning chain in the VLA model rather than as a graph intervention on policy attention.",
+      "problems_addressed": [
+        "long-tail scenarios in autonomous driving",
+        "explainable VLA for safety-critical domain",
+        "adversarial domain transfer"
+      ],
+      "relation_to_lsip": "Chain-of-causality competitor. CoC-VLA puts causality as a reasoning chain (verbal/prompt-time), not as policy-internal edge-level intervention. Different surface. Domain is driving not manipulation, but the framing of \"chain of causality\" is dangerous because reviewers may equate it with \"language-induced causal structure\" — LSIP must keep the line: language is the structural variable in policy, not just a chain in the prompt.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "6f8611_DynaRend": {
+      "id": "6f8611_DynaRend",
+      "title": "DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_rank": "top-ml",
+      "arxiv_id": "",
+      "openreview_id": "",
+      "neurips_hash": "6f86111e54988eaf91e7bb7e88dd7f7b",
+      "triage": "DEEP_READ",
+      "method": "DynaRend: learns 3D dynamics for robotic manipulation by masked future rendering. Generates future 3D scenes under a mask, providing a rendering-based structural supervision signal for manipulation policies.",
+      "problems_addressed": [
+        "data scarcity in robotic manipulation",
+        "3D dynamics learning without dense 3D labels",
+        "masked rendering as structural supervision"
+      ],
+      "relation_to_lsip": "Mask-based structural supervision competitor. DynaRend uses a mask to supervise 3D dynamics; LSIP uses edge-level mask to intervene policy attention. Different use of \"mask\", but a reviewer could group them. Defensive line: DynaRend's mask is on rendering space, LSIP's is on attention edge space — the intervention objects are different. Useful for showing that LSIP's mask is policy-internal, not perception-level.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "c7af75_VLA_OS": {
+      "id": "c7af75_VLA_OS",
+      "title": "VLA-OS: Structuring and Dissecting Planning Representations and Paradigms in Vision-Language-Action Models",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_rank": "top-ml",
+      "arxiv_id": "",
+      "openreview_id": "",
+      "neurips_hash": "c7af751b5e0a407c62ac023e3cb381f9",
+      "triage": "DEEP_READ",
+      "method": "VLA-OS: structures and dissects planning representations in VLA, moving from end-to-end action generation to a pipeline of task planning → action generation. Provides a paradigm-level taxonomy of how planning is represented inside VLA.",
+      "problems_addressed": [
+        "end-to-end VLA lacks structured planning",
+        "need for paradigm-level understanding of VLA planning",
+        "task planning vs action generation split"
+      ],
+      "relation_to_lsip": "Planning-structure competitor. VLA-OS explicitly structures the planning representation inside VLA; LSIP claims language should be the structural variable. Different mechanisms (planning decomposition vs. causal graph edge intervention) but convergent philosophy. High-risk: reviewers may want LSIP to be the \"VLA-OS + causal edge intervention\" combo, losing LSIP's novelty as language-induced intervention.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "8cf376_FastInSlow": {
+      "id": "8cf376_FastInSlow",
+      "title": "Fast-in-Slow: A Dual-System VLA Model Unifying Fast Manipulation within Slow Reasoning",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2025,
+      "venue": "NeurIPS 2025",
+      "venue_rank": "top-ml",
+      "arxiv_id": "",
+      "openreview_id": "",
+      "neurips_hash": "8cf3760422b9d4505589a97c8f9569e7",
+      "triage": "DEEP_READ",
+      "method": "Fast-in-Slow: dual-system VLA that unifies slow reasoning (foundation model for commonsense) with fast manipulation (reactive policy). System-1 vs System-2 inside a single VLA architecture.",
+      "problems_addressed": [
+        "efficiency vs generalization in VLA",
+        "common-sense reasoning vs reactive manipulation",
+        "single-model dual-system integration"
+      ],
+      "relation_to_lsip": "Dual-system competitor. Fast-in-Slow has two systems; LSIP has one system with multiple structural mechanisms. Different framing. Useful for efficiency benchmark.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "aT4LG8c6DE_VLAInTheLoop": {
+      "id": "aT4LG8c6DE_VLAInTheLoop",
+      "title": "VLA-IN-THE-LOOP: Online Policy Correction With World Models For Robust Robotic Grasping",
+      "authors": [
+        "unnamed"
+      ],
+      "year": 2026,
+      "venue": "ICLR 2026",
+      "venue_rank": "top-ml",
+      "arxiv_id": "",
+      "openreview_id": "aT4LG8c6DE",
+      "triage": "DEEP_READ",
+      "method": "VLA-in-the-Loop: lightweight composite world model acts as an on-demand, event-triggered \"corrector\" for the base VLA policy. At high-stakes action junctures, the WM evaluates the action and, if unviable, generates a corrective short video and feeds inverse-dynamics-decoded actions to the robot.",
+      "problems_addressed": [
+        "VLA execution bias from IL",
+        "no online error correction in VLA",
+        "high-stakes action gating",
+        "WM as corrector not full rollout"
+      ],
+      "relation_to_lsip": "Online intervention competitor. VLA-in-the-Loop intervenes at the action-proposal level (gating); LSIP intervenes at the attention-edge level. Different intervention surface, similar philosophy. Risk: VLA-in-the-Loop is the first \"intervention\" paper at top-ML venues for VLA — LSIP must own the language-induced structural intervention narrative, not be seen as a follow-up.",
+      "must_compare": true,
+      "node_type": "paper"
+    },
+    "TTT_VLA_Steering": {
+      "id": "TTT_VLA_Steering",
+      "name": "TTT-VLA Test-Time Latent Prompt Steering",
+      "paper": "2606.03127_TTTVLA",
+      "node_type": "method"
+    },
+    "PHASER_Phase_Replay": {
+      "id": "PHASER_Phase_Replay",
+      "name": "PHASER Phase-Aware Semantic Replay",
+      "paper": "2606.03598_PHASER",
+      "node_type": "method"
+    },
+    "DenoisingVariance_AdaptiveChunking": {
+      "id": "DenoisingVariance_AdaptiveChunking",
+      "name": "Denoising-Variance Adaptive Chunking",
+      "paper": "2606.03847_DenoisingAdaptiveChunking",
+      "node_type": "method"
+    },
+    "SetSupervised_DiffusionPolicy": {
+      "id": "SetSupervised_DiffusionPolicy",
+      "name": "Set-Supervised Diffusion Policy",
+      "paper": "2606.01865_SetSupervisedDP",
+      "node_type": "method"
+    },
+    "MechanisticInterp_VLA": {
+      "id": "MechanisticInterp_VLA",
+      "name": "Mechanistic Interpretability for VLA Steering",
+      "paper": "YvsUD8C9QS_MechInterpVLA",
+      "node_type": "method"
+    },
+    "ObjectAgent_TokenizationVLA": {
+      "id": "ObjectAgent_TokenizationVLA",
+      "name": "Object-Agent-centric Tokenization for VLA",
+      "paper": "Ict1OjU9gl_ObjectAgentTokenVLA",
+      "node_type": "method"
+    },
+    "CausalDiffusion_Policy": {
+      "id": "CausalDiffusion_Policy",
+      "name": "Causal Diffusion Policy (CDP)",
+      "paper": "FwLMCbs47K_CausalDiffusionPolicy",
+      "node_type": "method"
+    },
+    "ControlVLA_ControlNet": {
+      "id": "ControlVLA_ControlNet",
+      "name": "ControlVLA ControlNet-style Object-centric Adaptation",
+      "paper": "kXhOmN3x18_ControlVLA",
+      "node_type": "method"
+    },
+    "PastTokenPrediction_DiffusionPolicy": {
+      "id": "PastTokenPrediction_DiffusionPolicy",
+      "name": "Past-Token Prediction for Long-Context Diffusion Policy",
+      "paper": "o0LBjJxUeS_LongContextDP",
+      "node_type": "method"
+    },
+    "ESCA_SceneGraph_MLLM": {
+      "id": "ESCA_SceneGraph_MLLM",
+      "name": "ESCA Scene-Graph Generation for Embodied MLLM",
+      "paper": "0418973_ESCA",
+      "node_type": "method"
+    },
+    "CoC_VLA_ChainOfCausality": {
+      "id": "CoC_VLA_ChainOfCausality",
+      "name": "CoC-VLA Chain-of-Causality VLA",
+      "paper": "66d092_CoC_VLA",
+      "node_type": "method"
+    },
+    "DynaRend_MaskedFuture3D": {
+      "id": "DynaRend_MaskedFuture3D",
+      "name": "DynaRend Masked Future 3D Rendering",
+      "paper": "6f8611_DynaRend",
+      "node_type": "method"
+    },
+    "VLA_OS_PlanningStructure": {
+      "id": "VLA_OS_PlanningStructure",
+      "name": "VLA-OS Planning Representation Structuring",
+      "paper": "c7af75_VLA_OS",
+      "node_type": "method"
+    },
+    "FastInSlow_DualSystemVLA": {
+      "id": "FastInSlow_DualSystemVLA",
+      "name": "Fast-in-Slow Dual-System VLA",
+      "paper": "8cf376_FastInSlow",
+      "node_type": "method"
+    },
+    "VLAInTheLoop_WMIntervention": {
+      "id": "VLAInTheLoop_WMIntervention",
+      "name": "VLA-in-the-Loop World-Model Intervention",
+      "paper": "aT4LG8c6DE_VLAInTheLoop",
+      "node_type": "method"
+    },
+    "vla_test_time_adaptation": {
+      "id": "vla_test_time_adaptation",
+      "name": "VLA test-time adaptation / distribution shift",
+      "node_type": "problem"
+    },
+    "vla_catastrophic_forgetting": {
+      "id": "vla_catastrophic_forgetting",
+      "name": "VLA catastrophic forgetting in continual learning",
+      "node_type": "problem"
+    },
+    "flow_policy_adaptive_horizon": {
+      "id": "flow_policy_adaptive_horizon",
+      "name": "Adaptive execution horizon for flow-based policies",
+      "node_type": "problem"
+    },
+    "diffusion_corrective_supervision": {
+      "id": "diffusion_corrective_supervision",
+      "name": "Diffusion policy corrective-action supervision",
+      "node_type": "problem"
+    },
+    "vla_mechanistic_steering": {
+      "id": "vla_mechanistic_steering",
+      "name": "VLA mechanistic interpretability & steering",
+      "node_type": "problem"
+    },
+    "vla_object_centric_tokenization": {
+      "id": "vla_object_centric_tokenization",
+      "name": "VLA object-centric tokenization",
+      "node_type": "problem"
+    },
+    "causal_prior_observation_sequence": {
+      "id": "causal_prior_observation_sequence",
+      "name": "Causal prior over observation sequence",
+      "node_type": "problem"
+    },
+    "few_shot_vla_adaptation": {
+      "id": "few_shot_vla_adaptation",
+      "name": "Few-shot VLA adaptation to new tasks",
+      "node_type": "problem"
+    },
+    "long_context_imitation_cost": {
+      "id": "long_context_imitation_cost",
+      "name": "Long-context imitation learning memory cost",
+      "node_type": "problem"
+    },
+    "embodied_mllm_semantic_grounding": {
+      "id": "embodied_mllm_semantic_grounding",
+      "name": "Embodied MLLM fine-grained semantic grounding",
+      "node_type": "problem"
+    },
+    "autonomous_driving_causal_reasoning": {
+      "id": "autonomous_driving_causal_reasoning",
+      "name": "Long-tail causal reasoning in autonomous driving VLA",
+      "node_type": "problem"
+    },
+    "manipulation_3d_dynamics_data_scarcity": {
+      "id": "manipulation_3d_dynamics_data_scarcity",
+      "name": "3D dynamics data scarcity in manipulation",
+      "node_type": "problem"
+    },
+    "vla_planning_structure": {
+      "id": "vla_planning_structure",
+      "name": "Structured planning representation in VLA",
+      "node_type": "problem"
+    },
+    "vla_dual_system_efficiency": {
+      "id": "vla_dual_system_efficiency",
+      "name": "VLA efficiency vs generalization dual-system",
+      "node_type": "problem"
+    },
+    "vla_online_error_correction": {
+      "id": "vla_online_error_correction",
+      "name": "VLA online error correction with WM gating",
+      "node_type": "problem"
+    },
+    "2606.04436_3DThinkVLA": {
+      "id": "2606.04436_3DThinkVLA",
+      "title": "3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.04436",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training - 3DThinkVLA uses 3D-thinking supervision for VLA latent space; LSIP uses language for structural graph. Different abstraction level.",
+      "problems_addressed": [
+        "vla_3d_spatial_reasoning"
+      ],
+      "relation_to_lsip": "3DThinkVLA uses 3D-thinking supervision for VLA latent space; LSIP uses language for structural graph. Different abstraction level.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_3DThinkVLA_Latent3DPrior": {
+      "id": "m_3DThinkVLA_Latent3DPrior",
+      "name": "3DThinkVLA_Latent3DPrior",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_3d_spatial_reasoning": {
+      "id": "p_vla_3d_spatial_reasoning",
+      "name": "vla_3d_spatial_reasoning",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.02307_FATE": {
+      "id": "2606.02307_FATE",
+      "title": "FATE-VLA: Failure-Aware Test Generation for Vision-Language-Action Models",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.02307",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "FATE-VLA: Failure-Aware Test Generation for Vision-Language-Action Models - FATE-VLA generates failure tests for VLA; LSIP strengthens VLA structurally. Complementary.",
+      "problems_addressed": [
+        "vla_test_generation"
+      ],
+      "relation_to_lsip": "FATE-VLA generates failure tests for VLA; LSIP strengthens VLA structurally. Complementary.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_FATE_VLA_FailureTestGen": {
+      "id": "m_FATE_VLA_FailureTestGen",
+      "name": "FATE_VLA_FailureTestGen",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_test_generation": {
+      "id": "p_vla_test_generation",
+      "name": "vla_test_generation",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.04968_ForesightFlow": {
+      "id": "2606.04968_ForesightFlow",
+      "title": "ForesightFlow: Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.04968",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "ForesightFlow: Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement - ForesightFlow augments action chunk with success-potential trajectory; LSIP uses language for graph induction. Both augment VLA but at different layers.",
+      "problems_addressed": [
+        "vla_mixed_quality_experience_reuse"
+      ],
+      "relation_to_lsip": "ForesightFlow augments action chunk with success-potential trajectory; LSIP uses language for graph induction. Both augment VLA but at different layers.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_ForesightFlow_PotentialGuidedFlow": {
+      "id": "m_ForesightFlow_PotentialGuidedFlow",
+      "name": "ForesightFlow_PotentialGuidedFlow",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_mixed_quality_experience_reuse": {
+      "id": "p_vla_mixed_quality_experience_reuse",
+      "name": "vla_mixed_quality_experience_reuse",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.00054_HumanVideoVLA": {
+      "id": "2606.00054_HumanVideoVLA",
+      "title": "From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.00054",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data - Survey; not a method but useful background for VLA pretraining from human videos.",
+      "problems_addressed": [
+        "vla_human_video_pretraining"
+      ],
+      "relation_to_lsip": "Survey; not a method but useful background for VLA pretraining from human videos.",
+      "must_compare": false,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_HumanVideoVLA_Survey": {
+      "id": "m_HumanVideoVLA_Survey",
+      "name": "HumanVideoVLA_Survey",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_human_video_pretraining": {
+      "id": "p_vla_human_video_pretraining",
+      "name": "vla_human_video_pretraining",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.01847_LDA": {
+      "id": "2606.01847_LDA",
+      "title": "Lie Diffuser Actor (LDA): Correcting the Euclidean Fallacy in Vision Language Action Policies via Score Matching on Tangent Space",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.01847",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "Lie Diffuser Actor (LDA): Correcting the Euclidean Fallacy in Vision Language Action Policies via Score Matching on Tangent Space - LDA operates on SE(3) manifold for diffusion; LSIP operates on attention graph. Different math spaces; LSIP can use LDA as backbone for action generation.",
+      "problems_addressed": [
+        "vla_se3_geometric_fallacy"
+      ],
+      "relation_to_lsip": "LDA operates on SE(3) manifold for diffusion; LSIP operates on attention graph. Different math spaces; LSIP can use LDA as backbone for action generation.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_LDA_LieDiffuserActor_SE3": {
+      "id": "m_LDA_LieDiffuserActor_SE3",
+      "name": "LDA_LieDiffuserActor_SE3",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_se3_geometric_fallacy": {
+      "id": "p_vla_se3_geometric_fallacy",
+      "name": "vla_se3_geometric_fallacy",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.00985_MPVI": {
+      "id": "2606.00985_MPVI",
+      "title": "MPVI: Make Your VLA More Robust Without More Data By Interleaving Motion Planning",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.00985",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "MPVI: Make Your VLA More Robust Without More Data By Interleaving Motion Planning - MPVI interleaves motion planning with VLA execution. Different from LSIP structural intervention; both target long-horizon but mechanisms differ.",
+      "problems_addressed": [
+        "vla_long_horizon_robustness"
+      ],
+      "relation_to_lsip": "MPVI interleaves motion planning with VLA execution. Different from LSIP structural intervention; both target long-horizon but mechanisms differ.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_MPVI_MotionPlanningVLAInterleave": {
+      "id": "m_MPVI_MotionPlanningVLAInterleave",
+      "name": "MPVI_MotionPlanningVLAInterleave",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_long_horizon_robustness": {
+      "id": "p_vla_long_horizon_robustness",
+      "name": "vla_long_horizon_robustness",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.03556_VLA": {
+      "id": "2606.03556_VLA",
+      "title": "Partially Observable Adversarial Patch Attacks on Vision-Language-Action Models in Robotics",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.03556",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "Partially Observable Adversarial Patch Attacks on Vision-Language-Action Models in Robotics - Adversarial attacks on VLA vision; LSIP strengthens VLA via structural intervention. Different direction (attack vs defense).",
+      "problems_addressed": [
+        "vla_adversarial_robustness"
+      ],
+      "relation_to_lsip": "Adversarial attacks on VLA vision; LSIP strengthens VLA via structural intervention. Different direction (attack vs defense).",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_VLA_AdversarialPatchAttack": {
+      "id": "m_VLA_AdversarialPatchAttack",
+      "name": "VLA_AdversarialPatchAttack",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_adversarial_robustness": {
+      "id": "p_vla_adversarial_robustness",
+      "name": "vla_adversarial_robustness",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.02277_RoboSemanticBench": {
+      "id": "2606.02277_RoboSemanticBench",
+      "title": "RoboSemanticBench (RSB): Diagnosing Semantic Grounding in Action Prediction for VLA Models",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.02277",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "RoboSemanticBench (RSB): Diagnosing Semantic Grounding in Action Prediction for VLA Models - RSB diagnoses whether VLA uses semantic instructions or visual shortcuts. DIRECTLY supports LSIP motivation: confirms VLA suffers from semantic grounding failures, which is what LSIP addresses.",
+      "problems_addressed": [
+        "vla_semantic_grounding_diagnosis"
+      ],
+      "relation_to_lsip": "RSB diagnoses whether VLA uses semantic instructions or visual shortcuts. DIRECTLY supports LSIP motivation: confirms VLA suffers from semantic grounding failures, which is what LSIP addresses.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_RoboSemanticBench_Diagnostic": {
+      "id": "m_RoboSemanticBench_Diagnostic",
+      "name": "RoboSemanticBench_Diagnostic",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_semantic_grounding_diagnosis": {
+      "id": "p_vla_semantic_grounding_diagnosis",
+      "name": "vla_semantic_grounding_diagnosis",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.02735_S2": {
+      "id": "2606.02735_S2",
+      "title": "S2 (See Less, Specify More): Visual Evidence Budgets for Generalizable VLAs",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.02735",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "S2 (See Less, Specify More): Visual Evidence Budgets for Generalizable VLAs - S2 relabels trajectories into subtask-level language. LSIP uses step-level language as structural variable; S2 uses subtask-level language as label. Mechanism differs but domain overlaps.",
+      "problems_addressed": [
+        "vla_trajectory_relabeling_generalization"
+      ],
+      "relation_to_lsip": "S2 relabels trajectories into subtask-level language. LSIP uses step-level language as structural variable; S2 uses subtask-level language as label. Mechanism differs but domain overlaps.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_S2_SeeLessSpecifyMore_Relabeling": {
+      "id": "m_S2_SeeLessSpecifyMore_Relabeling",
+      "name": "S2_SeeLessSpecifyMore_Relabeling",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_trajectory_relabeling_generalization": {
+      "id": "p_vla_trajectory_relabeling_generalization",
+      "name": "vla_trajectory_relabeling_generalization",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.00773_SafeVLA": {
+      "id": "2606.00773_SafeVLA",
+      "title": "SafeVLA-Bench: A Benchmark for the Success-Safety Gap in Vision-Language-Action Models",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.00773",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "SafeVLA-Bench: A Benchmark for the Success-Safety Gap in Vision-Language-Action Models - SafeVLA-Bench shows VLAs achieve binary success while violating safety. Supports LSIP: structural intervention should be evaluated against safe-success gap.",
+      "problems_addressed": [
+        "vla_safety_benchmark"
+      ],
+      "relation_to_lsip": "SafeVLA-Bench shows VLAs achieve binary success while violating safety. Supports LSIP: structural intervention should be evaluated against safe-success gap.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_SafeVLA_Bench_STLSafety": {
+      "id": "m_SafeVLA_Bench_STLSafety",
+      "name": "SafeVLA_Bench_STLSafety",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_safety_benchmark": {
+      "id": "p_vla_safety_benchmark",
+      "name": "vla_safety_benchmark",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    },
+    "2606.00053_VLAMotor": {
+      "id": "2606.00053_VLAMotor",
+      "title": "VLAMotor: Test-Guided Enhancement of Vision-Language-Action Models via Agent-Based Data Synthesis",
+      "authors": "",
+      "year": 2026,
+      "venue": "arXiv:cs.RO 2026-06",
+      "venue_rank": "arxiv",
+      "arxiv_id": "2606.00053",
+      "openreview_id": "",
+      "triage": "DEEP_READ",
+      "method": "VLAMotor: Test-Guided Enhancement of Vision-Language-Action Models via Agent-Based Data Synthesis - VLAMotor generates failure data and feeds back as supervision; LSIP intervenes in policy internals. Different repair locus.",
+      "problems_addressed": [
+        "vla_failure_mode_repair"
+      ],
+      "relation_to_lsip": "VLAMotor generates failure data and feeds back as supervision; LSIP intervenes in policy internals. Different repair locus.",
+      "must_compare": true,
+      "node_type": "paper",
+      "discovered_date": "2026-06-05"
+    },
+    "m_VLAMotor_AgentBasedDataSynthesis": {
+      "id": "m_VLAMotor_AgentBasedDataSynthesis",
+      "name": "VLAMotor_AgentBasedDataSynthesis",
+      "node_type": "method",
+      "discovered_date": "2026-06-05"
+    },
+    "p_vla_failure_mode_repair": {
+      "id": "p_vla_failure_mode_repair",
+      "name": "vla_failure_mode_repair",
+      "node_type": "problem",
+      "discovered_date": "2026-06-05"
+    }
+  },
+  "methods": {
+    "GuidedVLA": {
+      "name": "GuidedVLA",
+      "full_name": "Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
+      "role": "level1_competitor",
+      "lang_role": "Manually defined auxiliary signals for attention head specialization (not language as structural variable)",
+      "graph": "Attention head specialization via auxiliary supervision; no LanguageCausalGraph, no edge-level semantic constraint",
+      "paper_ref": "2605.12369_GuidedVLA"
+    },
+    "AutoFocus_IL": {
+      "name": "AutoFocus-IL",
+      "full_name": "VLM-based Saliency Maps for Data-Efficient Visual Imitation Learning",
+      "role": "level1_competitor",
+      "lang_role": "VLM prompt → saliency supervision (object tracking, no language as structural variable)",
+      "graph": "no LanguageCausalGraph, no edge-level intervention, no mechanism switching",
+      "paper_ref": "2511.18617_AutoFocus_IL"
+    },
+    "CAGE": {
+      "name": "CAGE",
+      "full_name": "Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+      "role": "level1_competitor",
+      "lang_role": "none (no natural language, no structural variable)",
+      "graph": "causal attention is temporal token dependency constraint, not language-induced graph",
+      "paper_ref": "2410.14974_CAGE"
+    },
+    "OREO": {
+      "name": "OREO",
+      "full_name": "Object-aware Regularization for Addressing Causal Confusion in IL",
+      "role": "level1_competitor",
+      "lang_role": "none",
+      "graph": "random object dropout, no causal graph, no edge-level semantics",
+      "paper_ref": "2110.14118_OREO"
+    },
+    "RECON": {
+      "name": "RECON",
+      "full_name": "Reducing Causal Confusion with Human-Placed Markers",
+      "role": "competitor",
+      "lang_role": "none (physical markers, no language)",
+      "graph": "beacon tracking → task-relevant embedding; no LanguageCausalGraph",
+      "paper_ref": "2409.13607_RECON"
+    },
+    "CSD": {
+      "name": "CSD",
+      "full_name": "Learning Causal Structure Distributions for Robust Planning",
+      "role": "competitor",
+      "lang_role": "no language component",
+      "graph": "no LanguageCausalGraph; see relation_to_lsip",
+      "paper_ref": "2508.06742_CSD"
+    },
+    "Meta-Causal Graph": {
+      "name": "Meta-Causal Graph",
+      "full_name": "Curious Causality-Seeking Agents Learn Meta Causal World",
+      "role": "competitor",
+      "lang_role": "no language component",
+      "graph": "no LanguageCausalGraph; see relation_to_lsip",
+      "paper_ref": "2506.23068_MetaCW"
+    },
+    "OKAMI": {
+      "name": "OKAMI",
+      "full_name": "OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation",
+      "role": "competitor",
+      "lang_role": "no language component",
+      "graph": "no LanguageCausalGraph; see relation_to_lsip",
+      "paper_ref": "2410.11792_OKAMI"
+    },
+    "GIFT": {
+      "name": "GIFT",
+      "full_name": "GIFT: Generalizing Intent for Flexible Test-Time Rewards",
+      "role": "competitor",
+      "lang_role": "no language component",
+      "graph": "no LanguageCausalGraph; see relation_to_lsip",
+      "paper_ref": "2603.22574_GIFT"
+    },
+    "COIN-50 benchmark": {
+      "name": "COIN-50 benchmark",
+      "full_name": "COIN: Chain Of Interaction Benchmark",
+      "role": "competitor",
+      "lang_role": "no language component",
+      "graph": "no LanguageCausalGraph; see relation_to_lsip",
+      "paper_ref": "2604.16886_COIN"
+    },
+    "VPWEM": {
+      "name": "VPWEM",
+      "full_name": "VPWEM: Non-Markovian Visuomotor Policy with Working and Episodic Memory",
+      "role": "competitor",
+      "lang_role": "no language component",
+      "graph": "no LanguageCausalGraph; see relation_to_lsip",
+      "paper_ref": "2603.04910_VPWEM"
+    },
+    "DRAIL": {
+      "name": "DRAIL",
+      "full_name": "DRAIL: Dual-Region Augmentation for Imitation Learning in Agricultural Manipulation",
+      "role": "competitor",
+      "lang_role": "no language component",
+      "graph": "no LanguageCausalGraph; see relation_to_lsip",
+      "paper_ref": "2603.04845_DRAIL"
+    },
+    "ELAN4D": {
+      "id": "ELAN4D",
+      "name": "ELAN4D",
+      "type": "method",
+      "description": "Embodiment-centric 4D supervision for VLA via future robot keypoint tracks and plug-and-play track decoder."
+    },
+    "Primitive_Subspace_VLA": {
+      "id": "Primitive_Subspace_VLA",
+      "name": "Primitive Subspaces for VLA Transfer",
+      "type": "method",
+      "description": "Primitive-segmented training with primitive-specific language prompts; hidden subspace ablation establishes causal necessity for few-shot transfer."
+    },
+    "DeMaVLA": {
+      "id": "DeMaVLA",
+      "name": "DeMaVLA",
+      "type": "method",
+      "description": "Flow-matching VLA foundation model for generalizable deformable manipulation."
+    },
+    "Hide_and_Seek_VLA": {
+      "id": "Hide_and_Seek_VLA",
+      "name": "Hide-and-Seek VLA Runtime Monitoring",
+      "type": "method",
+      "description": "Coarsely supervised contrastive framework for localizing failure-indicative VLA actions."
+    },
+    "AICON_Regularities": {
+      "id": "AICON_Regularities",
+      "name": "Adaptive Compositions of Regularities",
+      "type": "method",
+      "description": "Differentiable process network for adaptive behavior generation from regularities."
+    },
+    "Continuous_Reasoning_VLA": {
+      "name": "Continuous Reasoning VLA",
+      "full_name": "Continuous Reasoning for Vision-Language-Action",
+      "role": "deep_read_method",
+      "lang_role": "See relation_to_lsip on paper node",
+      "graph": "2026-06-03 daily discovery; structure/intervention relevance varies by method",
+      "paper_ref": "2606.00229_ContinuousReasoningVLA"
+    },
+    "Dynamic_SceneGraph_IL": {
+      "name": "Dynamic SceneGraph IL",
+      "full_name": "Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs",
+      "role": "deep_read_method",
+      "lang_role": "See relation_to_lsip on paper node",
+      "graph": "2026-06-03 daily discovery; structure/intervention relevance varies by method",
+      "paper_ref": "2606.01072_SceneGraphIL"
+    },
+    "Completion_at_Boundary": {
+      "name": "Completion at Boundary",
+      "full_name": "Completion at the Boundary (CaB): Deployable Switching with Completion-Aware Control under Limited Calibration",
+      "role": "deep_read_method",
+      "lang_role": "See relation_to_lsip on paper node",
+      "graph": "2026-06-03 daily discovery; structure/intervention relevance varies by method",
+      "paper_ref": "2606.00145_CaB"
+    },
+    "AHEAD_Dynamic_VLA": {
+      "name": "AHEAD Dynamic VLA",
+      "full_name": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation",
+      "role": "deep_read_method",
+      "lang_role": "See relation_to_lsip on paper node",
+      "graph": "2026-06-03 daily discovery; structure/intervention relevance varies by method",
+      "paper_ref": "2606.02486_AHEAD"
+    },
+    "PaCo_VLA": {
+      "name": "PaCo VLA",
+      "full_name": "PaCo-VLA: Passivity-Shielded Compliance Prior for Contact-Rich Vision-Language-Action Manipulation",
+      "role": "deep_read_method",
+      "lang_role": "See relation_to_lsip on paper node",
+      "graph": "2026-06-03 daily discovery; structure/intervention relevance varies by method",
+      "paper_ref": "2606.00515_PaCoVLA"
+    },
+    "WALL_WM_EventGrounded": {
+      "name": "WALL WM EventGrounded",
+      "full_name": "WALL-WM: Carving World Action Modeling at the Event Joints",
+      "role": "deep_read_method",
+      "lang_role": "See relation_to_lsip on paper node",
+      "graph": "2026-06-03 daily discovery; structure/intervention relevance varies by method",
+      "paper_ref": "2606.01955_WALLWM"
+    },
+    "World_Task_Factorization": {
+      "name": "World Task Factorization",
+      "full_name": "World-Task Factorization for Robot Learning",
+      "role": "deep_read_method",
+      "lang_role": "See relation_to_lsip on paper node",
+      "graph": "2026-06-03 daily discovery; structure/intervention relevance varies by method",
+      "paper_ref": "2606.02027_WorldTaskFactorization"
+    }
+  },
+  "problems": {
+    "causal_confusion": {
+      "description": "Imitation learning policies misidentify causal features due to distribution shift",
+      "paper_refs": [
+        "NeurIPS2019_deHaan",
+        "2507.22380",
+        "2504.17959_CIVIL",
+        "2507.19647_GABRIL",
+        "2511.18617_AutoFocus_IL",
+        "2110.14118_OREO",
+        "2409.13607_RECON"
+      ]
+    },
+    "OOD_generalization": {
+      "description": "Policies fail when deployment environment differs from training",
+      "paper_refs": [
+        "2507.22380",
+        "2504.17959_CIVIL",
+        "2509.07957"
+      ]
+    },
+    "spurious_correlation": {
+      "description": "Policy learns correlations that don't hold under intervention",
+      "paper_refs": [
+        "NeurIPS2019_deHaan",
+        "2507.22380",
+        "2507.19647_GABRIL"
+      ]
+    },
+    "unmeasured_confounding": {
+      "description": "Unmeasured variables confound state-action relationship in IL",
+      "paper_refs": [
+        "2507.17309",
+        "2502.07656"
+      ]
+    },
+    "future_dynamics_missing": {
+      "id": "future_dynamics_missing",
+      "name": "Missing future dynamics in reactive VLA policies",
+      "type": "problem"
+    },
+    "primitive_transfer": {
+      "id": "primitive_transfer",
+      "name": "Few-shot primitive/sub-skill transfer",
+      "type": "problem"
+    },
+    "localized_failure_signal": {
+      "id": "localized_failure_signal",
+      "name": "Localized VLA runtime failure signals",
+      "type": "problem"
+    },
+    "continuous_reasoning_control_granularity": {
+      "description": "Natural-language reasoning is too coarse for continuous VLA control; internal reasoning media must align with action chunks and be verifiable.",
+      "paper_refs": [
+        "2606.00229_ContinuousReasoningVLA"
+      ]
+    },
+    "partial_observability_long_horizon_il": {
+      "description": "Imitation policies lose spatial/temporal object context under partial observability and long-horizon subtask execution.",
+      "paper_refs": [
+        "2606.01072_SceneGraphIL"
+      ]
+    },
+    "instruction_completion_boundary": {
+      "description": "VLA agents lack auditable completion/switching interfaces for composite instructions and handoffs.",
+      "paper_refs": [
+        "2606.00145_CaB"
+      ]
+    },
+    "dynamic_scene_latency_vla": {
+      "description": "Frozen/static VLA policies fail when objects move between observation and execution due to latency and missing future token prediction.",
+      "paper_refs": [
+        "2606.02486_AHEAD"
+      ]
+    },
+    "contact_semantic_control_gap": {
+      "description": "VLA semantic outputs are too low-rate and unverified for direct plant authority in contact-rich manipulation.",
+      "paper_refs": [
+        "2606.00515_PaCoVLA"
+      ]
+    },
+    "event_granularity_mismatch": {
+      "description": "Chunk-centric VLA/WAM training mismatches language event structure, visual dynamics, and control timescales.",
+      "paper_refs": [
+        "2606.01955_WALLWM"
+      ]
+    },
+    "world_task_entanglement": {
+      "description": "Robot policies entangle world factors with task logic, weakening compositional generalization under new constraints/environments.",
+      "paper_refs": [
+        "2606.02027_WorldTaskFactorization"
+      ]
+    }
+  },
+  "edges": [
+    {
+      "from": "2605.12369_GuidedVLA",
+      "to": "LSIP",
+      "relation": "competes_with",
+      "description": "Both seek to structure attention heads via external signals; GuidedVLA uses manually defined signals, LSIP uses language as structural variable. RSS 2026 publication raises urgency."
+    },
+    {
+      "from": "NeurIPS2019_deHaan",
+      "to": "2507.22380",
+      "relation": "builds_on",
+      "description": "2507.22380 extends causal confusion framework to ACT backbone"
+    },
+    {
+      "from": "2507.22380",
+      "to": "2504.17959_CIVIL",
+      "relation": "competes_with",
+      "description": "Both address causal confusion in IL, different intervention mechanisms"
+    },
+    {
+      "from": "2504.17959_CIVIL",
+      "to": "LSIP",
+      "relation": "precedes",
+      "description": "CIVIL uses language→saliency mask; LSIP uses language as structural variable"
+    },
+    {
+      "from": "2507.19647_GABRIL",
+      "to": "LSIP",
+      "relation": "baseline_for",
+      "description": "GABRIL uses gaze as structural supervision; LSIP uses language; can compare language>gaze for structural intervention"
+    },
+    {
+      "from": "2507.17309",
+      "to": "2502.07656",
+      "relation": "builds_on",
+      "description": "Both address causal IL with hidden confounders; 2502.07656 provides unifying framework"
+    },
+    {
+      "from": "NeurIPS2019_deHaan",
+      "to": "2507.19647_GABRIL",
+      "relation": "builds_on",
+      "description": "GABRIL extends causal confusion work with gaze-based regularization"
+    },
+    {
+      "from": "NeurIPS2019_deHaan",
+      "to": "2409.13607_RECON",
+      "relation": "builds_on",
+      "description": "RECON extends causal confusion work with human-placed beacon markers"
+    },
+    {
+      "from": "2504.17959_CIVIL",
+      "to": "2409.13607_RECON",
+      "relation": "same_lab",
+      "description": "CIVIL and RECON are both from Losey lab; share approach of using physical markers vs language"
+    },
+    {
+      "from": "2605.00321_EmbodiedInterpretability",
+      "to": "LSIP",
+      "relation": "builds_on",
+      "description": "ISS provides causal intervention verification methodology that could validate LSIP's LanguageCausalGraph"
+    },
+    {
+      "from": "2602.15010_BPP",
+      "to": "LSIP",
+      "relation": "differs_from",
+      "description": "BPP uses learned attention bottleneck vs LSIP's language-induced structural graph; complementary approach"
+    },
+    {
+      "from": "2505.13888_InSpire",
+      "to": "LSIP",
+      "relation": "differs_from",
+      "description": "InSpire uses implicit spatial reasoning vs LSIP's explicit language-based attention topology manipulation"
+    },
+    {
+      "from": "2605.00321_EmbodiedInterpretability",
+      "to": "2504.17959_CIVIL",
+      "relation": "builds_on",
+      "description": "Both apply causal interventions to VLA/IL; ISS focuses on action attribution, CIVIL on language→saliency"
+    },
+    {
+      "from": "2605.30350_DynaFLIP",
+      "to": "LSIP",
+      "relation": "differs_from",
+      "description": "Both use structured signals to shape perception; DynaFLIP uses 3D flow while LSIP uses language — interpretability and human-interpretability of language signal is LSIP's differentiation"
+    },
+    {
+      "from": "2605.29407_PhaseLearned",
+      "to": "LSIP",
+      "relation": "builds_on",
+      "description": "FiLM-conditioned phase modulation validates LSIP's step-level conditioning hypothesis; LSIP upgrades implicit phase with explicit language for interpretability and auditability"
+    },
+    {
+      "from": "2605.30350_DynaFLIP",
+      "to": "2605.12369_GuidedVLA",
+      "relation": "differs_from",
+      "description": "GuidedVLA manually defines factor-specific attention heads; DynaFLIP learns factor structure from triplets; LSIP uses language to directly specify factor graph"
+    },
+    {
+      "from": "2605.30484_ELAN4D",
+      "to": "ELAN4D",
+      "relation": "proposes",
+      "description": "ELAN4D proposes embodiment-centric 4D supervision with future keypoint tracks."
+    },
+    {
+      "from": "2605.30484_ELAN4D",
+      "to": "future_dynamics_missing",
+      "relation": "addresses",
+      "description": "Adds predictive spatio-temporal supervision to reactive VLA policies."
+    },
+    {
+      "from": "2605.30484_ELAN4D",
+      "to": "LSIP",
+      "relation": "competes_with",
+      "description": "Both inject structural signals into VLA internals; ELAN4D uses embodiment/future-keypoint tracks, LSIP uses language-induced causal graph masks."
+    },
+    {
+      "from": "2605.30695_PrimitiveSubspaces",
+      "to": "Primitive_Subspace_VLA",
+      "relation": "proposes",
+      "description": "Primitive-aware training creates causally necessary primitive-decodable hidden subspaces."
+    },
+    {
+      "from": "2605.30695_PrimitiveSubspaces",
+      "to": "primitive_transfer",
+      "relation": "addresses",
+      "description": "Improves few-shot VLA transfer via primitive-segmented episodes and primitive-specific language prompts."
+    },
+    {
+      "from": "2605.30695_PrimitiveSubspaces",
+      "to": "LSIP",
+      "relation": "supports",
+      "description": "Provides evidence that step/primitive-level language can induce causally meaningful internal structure, supporting LSIP framing."
+    },
+    {
+      "from": "2605.31286_DeMaVLA",
+      "to": "DeMaVLA",
+      "relation": "proposes",
+      "description": "Foundation VLA for deformable manipulation with flow matching and DAgger corrective data."
+    },
+    {
+      "from": "2605.30834_HideSeek",
+      "to": "Hide_and_Seek_VLA",
+      "relation": "proposes",
+      "description": "Coarsely supervised trajectory contrastive VLA failure monitoring."
+    },
+    {
+      "from": "2605.30834_HideSeek",
+      "to": "localized_failure_signal",
+      "relation": "addresses",
+      "description": "Localizes failure-indicative actions without step-level labels."
+    },
+    {
+      "from": "2605.31110_AICONRegularities",
+      "to": "AICON_Regularities",
+      "relation": "proposes",
+      "description": "Adaptive composition of regularities as inductive bias for generalization."
+    },
+    {
+      "from": "2605.31110_AICONRegularities",
+      "to": "LSIP",
+      "relation": "conceptually_related",
+      "description": "Both frame generalization as context-dependent structural composition; LSIP uses language-conditioned graph intervention."
+    },
+    {
+      "from": "2606.00229_ContinuousReasoningVLA",
+      "to": "Continuous_Reasoning_VLA",
+      "relation": "proposes",
+      "description": "Continuous Reasoning for Vision-Language-Action proposes Continuous_Reasoning_VLA."
+    },
+    {
+      "from": "2606.00229_ContinuousReasoningVLA",
+      "to": "continuous_reasoning_control_granularity",
+      "relation": "addresses",
+      "description": "Continuous Reasoning for Vision-Language-Action addresses continuous_reasoning_control_granularity."
+    },
+    {
+      "from": "2606.01072_SceneGraphIL",
+      "to": "Dynamic_SceneGraph_IL",
+      "relation": "proposes",
+      "description": "Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs proposes Dynamic_SceneGraph_IL."
+    },
+    {
+      "from": "2606.01072_SceneGraphIL",
+      "to": "partial_observability_long_horizon_il",
+      "relation": "addresses",
+      "description": "Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs addresses partial_observability_long_horizon_il."
+    },
+    {
+      "from": "2606.00145_CaB",
+      "to": "Completion_at_Boundary",
+      "relation": "proposes",
+      "description": "Completion at the Boundary (CaB): Deployable Switching with Completion-Aware Control under Limited Calibration proposes Completion_at_Boundary."
+    },
+    {
+      "from": "2606.00145_CaB",
+      "to": "instruction_completion_boundary",
+      "relation": "addresses",
+      "description": "Completion at the Boundary (CaB): Deployable Switching with Completion-Aware Control under Limited Calibration addresses instruction_completion_boundary."
+    },
+    {
+      "from": "2606.02486_AHEAD",
+      "to": "AHEAD_Dynamic_VLA",
+      "relation": "proposes",
+      "description": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation proposes AHEAD_Dynamic_VLA."
+    },
+    {
+      "from": "2606.02486_AHEAD",
+      "to": "dynamic_scene_latency_vla",
+      "relation": "addresses",
+      "description": "Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation addresses dynamic_scene_latency_vla."
+    },
+    {
+      "from": "2606.00515_PaCoVLA",
+      "to": "PaCo_VLA",
+      "relation": "proposes",
+      "description": "PaCo-VLA: Passivity-Shielded Compliance Prior for Contact-Rich Vision-Language-Action Manipulation proposes PaCo_VLA."
+    },
+    {
+      "from": "2606.00515_PaCoVLA",
+      "to": "contact_semantic_control_gap",
+      "relation": "addresses",
+      "description": "PaCo-VLA: Passivity-Shielded Compliance Prior for Contact-Rich Vision-Language-Action Manipulation addresses contact_semantic_control_gap."
+    },
+    {
+      "from": "2606.01955_WALLWM",
+      "to": "WALL_WM_EventGrounded",
+      "relation": "proposes",
+      "description": "WALL-WM: Carving World Action Modeling at the Event Joints proposes WALL_WM_EventGrounded."
+    },
+    {
+      "from": "2606.01955_WALLWM",
+      "to": "event_granularity_mismatch",
+      "relation": "addresses",
+      "description": "WALL-WM: Carving World Action Modeling at the Event Joints addresses event_granularity_mismatch."
+    },
+    {
+      "from": "2606.02027_WorldTaskFactorization",
+      "to": "World_Task_Factorization",
+      "relation": "proposes",
+      "description": "World-Task Factorization for Robot Learning proposes World_Task_Factorization."
+    },
+    {
+      "from": "2606.02027_WorldTaskFactorization",
+      "to": "world_task_entanglement",
+      "relation": "addresses",
+      "description": "World-Task Factorization for Robot Learning addresses world_task_entanglement."
+    },
+    {
+      "from": "2606.00229_ContinuousReasoningVLA",
+      "to": "LSIP",
+      "relation": "competes_with",
+      "description": "Both turn language/reasoning into an internal VLA control medium; Continuous Reasoning uses shared continuous latents, LSIP uses explicit LanguageCausalGraph and edge-level masks."
+    },
+    {
+      "from": "2606.01072_SceneGraphIL",
+      "to": "LSIP",
+      "relation": "differs_from",
+      "description": "SceneGraphIL uses dynamic scene graphs as memory; LSIP uses step-language-induced causal graphs inside the policy."
+    },
+    {
+      "from": "2606.00145_CaB",
+      "to": "LSIP",
+      "relation": "supports",
+      "description": "CaB strengthens the need for auditable step/boundary mechanisms; LSIP can use language graphs for mechanism switching around these boundaries."
+    },
+    {
+      "from": "2606.02486_AHEAD",
+      "to": "LSIP",
+      "relation": "competes_with",
+      "description": "AHEAD uses language-and-motion saliency masks over future tokens; LSIP should compare against this class of saliency-mask intervention."
+    },
+    {
+      "from": "2606.00515_PaCoVLA",
+      "to": "LSIP",
+      "relation": "conceptually_related",
+      "description": "PaCo-VLA separates semantic proposals from low-level control; LSIP similarly should constrain rather than directly command action generation."
+    },
+    {
+      "from": "2606.01955_WALLWM",
+      "to": "LSIP",
+      "relation": "competes_with",
+      "description": "WALL-WM proposes semantic event joints as VLA atomic units; LSIP must show executable graph intervention gives more causal/auditable control than event-caption pretraining."
+    },
+    {
+      "from": "2606.02027_WorldTaskFactorization",
+      "to": "LSIP",
+      "relation": "supports",
+      "description": "World-task factorization gives a formal lens for separating task logic from world state; LSIP can instantiate task-factor intervention via language-induced graph edges."
+    },
+    {
+      "source": "2606.03127_TTTVLA",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "2606.03598_PHASER",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "2606.03847_DenoisingAdaptiveChunking",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "2606.01865_SetSupervisedDP",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "YvsUD8C9QS_MechInterpVLA",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "Ict1OjU9gl_ObjectAgentTokenVLA",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "FwLMCbs47K_CausalDiffusionPolicy",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "kXhOmN3x18_ControlVLA",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "o0LBjJxUeS_LongContextDP",
+      "target": "vla_structural_intervention",
+      "relation": "differs_from"
+    },
+    {
+      "source": "0418973_ESCA",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "66d092_CoC_VLA",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "6f8611_DynaRend",
+      "target": "vla_structural_intervention",
+      "relation": "differs_from"
+    },
+    {
+      "source": "c7af75_VLA_OS",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "8cf376_FastInSlow",
+      "target": "vla_structural_intervention",
+      "relation": "differs_from"
+    },
+    {
+      "source": "aT4LG8c6DE_VLAInTheLoop",
+      "target": "vla_structural_intervention",
+      "relation": "competes_with"
+    },
+    {
+      "source": "vla_structural_intervention",
+      "target": "LSIP",
+      "relation": "defines"
+    },
+    {
+      "source": "2606.03127_TTTVLA",
+      "target": "TTT_VLA_Steering",
+      "relation": "proposes"
+    },
+    {
+      "source": "2606.03127_TTTVLA",
+      "target": "TTT_VLA_Steering",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.03127_TTTVLA",
+      "target": "vla_test_time_adaptation",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.03598_PHASER",
+      "target": "PHASER_Phase_Replay",
+      "relation": "proposes"
+    },
+    {
+      "source": "2606.03598_PHASER",
+      "target": "PHASER_Phase_Replay",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.03598_PHASER",
+      "target": "vla_catastrophic_forgetting",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.03847_DenoisingAdaptiveChunking",
+      "target": "DenoisingVariance_AdaptiveChunking",
+      "relation": "proposes"
+    },
+    {
+      "source": "2606.03847_DenoisingAdaptiveChunking",
+      "target": "DenoisingVariance_AdaptiveChunking",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.03847_DenoisingAdaptiveChunking",
+      "target": "flow_policy_adaptive_horizon",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.01865_SetSupervisedDP",
+      "target": "SetSupervised_DiffusionPolicy",
+      "relation": "proposes"
+    },
+    {
+      "source": "2606.01865_SetSupervisedDP",
+      "target": "SetSupervised_DiffusionPolicy",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.01865_SetSupervisedDP",
+      "target": "diffusion_corrective_supervision",
+      "relation": "addresses"
+    },
+    {
+      "source": "YvsUD8C9QS_MechInterpVLA",
+      "target": "MechanisticInterp_VLA",
+      "relation": "proposes"
+    },
+    {
+      "source": "YvsUD8C9QS_MechInterpVLA",
+      "target": "MechanisticInterp_VLA",
+      "relation": "addresses"
+    },
+    {
+      "source": "YvsUD8C9QS_MechInterpVLA",
+      "target": "vla_mechanistic_steering",
+      "relation": "addresses"
+    },
+    {
+      "source": "Ict1OjU9gl_ObjectAgentTokenVLA",
+      "target": "ObjectAgent_TokenizationVLA",
+      "relation": "proposes"
+    },
+    {
+      "source": "Ict1OjU9gl_ObjectAgentTokenVLA",
+      "target": "ObjectAgent_TokenizationVLA",
+      "relation": "addresses"
+    },
+    {
+      "source": "Ict1OjU9gl_ObjectAgentTokenVLA",
+      "target": "vla_object_centric_tokenization",
+      "relation": "addresses"
+    },
+    {
+      "source": "FwLMCbs47K_CausalDiffusionPolicy",
+      "target": "CausalDiffusion_Policy",
+      "relation": "proposes"
+    },
+    {
+      "source": "FwLMCbs47K_CausalDiffusionPolicy",
+      "target": "CausalDiffusion_Policy",
+      "relation": "addresses"
+    },
+    {
+      "source": "FwLMCbs47K_CausalDiffusionPolicy",
+      "target": "causal_prior_observation_sequence",
+      "relation": "addresses"
+    },
+    {
+      "source": "kXhOmN3x18_ControlVLA",
+      "target": "ControlVLA_ControlNet",
+      "relation": "proposes"
+    },
+    {
+      "source": "kXhOmN3x18_ControlVLA",
+      "target": "ControlVLA_ControlNet",
+      "relation": "addresses"
+    },
+    {
+      "source": "kXhOmN3x18_ControlVLA",
+      "target": "few_shot_vla_adaptation",
+      "relation": "addresses"
+    },
+    {
+      "source": "o0LBjJxUeS_LongContextDP",
+      "target": "PastTokenPrediction_DiffusionPolicy",
+      "relation": "proposes"
+    },
+    {
+      "source": "o0LBjJxUeS_LongContextDP",
+      "target": "PastTokenPrediction_DiffusionPolicy",
+      "relation": "addresses"
+    },
+    {
+      "source": "o0LBjJxUeS_LongContextDP",
+      "target": "long_context_imitation_cost",
+      "relation": "addresses"
+    },
+    {
+      "source": "0418973_ESCA",
+      "target": "ESCA_SceneGraph_MLLM",
+      "relation": "proposes"
+    },
+    {
+      "source": "0418973_ESCA",
+      "target": "ESCA_SceneGraph_MLLM",
+      "relation": "addresses"
+    },
+    {
+      "source": "0418973_ESCA",
+      "target": "embodied_mllm_semantic_grounding",
+      "relation": "addresses"
+    },
+    {
+      "source": "66d092_CoC_VLA",
+      "target": "CoC_VLA_ChainOfCausality",
+      "relation": "proposes"
+    },
+    {
+      "source": "66d092_CoC_VLA",
+      "target": "CoC_VLA_ChainOfCausality",
+      "relation": "addresses"
+    },
+    {
+      "source": "66d092_CoC_VLA",
+      "target": "autonomous_driving_causal_reasoning",
+      "relation": "addresses"
+    },
+    {
+      "source": "6f8611_DynaRend",
+      "target": "DynaRend_MaskedFuture3D",
+      "relation": "proposes"
+    },
+    {
+      "source": "6f8611_DynaRend",
+      "target": "DynaRend_MaskedFuture3D",
+      "relation": "addresses"
+    },
+    {
+      "source": "6f8611_DynaRend",
+      "target": "manipulation_3d_dynamics_data_scarcity",
+      "relation": "addresses"
+    },
+    {
+      "source": "c7af75_VLA_OS",
+      "target": "VLA_OS_PlanningStructure",
+      "relation": "proposes"
+    },
+    {
+      "source": "c7af75_VLA_OS",
+      "target": "VLA_OS_PlanningStructure",
+      "relation": "addresses"
+    },
+    {
+      "source": "c7af75_VLA_OS",
+      "target": "vla_planning_structure",
+      "relation": "addresses"
+    },
+    {
+      "source": "8cf376_FastInSlow",
+      "target": "FastInSlow_DualSystemVLA",
+      "relation": "proposes"
+    },
+    {
+      "source": "8cf376_FastInSlow",
+      "target": "FastInSlow_DualSystemVLA",
+      "relation": "addresses"
+    },
+    {
+      "source": "8cf376_FastInSlow",
+      "target": "vla_dual_system_efficiency",
+      "relation": "addresses"
+    },
+    {
+      "source": "aT4LG8c6DE_VLAInTheLoop",
+      "target": "VLAInTheLoop_WMIntervention",
+      "relation": "proposes"
+    },
+    {
+      "source": "aT4LG8c6DE_VLAInTheLoop",
+      "target": "VLAInTheLoop_WMIntervention",
+      "relation": "addresses"
+    },
+    {
+      "source": "aT4LG8c6DE_VLAInTheLoop",
+      "target": "vla_online_error_correction",
+      "relation": "addresses"
+    },
+    {
+      "source": "2606.04436_3DThinkVLA",
+      "target": "m_3DThinkVLA_Latent3DPrior",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.04436_3DThinkVLA",
+      "target": "p_vla_3d_spatial_reasoning",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.04436_3DThinkVLA",
+      "target": "LSIP_Project",
+      "relation": "differs_from",
+      "note": "3DThinkVLA uses 3D-thinking supervision for VLA latent space; LSIP uses language for structural graph. Different abstraction level.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02307_FATE",
+      "target": "m_FATE_VLA_FailureTestGen",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02307_FATE",
+      "target": "p_vla_test_generation",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02307_FATE",
+      "target": "LSIP_Project",
+      "relation": "differs_from",
+      "note": "FATE-VLA generates failure tests for VLA; LSIP strengthens VLA structurally. Complementary.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.04968_ForesightFlow",
+      "target": "m_ForesightFlow_PotentialGuidedFlow",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.04968_ForesightFlow",
+      "target": "p_vla_mixed_quality_experience_reuse",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.04968_ForesightFlow",
+      "target": "LSIP_Project",
+      "relation": "differs_from",
+      "note": "ForesightFlow augments action chunk with success-potential trajectory; LSIP uses language for graph induction. Both augment VLA but at different layers.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00054_HumanVideoVLA",
+      "target": "m_HumanVideoVLA_Survey",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00054_HumanVideoVLA",
+      "target": "p_vla_human_video_pretraining",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00054_HumanVideoVLA",
+      "target": "LSIP_Project",
+      "relation": "context_only",
+      "note": "Survey; not a method but useful background for VLA pretraining from human videos.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.01847_LDA",
+      "target": "m_LDA_LieDiffuserActor_SE3",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.01847_LDA",
+      "target": "p_vla_se3_geometric_fallacy",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.01847_LDA",
+      "target": "LSIP_Project",
+      "relation": "differs_from",
+      "note": "LDA operates on SE(3) manifold for diffusion; LSIP operates on attention graph. Different math spaces; LSIP can use LDA as backbone for action generation.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00985_MPVI",
+      "target": "m_MPVI_MotionPlanningVLAInterleave",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00985_MPVI",
+      "target": "p_vla_long_horizon_robustness",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00985_MPVI",
+      "target": "LSIP_Project",
+      "relation": "competes_with",
+      "note": "MPVI interleaves motion planning with VLA execution. Different from LSIP structural intervention; both target long-horizon but mechanisms differ.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.03556_VLA",
+      "target": "m_VLA_AdversarialPatchAttack",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.03556_VLA",
+      "target": "p_vla_adversarial_robustness",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.03556_VLA",
+      "target": "LSIP_Project",
+      "relation": "differs_from",
+      "note": "Adversarial attacks on VLA vision; LSIP strengthens VLA via structural intervention. Different direction (attack vs defense).",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02277_RoboSemanticBench",
+      "target": "m_RoboSemanticBench_Diagnostic",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02277_RoboSemanticBench",
+      "target": "p_vla_semantic_grounding_diagnosis",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02277_RoboSemanticBench",
+      "target": "LSIP_Project",
+      "relation": "supports_lsip",
+      "note": "RSB diagnoses whether VLA uses semantic instructions or visual shortcuts. DIRECTLY supports LSIP motivation: confirms VLA suffers from semantic grounding failures, which is what LSIP addresses.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02735_S2",
+      "target": "m_S2_SeeLessSpecifyMore_Relabeling",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02735_S2",
+      "target": "p_vla_trajectory_relabeling_generalization",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.02735_S2",
+      "target": "LSIP_Project",
+      "relation": "competes_with",
+      "note": "S2 relabels trajectories into subtask-level language. LSIP uses step-level language as structural variable; S2 uses subtask-level language as label. Mechanism differs but domain overlaps.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00773_SafeVLA",
+      "target": "m_SafeVLA_Bench_STLSafety",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00773_SafeVLA",
+      "target": "p_vla_safety_benchmark",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00773_SafeVLA",
+      "target": "LSIP_Project",
+      "relation": "supports_lsip",
+      "note": "SafeVLA-Bench shows VLAs achieve binary success while violating safety. Supports LSIP: structural intervention should be evaluated against safe-success gap.",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00053_VLAMotor",
+      "target": "m_VLAMotor_AgentBasedDataSynthesis",
+      "relation": "proposes",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00053_VLAMotor",
+      "target": "p_vla_failure_mode_repair",
+      "relation": "addresses",
+      "discovered_date": "2026-06-05"
+    },
+    {
+      "source": "2606.00053_VLAMotor",
+      "target": "LSIP_Project",
+      "relation": "differs_from",
+      "note": "VLAMotor generates failure data and feeds back as supervision; LSIP intervenes in policy internals. Different repair locus.",
+      "discovered_date": "2026-06-05"
+    }
+  ],
+  "statistics": {
+    "total_papers": 75,
+    "deep_read": 18,
+    "skim_only": 54,
+    "reject": 3,
+    "last_increment": {
+      "date": "2026-06-03",
+      "papers_added": 7,
+      "methods_added": 7,
+      "problems_added": 7,
+      "edges_added": 28
+    }
+  }
+}

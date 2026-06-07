@@ -1,0 +1,375 @@
+{
+  "timestamp": "2026-05-21T06:19:31.581106",
+  "total_unique": 46,
+  "new_since_last_run": 46,
+  "papers": [
+    {
+      "arxiv_id": "2605.20174",
+      "title": "Multi-axis Analysis of Image Manipulation Localization",
+      "published": "2026-05-19",
+      "abstract_snippet": "Advanced image editing software enables easy creation of highly convincing image manipulations, which has been made even more accessible in recent years due to advances in generative AI. Manipulated images, while often harmless, could spread misinformation, create false narratives, and influence peo",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.20157",
+      "title": "SAGE: Scalable Automatic Gating Ensemble for Confident Negative Harvesting in Fraud Detection",
+      "published": "2026-05-19",
+      "abstract_snippet": "Music streaming fraud, where bad actors artificially inflate stream counts to manipulate chart rankings and royalty payments, poses a significant threat to streaming services and legitimate content creators. Traditional fraud detection approaches struggle with a critical challenge: many legitimate e",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.20085",
+      "title": "Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation",
+      "published": "2026-05-19",
+      "abstract_snippet": "Robotic manipulation is often specified through language instructions or task identifiers, yet cluttered environments with similar objects are better handled by spatially indicating what to move and where to place it. Addressing the vision-centric challenge of object and goal specification, we prese",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.20072",
+      "title": "Probing Embodied LLMs: When Higher Observation Fidelity Hurts Problem Solving",
+      "published": "2026-05-19",
+      "abstract_snippet": "Large Language Models are increasingly proposed as cognitive components for robotic systems, yet their opaque decision processes make it difficult to explain success or failure in closed-loop embodied tasks. Following an empirical AI methodology, we study embodied LLM agents behaviorally by varying ",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.20055",
+      "title": "Towards LLM-Assisted Architecture Recovery for Real-World ROS~2 Systems: An Agent-Based Multi-Level Approach to Hierarchical Structural Architecture Reconstruction",
+      "published": "2026-05-19",
+      "abstract_snippet": "Explicit software architecture models are essential artifacts for communicating, analyzing, and evolving complex software-intensive systems. In ROS~2-based robotic systems, however, structural (de-)composition and integration semantics are often only implicitly encoded across distributed artifacts s",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.20023",
+      "title": "When Skills Don't Help: A Negative Result on Procedural Knowledge for Tool-Grounded Agents in Offensive Cybersecurity",
+      "published": "2026-05-19",
+      "abstract_snippet": "Agent Skills, structured packages of procedural knowledge loaded into an LLM agent at inference time, are widely reported to improve task pass rates by an average of 16.2~percentage points across diverse domains. Yet the same benchmarks show wide variance, with 16 of 84 tasks suffering negative delt",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.20021",
+      "title": "Spin Response Properties in Electronically Robust Ferromagnetic Strained $\\text{CrSiSe}_3$ Monolayer under External Electric Fields",
+      "published": "2026-05-19",
+      "abstract_snippet": "Integrating two-dimensional van der Waals magnets into field-effect spintronic devices requires robust charge stability and tunable spin responses. In this study, we investigate the electronic, topological, magnonic, and magneto-optical properties of the strain-engineered ferromagnetic $\\text{CrSiSe",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.19990",
+      "title": "Minimalist Visual Inertial Odometry",
+      "published": "2026-05-19",
+      "abstract_snippet": "Visual-Inertial Odometry(VIO), which is critical to mobile robot navigation, uses cameras with a large number of pixels. Capturing and processing camera images requires significant resources. This work presents a minimalist approach to planar odometry, demonstrating that just four visual measurement",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.19988",
+      "title": "A Case for Agentic Tuning: From Documentation to Action in PostgreSQL",
+      "published": "2026-05-19",
+      "abstract_snippet": "Documentation has long guided computer system tuning by distilling expert knowledge into per-parameter recommendations. Yet such guides capture only what experts conclude, discarding how they reason. This fundamental gap manifests in three concrete deficiencies: documentation grows stale as software",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.19986",
+      "title": "Beyond Binary Success: A Diagnostic Meta-Evaluation Framework for Fine-Grained Manipulation",
+      "published": "2026-05-19",
+      "abstract_snippet": "Fine-grained manipulation marks a regime where global scene context no longer suffices, and success hinges on the tight coupling of local attribute grounding, high-fidelity spatial perception, and constraint-respecting motor execution. However, current embodied AI benchmarks collapse these capacitie",
+      "is_new_since_yesterday": true,
+      "search_query": "ego-exo-robot"
+    },
+    {
+      "arxiv_id": "2605.20177",
+      "title": "From Seeing to Thinking: Decoupling Perception and Reasoning Improves Post-Training of Vision-Language Models",
+      "published": "2026-05-19",
+      "abstract_snippet": "Recent advances in vision-language models (VLMs) emphasize long chain-of-thought reasoning; yet, we find that their performance on visual tasks is primarily limited by a lack of visual perception as opposed to reasoning itself. In this work, we systematically study the interplay between perception a",
+      "is_new_since_yesterday": true,
+      "search_query": "vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.20165",
+      "title": "CaMo: Camera Motion Grounded Evaluation and Training for Vision-Language Models",
+      "published": "2026-05-19",
+      "abstract_snippet": "Vision-Language Models (VLMs) achieve strong performance on spatial question answering benchmarks, yet it remains unclear whether such gains reflect genuine spatial intelligence. We show that existing spatial VLMs lack basic camera motion understanding, a key component of spatial cognition. We propo",
+      "is_new_since_yesterday": true,
+      "search_query": "vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.20164",
+      "title": "Not Every Rubric Teaches Equally: Policy-Aware Rubric Rewards for RLVR",
+      "published": "2026-05-19",
+      "abstract_snippet": "Reinforcement learning with verifiable rewards has made post-training highly effective when correctness can be checked automatically. However, many important model behaviors require satisfying several qualitative criteria at once. Rubric-based rewards address this setting by grading prompt-specific ",
+      "is_new_since_yesterday": true,
+      "search_query": "vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.20082",
+      "title": "VL-DPO: Vision-Language-Guided Finetuning for Preference-Aligned Autonomous Driving",
+      "published": "2026-05-19",
+      "abstract_snippet": "The rapid growth of autonomous driving datasets has enabled the scaling of powerful motion forecasting models. While large-scale pretraining provides strong performance, the standard imitation objective may not fully capture the complex nuances of human driving preferences. Meanwhile, recent advance",
+      "is_new_since_yesterday": true,
+      "search_query": "vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.20066",
+      "title": "Text-to-SPARQL Generation with Reinforcement Learning: A GRPO-based Approach on DBLP",
+      "published": "2026-05-19",
+      "abstract_snippet": "Knowledge graph question answering seeks to translate natural language questions into executable queries over knowledge graphs, but existing approaches often rely on large models or full supervision in the form of gold query annotations. This study examines whether reinforcement learning with outcom",
+      "is_new_since_yesterday": true,
+      "search_query": "vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.20061",
+      "title": "Rewarding Beliefs, Not Actions: Consistency-Guided Credit Assignment for Long-Horizon Agents",
+      "published": "2026-05-19",
+      "abstract_snippet": "Reinforcement learning from verifiable rewards (RLVR) is a promising paradigm for improving large language model (LLM) agents on long-horizon interactive tasks. However, in partially observable environments, incomplete observations cause agent beliefs to drift over time, while delayed rewards obscur",
+      "is_new_since_yesterday": true,
+      "search_query": "vlm-reward"
+    },
+    {
+      "arxiv_id": "2605.20183",
+      "title": "MSAVBench: Towards Comprehensive and Reliable Evaluation of Multi-Shot Audio-Video Generation",
+      "published": "2026-05-19",
+      "abstract_snippet": "Video generation is rapidly evolving from single-shot synthesis to complex multi-shot audio-video (MSAV) narratives to meet real-world demands. However, evaluating such frontier models remains a fundamental challenge. Existing benchmarks are limited in scope and data diversity, and rely on rigid eva",
+      "is_new_since_yesterday": true,
+      "search_query": "vla-self"
+    },
+    {
+      "arxiv_id": "2605.20087",
+      "title": "ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions",
+      "published": "2026-05-19",
+      "abstract_snippet": "Conversational AI has now reached billions of users, yet existing datasets capture only what people say, not what they think. We introduce ThoughtTrace, the first large-scale dataset that pairs real-world multi-turn human--AI conversations with users' self-reported thoughts: their reasons for sendin",
+      "is_new_since_yesterday": true,
+      "search_query": "vla-self"
+    },
+    {
+      "arxiv_id": "2605.20018",
+      "title": "The Law of the iterated logaritm for smooth functions",
+      "published": "2026-05-19",
+      "abstract_snippet": "A version of the Law of the Iterated Logarithm for smooth functions in the upper-half space is proved. As a consequence, we show that certain size conditions on the gradient and the gradient of the laplacian of a smooth function, lead to self-improvement growth properties. The results are applied in",
+      "is_new_since_yesterday": true,
+      "search_query": "vla-self"
+    },
+    {
+      "arxiv_id": "2605.20006",
+      "title": "GeoX: Mastering Geospatial Reasoning Through Self-Play and Verifiable Rewards",
+      "published": "2026-05-19",
+      "abstract_snippet": "Geospatial reasoning requires solving image-grounded problems over the complex spatial structure of a scene. However, developing this capability is hindered by the cost of annotating a vast and combinatorial question space. We propose GeoX, a self-play framework that acquires spatial logic through e",
+      "is_new_since_yesterday": true,
+      "search_query": "vla-self"
+    },
+    {
+      "arxiv_id": "2605.20179",
+      "title": "TIDE: Efficient and Lossless MoE Diffusion LLM Inference with I/O-aware Expert Offload",
+      "published": "2026-05-19",
+      "abstract_snippet": "Diffusion Large Language Models (dLLMs) have emerged as a competitive alternative to autoregressive (AR) models, offering better hardware utilization and bidirectional context through parallel block-level decoding. However, as dLLMs continue to scale up with mixture-of-experts (MoE) architectures, t",
+      "is_new_since_yesterday": true,
+      "search_query": "her-lang"
+    },
+    {
+      "arxiv_id": "2605.20176",
+      "title": "ClinSeekAgent: Automating Multimodal Evidence Seeking for Agentic Clinical Reasoning",
+      "published": "2026-05-19",
+      "abstract_snippet": "Large language models (LLMs) and agentic systems have shown promise for clinical decision support, but existing works largely assume that evidence has already been curated and handed to the model. Real-world clinical workflows instead require agents to actively seek, iteratively plan, and synthesize",
+      "is_new_since_yesterday": true,
+      "search_query": "her-lang"
+    },
+    {
+      "arxiv_id": "2605.20173",
+      "title": "A Methodology for Selecting and Composing Runtime Architecture Patterns for Production LLM Agents",
+      "published": "2026-05-19",
+      "abstract_snippet": "Production LLM agents combine stochastic model outputs with deterministic software systems, yet the boundary between the two is rarely treated as a first-class architectural object. This paper names that boundary the stochastic-deterministic boundary (SDB): a four-part contract among a proposer, ver",
+      "is_new_since_yesterday": true,
+      "search_query": "her-lang"
+    },
+    {
+      "arxiv_id": "2605.20172",
+      "title": "Long-term Power Grid Planning via Answer Set Programming",
+      "published": "2026-05-19",
+      "abstract_snippet": "The Power grid is a critical infrastructure underpinning all aspects of modern society and its services. Maintaining its effectiveness requires continuous adaptations. In particular, addressing sustainability targets, demand patterns, and urbanisation trends requires implementing changes to the netw",
+      "is_new_since_yesterday": true,
+      "search_query": "her-lang"
+    },
+    {
+      "arxiv_id": "2605.20170",
+      "title": "KoRe: Compact Knowledge Representations for Large Language Models",
+      "published": "2026-05-19",
+      "abstract_snippet": "Modern Large Language Models (LLMs) have shown impressive performances in user-facing tasks such as question answering, as well as consistent improvements in reasoning capabilities. Still, the way these models encode knowledge seems inherently flawed: by design, LLMs encode world-knowledge within th",
+      "is_new_since_yesterday": true,
+      "search_query": "her-lang"
+    },
+    {
+      "arxiv_id": "2605.20168",
+      "title": "One in Eight OpenAlex Abstracts Has Integrity Issues",
+      "published": "2026-05-19",
+      "abstract_snippet": "Scientific abstracts are increasingly used as primary data in computational metascience research, yet the quality of these abstracts in widely used bibliographic databases has not been systematically examined. We assess the integrity of 10,000 randomly sampled English-language journal abstracts from",
+      "is_new_since_yesterday": true,
+      "search_query": "her-lang"
+    },
+    {
+      "arxiv_id": "2605.20158",
+      "title": "Rethinking Visual Attribution for Chest X-ray Reasoning in Large Vision Language Models",
+      "published": "2026-05-19",
+      "abstract_snippet": "Large Vision Language Models (LVLMs) show promise in medical applications, but their inability to faithfully ground responses in visual evidence raises serious concerns about clinical trustworthiness. While visual attribution methods are widely used to explain LVLM predictions, whether these explana",
+      "is_new_since_yesterday": true,
+      "search_query": "her-lang"
+    },
+    {
+      "arxiv_id": "2605.20182",
+      "title": "Atoms of Thought: Universal EEG Representation Learning with Microstates",
+      "published": "2026-05-19",
+      "abstract_snippet": "Learning universal representations from electroencephalogram (EEG) signals is a cutting-edge approach in the field of neuroinformatics and brain-computer interfaces (BCIs). Conventionally, EEG is treated as a multivariate temporal signal, where time- or frequency-domain features are extracted for re",
+      "is_new_since_yesterday": true,
+      "search_query": "exo2ego"
+    },
+    {
+      "arxiv_id": "2605.20167",
+      "title": "HaorFloodAlert: Deseasonalized ML Ensemble for 72-Hour Flood Prediction in Bangladesh Haor Wetlands",
+      "published": "2026-05-19",
+      "abstract_snippet": "Flash floods in Bangladesh's haor wetlands show up with almost no warning. They wreck the annual boro rice harvest. Current setups, built for riverine floods, miss backwater dynamics entirely. These basins are flat. Water does not behave like it does on the Brahmaputra.   We built HaorFloodAlert, a ",
+      "is_new_since_yesterday": true,
+      "search_query": "exo2ego"
+    },
+    {
+      "arxiv_id": "2605.20159",
+      "title": "Interpretable Computer Vision for Defect Detection in X-ray Tomography of Aerospace SiC/SiC Composites",
+      "published": "2026-05-19",
+      "abstract_snippet": "Non-destructive testing of aerospace SiC/SiC composites via X-ray computed tomography (XCT) relies on expert visual assessment, with current workflows offering limited traceability for accept/reject decisions. Deep convolutional networks can automate defect detection, yet their black-box nature conf",
+      "is_new_since_yesterday": true,
+      "search_query": "exo2ego"
+    },
+    {
+      "arxiv_id": "2605.20151",
+      "title": "When Does Model Collapse Occur in Structured Interactive Learning?",
+      "published": "2026-05-19",
+      "abstract_snippet": "The proliferation of generative artificial intelligence has given rise to an interactive learning environment, where model parameters are continuously updated using not only data generated by natural processes, but also synthetic outputs produced by other models. This paradigm introduces two major c",
+      "is_new_since_yesterday": true,
+      "search_query": "exo2ego"
+    },
+    {
+      "arxiv_id": "2605.20146",
+      "title": "Spectral classification of brown dwarfs using machine learning",
+      "published": "2026-05-19",
+      "abstract_snippet": "Brown dwarfs are compact objects that do not reach temperatures high enough to produce sustained hydrogen fusion. Consequently, they cool over time, gradually evolving through later spectral types. In fact, three new spectral types (L, T, and Y) were added to the Harvard sequence to accommodate the ",
+      "is_new_since_yesterday": true,
+      "search_query": "exo2ego"
+    },
+    {
+      "arxiv_id": "2605.20145",
+      "title": "Goal-Oriented Lower-Tail Calibration of Gaussian Processes for Bayesian Optimization",
+      "published": "2026-05-19",
+      "abstract_snippet": "Bayesian optimization (BO) selects evaluation points for expensive black-box objectives using Gaussian process (GP) predictive distributions. Kernel choice and hyperparameter selection can lead to miscalibrated predictive distributions and an inappropriate exploration-exploitation trade-off. For min",
+      "is_new_since_yesterday": true,
+      "search_query": "exo2ego"
+    },
+    {
+      "arxiv_id": "2605.20136",
+      "title": "Enabling Real-Time Phase Control in Traffic Signal Hardware-in-the-Loop Simulation",
+      "published": "2026-05-19",
+      "abstract_snippet": "Advanced Traffic Signal Control (TSC) algorithms require real-time phase control, yet existing Hardware-in-the-Loop Simulation (HILS) testbeds only support pre-programmed timing plans. In this paper, we present the first HILS testbed for real-time phase control. We develop a novel middleware archite",
+      "is_new_since_yesterday": true,
+      "search_query": "skill-schema"
+    },
+    {
+      "arxiv_id": "2605.20132",
+      "title": "FiLark: a streaming-first software framework for end-to-end exploration, annotation, and algorithm integration in distributed acoustic sensing",
+      "published": "2026-05-19",
+      "abstract_snippet": "Distributed acoustic sensing (DAS) systems generate continuous, ultra-high-channel-count data streams at rates that exceed the capabilities of conventional batch-oriented analysis frameworks. As a result, essential tasks such as interactive exploration of long-duration recordings, scalable event ann",
+      "is_new_since_yesterday": true,
+      "search_query": "skill-schema"
+    },
+    {
+      "arxiv_id": "2605.20051",
+      "title": "Hunting Vulnerability Variants in AI Infra: Measurement and Reference-Driven Detection",
+      "published": "2026-05-19",
+      "abstract_snippet": "AI infra has become a shared execution layer for model training, deployment, and agent orchestration. Because many projects reimplement similar model-centric workflows, a vulnerability disclosed in one repository can recur as a variant in another repository with a related design. Yet the prevalence ",
+      "is_new_since_yesterday": true,
+      "search_query": "skill-schema"
+    },
+    {
+      "arxiv_id": "2605.20036",
+      "title": "D$^3$-Subsidy: Online and Sequential Driver Subsidy Decision-Making for Large-Scale Ride-Hailing Market",
+      "published": "2026-05-19",
+      "abstract_snippet": "Ride-hailing platforms like DiDi Chuxing operate in highly dynamic environments where balancing driver supply and passenger demand is critical. Although driver-side subsidies serve as a primary lever to align these forces and improve key KPIs like completed rides (\\texttt{Rides}) and gross merchandi",
+      "is_new_since_yesterday": true,
+      "search_query": "skill-schema"
+    },
+    {
+      "arxiv_id": "2605.20086",
+      "title": "What Do Evolutionary Coding Agents Evolve?",
+      "published": "2026-05-19",
+      "abstract_snippet": "Recent work pairs LLMs with evolutionary search to iteratively generate, modify, and select code using task-specific feedback. These systems have produced strong results in mathematical discovery and algorithm design, yet a fundamental question remains: what do they actually evolve? Progress is typi",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.19924",
+      "title": "RoHIL: Robust Human-in-the-Loop Robotic Reinforcement Learning Against Illumination Variations",
+      "published": "2026-05-19",
+      "abstract_snippet": "Human-in-the-loop reinforcement learning systems achieve near-perfect success on the workstation where they are trained, but collapse when the same robot is moved to a workstation a few meters away due to shifts in the visual input distribution caused by new lamp positions and window light. Re-colle",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.19668",
+      "title": "SCARA: A Semantics-Constrained Autonomous Remediation Agent for Opaque Industrial Software Vulnerabilities",
+      "published": "2026-05-19",
+      "abstract_snippet": "Critical-infrastructure operators are increasingly expected to assess and remediate vulnerabilities in deployed industrial software. However, much of this software exists as opaque industrial software (OIS), including stripped firmware, proprietary protocol handlers, and compiled control logic witho",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.19578",
+      "title": "Lens Privacy Sealing: A New Benchmark and Method for Physical Privacy-Preserving Action Recognition",
+      "published": "2026-05-19",
+      "abstract_snippet": "RGB camera-based surveillance systems enable human action recognition for public safety and healthcare, yet raise serious privacy concerns. Existing methods rely on post-capture algorithms, which fail to protect privacy during data acquisition. We propose Lens Privacy Sealing (LPS), a simple hardwar",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.19447",
+      "title": "What and When to Distill: Selective Hindsight Distillation for Multi-Turn Agents",
+      "published": "2026-05-19",
+      "abstract_snippet": "Reinforcement learning can train LLM agents from sparse task rewards, but long-horizon credit assignment remains challenging: a single success-or-failure signal must be distributed across many actions. Existing methods rely on trajectory-level rewards or proxy signals, without fully leveraging per-s",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.19201",
+      "title": "On-Device Continual Learning with Dual-Stage Buffer and Dynamic Loss for Point-of-Care Pneumonia Diagnosis",
+      "published": "2026-05-19",
+      "abstract_snippet": "Deep learning models detect pneumonia from chest X-rays with high accuracy, but the performance declines under domain shifts caused by differences in devices, patients, or institutions. We present PneumoNet, a domain-incremental learning method for point-of-care pneumonia diagnosis in resource-limit",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.19192",
+      "title": "Hallucination as Exploit: Evidence-Carrying Multimodal Agents",
+      "published": "2026-05-18",
+      "abstract_snippet": "Multimodal agents use screenshots, documents, and webpages to choose tool calls. When a false visual claim triggers a click, email, extraction, or transfer, hallucination becomes an authorization failure rather than an answer-quality error. We formalize this failure mode as hallucination-to-action c",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.19080",
+      "title": "MANGO: Meta-Adaptive Network Gradient Optimization for Online Continual Learning",
+      "published": "2026-05-18",
+      "abstract_snippet": "In Online Continual Learning (OCL), a neural network sequentially learns from a non-stationary data stream in a single-pass with access only to a limited memory replay buffer. This contrasts sharply with off-line continual learning where training is multiple epoch dependent on large datasets. The ma",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    },
+    {
+      "arxiv_id": "2605.18990",
+      "title": "Concave is the New Linear: The Impossibility of Anti-Plutocratic DAO Governance",
+      "published": "2026-05-18",
+      "abstract_snippet": "Decentralized Autonomous Organizations (DAOs) run protocol governance by letting token holders vote on proposals. The dominant rule, voting power proportional to wallet balance, concentrates control among a small number of large holders, fueling the token-control governance attacks that have already",
+      "is_new_since_yesterday": true,
+      "search_query": "critique-replay"
+    }
+  ]
+}

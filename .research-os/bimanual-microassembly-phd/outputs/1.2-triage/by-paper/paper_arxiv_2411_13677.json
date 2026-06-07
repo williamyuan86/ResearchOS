@@ -1,0 +1,34 @@
+{
+  "paper_id": "paper_arxiv_2411_13677",
+  "title": "Bidex: Bimanual Dexterity for Complex Tasks",
+  "item_status": "terminal",
+  "verdict": "DEEP_READ",
+  "triage_score": 5,
+  "source": "openreview_corl",
+  "method_snapshot": {
+    "core_problem": "Collecting high-quality bimanual dex teleoperation data is prohibitively expensive; existing systems (VR, telepresence) are low-DOF, high-latency, or costly",
+    "problem_solved": "Low-cost ($23k total), low-latency, portable bimanual dex teleoperation system using mocap gloves + teacher arms with 50+ DoF",
+    "importance": "High-quality demonstration data is critical bottleneck for imitation learning in dex manipulation. Bidex provides a reproducible, affordable data collection platform.",
+    "method_overview": "Bidex uses motion capture gloves to track hand poses and teacher arms to provide natural bimanual arm trajectories. The dex hand slave arms track the human operator's hand poses via inverse kinematics. Low-latency (<50ms) and portable. Compares favorably to Vision Pro and SteamVR on data quality and collection speed.",
+    "key_components": [
+      {"name": "Motion Capture Glove System", "function": "Track 26 DoF per hand for precise dex hand pose capture", "coordination": "Real-time hand pose estimation at >100Hz"},
+      {"name": "Teacher Arm System", "function": "Natural bimanual arm trajectories from human teleoperator", "coordination": "Paired with glove for complete arm-hand coordination"},
+      {"name": "Low-Latency IK Pipeline", "function": "Map human hand poses to dex hand targets at <50ms", "coordination": "Critical for natural teleoperation feel"},
+      {"name": "Dual xArm Platform", "function": "Reproducible 2x7-DoF arm platform with 2x16-DoF dex hands", "coordination": "Total system cost <$23k (hands $5k + teleop $7k + arms $16k)"}
+    ],
+    "math_summary": {
+      "important_formulas": ["Hand pose: θ_hand ∈ R^26", "Slave tracking: θ_slave = IK(θ_hand, arm_config)", "Latency: L_total = L_sensor + L_ik + L_control"],
+      "optimization_target": "Minimize tracking error between master and slave hands; maximize data quality for manipulation tasks"
+    },
+    "innovations": {
+      "method": "Mocap glove + teacher arm teleoperation for 50+ DoF dex hands; <$23k total system cost",
+      "theory": "Low-cost high-DOF teleoperation enables large-scale dex manipulation data collection",
+      "system": "Bidex system with 2x xArm + 2x 16-DoF dex hands + mocap gloves + teacher arms",
+      "experiment": "Better data quality than Vision Pro and SteamVR; faster collection; deployed on mobile bimanual robot"
+    },
+    "core_difference_vs_sota": "Most dex teleop systems are single-arm or require expensive motion capture rigs. Bidex achieves full bimanual 50+ DoF at $23k — order of magnitude cheaper than alternatives.",
+    "experiment_takeaway": "Bidex enables practical large-scale bimanual dex data collection at low cost — directly addresses the data bottleneck for microassembly policy learning",
+    "limitations_and_future_work": "Physical contact force feedback; integration with force/tactile sensors; scaling to more complex tasks",
+    "one_line_summary": "Reproducible $23k bimanual dex teleop system with mocap gloves outperforming Vision Pro/SteamVR for complex manipulation data collection."
+  }
+}

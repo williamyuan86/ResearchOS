@@ -1,0 +1,144 @@
+{
+  "search_run_id": "search_20260331_daily_update",
+  "timestamp": "2026-03-31T08:00:00+08:00",
+  "project": "bimanual-microassembly-phd",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  },
+  "search_lines": {
+    "line1_vla_dexterous": {
+      "source": "DuckDuckGo web search + arXiv direct fetch",
+      "queries_used": [
+        "vision-language dexterous manipulation robot learning contact-rich site:arxiv.org 2024 2025",
+        "surgical robot learning imitation learning site:arxiv.org 2025 2026"
+      ],
+      "papers_found": 6
+    },
+    "line2_top_scientists": {
+      "source": "DuckDuckGo + arXiv direct",
+      "queries_used": [
+        "surgical robot learning imitation learning arxiv 2025 2026"
+      ],
+      "papers_found": 2
+    },
+    "line3_hacker_news": {
+      "source": "Browser - news.ycombinator.com front page",
+      "keywords_matched": ["AI", "robot", "ML", "arxiv"],
+      "papers_found": 1
+    }
+  },
+  "total_discovered": 9,
+  "dedup_count": 9,
+  "candidates": [
+    {
+      "paper_id": "paper_arxiv_2502_05855",
+      "title": "DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Dexterous Manipulation",
+      "arxiv_id": "2502.05855",
+      "authors": "Anonymous / Open Review",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.05855",
+      "abstract": "Enabling robots to perform diverse tasks across varied environments is a central challenge in robot learning. While vision-language-action (VLA) models have shown promise for generalizable robot skills, realizing their full potential requires addressing limitations in action representation and efficient training. Current VLA models often focus on scaling the vision-language model (VLM) component, while the action space representation remains a critical bottleneck. This paper introduces DexVLA, a novel framework designed to enhance the efficiency and generalization capabilities of VLAs for complex, long-horizon tasks across diverse robot embodiments. DexVLA features a novel diffusion-based action expert, scaled to one billion parameters, designed for dexterous action prediction.",
+      "source": "line1_vla_dexterous",
+      "relevance_keywords": ["VLA", "dexterous manipulation", "diffusion policy", "generalization"]
+    },
+    {
+      "paper_id": "paper_arxiv_2603_12665",
+      "title": "TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action",
+      "arxiv_id": "2603.12665",
+      "authors": "Anonymous",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.12665",
+      "abstract": "Vision-Language-Action (VLA) models have demonstrated significant advantages in robotic manipulation. However, their reliance on vision and language often leads to suboptimal performance in tasks involving visual occlusion, fine-grained manipulation, and physical contact. To address these challenges, we propose TacVLA, a fine-tuned VLA model by incorporating tactile modalities into the transformer-based policy to enhance fine-grained manipulation capabilities. Specifically, we introduce a contact-aware gating mechanism that selectively activates tactile tokens only when contact is detected, enabling adaptive multimodal fusion while avoiding irrelevant tactile interference.",
+      "source": "line1_vla_dexterous",
+      "relevance_keywords": ["VLA", "tactile sensing", "contact-rich", "fine-grained manipulation", "multimodal fusion"]
+    },
+    {
+      "paper_id": "paper_arxiv_2603_22264",
+      "title": "UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control",
+      "arxiv_id": "2603.22264",
+      "authors": "Anonymous",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.22264",
+      "abstract": "Dexterous manipulation remains challenging due to the cost of collecting real-robot teleoperation data, the heterogeneity of hand embodiments, and the high dimensionality of control. We present UniDex, a robot foundation suite that couples a large-scale robot-centric dataset with a unified vision-language-action (VLA) policy and a practical human-data capture setup for universal dexterous hand control. First, we construct UniDex-Dataset, a robot-centric dataset over 50K trajectories across eight dexterous hands (6-24 DoFs), derived from egocentric human demonstrations.",
+      "source": "line1_vla_dexterous",
+      "relevance_keywords": ["dexterous manipulation", "VLA", "large-scale dataset", "imitation learning", "multi-embodiment"]
+    },
+    {
+      "paper_id": "paper_arxiv_2603_15257",
+      "title": "HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Tactile Hardware",
+      "arxiv_id": "2603.15257",
+      "authors": "Anonymous",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.15257",
+      "abstract": "Tactile sensing is a crucial capability for Vision-Language-Action (VLA) architectures, as it enables dexterous and safe manipulation in contact-rich tasks. However, reliance on dedicated tactile hardware increases cost and reduces reproducibility across robotic platforms. We argue that tactile-aware manipulation can be learned offline and deployed without direct haptic feedback at inference. To this end, HapticVLA proceeds in two tightly coupled stages: Safety-Aware Reward-Weighted Flow Matching (SA-RWFM) and Tactile Distillation (TD).",
+      "source": "line1_vla_dexterous",
+      "relevance_keywords": ["VLA", "tactile learning", "contact-rich", "force awareness", "offline learning"]
+    },
+    {
+      "paper_id": "paper_arxiv_2602_02142",
+      "title": "FD-VLA: Force-Distilled Vision-Language-Action Model for Contact-Rich Manipulation",
+      "arxiv_id": "2602.02142",
+      "authors": "Anonymous",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2602.02142",
+      "abstract": "Force sensing is a crucial modality for Vision-Language-Action (VLA) frameworks, as it enables fine-grained perception and dexterous manipulation in contact-rich tasks. We present Force-Distilled VLA (FD-VLA), a novel framework that integrates force awareness into contact-rich manipulation without relying on physical force sensors. The core of our approach is a Force Distillation Module (FDM), which distills force by mapping a learnable query token, conditioned on visual observations and robot states, into a predicted force token.",
+      "source": "line1_vla_dexterous",
+      "relevance_keywords": ["VLA", "force sensing", "contact-rich", "knowledge distillation", "fine manipulation"]
+    },
+    {
+      "paper_id": "paper_arxiv_2505_09577",
+      "title": "VTLA: Vision-Tactile-Language-Action Model with Preference Learning for Contact-Intensive Scenarios",
+      "arxiv_id": "2505.09577",
+      "authors": "Anonymous",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2505.09577",
+      "abstract": "While vision-language models have advanced significantly, their application in language-conditioned robotic manipulation is still underexplored, especially for contact-rich tasks that extend beyond visually dominant pick-and-place scenarios. To bridge this gap, we introduce Vision-Tactile-Language-Action model, a novel framework that enables robust policy generation in contact-intensive scenarios by effectively integrating visual and tactile inputs through cross-modal language grounding.",
+      "source": "line1_vla_dexterous",
+      "relevance_keywords": ["VLA", "tactile-language grounding", "contact-intensive", "preference learning"]
+    },
+    {
+      "paper_id": "paper_scirobotics_2025_srt-h",
+      "title": "SRT-H: A Hierarchical Framework for Autonomous Surgery via Language-Conditioned Imitation Learning",
+      "arxiv_id": "2505.10251",
+      "authors": "Multiple institutions (Stanford-affiliated)",
+      "venue": "Science Robotics",
+      "year": 2025,
+      "url": "https://www.science.org/doi/10.1126/scirobotics.adt5254",
+      "abstract": "Research on autonomous surgery has largely focused on simple task automation in controlled environments. However, real-world surgical applications demand dexterous manipulation over extended durations and generalization to the inherent variability of human tissue. These challenges remain difficult to address using existing logic-based or conventional end-to-end learning approaches. To address this gap, we propose a hierarchical framework for performing dexterous, long-horizon surgical steps. Our approach utilizes a high-level policy for task planning and a low-level policy for generating robot trajectories.",
+      "source": "line2_top_scientists",
+      "relevance_keywords": ["surgical robotics", "hierarchical IL", "language-conditioned", "long-horizon", " dexterous manipulation"]
+    },
+    {
+      "paper_id": "paper_arxiv_moe-act",
+      "title": "MoE-ACT: Improving Surgical Imitation Learning Policies through Mixture-of-Experts Architecture",
+      "arxiv_id": "2601.21971",
+      "authors": "Anonymous",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260121971M/abstract",
+      "abstract": "Imitation learning has achieved remarkable success in robotic manipulation, yet its application to surgical robotics remains challenging due to data scarcity, constrained workspaces, and the need for exceptional level of safety and predictability. We present a supervised Mixture-of-Experts (MoE) architecture designed for phase-structured surgical manipulation tasks, which can be added on top of existing robotic systems to enhance their surgical manipulation capabilities.",
+      "source": "line2_top_scientists",
+      "relevance_keywords": ["surgical robotics", "imitation learning", "MoE", "data scarcity", "safety-critical"]
+    },
+    {
+      "paper_id": "paper_arxiv_2603_26524",
+      "title": "Mathematical methods and human thought in the age of AI",
+      "arxiv_id": "2603.26524",
+      "authors": "Anonymous",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.26524",
+      "abstract": "A theoretical paper discussing mathematical methods in the age of AI. (Posted on Hacker News, 190 points)",
+      "source": "line3_hacker_news",
+      "relevance_keywords": ["AI theory", "mathematical methods"]
+    }
+  ]
+}

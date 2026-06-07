@@ -1,0 +1,45 @@
+{
+  "search_run_id": "search_20260418_bimanual",
+  "project_id": "proj_bimanual-microassembly-phd",
+  "timestamp": "2026-04-18T06:00:00+08:00",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  },
+  "query_text": "bimanual manipulation robot learning | dual-arm robot manipulation | bimanual assembly robot learning | dextrous dual-arm manipulation | author:Sergey Levine cs.RO | author:Chelsea Finn cs.RO",
+  "source": "arXiv API + HTML pages",
+  "filters": {
+    "years": "recent",
+    "venues": ["arXiv cs.RO"],
+    "relevance_threshold": "high"
+  },
+  "raw_count": 11,
+  "after_dedup_count": 11,
+  "after_rerank_count": 11,
+  "reused_from_library_count": 0,
+  "new_papers_count": 11,
+  "results": [
+    {"paper_id": "paper_arxiv_2603_07165", "title": "RoTri-Diff", "arxiv_id": "2603.07165", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2603_06538", "title": "Unified Learning of Temporal Task Structure", "arxiv_id": "2603.06538", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2511_17441", "title": "RoboCOIN", "arxiv_id": "2511.17441", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2601_04629", "title": "UniBiDex", "arxiv_id": "2601.04629", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2507_23523", "title": "H-RDT", "arxiv_id": "2507.23523", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2510_04696", "title": "Building Gradient by Gradient", "arxiv_id": "2510.04696", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2511_04009", "title": "Integrating Ergonomics and Manipulability", "arxiv_id": "2511.04009", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2510_27178", "title": "MobiDock", "arxiv_id": "2510.27178", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2603_06450", "title": "Data Analogies", "arxiv_id": "2603.06450", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2510_20965", "title": "SutureBot", "arxiv_id": "2510.20965", "open_source_code": {"available": false}},
+    {"paper_id": "paper_arxiv_2510_20328", "title": "MemER", "arxiv_id": "2510.20328", "open_source_code": {"available": false}}
+  ],
+  "artifacts_created": [
+    {"type": "search_log", "path": ".research-memory/searches/2026-04-18/search_20260418_bimanual.csv"},
+    {"type": "batch_manifest", "path": ".research-os/bimanual-microassembly-phd/searches/search_20260418_manifest.json"}
+  ],
+  "provenance": {
+    "project_id": "proj_bimanual-microassembly-phd",
+    "source_inputs": ["arxiv_keyword", "arxiv_author_finn"],
+    "llm_trace_ids": [],
+    "event_ids": ["search_completed"]
+  }
+}

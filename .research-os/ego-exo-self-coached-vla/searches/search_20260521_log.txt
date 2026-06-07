@@ -1,0 +1,5 @@
+Searching: ego-exo robot manipulation
+Searching: VLM reward robot manipulation
+Searching: VLA self-improve OR self-correct robot
+Searching: hindsight replay language robot
+Searching: third-person first-person robot learning

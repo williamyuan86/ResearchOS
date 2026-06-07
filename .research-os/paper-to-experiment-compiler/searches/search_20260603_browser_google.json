@@ -1,0 +1,788 @@
+{
+  "generated_at": "2026-06-03T06:23:00+08:00",
+  "engine": "google_browser_cdp_reused_single_tab",
+  "queries": [
+    {
+      "line": "line1_benchmarks",
+      "query_type": "openreview",
+      "query": "site:openreview.net paper reproduction benchmark PaperBench CORE-Bench MLR-Bench 2026",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net+paper+reproduction+benchmark+PaperBench+CORE-Bench+MLR-Bench+2026&hl=en&num=10",
+      "page_title": "site:openreview.net paper reproduction benchmark PaperBench CORE-Bench MLR-Bench 2026 - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "AstaBench: Rigorous Benchmarking of AI Agents with a ...",
+          "url": "https://openreview.net/pdf?id=M7TNf5J26u",
+          "snippet": ""
+        },
+        {
+          "title": "EXP-BENCH: CAN AI CONDUCT AI RESEARCH ...",
+          "url": "https://openreview.net/pdf?id=KjgyAm383Z",
+          "snippet": ""
+        },
+        {
+          "title": "RECODE-H: A BENCHMARK FOR RESEARCH CODE",
+          "url": "https://openreview.net/pdf?id=IKnuyyPHCV",
+          "snippet": ""
+        },
+        {
+          "title": "EXP-BENCH: CAN AI CONDUCT AI RESEARCH EXPERIMENTS?",
+          "url": "https://openreview.net/pdf/0ed4c896da46ea35b2f032dd51cafbba5acfb5a4.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "RESEARCHGYM: EVALUATING LANGUAGE MODEL AGENTS ...",
+          "url": "https://openreview.net/pdf/6a3c03b7b1a372a64dacbab1a27b4fb53b3d378c.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "REXBENCH: CAN CODING AGENTS AUTONOMOUSLY",
+          "url": "https://openreview.net/pdf?id=0xpakqqTbe",
+          "snippet": ""
+        },
+        {
+          "title": "Agent Systems with Harness Engineering",
+          "url": "https://openreview.net/pdf?id=nM5tDHrQsx",
+          "snippet": ""
+        },
+        {
+          "title": "RLAC: REINFORCEMENT LEARNING WITH ADVERSAR",
+          "url": "https://openreview.net/pdf?id=dBmjnRR1bC",
+          "snippet": ""
+        },
+        {
+          "title": "ONLINE RUBRICS ELICITATION FROM PAIRWISE COM",
+          "url": "https://openreview.net/pdf/9d2f28d8852e833241858e63a340aae01e09b8b7.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "SciPredict: Can LLMs Predict the Outcomes of Sci",
+          "url": "https://openreview.net/pdf?id=i0RO7kh1BO",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= PaperBench CORE-Bench MLR-Bench reproduction",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+PaperBench+CORE-Bench+MLR-Bench+reproduction&hl=en&num=10",
+      "page_title": "site:openreview.net/forum?id= PaperBench CORE-Bench MLR-Bench reproduction - Google Search",
+      "blocked": false,
+      "result_count": 0,
+      "results": []
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "proceedings",
+      "query": "site:proceedings.mlr.press paper reproduction benchmark agent",
+      "url": "https://www.google.com/search?q=site%3Aproceedings.mlr.press+paper+reproduction+benchmark+agent&hl=en&num=10",
+      "page_title": "site:proceedings.mlr.press paper reproduction benchmark agent - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "PatchPilot: A Cost-Efficient Software Engineering Agent with ...",
+          "url": "https://proceedings.mlr.press/v267/li25cf.html",
+          "snippet": ""
+        },
+        {
+          "title": "cora: benchmarks, baselines, and metrics",
+          "url": "https://proceedings.mlr.press/v199/powers22b/powers22b.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Atari-5: Distilling the Arcade Learning Environment down to ...",
+          "url": "https://proceedings.mlr.press/v202/aitchison23a/aitchison23a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "A Deep Reinforcement Learning Approach to Marginalized ...",
+          "url": "https://proceedings.mlr.press/v139/fujimoto21a/fujimoto21a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Offline Reinforcement Learning with Closed-Form Policy ...",
+          "url": "https://proceedings.mlr.press/v202/li23av/li23av.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "PyRoboLearn: A Python Framework for Robot Learning ...",
+          "url": "https://proceedings.mlr.press/v100/delhaisse20a/delhaisse20a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "HomeRobot: Open-Vocabulary Mobile Manipulation",
+          "url": "https://proceedings.mlr.press/v229/yenamandra23a/yenamandra23a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Hierarchical Decomposition of Nonlinear Dynamics and ...",
+          "url": "https://proceedings.mlr.press/v120/abdulsamad20a/abdulsamad20a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Not All Memories are Created Equal: Learning to Forget by ...",
+          "url": "https://proceedings.mlr.press/v139/sukhbaatar21a/sukhbaatar21a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Privacy-Constrained Policies via Mutual Information ...",
+          "url": "https://proceedings.mlr.press/v238/cundy24a/cundy24a.pdf",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line1_benchmarks",
+      "query_type": "neurips",
+      "query": "site:papers.nips.cc paper reproduction benchmark agent",
+      "url": "https://www.google.com/search?q=site%3Apapers.nips.cc+paper+reproduction+benchmark+agent&hl=en&num=10",
+      "page_title": "site:papers.nips.cc paper reproduction benchmark agent - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "Agent Planning with World Knowledge Model",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/d032263772946dd5026e7f3cd22bce5b-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "The MAGICAL Benchmark for Robust Imitation - People @EECS",
+          "url": "https://papers.nips.cc/paper/2020/file/d464b5ac99e74462f321c06ccacc4bff-Paper.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "MAGIS: LLM-Based Multi-Agent Framework for GitHub ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/5d1f02132ef51602adf07000ca5b6138-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Code Repair with LLMs gives an Exploration-Exploitation ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/d5c56ec4f69c9a473089b16000d3f8cd-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Grounding Multimodal Large Language Models in Actions",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/2406694fd7bc7e7bf257446a14f9ea63-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Towards Robust Multimodal Sentiment Analysis with ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/65a39213d7d0e1eb5d192aa77e77eeb7-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Prediction-Powered Ranking of Large Language Models",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/cd47cd67caa87f5b1944e00f6781598f-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "WILDVISION: Evaluating Vision-Language Models in the ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/563991b5c8b45fe75bea42db738223b2-Paper-Datasets_and_Benchmarks_Track.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Towards Dynamic Message Passing on Graphs",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/93b7e2780c4f6599837fdd3718c51fad-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Learning from Demonstrations via Capability-Aware Goal ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2025/file/82c5f628a36bc30a87cd72fe0a81affc-Paper-Conference.pdf",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line2_autonomous_science",
+      "query_type": "openreview",
+      "query": "site:openreview.net autonomous science AI Scientist experiment agent 2026",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net+autonomous+science+AI+Scientist+experiment+agent+2026&hl=en&num=10",
+      "page_title": "site:openreview.net autonomous science AI Scientist experiment agent 2026 - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "AI-Researcher: Autonomous Scientific Innovation",
+          "url": "https://openreview.net/forum?id=kQWyOYUAC4&noteId=K1TIklcjT0",
+          "snippet": ""
+        },
+        {
+          "title": "Beyond Tool Use: Multimodal Distillation and the Evolution ...",
+          "url": "https://openreview.net/forum?id=JlbxAx6H8d",
+          "snippet": ""
+        },
+        {
+          "title": "ICML 2026 Workshop AI4Science",
+          "url": "https://openreview.net/group?id=ICML.cc/2026/Workshop/AI4Science",
+          "snippet": ""
+        },
+        {
+          "title": "A Multimodal Literature Agent as Substrate for Autonomous ...",
+          "url": "https://openreview.net/forum?id=o0WKNbJC5o",
+          "snippet": ""
+        },
+        {
+          "title": "Bruno: An AI Product Manager for Scientists",
+          "url": "https://openreview.net/forum?id=ApsytO0P2P",
+          "snippet": ""
+        },
+        {
+          "title": "SciNav:AGENERAL AGENT FRAMEWORK FOR SCIEN",
+          "url": "https://openreview.net/pdf/e1d4b09c8d9bb488e155707ee3dc753d13cb63a4.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Advancing Frontier-Pushing Scientific Findings Progressively",
+          "url": "https://openreview.net/forum?id=cZFgsLq8Gs",
+          "snippet": ""
+        },
+        {
+          "title": "SAMKE: An Open-Ended Autonomous Foundation-Model- ...",
+          "url": "https://openreview.net/forum?id=2iWCII5GMT",
+          "snippet": ""
+        },
+        {
+          "title": "AstaBench: Rigorous Benchmarking of AI Agents with a ...",
+          "url": "https://openreview.net/forum?id=M7TNf5J26u",
+          "snippet": ""
+        },
+        {
+          "title": "Curie: Toward Rigorous and Automated Computer Science...",
+          "url": "https://openreview.net/forum?id=OIkXZkZ1kX",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line2_autonomous_science",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= autonomous research agent experiment",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+autonomous+research+agent+experiment&hl=en&num=10",
+      "page_title": "site:openreview.net/forum?id= autonomous research agent experiment - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "Autonomous Multi-Agent Scientific Research: A 361 ...",
+          "url": "https://openreview.net/forum?id=6jqcouwCay",
+          "snippet": ""
+        },
+        {
+          "title": "AI-Researcher: Autonomous Scientific Innovation",
+          "url": "https://openreview.net/forum?id=kQWyOYUAC4&noteId=K1TIklcjT0",
+          "snippet": ""
+        },
+        {
+          "title": "Evaluating Research Agents with Progressive Code Masking",
+          "url": "https://openreview.net/forum?id=qBcHWGBnIb",
+          "snippet": ""
+        },
+        {
+          "title": "PaperScout: An Autonomous Agent for Academic Paper ...",
+          "url": "https://openreview.net/forum?id=5sIRl0YKYV",
+          "snippet": ""
+        },
+        {
+          "title": "Hypothesis Hunting with Evolving Networks of Autonomous ...",
+          "url": "https://openreview.net/forum?id=L1jwyORby0",
+          "snippet": ""
+        },
+        {
+          "title": "ScienceBoard: Evaluating Multimodal Autonomous Agents ...",
+          "url": "https://openreview.net/forum?id=bJvwJahJeF&referrer=%5Bthe%20profile%20of%20Zichen%20Ding%5D(%2Fprofile%3Fid%3D~Zichen_Ding1)",
+          "snippet": ""
+        },
+        {
+          "title": "AI-Authored Discovery of Symbolic Optimization Rules",
+          "url": "https://openreview.net/forum?id=vUJOhgV3zh",
+          "snippet": ""
+        },
+        {
+          "title": "SEAgent: Self-Evolving Computer Use Agent with ...",
+          "url": "https://openreview.net/forum?id=OuW3gCJRBK",
+          "snippet": ""
+        },
+        {
+          "title": "Privacy Leakage Evaluation for Autonomous Web Agents",
+          "url": "https://openreview.net/forum?id=qaxf7q41aK",
+          "snippet": ""
+        },
+        {
+          "title": "RoboPhD: Self-Improving Text-to-SQL Through ...",
+          "url": "https://openreview.net/forum?id=VFyOrKqiDY",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line2_autonomous_science",
+      "query_type": "proceedings",
+      "query": "site:proceedings.mlr.press autonomous science experiment agent",
+      "url": "https://www.google.com/search?q=site%3Aproceedings.mlr.press+autonomous+science+experiment+agent&hl=en&num=10",
+      "page_title": "site:proceedings.mlr.press autonomous science experiment agent - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "Autonomous Robotic Reinforcement Learning with ...",
+          "url": "https://proceedings.mlr.press/v229/balsells23a/balsells23a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Explicit General Analogy for Autonomous Transversal Learning",
+          "url": "https://proceedings.mlr.press/v192/sheikhlar22a/sheikhlar22a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "TraCo: Learning Virtual Traffic Coordinator for Cooperation ...",
+          "url": "https://proceedings.mlr.press/v229/liu23f/liu23f.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Fully Autonomous Real-World Reinforcement Learning with ...",
+          "url": "https://proceedings.mlr.press/v164/sun22a/sun22a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Scalable Multi-Agent Reinforcement Learning Training School ...",
+          "url": "https://proceedings.mlr.press/v155/zhou21a/zhou21a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Concept Learning for Interpretable Multi-Agent ...",
+          "url": "https://proceedings.mlr.press/v205/zabounidis23a/zabounidis23a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Demonstration-free Autonomous Reinforcement Learning via ...",
+          "url": "https://proceedings.mlr.press/v202/kim23d/kim23d.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "CURIOUS: Intrinsically Motivated Modular Multi-Goal ...",
+          "url": "http://proceedings.mlr.press/v97/colas19a/colas19a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "The Intentional Unintentional Agent: Learning to Solve Many ...",
+          "url": "http://proceedings.mlr.press/v78/cabi17a/cabi17a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Large-Scale Multi-Agent Deep FBSDEs",
+          "url": "https://proceedings.mlr.press/v139/chen21t/chen21t.pdf",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line3_infrastructure",
+      "query_type": "openreview",
+      "query": "site:openreview.net RO-Crate DVC Hydra MLflow reproducibility",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net+RO-Crate+DVC+Hydra+MLflow+reproducibility&hl=en&num=10",
+      "page_title": "site:openreview.net RO-Crate DVC Hydra MLflow reproducibility - Google Search",
+      "blocked": false,
+      "result_count": 0,
+      "results": []
+    },
+    {
+      "line": "line3_infrastructure",
+      "query_type": "proceedings",
+      "query": "site:proceedings.mlr.press reproducibility MLflow DVC Hydra experiment tracking",
+      "url": "https://www.google.com/search?q=site%3Aproceedings.mlr.press+reproducibility+MLflow+DVC+Hydra+experiment+tracking&hl=en&num=10",
+      "page_title": "site:proceedings.mlr.press reproducibility MLflow DVC Hydra experiment tracking - Google Search",
+      "blocked": false,
+      "result_count": 0,
+      "results": []
+    },
+    {
+      "line": "line3_infrastructure",
+      "query_type": "neurips",
+      "query": "site:papers.nips.cc reproducibility infrastructure machine learning experiment tracking",
+      "url": "https://www.google.com/search?q=site%3Apapers.nips.cc+reproducibility+infrastructure+machine+learning+experiment+tracking&hl=en&num=10",
+      "page_title": "site:papers.nips.cc reproducibility infrastructure machine learning experiment tracking - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "A survey and benchmark of high-dimensional Bayesian ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/fe0007fcfd707673660ec0f9014bc48e-Paper-Datasets_and_Benchmarks_Track.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Flow Matching For Conditional Protein Backbone Generation",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/39ca8893ea38905a9d2ffe786e85af0f-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Kaleidoscope: Learnable Masks for Heterogeneous Multi- ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/274d0146144643ee2459a602123c60ff-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "A Framework For Efficiently Scaling Neural Operators",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/2cd36d327f33d47b372d4711edd08de0-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "TopoFR: A Closer Look at Topology Alignment on Face ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/419b6c974712adb884bfbbeea8e94d1b-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Learning Structure-Aware Representations of Dependent ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/77c87a15bbf0aad017c53995b832cf84-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Aligning Vision-Language Models with User's Gaze Attention",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/03738e5f26967582eeb3b57eef82f1f0-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "From News to Forecast: Integrating Event Analysis in LLM- ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/6aef8bffb372096ee73d98da30119f89-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "MSA Generation with Seqs2Seqs Pretraining: Advancing ...",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/694be3548697e9cc8999d45e8d16fe1e-Paper-Conference.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "DIGRAF: Diffeomorphic Graph-Adaptive Activation Function",
+          "url": "https://papers.nips.cc/paper_files/paper/2024/file/06cf4bae7ccb6ea37b968a394edc2e33-Paper-Conference.pdf",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line4_ontologies",
+      "query_type": "openreview",
+      "query": "site:openreview.net experiment protocol ontology executable research object",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net+experiment+protocol+ontology+executable+research+object&hl=en&num=10",
+      "page_title": "site:openreview.net experiment protocol ontology executable research object - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "Agent-Native Research Artifacts",
+          "url": "https://openreview.net/pdf/0479e366b6de8abd5f8c484bf9ca5f88d7dc25eb.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Agent-Native Research Artifacts for AI Scientists",
+          "url": "https://openreview.net/pdf/e2af845f838788206c566d4df40c670feb626092.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "rbio1 - training scientific reasoning LLMs with biological ...",
+          "url": "https://openreview.net/forum?id=F63ARIi43t",
+          "snippet": ""
+        },
+        {
+          "title": "SMARTMAT EXPLORER: AUTOMATED SCIENTIFIC ...",
+          "url": "https://openreview.net/pdf?id=mlTsmeZWh6",
+          "snippet": ""
+        },
+        {
+          "title": "Evaluating the effectiveness of prompt engineering for ...",
+          "url": "https://openreview.net/attachment?id=XPw7sdMl03&name=pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Self-Guided Plan Extraction for Instruction-Following Tasks ...",
+          "url": "https://openreview.net/forum?id=dYaIotpCiK",
+          "snippet": ""
+        },
+        {
+          "title": "T1: A Tool-Oriented Conversational Dataset for Multi-Turn ...",
+          "url": "https://openreview.net/pdf?id=pEUknKjOoW",
+          "snippet": ""
+        },
+        {
+          "title": "Enabling multi-agent collaboration in knowledge graph ...",
+          "url": "https://openreview.net/pdf?id=xUDGChZsfG",
+          "snippet": ""
+        },
+        {
+          "title": "SCORE: PRE-TRAINING FOR CONTEXT REPRESENTA",
+          "url": "https://openreview.net/pdf?id=5ip8nV7F4Qn",
+          "snippet": ""
+        },
+        {
+          "title": "EXECUTABLE ANALYTIC CONCEPTS AS THE MISSING ...",
+          "url": "https://openreview.net/pdf/176fc9e9cea49b8a7d047aceca6efb524abae2d8.pdf",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line4_ontologies",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= structured experiment specification machine learning",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+structured+experiment+specification+machine+learning&hl=en&num=10",
+      "page_title": "site:openreview.net/forum?id= structured experiment specification machine learning - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "Structure Learning from Time-Series Data with Lag ...",
+          "url": "https://openreview.net/forum?id=kdJsB0J4Ic",
+          "snippet": ""
+        },
+        {
+          "title": "Effective Exploration Based on the Structural Information ...",
+          "url": "https://openreview.net/forum?id=Bjh4mcYs20&referrer=%5Bthe%20profile%20of%20Angsheng%20Li%5D(%2Fprofile%3Fid%3D~Angsheng_Li1)",
+          "snippet": ""
+        },
+        {
+          "title": "HDCS: Hierarchy Discovery and Critic Shaping for ...",
+          "url": "https://openreview.net/forum?id=BGoRme2MfG",
+          "snippet": ""
+        },
+        {
+          "title": "A Pattern Language for Machine Learning Tasks",
+          "url": "https://openreview.net/forum?id=KXiQI6ggFc",
+          "snippet": ""
+        },
+        {
+          "title": "Differentiable Structure Learning with Ancestral Constraints",
+          "url": "https://openreview.net/forum?id=fyLsLTi1rE&noteId=Y0plpWdqMu",
+          "snippet": ""
+        },
+        {
+          "title": "Learning $k$-Level Structured Sparse Neural Networks ...",
+          "url": "https://openreview.net/forum?id=XPLXYr7NlR",
+          "snippet": ""
+        },
+        {
+          "title": "The False Promise of Zero-Shot Super-Resolution in ...",
+          "url": "https://openreview.net/forum?id=hkF7ZM7fEp",
+          "snippet": ""
+        },
+        {
+          "title": "Multi-model Online Conformal Prediction with Graph ...",
+          "url": "https://openreview.net/forum?id=9u8ugbismg",
+          "snippet": ""
+        },
+        {
+          "title": "Learning Programmatically Structured Representations ...",
+          "url": "https://openreview.net/forum?id=SJggZnRcFQ",
+          "snippet": ""
+        },
+        {
+          "title": "Nash: Neural Adaptive Shrinkage for Structured High- ...",
+          "url": "https://openreview.net/forum?id=z6uWNKEbo0",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line4_ontologies",
+      "query_type": "proceedings",
+      "query": "site:proceedings.mlr.press experiment protocol ontology machine learning",
+      "url": "https://www.google.com/search?q=site%3Aproceedings.mlr.press+experiment+protocol+ontology+machine+learning&hl=en&num=10",
+      "page_title": "site:proceedings.mlr.press experiment protocol ontology machine learning - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "Exploiting Ontology Structures and Unlabeled Data for Learning",
+          "url": "https://proceedings.mlr.press/v28/balcan13a-supp.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Structured Output Learning with Abstention: Application to ...",
+          "url": "https://proceedings.mlr.press/v80/garcia18a/garcia18a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Understanding and Improving Knowledge Graph Embedding ...",
+          "url": "https://proceedings.mlr.press/v162/guo22i/guo22i.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Estimating Accuracy from Unlabeled Data: A Bayesian Approach",
+          "url": "http://proceedings.mlr.press/v48/platanios16.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Sample Boosting Algorithm (SamBA)",
+          "url": "https://proceedings.mlr.press/v216/bauvin23a/bauvin23a-supp.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Joint Learning of Words and Meaning Representations for ...",
+          "url": "http://proceedings.mlr.press/v22/bordes12/bordes12.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Hierarchical Information Criterion for Variable Abstraction",
+          "url": "https://proceedings.mlr.press/v149/mirtchouk21a/mirtchouk21a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "ICE-NODE: Integration of Clinical Embeddings with Neural ...",
+          "url": "https://proceedings.mlr.press/v182/alaa22a/alaa22a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Enhancing Activity Prediction Models in Drug Discovery with ...",
+          "url": "https://proceedings.mlr.press/v202/seidl23a/seidl23a.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Matching Structure for Dual Learning",
+          "url": "https://proceedings.mlr.press/v162/fei22a/fei22a.pdf",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "openreview",
+      "query": "site:openreview.net causal discovery reproduction benchmark time series robot learning",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net+causal+discovery+reproduction+benchmark+time+series+robot+learning&hl=en&num=10",
+      "page_title": "site:openreview.net causal discovery reproduction benchmark time series robot learning - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "CausalDynamics: A large-scale benchmark for structural ...",
+          "url": "https://openreview.net/pdf/f587c0a9de7c2d69004fb0abccdd0433cfda1c08.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Systematic Evaluation of Causal Discovery in Visual Model ...",
+          "url": "https://openreview.net/forum?id=gWIbXsrtOCc",
+          "snippet": ""
+        },
+        {
+          "title": "A ROBOTIC MANIPULATION BENCHMARK FOR CAUSAL ...",
+          "url": "https://openreview.net/pdf?id=SK7A5pdrgov",
+          "snippet": ""
+        },
+        {
+          "title": "MEMORY, BENCHMARK & ROBOTS:ABENCHMARK",
+          "url": "https://openreview.net/pdf/2a9684f20669ff14407fd074b22f9e5b67e36f4f.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "Curious Causality-Seeking Agents in Open-ended Worlds",
+          "url": "https://openreview.net/pdf?id=sdK5Ufoo2d",
+          "snippet": ""
+        },
+        {
+          "title": "Agents Robust to Distribution Shifts Learn Causal World ...",
+          "url": "https://openreview.net/pdf?id=JvHif4fyeP",
+          "snippet": ""
+        },
+        {
+          "title": "Learning Interactive World Model for Object-Centric ...",
+          "url": "https://openreview.net/pdf/66f1b36008267ba8f2a4d5c9c244c1481dd27825.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "A Benchmark for Solving Complex Tasks with ...",
+          "url": "https://openreview.net/pdf/db2a4806119f1fb1ebffba99a8d8881d2ed195c3.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "A Survey of Reasoning and Agentic Systems in Time ...",
+          "url": "https://openreview.net/pdf/691b4f536620fa9af20adc175f154cd807d55af1.pdf",
+          "snippet": ""
+        },
+        {
+          "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon ...",
+          "url": "https://openreview.net/pdf/c8b60d819aaf1ab9198c38c79674998591fa2d3a.pdf",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "openreview_forum",
+      "query": "site:openreview.net/forum?id= robot learning benchmark reproduction time series forecasting",
+      "url": "https://www.google.com/search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+robot+learning+benchmark+reproduction+time+series+forecasting&hl=en&num=10",
+      "page_title": "site:openreview.net/forum?id= robot learning benchmark reproduction time series forecasting - Google Search",
+      "blocked": false,
+      "result_count": 10,
+      "results": [
+        {
+          "title": "Unified Long-Term Time-Series Forecasting Benchmark",
+          "url": "https://openreview.net/forum?id=3rBu7dR7rm",
+          "snippet": ""
+        },
+        {
+          "title": "A Benchmark for General Time Series Forecasting Model ...",
+          "url": "https://openreview.net/forum?id=9EBSEkFSje",
+          "snippet": ""
+        },
+        {
+          "title": "Time-LLM: Time Series Forecasting by Reprogramming ...",
+          "url": "https://openreview.net/forum?id=Unb5CVPtae",
+          "snippet": ""
+        },
+        {
+          "title": "xLSTM-Mixer: Multivariate Time Series Forecasting by ...",
+          "url": "https://openreview.net/forum?id=ZPZ4eCQU9k",
+          "snippet": ""
+        },
+        {
+          "title": "Monash Time Series Forecasting Archive",
+          "url": "https://openreview.net/forum?id=I01l7rc0jcb",
+          "snippet": ""
+        },
+        {
+          "title": "ForecastBench: A Dynamic Benchmark of AI Forecasting ...",
+          "url": "https://openreview.net/forum?id=lfPkGWXLLf",
+          "snippet": ""
+        },
+        {
+          "title": "KeyWorld: Key Frame Reasoning Enables Effective and ...",
+          "url": "https://openreview.net/forum?id=u3I4tDGhDV",
+          "snippet": ""
+        },
+        {
+          "title": "A Training Paradigm for Adaptive Forecasting Agent",
+          "url": "https://openreview.net/forum?id=bsoom4qQXF",
+          "snippet": ""
+        },
+        {
+          "title": "RTV-Bench: Benchmarking MLLM Continuous Perception ...",
+          "url": "https://openreview.net/forum?id=MpaSsvHcWC&referrer=%5Bthe%20profile%20of%20Yibo%20Yan%5D(%2Fprofile%3Fid%3D~Yibo_Yan1)",
+          "snippet": ""
+        },
+        {
+          "title": "Towards Video Generation Models as World Simulators",
+          "url": "https://openreview.net/forum?id=j9pVnmulQm",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "robotics_official",
+      "query": "site:roboticsconference.org robot learning benchmark reproducibility reproduction",
+      "url": "https://www.google.com/search?q=site%3Aroboticsconference.org+robot+learning+benchmark+reproducibility+reproduction&hl=en&num=10",
+      "page_title": "site:roboticsconference.org robot learning benchmark reproducibility reproduction - Google Search",
+      "blocked": false,
+      "result_count": 0,
+      "results": []
+    },
+    {
+      "line": "line5_case_studies",
+      "query_type": "corl",
+      "query": "site:corl.org robot learning benchmark reproducibility",
+      "url": "https://www.google.com/search?q=site%3Acorl.org+robot+learning+benchmark+reproducibility&hl=en&num=10",
+      "page_title": "site:corl.org robot learning benchmark reproducibility - Google Search",
+      "blocked": false,
+      "result_count": 0,
+      "results": []
+    }
+  ]
+}

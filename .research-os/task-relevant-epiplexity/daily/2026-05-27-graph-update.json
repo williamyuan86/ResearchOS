@@ -1,0 +1,60 @@
+{
+  "graph_id": "proj_task-relevant-epiplexity",
+  "date": "2026-05-27",
+  "nodes": {
+    "papers": [
+      {
+        "id": "paper_arxiv_2605_11554",
+        "title": "A Controlled Counterexample to Strong Proxy-Based Explanations of OOD Performance",
+        "authors": ["Hongmin Li"],
+        "year": 2026,
+        "venue": "arXiv cs.LG",
+        "arxiv_id": "2605.11554",
+        "venue_tier": "preprint",
+        "role": "DEEP_READ",
+        "relevance_to_tre": "directly tests epiplexity as OOD proxy; shows proxy for total structure can fail to track task-relevant structure — boundary on strong proxy-based explanations"
+      },
+      {
+        "id": "paper_arxiv_2605_12084",
+        "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+        "authors": ["Youwei Yu", "Jionghao Wang", "Zhengming Yu", "Wenping Wang", "Lantao Liu"],
+        "year": 2026,
+        "venue": "arXiv cs.RO",
+        "arxiv_id": "2605.12084",
+        "venue_tier": "preprint",
+        "role": "DEEP_READ",
+        "relevance_to_tre": "QoED method: eigenspace analysis of Fisher information to identify observable subspace — parametric learnability as data selection signal for robot exploration"
+      },
+      {
+        "id": "paper_arxiv_2602_05463",
+        "title": "Thermodynamic Limits of Physical Intelligence",
+        "authors": ["Koichi Takahashi", "Yusuke Hayashi"],
+        "year": 2026,
+        "venue": "arXiv cs.LG",
+        "arxiv_id": "2602.05463",
+        "venue_tier": "preprint",
+        "role": "DEEP_READ",
+        "relevance_to_tre": "proposes Thermodynamic Epiplexity per Joule (bits/joule); aligns operational epiplexity with compute-bounded MDL epiplexity; proposes unified efficiency framework with MDL-epiplexity surrogates"
+      }
+    ],
+    "methods": [
+      {"id": "method_QOED", "name": "Quasi-Optimal Experimental Design (QoED)", "paper": "2605.12084"},
+      {"id": "method_ThermoEPI", "name": "Thermodynamic Epiplexity per Joule", "paper": "2602.05463"},
+      {"id": "method_MDLepi_alignment", "name": "MDL-epiplexity / compression-gain surrogates", "paper": "2602.05463"}
+    ],
+    "problems": [
+      {"id": "prob_ood_proxy_limits", "name": "OOD proxy validity limits", "paper": "2605.11554"},
+      {"id": "prob_fisher_info_direction", "name": "Observable subspace / identifiable parameter selection", "paper": "2605.12084"},
+      {"id": "prob_physical_efficiency", "name": "Bits-per-joule physical intelligence efficiency", "paper": "2602.05463"},
+      {"id": "prob_epiplexity_alignment", "name": "Operational epiplexity to MDL epiplexity alignment", "paper": "2602.05463"}
+    ]
+  },
+  "edges": [
+    {"from": "paper_arxiv_2605.11554", "to": "paper_arxiv_2601.03220", "type": "builds_on", "note": "extends epiplexity framework; tests proxy validity bounds"},
+    {"from": "paper_arxiv_2602.05463", "to": "paper_arxiv_2601.03220", "type": "builds_on", "note": "extends MDL epiplexity to thermodynamic domain; aligns operational to compute-bounded MDL epiplexity"},
+    {"from": "method_QOED", "to": "prob_fisher_info_direction", "type": "addresses"},
+    {"from": "method_ThermoEPI", "to": "prob_physical_efficiency", "type": "addresses"},
+    {"from": "paper_arxiv_2605.11554", "to": "prob_ood_proxy_limits", "type": "identifies"},
+    {"from": "paper_arxiv_2602.05463", "to": "prob_epiplexity_alignment", "type": "proposes"}
+  ]
+}

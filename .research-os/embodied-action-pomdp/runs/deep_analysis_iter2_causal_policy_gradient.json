@@ -1,0 +1,45 @@
+{
+  "paper_id": "2305.04866",
+  "title": "Causal Policy Gradient for Whole-Body Mobile Manipulation",
+  "authors": ["Jiaheng Hu", "Peter Stone", "Roberto Martín-Martín"],
+  "venue": "Robotics: Science and Systems (RSS 2023)",
+  "year": 2023,
+  "arxiv_id": "2305.04866",
+  "core_contribution": "提出Causal MoMa框架，利用因果策略梯度(Causal Policy Gradient)自动发现动作与奖励函数项之间的因果依赖关系，通过因果子空间选择降低梯度方差，提升移动操作任务的收敛速度和效果，成功从模拟迁移到真实机器人",
+  "relevance_score": 8,
+  "method_analysis": {
+    "core_methods": [
+      "因果策略梯度(Causal Policy Gradient)",
+      "动作-奖励因果依赖发现",
+      "因果子空间选择",
+      "移动操作(Mobile Manipulation, MoMa)联合优化"
+    ],
+    "action_dependent_pomdp_connection": [
+      "因果依赖发现可用于建模动作空间与观测/奖励的因果关系",
+      "因果子空间选择降低了策略优化的方差，类似于POMDP中的动作空间约简",
+      "whole-body协同控制与POMDP中多自由度动作规划的相关性"
+    ],
+    "migration_to_welding": [
+      "因果子空间选择可用于识别焊接中的关键动作参数",
+      "whole-body协同控制思想可用于多关节焊接机器人",
+      "从模拟到真实的迁移对焊接应用有意义"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["三种模拟机器人", "真实机器人实验"],
+    "baselines": ["标准强化学习算法"],
+    "evaluation_metrics": ["任务成功率", "收敛速度", "sim-to-real迁移效果"]
+  },
+  "implications": {
+    "借鉴点": [
+      "因果策略梯度提供了一种将因果结构融入强化学习的方法",
+      "因果依赖自动发现减少了人工设计动作空间的需要",
+      "梯度方差降低对训练稳定性有益"
+    ],
+    "three_paper_framework_mapping": {
+      "paper2_causal_world_model": "相关工作 - 因果结构在策略学习中的应用"
+    }
+  },
+  "open_source": "https://sites.google.com/view/causal-moma",
+  "timestamp": "2026-03-22T13:45:00Z"
+}

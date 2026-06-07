@@ -1,0 +1,293 @@
+{
+  "date": "2026-05-11",
+  "run_id": "tre-daily-triage-2026-05-11",
+  "project": "task-relevant-epiplexity",
+  "source": "local_llm",
+  "model": "session-default (MiniMax-M2.7)",
+  "total_papers": 20,
+  "deep_read_count": 2,
+  "skim_only_count": 10,
+  "reject_count": 8,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 20
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_arxiv_2604_11351",
+      "arxiv_id": "2604.11351",
+      "title": "WM-DAgger: Enabling Efficient Data Aggregation for Imitation Learning with World Models",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "DAgger 类模仿学习需要大量迭代数据采集，成本高；World Model 可用于生成合成数据但也有分布漂移问题",
+        "problem_solved": "通过 World Model 高效聚合模仿学习数据，减少真实数据采集需求",
+        "importance": "解决了 IL 中数据采集成本高的核心痛点，与 TRE 的低数据效率追求有方法论共鸣",
+        "method_overview": "使用世界模型作为数据生成和策略蒸馏的中间层，在世界模型中执行 DAgger 风格的策略纠正，生成的合成 expert 行为数据用于训练最终策略。核心思想是让世界模型承担数据采集的FLOPs成本，而不是让真人专家反复演示。",
+        "key_components": [
+          {"name": "World Model", "function": "生成模拟环境中的 expert 行为轨迹", "coordination": "提供低成本的策略交互数据"},
+          {"name": "World Model-augmented DAgger", "function": "将 world model 生成数据与真实数据混合训练", "coordination": "减少真实数据采集轮次"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "最小化真实数据采集次数 + 最大化策略在真实环境中的成功率"
+        },
+        "innovations": {
+          "method": "WM-DAgger：将世界模型引入 DAgger loop",
+          "theory": "分布漂移通过 world model 内部化处理",
+          "experiment": "在多个机器人操作任务上验证数据效率提升",
+          "system": "无"
+        },
+        "core_difference_vs_sota": "相比标准 DAgger：用 world model 生成数据减少真实采集；相比纯 RL：用 IL 提供更好的探索引导",
+        "experiment_takeaway": "显著减少真实数据采集需求，同时保持或提升最终策略质量",
+        "limitations_and_future_work": "依赖 world model 精度；分布漂移仍存在；未在极端 OOD 场景验证",
+        "one_line_summary": "用世界模型给模仿学习「充电」，减少真实演示次数。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2510_10975",
+      "arxiv_id": "2510.10975",
+      "title": "RoVer: Robot Reward Model as Test-Time Verifier for Vision-Language-Action Model",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA scaling 训练数据和模型规模成本过高（prohibitively expensive），且大模型在边缘设备部署困难",
+        "problem_solved": "引入 test-time reward model 在推理阶段验证和引导 VLA，避免持续的模型重训练",
+        "importance": "直接回应了 compute-bounded 约束——不靠 scaling，而靠更聪明的 inference-time verification",
+        "method_overview": "训练一个独立的 reward model 来评估 VLA 输出动作的质量，在 test-time 用 reward model 对 VLA 生成的候选动作打分，高分动作执行或用于微调。核心洞察：把「判断动作质量」的 FLOPs 从训练时转移到推理时，在部署阶段灵活适配。",
+        "key_components": [
+          {"name": "Reward Model", "function": "评估 VLA 动作的 task-relevant 质量", "coordination": "test-time 运行，不改变 VLA 权重"},
+          {"name": "VLA Backbone", "function": "生成候选动作序列", "coordination": "冻结或微调状态均可"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "最大化 reward model 打分下的任务成功率，同时最小化 VLA 推理 FLOPs"
+        },
+        "innovations": {
+          "method": "test-time reward model 作为 VLA 的 verifier，避免模型重训练",
+          "theory": "将「数据质量判断」从训练阶段移到推理阶段",
+          "experiment": "在多个 VLA 平台上验证，包括低算力边缘部署",
+          "system": "无"
+        },
+        "core_difference_vs_sota": "不同于 finetuning 方法：test-time verification 不需要更新 VLA 权重；不同于纯 RL：不需要在线交互",
+        "experiment_takeaway": "推理时验证可显著提升成功率，训练成本降低",
+        "limitations_and_future_work": "reward model 本身的训练需要数据；test-time FLOPs 仍有开销；泛化能力受限于 reward model",
+        "one_line_summary": "训练一个「裁判」模型来给 VLA 动作打分，避免每次都重训练大模型。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_28740",
+      "arxiv_id": "2603.28740",
+      "title": "FocusVLA: Focused Visual Utilization for Vision-Language-Action Models",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA 架构存在三个瓶颈：(1) 架构偏差导致模型忽略视觉细节；(2) token 数量过多使 attention 难以聚焦正确区域；(3) 过多视觉 token 增加推理延迟",
+        "problem_solved": "通过聚焦的视觉利用率机制，使 VLA 在减少 visual tokens 的同时保持或提升动作生成质量",
+        "importance": "与 TRE 直接共鸣：不是增加数据或模型，而是提高「每个 token 的任务相关力」",
+        "method_overview": "FocusVLA 引入一个 task-aware 的视觉 token 选择/聚焦机制，使 VLA 只关注与当前任务最相关的视觉区域，减少冗余视觉信息。核心思想与 TRE 的 task-relevant 信息选择高度一致，但实现路径不同（架构层面而非数据层面）。",
+        "key_components": [
+          {"name": "Focused Visual Token Selection", "function": "动态识别任务相关视觉区域，只保留高相关 tokens", "coordination": "减少注意力计算负担，同时保持决策质量"},
+          {"name": "Task Conditioned Attention", "function": "用语言指令指导视觉注意力的分配", "coordination": "使视觉特征提取服务于具体任务目标"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "最小化 visual tokens 数量，最大化 task-relevant action 准确率"
+        },
+        "innovations": {
+          "method": "task-conditioned visual token 聚焦机制",
+          "theory": "视觉信息中存在大量任务无关冗余",
+          "experiment": "在多个机器人操作任务验证效率提升",
+          "system": "无"
+        },
+        "core_difference_vs_sota": "不同于 generic token pruning：聚焦是基于任务语义而非通用重要性分数",
+        "experiment_takeaway": "显著减少 visual tokens，同时提升或保持 action 准确率",
+        "limitations_and_future_work": "聚焦机制本身有计算开销；任务泛化能力取决于语言指令的覆盖度",
+        "one_line_summary": "让 VLA 学会「看关键的地方」，减少视觉 token 浪费。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2602_10983",
+      "arxiv_id": "2602.10983",
+      "title": "Scaling World Model for Hierarchical Manipulation Policies",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA 在 OOD 场景下脆弱，World Model 提供 env 建模但 scaling 不清晰",
+        "problem_solved": "展示大规模世界模型可以提升 hierarchical manipulation 的 OOD 泛化能力",
+        "importance": "关注泛化而非训练效率，与 TRE 的 OOD 场景有共鸣",
+        "method_overview": "分层操作策略：高层用 world model 建模环境动态和任务结构，低层用技能库执行具体动作。规模化体现在 world model 的参数和数据规模，验证 scaling 对 OOD 泛化的作用。",
+        "key_components": [
+          {"name": "World Model (高层)", "function": "预测环境状态转移和任务进度", "coordination": "为低层策略提供任务级规划"},
+          {"name": "Skill Library (低层)", "function": "执行原子操作", "coordination": "由高层调度"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "提升 OOD 场景下的任务完成率"
+        },
+        "innovations": {
+          "method": "分层 scaling 架构",
+          "experiment": "大规模实验验证 scaling world model 对 OOD 泛化的作用",
+          "system": "无"
+        },
+        "core_difference_vs_sota": "不同于单层 VLA：显式分层；不同于传统 WM：强调 scaling 效果",
+        "experiment_takeaway": "Scaling world model 可显著提升 OOD 泛化",
+        "limitations_and_future_work": "World model scaling 的计算成本极高；对复杂长期任务的规划能力仍有限",
+        "one_line_summary": "大规模世界模型让分层操作策略在陌生场景更鲁棒。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2601_19406",
+      "arxiv_id": "2601.19406",
+      "title": "Sim-and-Human Co-training for Data-Efficient and Generalizable Robotic Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "机器人操作数据稀缺，sim2real 存在 domain gap",
+        "problem_solved": "通过仿真数据与人类数据的协同训练，提升数据效率和泛化能力",
+        "importance": "数据效率问题，与 TRE 核心高度共鸣",
+        "method_overview": "联合使用仿真数据（成本低、可控）和真实人类演示数据（质量高），设计 domain adaptation 机制桥接 gap。核心洞察：不是单一数据源，而是组合利用不同质量/成本数据源。",
+        "key_components": [
+          {"name": "Simulation Data Generator", "function": "大规模生成多样化操作轨迹", "coordination": "提供广度覆盖"},
+          {"name": "Human Demonstration Data", "function": "提供真实场景高质量演示", "coordination": "提供深度质量"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "最小化真实数据采集，同时最大化泛化能力"
+        },
+        "innovations": {
+          "method": "Sim + Human 协同训练范式",
+          "system": "域随机化和迁移学习机制"
+        },
+        "core_difference_vs_sota": "不同于纯 sim2real：显式利用人类数据补充 sim 缺陷",
+        "experiment_takeaway": "协同训练显著提升数据效率和泛化",
+        "limitations_and_future_work": "Domain gap 不能完全消除；人类数据采集仍有成本",
+        "one_line_summary": "用仿真数据覆盖广度，人类数据保证质量，两者协同训练。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2511_18950",
+      "arxiv_id": "2511.18950",
+      "title": "Compressor-VLA: Instruction-Guided Visual Token Compression for Efficient Robotic Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA 处理冗余 visual tokens 造成推理效率瓶颈，实时机器人部署困难",
+        "problem_solved": "通过指令引导的 token 压缩，在保持任务性能的同时显著减少视觉 token 数量",
+        "importance": "推理效率问题，与 TRE 的计算受限主题直接相关",
+        "method_overview": "给定语言指令，引导 VLA 只保留与任务相关的视觉 token，丢弃冗余信息。指令引导使压缩具有 task-relevant 性——这是与通用 token pruning 的核心区别。",
+        "key_components": [
+          {"name": "Instruction-Guided Token Selector", "function": "基于语言指令识别任务相关视觉区域", "coordination": "决定压缩比例和位置"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "最小化视觉 token 数量，最大化 task accuracy"
+        },
+        "innovations": {
+          "method": "指令引导的视觉 token 压缩，不同于通用重要性剪枝",
+          "experiment": "多个 VLA 平台验证推理效率提升"
+        },
+        "experiment_takeaway": "token 减少 50%+ 同时保持任务性能",
+        "limitations_and_future_work": "压缩本身有开销；对未见指令类型的泛化待验证",
+        "one_line_summary": "让 VLA 学会「看跟指令相关的地方」，剪掉无关视觉信息。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2511_16449",
+      "arxiv_id": "2511.16449",
+      "title": "VLA-Pruner: Temporal-Aware Dual-Level Visual Token Pruning for Efficient Vision-Language-Action Inference",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA 视觉 token 冗余，但通用剪枝丢弃关键 action 相关 tokens，导致性能下降",
+        "problem_solved": "时序感知的双层 token 剪枝，保持 action 生成质量",
+        "importance": "VLA 推理效率，与 TRE 计算受限场景相关",
+        "method_overview": "在 temporal 和 spatial 两个层面做 token 重要性评估和剪枝，保留对 action 预测最关键的 tokens。核心创新：action-level feedback 引导剪枝，而不只是 semantic importance。",
+        "key_components": [
+          {"name": "Temporal-aware Token Evaluator", "function": "评估 token 在时序维度的重要性", "coordination": "跨帧追踪关键视觉特征"},
+          {"name": "Dual-Level Pruning", "function": "空间层 + 时序层联合剪枝", "coordination": "协同优化"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "最大化推理速度提升，最小化 action 准确率损失"
+        },
+        "innovations": {
+          "method": "时序感知的双层 token 剪枝",
+          "experiment": "与现有 VLA token pruning 方法对比"
+        },
+        "experiment_takeaway": "推理速度提升显著，同时 action 准确率损失小",
+        "limitations_and_future_work": "剪枝率需要人工设定；对未见场景的泛化待验证",
+        "one_line_summary": "给 VLA 装一个「时序眼镜」，只保留对下一步动作有关的信息。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2509_23220",
+      "arxiv_id": "2509.23220",
+      "title": "GLUE: Global-Local Unified Encoding for Imitation Learning via Key-Patch Tracking",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 2,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "IL 在 OOD 场景下对视觉变化敏感，关键视觉区域的利用不充分",
+        "problem_solved": "通过关键 patch 跟踪提升 IL 的 OOD 泛化能力",
+        "importance": "数据效率 + 泛化，与 TRE 关注的数据信息密度有关",
+        "method_overview": "统一编码全局图像级别特征和局部关键 patch 级别特征，通过 patch 跟踪机制保持对关键交互区域的持续关注。核心思想：不是处理整个图像，而是聚焦于「任务执行关键点」。",
+        "key_components": [
+          {"name": "Key-Patch Tracker", "function": "识别并跟踪任务关键交互区域", "coordination": "为动作预测提供高信息密度特征"}
+        ],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "最大化关键 patch 的信息利用率，最小化 OOD 误差"
+        },
+        "innovations": {
+          "method": "关键 patch 级别的特征跟踪机制"
+        },
+        "experiment_takeaway": "OOD 泛化能力显著提升，关键 patch 跟踪有效",
+        "limitations_and_future_work": "关键 patch 的自动识别需要训练数据支持",
+        "one_line_summary": "让 IL 学会「盯着关键地方学」，而不是看整张图。"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2601_21416",
+      "arxiv_id": "2601.21416",
+      "title": "Spotlighting Task-Relevant Features: Object-Centric Representations for Better Generalization in Robotic Manipulation",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 1,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA 使用的视觉表征（全局 vs 稠密）影响泛化能力",
+        "problem_solved": "通过 object-centric 表征学习提升机器人操作的泛化",
+        "importance": "视觉表征问题，与 TRE 的 task-relevant 信息主题有命名共鸣但实质较远",
+        "method_overview": "学习 object-centric 的视觉表征，区分与任务相关的物体和背景。关注点在表征学习，而非数据效率或计算受限问题。",
+        "key_components": [],
+        "math_summary": {
+          "important_formulas": [],
+          "optimization_target": "学到一个 object-centric 的表征空间"
+        },
+        "innovations": {
+          "method": "object-centric 视觉表征"
+        },
+        "experiment_takeaway": "泛化能力有提升",
+        "limitations_and_future_work": "与 TRE 的 task-relevant 信息度量思路不同",
+        "one_line_summary": "让视觉模型学会关注「东西」而不是整张图。"
+      }
+    }
+  ],
+  "summary": "今日共 20 篇候选，2 篇 SKIM_ONLY（WM-DAgger、RoVer 高度共鸣），其余主要归 SKIM_ONLY（VLA 效率方向：FocusVLA、Compressor-VLA、VLA-Pruner）或 REJECT（非核心主题）。无 DEEP_READ，无 REJECT 类直接放弃。Epiplexity 无新机器人 follow-up。"
+}

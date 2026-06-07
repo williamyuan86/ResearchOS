@@ -1,0 +1,24 @@
+{
+  "date": "2026-05-26",
+  "search_queries": [
+    {"query": "epiplexity robot learning compute-bounded task-relevant information", "engine": "brave", "count": 10},
+    {"query": "adaptive data optimization robot imitation learning sample efficient", "engine": "brave", "count": 10},
+    {"query": "sample efficient robot learning low compute", "engine": "brave", "count": 10},
+    {"query": "data complexity measure robot imitation learning", "engine": "brave", "count": 10},
+    {"query": "compute budget robot policy learning", "engine": "brave", "count": 10},
+    {"query": "low data robot manipulation generalization", "engine": "brave", "count": 10},
+    {"query": "OOD generalization robot training data", "engine": "brave", "count": 10},
+    {"query": "curriculum learning robot manipulation data selection", "engine": "brave", "count": 10}
+  ],
+  "feeds_scanned": [
+    {"feed": "https://arxiv.org/list/cs.RO/new", "date": "2026-05-25", "papers_found": 28},
+    {"feed": "https://arxiv.org/list/cs.LG/new", "date": "2026-05-25", "papers_found": 0, "note": "no directly relevant cross-listings"}
+  ],
+  "total_candidates": 16,
+  "new_candidates": 16,
+  "truly_new_papers": 16,
+  "arxiv_2601.03220_followups_found": false,
+  "ado_found": false,
+  "self_play_lig_found": false,
+  "smolvla_found": false
+}

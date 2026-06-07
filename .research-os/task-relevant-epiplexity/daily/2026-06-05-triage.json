@@ -1,0 +1,33 @@
+{
+  "date": "2026-06-05",
+  "project": "task-relevant-epiplexity",
+  "triage_counts": {
+    "DEEP_READ": 10,
+    "SKIM_ONLY": 6,
+    "REJECT": 6
+  },
+  "candidates": [
+    {"id": "D01", "arxiv_id": "2606.02735", "title": "See Less, Specify More: Visual Evidence Budgets for Generalizable VLAs", "verdict": "DEEP_READ", "reason": "Visual evidence budget = explicit allocation of task-relevant information. Argues TRE-style structural constraint beats raw visual context for VLA generalization."},
+    {"id": "D02", "arxiv_id": "2606.03598", "title": "PHASER: Phase-Aware and Semantic Experience Replay for VLAs", "verdict": "DEEP_READ", "reason": "Phase-centric capacity allocation and interference routing counter 'phase starvation' — essentially a TRE proxy for the replay buffer."},
+    {"id": "D03", "arxiv_id": "2605.25889", "title": "Capability and Robustness Cannot Both Be Free (Information-Theoretic Bound for VLA)", "verdict": "DEEP_READ", "reason": "Single most TRE-relevant paper today: DPI-derived bound for VLA capability vs robustness in entropy-budget form; spans SmolVLA, OpenVLA-OFT, OpenVLA; yields label-free diagnostics."},
+    {"id": "D04", "arxiv_id": "2603.07875", "title": "Choose What to Observe: Task-Aware Semantic-Geometric Representations for Visuomotor Policy", "verdict": "DEEP_READ", "reason": "Operationalizes task-relevant observation as a per-frame gating (SAM3 segment + canonical repaint + depth). Strong match to 'task-relevant structure'."},
+    {"id": "D05", "arxiv_id": "2605.12084", "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration", "verdict": "DEEP_READ", "reason": "Adaptive information-theoretic objectives for robot exploration; explicitly learnable, task-relevant information rather than raw entropy."},
+    {"id": "D06", "arxiv_id": "2603.19233", "title": "Not All Features Are Created Equal: A Mechanistic Study of VLAs", "verdict": "DEEP_READ", "reason": "Mechanistic distinction between task-relevant and spurious features across 6 VLA models; structural-instrumentation angle for TRE proxy design."},
+    {"id": "D07", "arxiv_id": "2606.03188", "title": "GeoSem-WAM: Geometry- and Semantic-Aware World Action Models", "verdict": "DEEP_READ", "reason": "Auxiliary geometry+semantic branches factorize task-relevant latent without explicit rollout — structural vs time-bounded entropy distinction."},
+    {"id": "D08", "arxiv_id": "2606.03240", "title": "GeoAlign: Beyond Semantics with State-Guided Spatial Alignment in VLA Models", "verdict": "DEEP_READ", "reason": "Proprioception-queried phase-dependent geometry tokens are a TRE-style compact task-relevant control signal."},
+    {"id": "D09", "arxiv_id": "2606.03134", "title": "How Visible Are Silent Manipulation Failures? False-Success Detection in Simulated Robot Episodes", "verdict": "DEEP_READ", "reason": "Channel-level observability diagnostic of training-label failure; TRE-style instrumentation of training-data quality."},
+    {"id": "D10", "arxiv_id": "2606.02636", "title": "Too Much of a Good Thing: When sim2real Efforts Impede Policy Learning", "verdict": "DEEP_READ", "reason": "Argues that over-shaping training distributions (sim2real lock-in) hurts learning — TRE-relevant 'less attention can beat more' framing."},
+    {"id": "S01", "arxiv_id": "2606.02745", "title": "SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos", "verdict": "SKIM_ONLY", "reason": "One-shot demo-conditioned VLA. Visibility-aware grounding is task-relevant, but no TRE-proxy measurement."},
+    {"id": "S02", "arxiv_id": "2606.03335", "title": "DGPO: Multi-Task RL with Demonstration Guided Policy Optimization", "verdict": "SKIM_ONLY", "reason": "Compute-efficient multi-task RL with demos; doesn't address TRE-style data valuation."},
+    {"id": "S03", "arxiv_id": "2606.03392", "title": "OpenEAI-Platform: Open-source 6+1-DoF Arm + OpenEAI-VLA", "verdict": "SKIM_ONLY", "reason": "Small-budget VLA platform relevant to compute-bounded learning, but infrastructure not TRE method."},
+    {"id": "S04", "arxiv_id": "2606.03127", "title": "Test-Time Latent Prompt Optimization for VLA (TTT-VLA)", "verdict": "SKIM_ONLY", "reason": "Test-time latent prompt adaptation; 'few critical decisions' framing is adjacent to TRE but doesn't measure training-data task relevance."},
+    {"id": "S05", "arxiv_id": "2605.30660", "title": "BOKBO: Calibrated Abstention for VLA Policies via Conformal Prediction", "verdict": "SKIM_ONLY", "reason": "Conformal abstention for VLA. Strong false-confidence instrumentation, but not a TRE proxy itself."},
+    {"id": "S06", "arxiv_id": "2606.03385", "title": "Grasp-Then-Plan with Failure Attribution (GTP-FA)", "verdict": "SKIM_ONLY", "reason": "Two-stage failure-attribution; structurally relevant but execution-time, not training-data-side."},
+    {"id": "R01", "arxiv_id": "2606.03252", "title": "AirDreamer: Generalist Drone Navigation with World Models", "verdict": "REJECT", "reason": "Drone navigation; no TRE/data-valuation angle."},
+    {"id": "R02", "arxiv_id": "2606.02551", "title": "Affordance Foundation Model for Functionality Understanding", "verdict": "REJECT", "reason": "Affordance foundation model; upstream representation, not compute-bounded learning of task-relevant structure."},
+    {"id": "R03", "arxiv_id": "2606.03177", "title": "ConTrack: Constrained Hand Motion Tracking", "verdict": "REJECT", "reason": "Dexterous tracking; not about training-data task-relevant structure."},
+    {"id": "R04", "arxiv_id": "2606.03551", "title": "NVIDIA Isaac Sim Survey", "verdict": "REJECT", "reason": "Simulator survey; no TRE/data-complexity angle."},
+    {"id": "R05", "arxiv_id": "2606.03682", "title": "GN-Matrix / GN-BAE: Unified VLN Paradigm", "verdict": "REJECT", "reason": "VLN foundation model infrastructure; not about TRE-style data complexity."},
+    {"id": "R06", "arxiv_id": "2605.30581", "title": "Industrial Visual Sim-to-Real Review (Prior Availability)", "verdict": "REJECT", "reason": "Industrial visual inspection review; not robot policy learning."}
+  ]
+}

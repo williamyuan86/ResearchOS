@@ -1,0 +1,18 @@
+{
+  "paper_id": "paper_arxiv_2507_12768",
+  "title": "AnyPos: Automated Task-Agnostic Actions for Bimanual Manipulation",
+  "authors": "Hengkai Tan, Yao Feng, Xinyi Mao, Shuhe Huang, Guodong Liu, Zhongkai Hao, Hang Su, Jun Zhu",
+  "venue": "arXiv:2507.12768",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2507.12768",
+  "abstract": "Vision-language-action (VLA) models show promise on task-conditioned bimanual manipulation, but rely on task-specific human demonstrations. This work presents a task-agnostic action paradigm (ATARA) that decouples action execution from task conditioning. Introduces AnyPos, an inverse dynamics model with Arm-Decoupled Estimation and Direction-Aware Decoder. 51% improvement in test accuracy, 30-40% higher success rates in lifting, pick-and-place, clicking.",
+  "relevance_score": 82,
+  "source": "online",
+  "citation_count": 0,
+  "open_source_code": {
+    "available": false,
+    "repo_url": "https://embodiedfoundation.github.io/vidar_anypos",
+    "official": true,
+    "reproducibility_status": "partial"
+  }
+}

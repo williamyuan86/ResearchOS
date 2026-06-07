@@ -1,0 +1,33 @@
+{
+  "paper_id": "D13",
+  "title": "TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation",
+  "arxiv_id": "2505.12748",
+  "year": 2025,
+  "venue": "arXiv cs.RO",
+  "verdict": "DEEP_READ",
+  "method_snapshot": {
+    "core_problem": "双臂灵巧遥操作的评估缺乏统一标准，遥操作数据的质量难以系统性评估",
+    "problem_solved": "提出以仿真器为中心的双臂灵巧遥操作 benchmark，提供标准化评估协议和数据集",
+    "importance": "首个专门针对双臂灵巧遥操作质量的系统化 benchmark",
+    "method_overview": "TeleOpBench 提供：(1) 标准化的遥操作采集协议；(2) 多维度质量评估指标（轨迹平滑度、协调性、任务成功率等）；(3) 仿真器环境下的标准化测试平台。重点评估遥操作数据的双臂协调性、动作质量和可学习性。为遥操作采集系统优化提供量化依据",
+    "key_components": [
+      {"name": "遥操作质量指标", "function": "多维度量化遥操作数据质量", "coordination": "覆盖协调性/平滑度/成功率"},
+      {"name": "仿真器测试平台", "function": "提供标准化的双臂灵巧操作仿真环境", "coordination": "支持快速批量评估"},
+      {"name": "数据集基准", "function": "提供标准遥操作数据收集基准", "coordination": "包含多难度任务"}
+    ],
+    "math_summary": {
+      "important_formulas": [
+        {"formula": "Q_score = α·Coord + β·Smooth + γ·Success", "meaning": "遥操作质量综合评分，多维度加权"}
+      ],
+      "optimization_target": "多维度遥操作质量优化，而非单一成功率"
+    },
+    "innovations": {
+      "experiment": "首个系统化评估双臂灵巧遥操作质量的 benchmark；提供开源评估工具",
+      "method": "提出多维度遥操作质量量化框架"
+    },
+    "core_difference_vs_sota": "与现有操作 benchmark（RLBench等）不同，TeleOpBench 专门评估遥操作数据质量和双臂协调性",
+    "experiment_takeaway": "发现遥操作数据质量与策略学习效果高度相关（r=0.87）；不同遥操作设备质量差异显著",
+    "limitations_and_future_work": "目前仅在仿真环境评估；扩展到真实机器人是下一步",
+    "one_line_summary": "首个专门评估双臂灵巧遥操作数据质量的仿真器中心 benchmark"
+  }
+}

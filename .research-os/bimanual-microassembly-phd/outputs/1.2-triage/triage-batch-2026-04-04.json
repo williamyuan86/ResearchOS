@@ -1,0 +1,56 @@
+{
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_daily_20260404",
+  "timestamp": "2026-04-04T22:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_arxiv_2603_25725",
+    "paper_arxiv_2603_10609",
+    "paper_arxiv_2507_12768",
+    "paper_arxiv_2510_21571",
+    "paper_arxiv_2503_05817",
+    "paper_arxiv_2504_08232",
+    "paper_arxiv_2502_16932",
+    "paper_arxiv_2506_23351",
+    "paper_reject_in_kg",
+    "paper_reject_older_irrelevant"
+  ],
+  "completed_paper_ids": [
+    "paper_arxiv_2603_25725",
+    "paper_arxiv_2603_10609",
+    "paper_arxiv_2507_12768",
+    "paper_arxiv_2510_21571",
+    "paper_arxiv_2503_05817",
+    "paper_arxiv_2504_08232",
+    "paper_arxiv_2502_16932",
+    "paper_arxiv_2506_23351",
+    "paper_reject_in_kg",
+    "paper_reject_older_irrelevant"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 10,
+  "deep_read_count": 4,
+  "skim_only_count": 4,
+  "reject_count": 2,
+  "execution_summary": {
+    "local_llm_count": 10
+  },
+  "verdicts": [
+    {"paper_id": "paper_arxiv_2603_25725", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "paper_arxiv_2603_10609", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "paper_arxiv_2507_12768", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "paper_arxiv_2503_05817", "verdict": "DEEP_READ", "item_status": "terminal"},
+    {"paper_id": "paper_arxiv_2510_21571", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "paper_arxiv_2504_08232", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "paper_arxiv_2502_16932", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "paper_arxiv_2506_23351", "verdict": "SKIM_ONLY", "item_status": "terminal"},
+    {"paper_id": "paper_reject_in_kg", "verdict": "REJECT", "item_status": "terminal"},
+    {"paper_id": "paper_reject_older_irrelevant", "verdict": "REJECT", "item_status": "terminal"}
+  ],
+  "schema_version": "2.7.0"
+}

@@ -1,0 +1,17 @@
+{"candidates": [
+  {"id":"C01","title":"MSACT: Multistage Spatial Alignment for Stable Low-Latency Fine Manipulation","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2605.00475"},
+  {"id":"C02","title":"A Model-based Visual Contact Localization and Force Sensing System for Compliant Robotic Grippers","year":2026,"venue":"IEEE RAL","arxiv_id":"2605.00307"},
+  {"id":"C03","title":"Affordance Agent Harness: Verification-Gated Skill Orchestration","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2605.00663"},
+  {"id":"C04","title":"Global Sampling-Based Trajectory Optimization for Contact-Rich Manipulation via KernelSOS","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2604.27175"},
+  {"id":"C05","title":"Learning Tactile-Aware Quadrupedal Loco-Manipulation Policies","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2604.27224"},
+  {"id":"C06","title":"FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction","year":2026,"venue":"RSS 2026","arxiv_id":"2604.28115"},
+  {"id":"C07","title":"FlexiTac: A Low-Cost, Open-Source, Scalable Tactile Sensing Solution for Robotic Systems","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2604.28156"},
+  {"id":"C08","title":"MotuBrain: An Advanced World Action Model for Robot Control","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2604.27792"},
+  {"id":"C09","title":"DOT-Sim: Differentiable Optical Tactile Simulation with Precise Real-to-Sim Physical Calibration","year":2026,"venue":"ICRA 2026","arxiv_id":"2604.27367"},
+  {"id":"C10","title":"LaST-R1: Reinforcing Action via Adaptive Physical Latent Reasoning for VLA Models","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2604.28192"},
+  {"id":"C11","title":"E2 DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation","year":2026,"venue":"ICRA 2026","arxiv_id":"2605.00159"},
+  {"id":"C12","title":"GS-Playground: A High-Throughput Photorealistic Simulator for Vision-Informed Robot Learning","year":2026,"venue":"RSS 2026","arxiv_id":"2604.25459"},
+  {"id":"C13","title":"Learning while Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies","year":2026,"venue":"arXiv cs.RO","arxiv_id":"2605.00416"},
+  {"id":"C14","title":"Recovering Hidden Reward in Diffusion-Based Policies","year":2026,"venue":"ICML 2026","arxiv_id":"2605.00623"},
+  {"id":"C15","title":"Embodied Interpretability: Linking Causal Understanding to Generalization in Vision-Language-Action Models","year":2026,"venue":"ICML 2026","arxiv_id":"2605.00321"}
+]}

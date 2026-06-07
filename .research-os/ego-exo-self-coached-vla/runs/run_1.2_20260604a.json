@@ -1,0 +1,19 @@
+{
+  "stage_run_id": "run_1.2_20260604a",
+  "phase": "1.2",
+  "skill": "paper-triage",
+  "expected_items": [
+    "paper_arxiv_2602_21198",
+    "paper_arxiv_2312_09394",
+    "paper_arxiv_2603_28760",
+    "paper_arxiv_2506_03605",
+    "paper_arxiv_2407_00614",
+    "paper_arxiv_2401_00789"
+  ],
+  "claimed_status": "completed",
+  "verified_status": "verified_complete",
+  "completion_ratio": 1.0,
+  "item_manifest_path": ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/triage-batch-20260604.json",
+  "search_run_id": "search_20260604_venue_first_browser",
+  "timestamp": "2026-06-04T07:00:00+08:00"
+}

@@ -1,0 +1,589 @@
+{
+  "project_id": "proj_bimanual-microassembly-phd",
+  "stage_run_id": "run_1.2_20260407",
+  "timestamp": "2026-04-07T06:00:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_arxiv_2603_08541",
+    "paper_arxiv_2602_16675",
+    "paper_arxiv_2602_01939",
+    "paper_arxiv_2603_09051",
+    "paper_arxiv_2509_21723",
+    "paper_arxiv_2503_10743",
+    "paper_arxiv_2503_13916",
+    "paper_arxiv_2603_25725",
+    "paper_arxiv_2507_12768",
+    "paper_arxiv_2512_05107",
+    "paper_arxiv_2506_19842"
+  ],
+  "completed_paper_ids": [
+    "paper_arxiv_2603_08541",
+    "paper_arxiv_2602_16675",
+    "paper_arxiv_2602_01939",
+    "paper_arxiv_2603_09051",
+    "paper_arxiv_2509_21723",
+    "paper_arxiv_2503_10743",
+    "paper_arxiv_2503_13916",
+    "paper_arxiv_2603_25725",
+    "paper_arxiv_2507_12768",
+    "paper_arxiv_2512_05107",
+    "paper_arxiv_2506_19842"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 11,
+  "deep_read_count": 5,
+  "skim_only_count": 4,
+  "reject_count": 2,
+  "execution_summary": {
+    "local_llm_count": 11
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_arxiv_2603_08541",
+      "title": "EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 88,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "双臂机器人操作中的物理对称性未被现有方法显式建模，导致对称观察下行为不对称。",
+        "problem_solved": "双臂操作的策略学习中的双侧等变性（bilateral equivariance）问题。",
+        "importance": "双臂形态和任务结构具有内在双侧对称性，显式建模此对称性可为双臂机器人学习提供简单有效的归纳偏置。",
+        "method_overview": "EquiBim将物理对称性表述为作用于观察空间和动作空间的群作用（group action），在训练时对策略预测施加对称变换下的等变性约束。框架与模型无关，可无缝集成到多种模仿学习流程中，支持点云和图像策略，以及末端执行器空间和关节空间参数化。",
+        "key_components": [
+          {
+            "name": "双侧等变性约束 (Bilateral Equivariance Constraint)",
+            "function": "在对称变换下强制策略预测的等变性，保证双臂行为一致性",
+            "coordination": "与群作用 formulation 协同，作用于观察和动作空间"
+          },
+          {
+            "name": "模型无关框架",
+            "function": "可集成到任意模仿学习pipeline，不依赖特定策略架构",
+            "coordination": "支持多种观察模态和动作表示"
+          },
+          {
+            "name": "RoboTwin评估",
+            "function": "在双臂平台上验证对称双臂操作",
+            "coordination": "仿真和真实机器人双环境验证"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "π_θ(g·o) = g·π_θ(o)",
+              "meaning": "策略在群作用g下的等变性约束——对称观察导致对称动作"
+            }
+          ],
+          "optimization_target": "带等变性约束的策略优化目标函数"
+        },
+        "innovations": {
+          "method": "首次将对称群论显式引入双臂策略学习等变性建模",
+          "theory": "将物理双侧对称性形式化为群作用约束",
+          "system": "对称归纳偏置作为简单有效的先验",
+          "experiment": "RoboTwin双臂平台 + 分布外鲁棒性验证"
+        },
+        "core_difference_vs_sota": "现有方法忽视物理对称性，EquiBim显式强制执行等变，区别于一般隐式对称学习",
+        "experiment_takeaway": "在仿真和真实机器人上均一致提升性能和鲁棒性，分布外泛化效果显著",
+        "limitations_and_future_work": "目前验证于双臂对称任务；可扩展到非对称双臂或异构双臂；等变性约束的松弛条件待探索",
+        "one_line_summary": "通过将双侧物理对称性形式化为群作用等变约束，显著提升双臂机器人操作策略的性能和泛化能力"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2602_16675",
+      "title": "Learning to unfold cloth: Scaling up world models to deformable object manipulation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 82,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "布料操作是机器人研究中的范式性问题，但柔性体复杂物理特性使得泛化困难。",
+        "problem_solved": "空中布料展开（in-air cloth unfolding）任务的世界模型构建与泛化。",
+        "importance": "服务行业、辅助护理等应用场景对布料操作有直接需求；世界模型提供合成数据能力。",
+        "method_overview": "使用改进版DreamerV2作为核心世界模型 architecture，对标准 DreamerV3 做三项关键修改：(1) 增加表面法线（surface normals）输入；(2) 修改 replay buffer 策略；(3) 数据增强流程。通过这些修改应对布料操作的物理复杂性，在仿真和物理机器人上完成零样本部署。",
+        "key_components": [
+          {
+            "name": "改进版 DreamerV2 世界模型",
+            "function": "学习布料操作的动态模型，支持长时程规划",
+            "coordination": "为 RL policy 提供 dream 环境的预测"
+          },
+          {
+            "name": "表面法线输入",
+            "function": "提供3D几何信息，增强对布料褶皱/折叠的感知",
+            "coordination": "与图像输入结合，丰富世界模型观察"
+          },
+          {
+            "name": "布料数据集增强",
+            "function": "提升对不同布料类型/外观变化的泛化",
+            "coordination": "与 replay buffer 改进协同"
+          },
+          {
+            "name": "零样本 Sim2Real 部署",
+            "function": "在物理机器人上直接部署仿真训练的策略",
+            "coordination": "验证世界模型对物理真实性的把握"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "World Model: p(s_{t+1} | s_t, a_t)",
+              "meaning": "世界模型预测下一状态，给定当前状态和动作"
+            },
+            {
+              "formula": "RL objective: max E[r(s_t, a_t)]",
+              "meaning": "最大化累积奖励，策略由世界模型 imagined trajectories 优化"
+            }
+          ],
+          "optimization_target": "World model ELBO + RL policy 累积折扣奖励"
+        },
+        "innovations": {
+          "method": "将 DreamerV2 扩展到柔性体布料操作，关键是表面法线输入和定制化数据增强",
+          "theory": "表面法线作为3D几何归纳偏置，增强世界模型对柔性体表面曲率的感知",
+          "system": "仿真到物理机器人的零样本迁移 pipeline",
+          "experiment": "多种布料类型的泛化验证"
+        },
+        "core_difference_vs_sota": "区别于需要大量真实演示的模仿学习，纯仿真训练 + 世界模型规划实现零样本部署",
+        "experiment_takeaway": "对多种布料类型实现零样本真实机器人展开操作，泛化性能显著",
+        "limitations_and_future_work": "目前仅验证空中展开；可扩展到平面放置、折叠等更复杂操作；世界模型对接触力建模不足",
+        "one_line_summary": "改进 DreamerV2 世界模型实现布料操作的零样本 Sim2Real 泛化"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2602_01939",
+      "title": "Towards Exploratory and Focused Manipulation with Bimanual Active Perception: A New Problem, Benchmark and Strategy",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 85,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "视觉遮挡（visual occlusion）是机器人操作中的核心问题，尤其当相机固定在机器人头部时。",
+        "problem_solved": "探索性+专注性操作（EFM）问题——主动收集信息以完成需要探索或专注的挑战性操作任务。",
+        "importance": "将视觉遮挡问题重新定义为信息收集问题，是机器人感知-操作闭环的基础性问题。",
+        "method_overview": "提出 EFM-10 benchmark（4类任务共10个），以及 Bimanual Active Perception (BAP) 策略：一臂提供主动视觉，另一臂提供力觉传感同时操作。BAP 以模仿学习方式训练，利用 BAPData 数据集验证有效性。",
+        "key_components": [
+          {
+            "name": "EFM-10 benchmark",
+            "function": "评估探索+专注操作能力的标准化任务集",
+            "coordination": "覆盖4类需要主动信息收集的操作任务"
+          },
+          {
+            "name": "Bimanual Active Perception (BAP) 策略",
+            "function": "一臂主动视觉（移动相机），另一臂操作+力觉",
+            "coordination": "双臂协同实现信息收集和任务执行的闭环"
+          },
+          {
+            "name": "BAPData 数据集",
+            "function": "包含 EFM-10 任务的双臂主动感知操作数据集",
+            "coordination": "支持模仿学习训练"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "EFM = argmax_{a_v, a_m} I(s; a_v) + R(s, a_m)",
+              "meaning": "联合优化视觉探索动作a_v和操作动作a_m，最大化信息获取I和任务奖励R"
+            }
+          ],
+          "optimization_target": "信息获取 + 任务完成度的联合目标"
+        },
+        "innovations": {
+          "method": "将视觉遮挡问题提升为信息论意义上的主动感知问题，提出双臂协同感知新范式",
+          "theory": "用信息论框架重新定义机器人操作中的视觉遮挡",
+          "system": "ICRA 2026 的双臂协同感知 benchmark + 策略",
+          "experiment": "EFM-10 多类任务验证，BAP 对比单臂基线"
+        },
+        "core_difference_vs_sota": "区别于被动等待或固定相机，提出双臂主动感知——一臂作为可移动传感器",
+        "experiment_takeaway": "BAP策略在需要探索和专注的任务上显著优于被动基线",
+        "limitations_and_future_work": "目前仅验证于特定任务类；可与RL结合实现自主探索策略学习；多臂场景待探索",
+        "one_line_summary": "提出双臂主动感知（EFM）新问题，BAP策略以一臂视觉+一臂操作协同方式解决遮挡"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_09051",
+      "title": "Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 65,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "现有双臂移动操作平台成本高（>$10K），依赖外部计算资源，限制了研究和教育的普及。",
+        "problem_solved": "低成本独立计算双臂移动操作平台的架构设计。",
+        "importance": "低成本平台对研究和教育有价值，但非核心算法贡献。",
+        "method_overview": "基于开源 XLeRobot 构建，总成本<$1300，集成 NVIDIA Jetson Orin Nano 实现完全自主：(1) 优化机械设计（刚度/重量比）；(2) Tri-Bus 电源拓扑隔离计算和电机干扰；(3) 嵌入式自主（SLAM + 视觉操作）。",
+        "key_components": [
+          {"name": "XLeRobot 双臂移动平台", "function": "硬件平台", "coordination": "低成本双臂移动机械臂"},
+          {"name": "Tri-Bus 电源拓扑", "function": "隔离计算板和电机的电源干扰", "coordination": "板级系统设计"},
+          {"name": "Jetson Orin Nano 嵌入式计算", "function": "本地 SLAM + 视觉推理", "coordination": "完全脱机运行"}
+        ],
+        "innovations": {
+          "method": "系统工程创新——将高性能计算集成到低成本平台",
+          "theory": "N/A",
+          "system": "完整双臂移动操作平台 <$1300",
+          "experiment": "遥操作和自主操作验证"
+        },
+        "core_difference_vs_sota": "相比现有平台，Cut the Cord 突出成本优势和完全脱机运行能力",
+        "experiment_takeaway": "可完成遥操作、自主导航和视觉操作，但非算法驱动",
+        "limitations_and_future_work": "硬件平台，非核心算法；精度/负载受限",
+        "one_line_summary": "$1300 低成本双臂移动操作平台，集成嵌入式计算实现完全自主"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2509_21723",
+      "title": "VLBiMan: Vision-Language Anchored One-Shot Demonstration Enables Generalizable Bimanual Robotic Manipulation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 87,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "双臂操作的泛化依赖于大量人类演示，而获取成本极高；模块化方法缺乏灵活性。",
+        "problem_solved": "从单次人类演示中提取可迁移技能，并泛化到不同场景/机械臂构型。",
+        "importance": "实现少样本泛化是双臂操作实际落地的关键。ICLR 2026 接收说明认可度高。",
+        "method_overview": "VLBiMan 通过任务感知分解（task-aware decomposition）从单次人类演示中导出可复用技能：将演示分解为不变原语（invariant primitives）和可调组件，通过视觉-语言定位（vision-language grounding）动态适配。语义解析和几何可行性约束解决场景歧义。继承人类式混合控制能力，支持双臂同步/异步混合使用。",
+        "key_components": [
+          {
+            "name": "任务感知分解 (Task-aware Decomposition)",
+            "function": "从单次演示中提取原子技能模块",
+            "coordination": "区分不变原语和可变组件"
+          },
+          {
+            "name": "视觉-语言定位 (Vision-Language Grounding)",
+            "function": "基于语义解析适配可调组件到新场景",
+            "coordination": "无需策略重训练"
+          },
+          {
+            "name": "人类式混合控制",
+            "function": "支持双臂同步和异步协同",
+            "coordination": "双臂协调的灵活控制模式"
+          },
+          {
+            "name": "跨构型迁移",
+            "function": "从人类演示到不同机器人平台的零适配迁移",
+            "coordination": "几何可行性约束保证物理合理性"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "Skill = (Invariant_Primitive, Adjustable_Component)",
+              "meaning": "技能被分解为不变原语和可变组件的组合"
+            },
+            {
+              "formula": "Adaptation = VLM_Grounding(scene) + Geometric_Feasibility(scene)",
+              "meaning": "新场景适配通过VLM语义定位和几何可行性约束完成"
+            }
+          ],
+          "optimization_target": "最小化演示需求同时最大化任务变体的覆盖率"
+        },
+        "innovations": {
+          "method": "单次演示→多场景零重训练泛化；原子技能拼接实现长时程任务",
+          "theory": "视觉-语言语义定位提供场景适应机制",
+          "system": "工具使用和多物体操作的双臂验证，跨构型迁移验证",
+          "experiment": "4项验证：(1)演示需求剧减 (2)组合泛化 (3)语义相似新物体鲁棒 (4)跨构型迁移"
+        },
+        "core_difference_vs_sota": "区别于需要大量演示的模仿学习或缺乏灵活性的模块化方法，VLBiMan 单次演示+语义定位实现即插即用泛化",
+        "experiment_takeaway": "演示成本大幅降低；组合泛化和跨构型迁移效果显著",
+        "limitations_and_future_work": "依赖预训练VLM；分解质量受VLM能力限制；可与世界模型结合实现更长时程规划",
+        "one_line_summary": "单次人类演示+视觉语言定位实现双臂操作零重训练跨场景/构型泛化"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2503_10743",
+      "title": "Spatial-Temporal Graph Diffusion Policy with Kinematic Modeling for Bimanual Robotic Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 84,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "现有双臂操作方法：(1)不考虑物理机器人结构，导致自碰撞；(2)忽视运动学约束，预测的姿态不符合关节限制。",
+        "problem_solved": "将物理机器人结构和运动学约束引入扩散策略的动作预测。",
+        "importance": "对双臂精细操作有参考价值，但属于工程改进而非范式创新。",
+        "method_overview": "KStar Diffuser 维护动态时空图（根据连续时间步的物理双臂关节运动动态更新），作为去噪动作的机器人结构条件。引入可微运动学模块，为 KStar Diffuser 提供参考，优化预测姿态的运动学一致性。",
+        "key_components": [
+          {
+            "name": "动态时空图 (Dynamic Spatial-Temporal Graph)",
+            "function": "编码物理双臂关节运动，作为去噪条件",
+            "coordination": "连续时间步更新，反映双臂协调动态"
+          },
+          {
+            "name": "可微运动学模块 (Differentiable Kinematics)",
+            "function": "提供关节限制参考，优化末端执行器姿态预测",
+            "coordination": "与扩散模型联合优化"
+          },
+          {
+            "name": "逆运动学集成",
+            "function": "将末端执行器姿态转换为关节角度",
+            "coordination": "运动学模块保证转换的物理可行性"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "Graph Condition: G_t = f(joint_{t-K:t})",
+              "meaning": "动态时空图由过去K个时间步的关节状态构建"
+            },
+            {
+              "formula": "Kinematics Regularization: L_kin = ||FK(π_θ(a_t)) - pose_target||",
+              "meaning": "运动学正则化确保预测动作经FK后与目标姿态一致"
+            }
+          ],
+          "optimization_target": "带运动学正则化的扩散去噪目标"
+        },
+        "innovations": {
+          "method": "时空图结构编码双臂协调运动；可微运动学作为策略正则化",
+          "theory": "将机器人结构先验引入扩散策略",
+          "system": "CVPR 2025 接收",
+          "experiment": "仿真和真实双臂操作验证"
+        },
+        "core_difference_vs_sota": "区别于忽视物理结构的端到端方法，KStar 通过结构化条件注入运动学约束",
+        "experiment_takeaway": "有效利用物理结构信息，生成运动学一致的动作",
+        "limitations_and_future_work": "主要针对运动学建模，对长时程任务规划支持有限",
+        "one_line_summary": "KStar Diffuser 将动态时空图和可微运动学引入扩散策略，解决双臂操作中的结构和约束问题"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2503_13916",
+      "title": "Learning Bimanual Manipulation via Action Chunking and Inter-Arm Coordination with Transformers",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 78,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "高自由度机器人双臂协调控制困难；左右臂需要根据情境调整动作，实现灵巧操作具有挑战。",
+        "problem_solved": "双臂动作协调和时序对齐问题。",
+        "importance": "双臂协调是精细操作的基础，但本文方法较为直接，创新性有限。",
+        "method_overview": "提出 Inter-Arm Coordinated transformer Encoder (IACE) 架构，对双臂分别预测动作，通过中间编码层促进同步和时序对齐，确保平滑协调动作。实验验证了模型在双臂任务上的高成功率。",
+        "key_components": [
+          {
+            "name": "IACE (Inter-Arm Coordinated transformer Encoder)",
+            "function": "中间编码层促进双臂同步和时序对齐",
+            "coordination": "对双臂分别预测但通过IACE协调"
+          },
+          {
+            "name": "双臂差异化策略架构",
+            "function": "双臂分别预测但协调执行",
+            "coordination": "IACE作为协调枢纽"
+          }
+        ],
+        "innovations": {
+          "method": "双臂Transformer协调架构；IACE时序对齐",
+          "theory": "N/A",
+          "system": "双臂动作分块 + 协调编码",
+          "experiment": "多任务双臂操作验证"
+        },
+        "core_difference_vs_sota": "与ACT等方法相比，IACE专门解决双臂间协调同步问题",
+        "experiment_takeaway": "高成功率的双臂任务执行",
+        "limitations_and_future_work": "非精细/微型操作；高自由度协调的Scaling待验证",
+        "one_line_summary": "IACE 双臂协调 Transformer 实现双臂动作同步和平滑协调"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2603_25725",
+      "title": "SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 86,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "大规模机器人数据集难以收集和扩展；现有合成数据生成方法局限于刚体任务，柔性体操作是关键缺口。",
+        "problem_solved": "柔性体（布料、绳子、毛绒玩具）操作的自动化仿真数据生成 pipeline。",
+        "importance": "为精细柔性体操作提供可扩展数据来源，对本项目双臂柔性体装配有直接数据支持价值。",
+        "method_overview": "SoftMimicGen 是柔性体操作的自动数据生成 pipeline，包含高保真仿真环境（4种柔性体类型 × 多种操作行为）和4种机器人构型（单臂、双臂、人形、手术机器人）。应用于高精度穿线、动态抽打、折叠、抓放等任务，生成的数据训练高性能策略，系统性分析 sim-to-real 迁移效果。",
+        "key_components": [
+          {
+            "name": "高保真柔性体仿真环境",
+            "function": "覆盖毛绒玩具、绳子、纸巾、毛巾等4种柔性体类型",
+            "coordination": "支持多种操作行为（穿线、抽打、折叠、抓放）"
+          },
+          {
+            "name": "多构型机器人支持",
+            "function": "单臂、双臂、人形、手术机器人四种构型",
+            "coordination": "双臂构型数据直接支持本项目"
+          },
+          {
+            "name": "自动化数据生成",
+            "function": "无需人类演示，自动生成大量操作轨迹",
+            "coordination": "与物理引擎集成"
+          },
+          {
+            "name": "Sim-to-Real 分析",
+            "function": "系统性验证仿真数据训练的策略在真实机器人上的迁移效果",
+            "coordination": "为双臂精细操作提供低成本的仿真数据基础"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "N_tasks × N_objects × N_behaviors",
+              "meaning": "任务空间 = 任务数 × 物体类型数 × 操作行为数，组合空间巨大"
+            }
+          ],
+          "optimization_target": "最大化数据生成效率，同时保持物理仿真保真度"
+        },
+        "innovations": {
+          "method": "首个柔性体操作的大规模自动数据生成系统；填补了从刚体到柔性体的 sim-to-real 数据缺口",
+          "theory": "N/A",
+          "system": "高保真仿真环境 + 多构型机器人支持",
+          "experiment": "多物体多任务系统分析，sim-to-real 成功率验证"
+        },
+        "core_difference_vs_sota": "现有数据生成方法聚焦刚体，SoftMimicGen 首次系统覆盖柔性体（双臂构型）",
+        "experiment_takeaway": "显著减少真实世界数据需求，双臂精细柔性体操作策略成功率高",
+        "limitations_and_future_work": "目前仿真物体类型有限（主要是日常物品）；可扩展到更复杂工业柔性体；接触力建模仍存在 sim2real gap",
+        "one_line_summary": "SoftMimicGen 是柔性体操作的自动仿真数据生成系统，支持双臂等4种构型，为精细柔性体操作提供可扩展数据基础"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2507_12768",
+      "title": "AnyPos: Automated Task-Agnostic Actions for Bimanual Manipulation",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 80,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA模型依赖任务特定人类演示，数据获取成本高，泛化受限。",
+        "problem_solved": "任务无关动作范式——动作执行与任务特定条件解耦，提高可扩展性。",
+        "importance": "任务无关动作是数据高效化的有趣方向，但与本项目相关性一般。",
+        "method_overview": "提出任务无关动作范式（task-agnostic action paradigm），引入 ATARA（Automated Task-Agnostic Random Actions）自动收集任务无关动作数据（效率较人类遥操作提升30×）。AnyPos 是配备臂解耦估计（Arm-Decoupled Estimation）和方向感知解码器（DAD）的逆动力学模型，解决任务无关数据的分布不匹配问题。视频条件动作验证模块保证策略可行性。",
+        "key_components": [
+          {
+            "name": "ATARA 自动动作采集",
+            "function": "随机动作自动化采集，效率30× vs 遥操作",
+            "coordination": "覆盖任务无关的动作分布"
+          },
+          {
+            "name": "AnyPos 逆动力学模型",
+            "function": "从随机动作中学习逆动力学，将目标导向动作",
+            "coordination": "DAD解决双臂方向歧义"
+          },
+          {
+            "name": "视频条件动作验证",
+            "function": "验证所学策略在多种操作任务上的可行性",
+            "coordination": "基于视频的策略可行性筛选"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "ATARA efficiency gain = 30× vs teleoperation",
+              "meaning": "自动化随机动作采集比遥操作快30倍"
+            },
+            {
+              "formula": "AnyPos = Arm_Decoupled_Estimation + DAD",
+              "meaning": "逆动力学模型 = 臂解耦估计 + 方向感知解码"
+            }
+          ],
+          "optimization_target": "最大化任务无关动作数据利用率，同时保证下游任务成功率"
+        },
+        "innovations": {
+          "method": "任务无关动作范式；ATARA 自动化采集；臂解耦逆动力学",
+          "theory": "逆动力学学习的分布匹配",
+          "system": "双臂操作实验（举升、抓放、点击）",
+          "experiment": "51%测试精度提升，下游任务成功率30-40%提升"
+        },
+        "core_difference_vs_sota": "区别于任务特定演示数据采集，提出任务无关动作的自动化采集和学习范式",
+        "experiment_takeaway": "显著提升数据采集效率和下游任务泛化性能",
+        "limitations_and_future_work": "任务无关动作的有效性取决于任务无关空间的覆盖密度；精细操作精度待验证",
+        "one_line_summary": "AnyPos+ATARA 以任务无关随机动作替代任务特定遥操作，实现30×数据效率提升"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2512_05107",
+      "title": "STARE-VLA: Progressive Stage-Aware Reinforcement for Fine-Tuning Vision-Language-Action Models",
+      "item_status": "terminal",
+      "verdict": "REJECT",
+      "triage_score": 75,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "VLA模型处理长时程动作时，将动作轨迹视为语言序列做整体优化，导致信用分配粗糙和训练不稳定。",
+        "problem_solved": "VLA模型的长时程动作优化问题，通过阶段感知强化学习。",
+        "importance": "VLA通用优化问题，有一定参考价值；但非双臂特定，也非柔性体特定。",
+        "method_overview": "STARE 将长时程动作轨迹分解为语义上有意义的阶段（stages），为每个阶段提供密集、可解释、阶段对齐的强化信号。产生 STA-TPO（离线阶段级偏好优化）和 STA-PPO（在线阶段内交互）。结合 SFT→偏好→交互的IPI pipeline。",
+        "key_components": [
+          {
+            "name": "Stage-Aware RL (STARE)",
+            "function": "动作轨迹分阶段，密集强化信号",
+            "coordination": "解决信用分配问题"
+          },
+          {
+            "name": "STA-TPO + STA-PPO",
+            "function": "离线偏好和在线强化学习的阶段对齐版本",
+            "coordination": "与STARE模块结合"
+          },
+          {
+            "name": "IPI Pipeline",
+            "function": "模仿学习→偏好优化→交互微调的序列化pipeline",
+            "coordination": "SFT初始化→TPO→PPO"
+          }
+        ],
+        "innovations": {
+          "method": "将动作轨迹语义分段，提供密集强化信号",
+          "theory": "语言 vs 动作序列的结构差异——动作是因果链而非语义等效序列",
+          "system": "VLA通用微调模块",
+          "experiment": "SimplerEnv 98.0%，ManiSkill3 96.4%"
+        },
+        "core_difference_vs_sota": "与整体轨迹优化相比，阶段感知提供更细粒度的信用分配和更稳定的训练",
+        "experiment_takeaway": "在 VLA 通用任务上显著提升长时程操作成功率",
+        "limitations_and_future_work": "阶段划分本身依赖启发式；双臂特定任务效果待验证；与本项目精细操作相关性有限",
+        "one_line_summary": "STARE 通过动作轨迹语义分段解决 VLA 长时程优化难题"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2506_19842",
+      "title": "ManiGaussian++: General Robotic Bimanual Manipulation with Hierarchical Gaussian World Model",
+      "item_status": "terminal",
+      "verdict": "SKIM_ONLY",
+      "triage_score": 83,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "ManiGaussian 仅针对单臂设置编码时空动态，忽视多构型双臂的交互，迁移到双臂时有显著性能下降。",
+        "problem_solved": "多任务双臂操作的层次化高斯世界模型。",
+        "importance": "世界模型是长时程规划的关键，但本文是 ManiGaussian 的扩展，非原创方法。",
+        "method_overview": "ManiGaussian++ 从单臂扩展到双臂，通过层次化高斯世界模型消化多体场景动态。从中间视觉特征生成面向任务的高斯溅射（Gaussian Splatting），区分 acting 和 stabilizing 臂来建模多体时空动态。采用 leader-follower 架构，leader 预测 stabilizing 臂运动导致的 Gaussian Splatting 变形，follower 生成 acting 臂运动导致的物理后果。",
+        "key_components": [
+          {
+            "name": "任务导向 Gaussian Splatting",
+            "function": "从视觉特征生成，区分 acting/stabilizing 臂",
+            "coordination": "建模多体时空动态"
+          },
+          {
+            "name": "层次化高斯世界模型",
+            "function": "leader-follower 架构，建模双臂协作动态",
+            "coordination": "leader 预测 stabilizer 影响 → follower 预测 actor 结果"
+          },
+          {
+            "name": "多体时空动态建模",
+            "function": "编码双臂交互的物理动态",
+            "coordination": "支撑多任务双臂操作"
+          }
+        ],
+        "math_summary": {
+          "important_formulas": [
+            {
+              "formula": "Leader: ΔGS_stab → scene_deformation",
+              "meaning": "Leader预测stabilizing臂运动导致的场景变形"
+            },
+            {
+              "formula": "Follower: ΔGS_actor + scene_deformation → physical_consequence",
+              "meaning": "Follower在变形场景上预测acting臂运动的物理后果"
+            }
+          ],
+          "optimization_target": "层次化世界模型的未来场景预测精度"
+        },
+        "innovations": {
+          "method": "从单臂到双臂的层次化高斯世界模型扩展；acting/stabilizing 臂区分机制",
+          "theory": "高斯溅射作为场景表示，支撑时空动态建模",
+          "system": "10项仿真 + 9项真实双臂任务",
+          "experiment": "相比SOTA提升20.2%（仿真），真实任务60%平均成功率"
+        },
+        "core_difference_vs_sota": "区别于将单臂世界模型直接迁移，ManiGaussian++ 专门建模多体双臂交互动态",
+        "experiment_takeaway": "显著优于现有双臂操作技术，真实任务60%平均成功率",
+        "limitations_and_future_work": "是 ManiGaussian 的工程扩展，核心方法创新有限；长时程任务待验证；计算成本较高",
+        "one_line_summary": "ManiGaussian++ 通过层次化高斯世界模型将单臂世界模型扩展到多体双臂操作"
+      }
+    }
+  ],
+  "schema_version": "2.7.0"
+}

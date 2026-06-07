@@ -1,0 +1,46 @@
+{
+  "paper_id": "2410.14974",
+  "title": "CAGE: Causal Attention Enables Data-Efficient Generalizable Robotic Manipulation",
+  "authors": ["Shangning Xia", "Hongjie Fang", "Cewu Lu", "Hao-Shu Fang"],
+  "venue": "arXiv (Submitted to ICRA 2025)",
+  "year": 2024,
+  "arxiv_id": "2410.14974",
+  "core_contribution": "提出因果注意力机制CAGE，通过DINOv2特征提取+LoRA微调+因果Perceiver token压缩+扩散动作预测，仅用50个演示即可泛化到新环境，在新环境中达到43%成功率而基线全部失败",
+  "relevance_score": 10,
+  "method_analysis": {
+    "core_methods": [
+      "DINOv2视觉基础模型特征提取",
+      "LoRA高效微调",
+      "因果Perceiver进行token压缩",
+      "扩散模型动作预测头",
+      "因果注意力机制建模动作-观测因果关系"
+    ],
+    "action_dependent_pomdp_connection": [
+      "因果注意力直接建模a_t → o_t的因果效应，是ATE (Average Treatment Effect) 在机器人感知中的具体实现",
+      "通过注意力机制显式学习哪些观测特征受动作影响，提升分布偏移下的泛化能力",
+      "50个演示即可泛化说明因果结构比数据量更重要"
+    ],
+    "migration_to_welding": [
+      "焊接中的自适应焊枪移动可以建模为动作对观测的影响",
+      "因果注意力可用于建模焊接参数变化对熔池观测的因果效应",
+      "泛化能力对于不同焊接任务/材料/工件至关重要"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["单训练环境50个演示"],
+    "baselines": ["现有RGB/RGB-D方法"],
+    "evaluation_metrics": ["任务完成率", "跨物体/背景/视角泛化"]
+  },
+  "implications": {
+    "借鉴点": [
+      "因果注意力机制是动作依赖感知(ATE)的核心技术",
+      "DINOv2+LoRA提供高效特征提取和微调方案",
+      "扩散动作预测提供平滑动作生成"
+    ],
+    "three_paper_framework_mapping": {
+      "paper1_ate_visibility": "核心支撑论文 - 因果注意力直接对应ATE建模"
+    }
+  },
+  "open_source": "http://cage-policy.github.io",
+  "timestamp": "2026-03-22T13:45:00Z"
+}

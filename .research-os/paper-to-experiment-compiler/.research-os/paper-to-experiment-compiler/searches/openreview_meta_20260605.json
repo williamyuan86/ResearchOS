@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "io6WvPqANh",
+    "forum_url": "https://openreview.net/forum?id=io6WvPqANh",
+    "status": 200,
+    "title": "ReplicatorBench: Benchmarking LLM Agents on Replicability Studies in Social and Behavioral Sciences",
+    "authors": [
+      "Bang Nguyen",
+      "Dominik Soós",
+      "Qian Ma",
+      "Rochana R. Obadage",
+      "Saksham Ranjan",
+      "Sai Koneru",
+      "Timothy M. Errington",
+      "Shakhlo Nematova",
+      "Sarah Rajtmajer",
+      "Jian Wu",
+      "Meng Jiang"
+    ],
+    "abstract": "The literature has witnessed an emerging interest in developing and evaluating AI agents for automated assessment of research claims in scientific papers. Existing benchmarks focus primarily on the computational aspect of this task, testing agents' ability to reproduce or replicate research outcomes when having access to the code and data. This setting, while foundational, (1) fails to capture the inconsistent availability of new data for replication as opposed to reproduction, and (2) lacks ground-truth diversity by focusing exclusively on fully reproducible or replicable papers, thereby failing to evaluate an agent's ability to identify non-replicable research. Furthermore, most benchmarks only evaluate the final reproducibility or replicability outcomes without an evaluation of the process. In response, we introduce ReplicatorBench, an end-to-end benchmark, including human-verified replicable and non-replicable research claims in social and behavioral sciences, for evaluating AI agents in research replication across three stages: (1) extraction of relevant information and retrieval of replication data; (2) design and execution of computational experiments; and (3) interpretation of replication results, allowing a test of AI agents' capability to mimic the activities of human replicators in the real world. To set a baseline of AI agents' capability, we develop ReplicatorAgent, an agentic framework equipped with necessary tools like web search and iterative interaction with sandboxed environments, to accomplish tasks in ReplicatorBench. We evaluate ReplicatorAgent across four underlying large language models (LLMs), as well as different design choices of programming language and levels of code access. Our findings reveal that while current LLM agents are capable of effectively designing and executing computational experiments, they struggle with retrieving resources, such as new data, necessary to replicate a claim. All code and data are publicly available in our repository at: https://github.com/CenterForOpenScience/llm-benchmarking.",
+    "TLDR": "We introduce ReplicatorBench, an end-to-end benchmark including human-verified replicable and non-replicable research claims in social and behavioral sciences, for evaluating AI agents in research replication.",
+    "venue": "MSLD 2026 Poster",
+    "venueid": "MSLD/2026/Meeting",
+    "keywords": [
+      "benchmarks",
+      "LLM agents",
+      "replicability studies",
+      "computational social science"
+    ],
+    "invitations": [
+      "MSLD/2026/Meeting/-/Submission",
+      "MSLD/2026/Meeting/-/Submission_Change_Before_Bidding",
+      "MSLD/2026/Meeting/-/Submission_Change_Before_Reviewing",
+      "MSLD/2026/Meeting/-/Submission_Release"
+    ],
+    "cdate": 1771886958918,
+    "mdate": 1777355941764
+  },
+  {
+    "id": "3DcaUTjdKc",
+    "forum_url": "https://openreview.net/forum?id=3DcaUTjdKc",
+    "error": "HTTPSConnectionPool(host='api2.openreview.net', port=443): Max retries exceeded with url: /notes?id=3DcaUTjdKc (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)')))"
+  },
+  {
+    "id": "HjNcRwIwdg",
+    "forum_url": "https://openreview.net/forum?id=HjNcRwIwdg",
+    "error": "HTTPSConnectionPool(host='api2.openreview.net', port=443): Max retries exceeded with url: /notes?id=HjNcRwIwdg (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)')))"
+  },
+  {
+    "id": "ryTr83DxRq",
+    "forum_url": "https://openreview.net/forum?id=ryTr83DxRq",
+    "error": "HTTPSConnectionPool(host='api2.openreview.net', port=443): Max retries exceeded with url: /notes?id=ryTr83DxRq (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)')))"
+  },
+  {
+    "id": "N9wD4RFWY0",
+    "forum_url": "https://openreview.net/forum?id=N9wD4RFWY0",
+    "error": "HTTPSConnectionPool(host='api2.openreview.net', port=443): Max retries exceeded with url: /notes?id=N9wD4RFWY0 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)')))"
+  },
+  {
+    "id": "8gdfWRilR7",
+    "forum_url": "https://openreview.net/forum?id=8gdfWRilR7",
+    "status": 200,
+    "title": "TimeSeriesGym: A Scalable Benchmark for (Time Series) Machine Learning Engineering Agents",
+    "authors": [
+      "Yifu Cai",
+      "Xinyu Li",
+      "Mononito Goswami",
+      "Michał Wiliński",
+      "Gus Welter",
+      "Artur Dubrawski"
+    ],
+    "abstract": "We introduce TimeSeriesGym, a scalable benchmarking framework for evaluating Artificial Intelligence (AI) agents on time series machine learning engineering challenges. Existing benchmarks lack scalability, focus narrowly on model building in well-defined settings, and evaluate only a limited set of research artifacts (e.g., CSV submission files). To make AI agent benchmarking more relevant to the practice of machine learning engineering, our framework scales along two critical dimensions. First, recognizing that effective ML engineering requires a range of diverse skills, TimeSeriesGym incorporates challenges from diverse sources spanning multiple domains and tasks. We design challenges to evaluate both isolated capabilities (including data handling, understanding research repositories, and code translation) and their combinations, and rather than addressing each challenge independently, we develop tools that support designing multiple challenges at scale. Second, we implement evaluation mechanisms for multiple research artifacts, including submission files, code, and models, using precise numeric measures and _optionally_ LLM-based qualitative assessments. This strategy complements objective evaluation with subjective assessment when appropriate. Although our initial focus is on time series applications, our framework can be readily extended to other data modalities, broadly enhancing the comprehensiveness and practical utility of agentic AI evaluation. We [open-source](https://anonymous.4open.science/r/TimeSeriesGym-9CF6/) our benchmarking framework to facilitate future research on the ML engineering capabilities of AI agents.",
+    "TLDR": "We introduce TimeSeriesGym, a general environment to evaluate AI Agents on time series machine learning challenges.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "AI Agents",
+      "Time Series",
+      "Scalable Benchmarking",
+      "Fine-Grained Evaluation"
+    ],
+    "pdf": "/pdf/d4403b2a98215a7ca860bec61267de0858c6cddd.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission13403/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission13403/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758217438334,
+    "mdate": 1770804997133
+  },
+  {
+    "id": "zGr73fcSsB",
+    "forum_url": "https://openreview.net/forum?id=zGr73fcSsB",
+    "status": 200,
+    "title": "HARPA: A Testability-Driven, Literature-Grounded Framework for Research Ideation",
+    "authors": [
+      "Rosni Vasu",
+      "Peter Jansen",
+      "Pao Siangliulue",
+      "Cristina Sarasua",
+      "Abraham Bernstein",
+      "Peter Clark",
+      "Bhavana Dalvi Mishra"
+    ],
+    "abstract": "While there has been a surge of interest in automated scientific discovery (ASD), especially with the emergence of LLMs, it remains challenging for tools to generate hypotheses that are both testable and grounded in the scientific literature. Additionally, existing ideation tools are not adaptive to prior experimental outcomes. We developed HARPA to address these challenges by incorporating the ideation workflow inspired by human researchers. HARPA first identifies emerging research trends through literature mining, then explores hypothesis design spaces, and finally converges on precise, testable hypotheses by pinpointing research gaps and justifying design choices. Our evaluations show that HARPA-generated hypothesis-driven research proposals perform comparably to a strong baseline AI-researcher across most qualitative dimensions (e.g., specificity, novelty, overall quality), but achieve significant gains in feasibility(+0.78, p$<0.05$, bootstrap) and groundedness (+0.85, p$<0.01$, bootstrap) on a 10-point Likert scale. When tested with the ASD agent (CodeScientist), HARPA produced more successful executions (20 vs. 11 out of 40) and fewer failures (16 vs. 21 out of 40), showing that expert feasibility judgments track with actual execution success. Furthermore, to simulate how researchers continuously refine their understanding of what hypotheses are both testable and potentially interesting from experience, HARPA learns a reward model that scores new hypotheses based on prior experimental outcomes, achieving approx. a 28\\% absolute gain over HARPA's untrained baseline scorer. Together, these methods represent a step forward in the field of AI-driven scientific discovery.",
+    "TLDR": "HARPA is a system that generates and scores literature-grounded, testable research hypotheses for automated scientific discovery agents.",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "venueid": "ICLR.cc/2026/Conference/Withdrawn_Submission",
+    "keywords": [
+      "Automated Scientific Discovery (ASD)",
+      "Hypothesis Generation",
+      "Research Ideation",
+      "Large Language Models (LLMs)",
+      "Reward Modeling via Reasoning",
+      "Feasibility and Testability",
+      "AI for Science"
+    ],
+    "pdf": "/pdf/0db50200a3309f10fae4af8780012665262c96ab.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission20136/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission20136/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Withdrawn_Submission"
+    ],
+    "cdate": 1758302915650,
+    "mdate": 1767560271380
+  },
+  {
+    "id": "cZFgsLq8Gs",
+    "forum_url": "https://openreview.net/forum?id=cZFgsLq8Gs",
+    "status": 200,
+    "title": "DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively",
+    "authors": [
+      "Yixuan Weng",
+      "Minjun Zhu",
+      "Qiujie Xie",
+      "QiYao Sun",
+      "Zhen Lin",
+      "Sifan Liu",
+      "Yue Zhang"
+    ],
+    "abstract": "While previous AI Scientist systems can generate novel findings, they often lack the focus to produce scientifically valuable contributions that address pressing human-defined challenges. We introduce DeepScientist, a system designed to overcome this by conducting goal-oriented, fully autonomous scientific discovery over month-long timelines. It formalizes discovery as a Bayesian Optimization problem, using a cumulative Findings Memory to intelligently balance the exploitation of promising avenues with the exploration of novel hypotheses. Consuming over 20,000 GPU hours, the system generated about 5,000 unique ideas and experimentally validated approximately 1100, ultimately surpassing human-designed 2025 state-of-the-art (SOTA) methods on three frontier AI tasks by 183.7\\%, 1.9\\%, and 7.9\\%. Crucially, this was achieved by autonomously redesigning core methodologies, not merely recombining existing techniques. In a striking demonstration, the system achieved progress on AI text detection in just two weeks that is comparable to three years of cumulative human research. This work provides the first large-scale evidence of an AI achieving discoveries that progressively surpass human SOTA on scientific tasks, producing valuable findings that genuinely push the frontier forward.",
+    "TLDR": "This is the first empirical demonstration of an AI that acts as an autonomous scientist to progressively push research frontiers, successfully discovering novel methods that outperform the human SOTA across multiple domains.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Automated Scientific Discovery",
+      "Large Language Models (LLMs)",
+      "AI Scientist"
+    ],
+    "pdf": "/pdf/9e50cc3513d1ed14d234fc2c01e11c6155b13b00.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission911/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission911/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission911/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1756823224310,
+    "mdate": 1775876874479
+  },
+  {
+    "id": "6CBLcRkuaN",
+    "forum_url": "https://openreview.net/forum?id=6CBLcRkuaN",
+    "status": 200,
+    "title": "GovBench: From Natural Language to Executable Pipelines, A New Benchmark for Data Governance Automation",
+    "authors": [
+      "Zhou Liu",
+      "ZhaoYang Han",
+      "Guochen Yan",
+      "Zeli Su",
+      "Bohan Zeng",
+      "Hao Liang",
+      "Xiaochen Ma",
+      "Yuanfeng SONG",
+      "Xing Chen",
+      "Wentao Zhang"
+    ],
+    "abstract": "Data governance is essential for scaling modern AI development. To automate data governance, numerous tools and models have emerged that translate user intent into executable governance code. However, the effectiveness of existing tools and models is largely unverified. The evaluation is severely hampered by the lack of a realistic, standardized, and quantifiable benchmark. This critical gap presents a significant obstacle to systematically evaluating utility and impedes further innovation in the field. To bridge this gap, we introduce GovBench, a benchmark featuring a diverse set of tasks with targeted noise to simulate real-world scenarios and standardized scoring scripts for reproducible evaluation. Our analysis reveals that current data governance tools and models struggle with complex, multi-step workflows and lack robust error-correction mechanisms. We therefore propose DataGovAgent, a novel framework for end-to-end data governance utilizing a Planner-Executor-Evaluator architecture. This design incorporates contract-guided planning, retrieval from a reliable operator library, and sandboxed meta-cognitive debugging. Experimental results validate our approach: DataGovAgent significantly boosts the Average Task Score (ATS) on complex Directed Acyclic Graph (DAG) tasks from 39.7 to 54.9 and reduces debugging iterations by over 77.9\\% compared to general-purpose agent frameworks, a step toward more reliable automation of data governance. Code is available at https://anonymous.4open.science/r/GovBench-F6C6.",
+    "TLDR": "A benchmark and agentic system for automating data governance: from natural language instructions to executable data pipelines.",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "venueid": "ICLR.cc/2026/Conference/Withdrawn_Submission",
+    "keywords": [
+      "benchmarks",
+      "agent",
+      "data governance",
+      "large language models"
+    ],
+    "pdf": "/pdf/af459d142ccef3a2aeb6c08152722cdc886f5786.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission3795/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Withdrawn_Submission"
+    ],
+    "cdate": 1757525732174,
+    "mdate": 1762921186665
+  },
+  {
+    "id": "2BMCdwI0m1",
+    "forum_url": "https://openreview.net/forum?id=2BMCdwI0m1",
+    "status": 200,
+    "title": "From Ambiguous Feedback to Verifiable Repair via Formal Synthesis in Text-to-SQL",
+    "authors": [
+      "Zhihao guo",
+      "Zonghan Wu",
+      "Xiao Cheng",
+      "Nan Tang",
+      "Yilei Shao",
+      "Haizhou Du",
+      "Huan Huo"
+    ],
+    "abstract": "Large Language Models (LLMs) for Text-to-SQL frequently generate formally incorrect queries, yet existing repair methods rely on diagnostically impoverished execution feedback. This forces LLMs to speculate on error causes, undermining reliability. We introduce Post-SQLFix, a neuro-symbolic framework instigates a paradigm shift from ambiguous feedback to verifiable repair, designed to supersede the database execute feedback paradigm.\nOur approach canonicalizes any SQL query into a dialect-aware, canonical query structure (CQS) representation. Upon CQS, a symbolic engine performs systematic syntactic, context-free, and context-sensitive semantic analysis to produce a sound diagnosis. We then formalize repair as a constrained synthesis problem: for any detected violation, our engine synthesizes a constrained space of formally verifiable repair plans. This transforms the LLM from an unreliable corrector into a constrained agent tasked with implementing a valid, synthesized plan.\nOn the BIRD and Spider benchmarks, including multi-dialect subsets, Post-SQLFix boosts execution accuracy by up to +11.6\\% and reduces repair iterations by 50\\% compared to execution feedback. By replacing ambiguous feedback with formal guarantees, our framework represents a significant step towards building robust and trustworthy AI-driven code generation.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "Large Language Models",
+      "Formal Verification",
+      "neuro-symbolic",
+      "Text-to-SQL"
+    ],
+    "pdf": "/pdf/f2d19b2e40ad8648b89c0583045bc6257a1be420.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission12118/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission12118/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758205778093,
+    "mdate": 1770804973303
+  },
+  {
+    "id": "5BRMteyNOp",
+    "forum_url": "https://openreview.net/forum?id=5BRMteyNOp",
+    "status": 200,
+    "title": "Unleashing Scientific Reasoning for Bio-experimental Protocol Generation via Structured Component-based Reward Mechanism",
+    "authors": [
+      "Haoran Sun",
+      "Yankai Jiang",
+      "Zhenyu Tang",
+      "Yaning Pan",
+      "Shuang Gu",
+      "Zekai Lin",
+      "Lilong Wang",
+      "Wenjie Lou",
+      "Lei Liu",
+      "LEI BAI",
+      "Xiaosong Wang"
+    ],
+    "abstract": "The foundation of reproducible science lies in protocols that are precise, logically ordered, and executable. The autonomous generation of these protocols through natural language queries could greatly improve the efficiency of the reproduction process. However, current leading large language models (LLMs) often generate incomplete or inconsistent protocols, limiting their utility. To address this limitation, we first introduce SciRecipe, a large-scale dataset of over 12K structured protocols spanning 27 biological subfields and encompassing both comprehension and problem-solving tasks. To further improve protocol generation, we propose the \"Sketch-and-Fill\" paradigm, which separates analysis, structuring, and expression to ensure each step is explicit and verifiable. Complementing this, the structured component-based reward mechanism evaluates step granularity, action order, and semantic fidelity, aligning model optimization with experimental reliability. Building on these components, we develop Thoth, trained through a staged Knowledge-to-Action process that progresses from knowledge acquisition to operational reasoning and ultimately to robust, executable protocol generation. Across multiple benchmarks, Thoth consistently surpasses both proprietary and open-source LLMs, achieving significant improvements in step alignment, logical sequencing, and semantic accuracy. Our approach paves the way for reliable scientific assistants that bridge knowledge with experimental execution.",
+    "TLDR": "We introduce SciRecipe, a large-scale protocol dataset, and the SCORE mechanism with the “Sketch-and-Fill” paradigm, enabling Thoth to generate precise, executable scientific protocols that surpass existing LLMs.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "AI for biology",
+      "Protocol Generation",
+      "Scientific Reasoning",
+      "Large Language Model",
+      "Reinforcement Learning"
+    ],
+    "pdf": "/pdf/916854768ac5a1f1edfb008d3033a82a7783d362.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission1592/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission1592/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission1592/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1756895087028,
+    "mdate": 1779021233905
+  },
+  {
+    "id": "INX9FhqbUM",
+    "forum_url": "https://openreview.net/forum?id=INX9FhqbUM",
+    "status": 200,
+    "title": "MermaidFlow-CF: How Agentic Workflow Representation Governs Constraint-Faithful Control",
+    "abstract": "Agentic workflows coordinate LLM agents to autonomously generate, refine, and execute multi-step task pipelines, yet maintaining reliable control over instruction-following behavior remains challenging, often resulting in cascading workflow failures. These failures frequently stem from unconstrained workflow synthesis, where structural drift and broken control flow accumulate over time. In this paper, we show that a key driver of this brittleness is workflow representation, which determines whether planning structure and control flow can be preserved during generation, evaluation, and execution. We introduce MermaidFlow-CF, a constraint-faithful workflow optimization framework that represents workflows in a symbolic graph DSL Mermaid, enabling symbolic control-flow syntax that renders planning structure explicit and supports interpretable and checkable workflow generation. Building on this formulation, we formalize the constrained workflow optimization problem and introduce a structured taxonomy of workflow constraints spanning resource feasibility, executability, structural validity, and causal coherence. We further develop an evaluation protocol to measure constraint violation and correction dynamics for the constraints. Across multi-step reasoning benchmarks, MermaidFlow-CF achieves significantly higher constraint fidelity and markedly fewer cascading failures than AFlow, a Python-based workflow optimization baseline. These results show that symbolic workflow representations in Mermaid provide a more reliable foundation for agentic pipelines than Python, and that constraints function not as barriers but as structural priors that shape optimization dynamics and enable more stable, higher-performance optimization in agentic workflow planning.",
+    "TLDR": "We introduced Mermaid-CF, a framework defining constrained workflow optimization task and revealing the constraint-faithful control intrinsics of workflow representations.",
+    "venue": "AAAI 2026 TrustAgent Workshop Poster",
+    "venueid": "AAAI.org/2026/Workshop/TrustAgent",
+    "keywords": [
+      "agentic workflow representation",
+      "constrained workflow optimization"
+    ],
+    "pdf": "/pdf/3f8fd99c12efd774498b6bd7b0c0691279545271.pdf",
+    "invitations": [
+      "AAAI.org/2026/Workshop/TrustAgent/-/Submission",
+      "AAAI.org/2026/Workshop/TrustAgent/-/Post_Submission",
+      "AAAI.org/2026/Workshop/TrustAgent/-/Edit",
+      "AAAI.org/2026/Workshop/TrustAgent/Submission57/-/Camera_Ready_Revision",
+      "AAAI.org/2026/Workshop/TrustAgent/-/PC_Revision"
+    ],
+    "cdate": 1762097960605,
+    "mdate": 1773053028427
+  },
+  {
+    "id": "QuaJ6kJaBm",
+    "forum_url": "https://openreview.net/forum?id=QuaJ6kJaBm",
+    "status": 200,
+    "title": "Flash-Searcher: Fast and Effective Web Agents via DAG-Based Parallel Execution",
+    "authors": [
+      "Tianrui Qin",
+      "Qianben Chen",
+      "Sinuo Wang",
+      "He Xing",
+      "King Zhu",
+      "He Zhu",
+      "Dingfeng Shi",
+      "Xinxin Liu",
+      "Ge Zhang",
+      "Jiaheng Liu",
+      "Xitong Gao",
+      "Yuchen Eleanor Jiang",
+      "Wangchunshu Zhou"
+    ],
+    "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities in complex reasoning tasks when equipped with external tools. However, current frameworks predominantly rely on sequential processing, leading to inefficient execution particularly for tasks requiring extensive tool interaction. This paper introduces Flash-Searcher, a novel parallel agent reasoning framework that fundamentally reimagines the execution paradigm from sequential chains to directed acyclic graphs (DAGs). Flash-Searcher decomposes complex tasks into subtasks with explicit dependencies, enabling concurrent execution of independent reasoning paths while maintaining logical constraints. Through dynamic workflow optimization, our framework continuously refines the execution graph based on intermediate results, effectively integrating summary module. Comprehensive evaluations across multiple benchmarks demonstrate that Flash-Searcher consistently outperforms existing approaches. Specifically, it achieves **67.7%** accuracy on BrowseComp and **83%** on xbench-DeepSearch, while reducing agent execution steps by up to **35%** compared to current frameworks. Furthermore, when distilling this parallel reasoning pipeline into single models, we observe substantial performance gains across diverse backbone architectures, underscoring the generalizability of our methodology. We propose a scalable and efficient paradigm for complex reasoning, advancing agent architecture design with our source code publicly available at https://github.com/OPPO-PersonalAI/Flash-Searcher.",
+    "TLDR": "This paper proposes a DAG-based parallel LLM agent framework that resolves sequential inefficiency via concurrent subtasks, outperforms baselines, and shows generalizability on agent models to advance efficient complex reasoning.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Workflow Optimization",
+      "Agent Reasoning",
+      "WebAgent",
+      "Deep Research"
+    ],
+    "pdf": "/pdf/a99db30dba5df5fb0f622f0be47e3773d2f57b3f.pdf",
+    "supplementary_material": "/attachment/61555ba63089a64073a02b5a16fc08005d6efdb4.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission4375/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission4375/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission4375/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1757668870493,
+    "mdate": 1775876948913
+  },
+  {
+    "id": "wi7ErtsbwL",
+    "forum_url": "https://openreview.net/forum?id=wi7ErtsbwL",
+    "status": 200,
+    "title": "Executable Governance for AI: Translating Policies into Rules Using LLMs",
+    "abstract": "AI policy guidance is predominantly written as prose, which practitioners must first convert into executable rules before frameworks can evaluate or enforce them. This manual step is slow, error-prone, difficult to scale, and often delays the use of safeguards in real-world deployments. To address this gap, we present Policy→Tests (P2T), a framework that converts natural-language policy documents into normalized, machine-readable rules. The framework comprises a pipeline and a compact domain-specific language (DSL) that en-\ncodes hazards, scope, conditions, exceptions, and required evidence, yielding a canonical representation of extracted rules. To test the framework beyond a single policy, we apply it across general frameworks, sector guidance, and enterprise standards, extracting obligation-bearing clauses and converting them into executable rules. These AI-generated rules closely match strong human baselines on span- and rule-level metrics, with robust inter-annotator agreement on the gold set. To evaluate downstream behavioral and safety im-\npact, we add HIPAA-derived safeguards to a generative agent and compare it with an otherwise identical agent without guardrails. An LLM-based judge, aligned with gold-standard criteria, measures violation rates and robustness to obfuscated and compositional prompts. Detailed results are provided in the appendix. We release the codebase, DSL, prompts, and rule sets as open-source resources to enable reproducible evaluation.",
+    "TLDR": "We compile natural-language AI policies into executable tests via an LLM-driven DSL, enabling verifiable governance that measurably reduces violations.",
+    "venue": "AAAI 2026 Workshop AIGOV Submission",
+    "venueid": "AAAI.org/2026/Workshop/AIGOV/Submission",
+    "keywords": [
+      "AI governance",
+      "Runtime policy enforcement",
+      "Policy-as-Code",
+      "Executable policies",
+      "Domain-specific language (DSL)",
+      "Rule extraction",
+      "LLM-based policy mining",
+      "Compliance validation",
+      "Safety and robustness",
+      "Testable governance",
+      "Generative AI safeguards"
+    ],
+    "pdf": "/pdf/f2abcc14dbce7c9e875930ac8b4ec26651770a51.pdf",
+    "invitations": [
+      "AAAI.org/2026/Workshop/AIGOV/-/Submission",
+      "AAAI.org/2026/Workshop/AIGOV/-/Post_Submission",
+      "AAAI.org/2026/Workshop/AIGOV/Submission7/-/Revision",
+      "AAAI.org/2026/Workshop/AIGOV/-/Edit"
+    ],
+    "cdate": 1759791000017,
+    "mdate": 1764036087424
+  },
+  {
+    "id": "s0nYSwlV3I",
+    "forum_url": "https://openreview.net/forum?id=s0nYSwlV3I",
+    "status": 200,
+    "title": "Influence without Confounding: Causal Discovery from Temporal Data with Long-term Carry-over Effects",
+    "authors": [
+      "Fan Li",
+      "Zixuan Liu",
+      "Yi Zhao",
+      "Qi Tan",
+      "Jinyang Li",
+      "Ke Xu",
+      "Shuihai Hu",
+      "jingbin zhou",
+      "TAN Kun"
+    ],
+    "abstract": "Learning causal structures from temporal data is fundamental to many practical tasks, such as physical laws discovery and root causes localization.\n   Real-world systems often exhibit long-term carry-over effects, where the value of a variable at the current time can be influenced by distant past values of other variables. These effects, due to their large temporal span, are challenging to observe or model. Existing methods typically consider finite lag orders, which may lead to confounding from early historical data. Moreover, incorporating historical information often results in computational scalability issues. \n   In this paper, we establish a theoretical framework for causal discovery in complex temporal scenarios where observational data exhibit long-term carry-over effect, and propose LEVER, a theoretically guaranteed novel causal discovery method for incomplete temporal data. Specifically, based on the \\textit{Limited-history Causal Identifiability Theorem}, we refine the variable values at each time step with data at a few preceding steps to mitigate long-term historical influences. Furthermore, we establish a theoretical connection between QR decomposition and causal discovery, and design an efficient reinforcement learning process to determine the optimal variable ordering. Finally, we recover the causal structure from the R matrix.\n   We evaluate LEVER on both synthetic and real-world datasets. In static cases, LEVER reduces SHD by 17.29\\%-40.00\\% and improves the F1-score by 5.30\\%-8.79\\% compared to the best baseline. In temporal cases, it achieves a 64\\% reduction in SHD and a 45\\% improvement in F1-score. Additionally, LEVER demonstrates significantly higher precision on real-world data compared to baseline methods.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Causal Discovery",
+      "Reinforcement Learning",
+      "QR Decomposition",
+      "Long-term Carry-over Effects"
+    ],
+    "pdf": "/pdf/1362ac166ca426eace3cfe7c7bcacbfc3de5c29d.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission19630/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission19630/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission19630/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758297830734,
+    "mdate": 1775877294594
+  },
+  {
+    "id": "T29Oa85nzw",
+    "forum_url": "https://openreview.net/forum?id=T29Oa85nzw",
+    "status": 200,
+    "title": "CausalProfiler: Generating Synthetic Benchmarks for Rigorous and Transparent Evaluation of Causal Machine Learning",
+    "authors": [
+      "Panayiotis Panayiotou",
+      "Audrey Poinsot",
+      "Alessandro Leite",
+      "Nicolas CHESNEAU",
+      "Marc Schoenauer",
+      "Özgür Şimşek"
+    ],
+    "abstract": "Causal machine learning (Causal ML) aims to answer \"what if\" questions using machine learning algorithms, making it a promising tool for high-stakes decision-making. Yet, empirical evaluation practices in Causal ML remain limited. Existing benchmarks often rely on a handful of hand-crafted or semi-synthetic datasets, leading to brittle, non-generalizable conclusions. To bridge this gap, we introduce CausalProfiler, a synthetic benchmark generator for Causal ML methods. Based on a set of explicit design choices about the class of causal models, queries, and data considered, the CausalProfiler randomly samples causal models, data, queries, and ground truths constituting the synthetic causal benchmarks. In this way, Causal ML methods can be rigorously and transparently evaluated under a variety of conditions. This work offers the first random generator of synthetic causal benchmarks with coverage guarantees and transparent assumptions operating on the three levels of causal reasoning: observation, intervention, and counterfactual. We demonstrate its utility by evaluating several state-of-the-art methods under diverse conditions and assumptions, both in and out of the identification regime, illustrating the types of analyses and insights the CausalProfiler enables.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "Synthetic Benchmarks",
+      "Causal Reasoning",
+      "Causal Machine Learning",
+      "Empirical Evaluation"
+    ],
+    "pdf": "/pdf/a7d7fc290e573dbb79da58a7c13f236d7138022a.pdf",
+    "supplementary_material": "/attachment/4893557b3f6c1d111cfb7d164039586af8f63a93.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission18028/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission18028/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758283040777,
+    "mdate": 1770805078929
+  },
+  {
+    "id": "Z1TMV4bGuu",
+    "forum_url": "https://openreview.net/forum?id=Z1TMV4bGuu",
+    "status": 200,
+    "title": "Rethinking Multimodal Time-Series Forecasting Evaluation",
+    "authors": [
+      "Haoxin Liu",
+      "Yichen Zhou",
+      "Rajat Sen",
+      "B. Aditya Prakash",
+      "Abhimanyu Das"
+    ],
+    "abstract": "We introduce a new context-enriched, multimodal time series forecasting benchmark TimesX. TimesX contains a wide selection of high-quality real-world time series with diverse domains and textual contexts obtained from an automated data generation pipeline, which helps address three main issues of existing multimodal forecasting benchmarks: (1) poor generalization due to the small scale and synthetic nature of benchmark data, (2) very limited types of textual contexts in the benchmarks, and (3) an inability to mitigate data leakage in evaluation. We conduct a thorough empirical study of zero-shot multimodal forecasting approaches on TimesX. Our results suggest that many approaches that perform well on existing benchmarks may fail on TimesX. In contrast, simple ensemble methods that leverage rich textual context accompanying time-series can outperform strong baselines on the TimesX benchmark.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "Large Language Models (LLMs)",
+      "Time Series Analysis",
+      "Multimodal Learning"
+    ],
+    "pdf": "/pdf/799ff9e44e56aec4e8b49a39eb77979d07599c6a.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission22122/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission22122/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758326400422,
+    "mdate": 1770805155263
+  },
+  {
+    "id": "CsoR8ztROC",
+    "forum_url": "https://openreview.net/forum?id=CsoR8ztROC",
+    "status": 200,
+    "title": "TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness",
+    "authors": [
+      "Zhiyuan Zhao",
+      "Juntong Ni",
+      "Shangqing Xu",
+      "Haoxin Liu",
+      "Wei Jin",
+      "B. Aditya Prakash"
+    ],
+    "abstract": "Time-series forecasting is an essential task with wide real-world applications across domains. While recent advances in deep learning have enabled time-series forecasting models with accurate predictions, there remains considerable debate over which architectures and design components, such as series decomposition or normalization, are most effective under varying conditions. Existing benchmarks primarily evaluate models at a high level, offering limited insight into why certain designs work better. To mitigate this gap, we propose TIMERECIPE, a unified benchmarking framework that systematically evaluates time-series forecasting methods at the module level. TIMERECIPE conducts over 10,000 experiments to assess the effectiveness of individual components across a diverse range of datasets, forecasting horizons, and task settings. Our results reveal that exhaustive exploration of the design space can yield models that outperform existing state-of-the-art methods and uncover meaningful intuitions linking specific design choices to forecasting scenarios. Furthermore, we release a practical toolkit within TIMERECIPE that recommends suitable model architectures based on these empirical insights.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Time-Series Forecasting",
+      "Module Effectiveness",
+      "Benchmark"
+    ],
+    "pdf": "/pdf/6a6653082eac03adc5483c401e8abfb06729dec3.pdf",
+    "supplementary_material": "/attachment/286d2a4a9f7c98c0f1a9e28cdf65f555dd134e89.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission13393/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission13393/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758217339685,
+    "mdate": 1775877148830
+  },
+  {
+    "id": "a7Qa4CcHak",
+    "forum_url": "https://openreview.net/forum?id=a7Qa4CcHak",
+    "status": 200,
+    "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+    "authors": [
+      "Mike A Merrill",
+      "Alexander Glenn Shaw",
+      "Nicholas Carlini",
+      "Boxuan Li",
+      "Harsh Raj",
+      "Ivan Bercovich",
+      "Lin Shi",
+      "Jeong Yeon Shin",
+      "Thomas Walshe",
+      "E. Kelly Buchanan",
+      "Junhong Shen",
+      "Guanghao Ye",
+      "Haowei Lin",
+      "Jason Poulos",
+      "Maoyu Wang",
+      "Marianna Nezhurina",
+      "Di Lu",
+      "Orfeas Menis Mastromichalakis",
+      "Zhiwei Xu",
+      "Zizhao Chen",
+      "Yue Liu",
+      "Robert Zhang",
+      "Leon Liangyu Chen",
+      "Anurag Kashyap",
+      "Jan-Lucas Uslu",
+      "Jeffrey Li",
+      "Jianbo Wu",
+      "Minghao Yan",
+      "Song Bian",
+      "Vedang Sharma",
+      "Ke Sun",
+      "Steven Dillmann",
+      "Akshay Anand",
+      "Andrew Lanpouthakoun",
+      "Bardia Koopah",
+      "Changran Hu",
+      "Etash Kumar Guha",
+      "Gabriel H. S. Dreiman",
+      "Jiacheng Zhu",
+      "Karl Krauth",
+      "Li Zhong",
+      "Niklas Muennighoff",
+      "Robert Kwesi Amanfu",
+      "Shangyin Tan",
+      "Shreyas Pimpalgaonkar",
+      "Tushar Aggarwal",
+      "Xiangning Lin",
+      "Xin Lan",
+      "Xuandong Zhao",
+      "Yiqing Liang",
+      "Yuanli Wang",
+      "Zilong Wang",
+      "Changzhi Zhou",
+      "David Heineman",
+      "Hange Liu",
+      "Harsh Trivedi",
+      "John Yang",
+      "Junhong Lin",
+      "Manish Shetty",
+      "Michael Yang",
+      "Nabil Omi",
+      "Negin Raoof",
+      "Shanda Li",
+      "Terry Yue Zhuo",
+      "Wuwei Lin",
+      "Yiwei Dai",
+      "Yuxin Wang",
+      "Wenhao Chai",
+      "Shang Zhou",
+      "Dariush Wahdany",
+      "Ziyu She",
+      "Jiaming Hu",
+      "Zhikang Dong",
+      "Yuxuan Zhu",
+      "Sasha Cui",
+      "Ahson Saiyed",
+      "Arinbjörn Kolbeinsson",
+      "Christopher Michael Rytting",
+      "Ryan Marten",
+      "Yixin Wang",
+      "Jenia Jitsev",
+      "Alex Dimakis",
+      "Andy Konwinski",
+      "Ludwig Schmidt"
+    ],
+    "abstract": "AI agents may soon become capable of autonomously completing valuable, long-horizon tasks in diverse domains. Current benchmarks either do not measure real-world tasks, or are not sufficiently difficult to meaningfully measure frontier models. To this end, we present Terminal-Bench 2.0: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems from real workflows. Each task features a unique environment, human-written solution, and comprehensive tests for verification. We show that frontier models and agents score less than 65% on the benchmark and conduct an error analysis to identify areas for model and agent improvement. We publish the dataset and evaluation harness to assist developers and researchers in future work at tbench.ai.",
+    "TLDR": "Terminal-Bench is a framework for creating hard, valuable, and realistic agent benchmarks",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "benchmark",
+      "dataset",
+      "agents"
+    ],
+    "pdf": "/pdf/417ac3236de7dbf3fc3414c51754dd239271663e.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission14189/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission14189/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission14189/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758230079920,
+    "mdate": 1775877177512
+  },
+  {
+    "id": "YGPQP4LElE",
+    "forum_url": "https://openreview.net/forum?id=YGPQP4LElE",
+    "status": 200,
+    "title": "Provenance Networks: End-to-End Exemplar-Based Explainability",
+    "authors": [
+      "Ali Kayyam",
+      "Anusha Madan Gopal",
+      "M. Anthony Lewis"
+    ],
+    "abstract": "We introduce provenance networks, a novel class of neural models designed to provide end-to-end, training-data-driven explainability. Unlike conventional post-hoc methods, provenance networks learn to link each prediction directly to its supporting training examples as part of the model’s normal operation, embedding interpretability into the architecture itself. Conceptually, the model operates similarly to a learned KNN, where each output is justified by concrete exemplars weighted by relevance in the feature space. This approach enables systematic studies of memorization versus generalization, facilitates the identification of mislabeled or anomalous data points, and enhances robustness to input perturbations. By jointly optimizing the primary task and the explainability objective, provenance networks offer insights into model behavior that traditional deep networks cannot provide. While the model introduces additional computational cost and currently scales to moderately sized datasets, it provides a complementary approach to existing explainability techniques. In particular, it addresses critical challenges in modern deep learning, including model opaqueness, hallucination, and the assignment of credit to data contributors, thereby improving transparency and trustworthiness in neural models.",
+    "TLDR": "We introduce provenance networks, a novel class of neural models designed to provide end-to-end, training-data-driven explainability.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "Explainability",
+      "neural networks",
+      "deep learning",
+      "interpretability",
+      "provenance networks",
+      "attribution",
+      "robustness",
+      "hallucination",
+      "image generation"
+    ],
+    "pdf": "/pdf/3e966a9ae88ac666dac08c03431dd4af33fd02c3.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission20199/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission20199/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758303598620,
+    "mdate": 1770805118891
+  },
+  {
+    "id": "oGbzk8xuVT",
+    "forum_url": "https://openreview.net/forum?id=oGbzk8xuVT",
+    "status": 200,
+    "title": "BuilderBench -- A benchmark for generalist agents",
+    "authors": [
+      "Raj Ghugare",
+      "Catherine Ji",
+      "Kathryn Wantlin",
+      "Jin Schofield",
+      "Benjamin Eysenbach"
+    ],
+    "abstract": "Today's AI models learn primarily through mimicry and sharpening, so it is not surprising that they struggle to solve problems beyond the limits set by existing data. To solve novel problems, agents should acquire skills for exploring and learning through experience. Finding a scalable learning mechanism for developing agents that learn through interaction remains a major open problem. In this work, we introduce BuilderBench, a benchmark to accelerate research into agent pre-training that centers open-ended exploration. BuilderBench requires agents to learn how to build any structure using blocks. BuilderBench is equipped with $(1)$ a hardware accelerated simulator of a robotic agent interacting with various physical blocks, and $(2)$ a task-suite with over 42 diverse target structures that are carefully curated to test an understanding of physics, mathematics, and long-horizon planning. During training, agents have to explore and learn general principles about the environment without any external supervision. During evaluation, agents have to build the unseen target structures from the task suite. Solving these tasks requires a sort of \\emph{embodied reasoning} that is not reflected in words but rather in actions, experimenting with different strategies and piecing them together. Our experiments show that many of these tasks challenge the current iteration of algorithms. Hence, we also provide a ``training wheels'' protocol, in which agents are trained and evaluated to build a single target structure from the task suite. Finally, we provide single-file implementations of six different algorithms as a reference point for researchers.",
+    "TLDR": "BuilderBench is benchmark for research towards generalist agents that learn to solve diverse and complex tasks via interaction with a fast and open-ended environment",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "reinforcement learning",
+      "unsupervised environment design",
+      "open-endedness",
+      "benchmark",
+      "generalist agents."
+    ],
+    "pdf": "/pdf/ff3d667b80238409f15a1da01b0e63557797e4b5.pdf",
+    "supplementary_material": "/attachment/ff2e2a6d87ae6798eabaac805bf0928ccf0587c0.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission19521/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission19521/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758296937481,
+    "mdate": 1770805106387
+  },
+  {
+    "id": "1czvoaleI3",
+    "forum_url": "https://openreview.net/forum?id=1czvoaleI3",
+    "status": 200,
+    "title": "AutoReproduce: Automatic AI Experiment Reproduction with Paper Lineage",
+    "abstract": "Efficient reproduction of research papers is pivotal to accelerating scientific progress. However, the increasing complexity of proposed methods often renders reproduction a labor-intensive endeavor, necessitating profound domain expertise.\nTo address this, we introduce the paper lineage, which systematically mines implicit knowledge from the cited literature. This algorithm serves as the backbone of our proposed \\ours, a multi-agent framework designed to autonomously reproduce experimental code in a complete, end-to-end manner. To ensure code executability, \\ours incorporates a sampling-based unit testing strategy for rapid validation. To assess reproduction capabilities, we introduce \\ourbench, a benchmark featuring verified implementations, alongside comprehensive metrics for evaluating both reproduction and execution fidelity. Extensive evaluations on PaperBench and \\ourbench demonstrate that \\ours consistently surpasses existing baselines across all metrics. Notably, it yields substantial improvements in reproduction fidelity and final execution performance. The code and benchmark will be released soon.",
+    "venue": "ACL ARR 2026 January Submission",
+    "venueid": "aclweb.org/ACL/ARR/2026/January/Submission",
+    "keywords": [
+      "large Language Models",
+      "Code Generation"
+    ],
+    "pdf": "/pdf/235063e9719a79531aafc79facbda967a87837d3.pdf",
+    "invitations": [
+      "aclweb.org/ACL/ARR/2026/January/-/Submission",
+      "aclweb.org/ACL/ARR/2026/January/-/Edit",
+      "aclweb.org/ACL/ARR/2026/January/-/Preprint_Release_Submission",
+      "aclweb.org/ACL/ARR/2026/January/-/Post_Submission"
+    ],
+    "cdate": 1767627125092,
+    "mdate": 1774008101451
+  },
+  {
+    "id": "5ecSiEzBUm",
+    "forum_url": "https://openreview.net/forum?id=5ecSiEzBUm",
+    "status": 200,
+    "title": "Idea2Plan: Exploring AI-Powered Research Planning",
+    "abstract": "Large language models (LLMs) have demonstrated significant potential to accelerate scientific discovery as valuable tools for analyzing data, generating hypotheses, and supporting innovative approaches in various scientific fields. In this work, we investigate how LLMs can handle the transition from conceptual research ideas to well-structured research plans. Effective research planning not only supports scientists in advancing their research but also represents a crucial capability for the development of autonomous research agents. We introduce the Idea2Plan task and Idea2Plan Bench, a benchmark built from 200 ICML 2025 Spotlight and Oral papers released after major LLM training cutoffs. Each benchmark instance includes a research idea and a grading rubric capturing the key components of valid plans. We further propose Idea2Plan JudgeEval, a complementary benchmark to assess the reliability of LLM-based judges against expert annotations. Experimental results show that GPT-5 and GPT-5-mini achieve the strongest performance on the benchmark, though substantial headroom remains for future improvement.",
+    "venue": "ACL ARR 2026 January Submission",
+    "venueid": "aclweb.org/ACL/ARR/2026/January/Submission",
+    "keywords": [
+      "LLMs",
+      "research planning"
+    ],
+    "pdf": "/pdf/ec8117a56626d73c7c8f2ce56b39557bbca6cb70.pdf",
+    "invitations": [
+      "aclweb.org/ACL/ARR/2026/January/-/Submission",
+      "aclweb.org/ACL/ARR/2026/January/-/Edit",
+      "aclweb.org/ACL/ARR/2026/January/-/Preprint_Release_Submission",
+      "aclweb.org/ACL/ARR/2026/January/-/Post_Submission",
+      "aclweb.org/ACL/ARR/2026/January/-/Desk_Reject_Verification_Flag"
+    ],
+    "cdate": 1767651824136,
+    "mdate": 1774008064763
+  },
+  {
+    "id": "2CHz6NYBmd",
+    "forum_url": "https://openreview.net/forum?id=2CHz6NYBmd",
+    "status": 200,
+    "title": "Helix: Evolutionary Reinforcement Learning for Open-Ended Scientific Problem Solving",
+    "authors": [
+      "Chang Su",
+      "Zhongkai Hao",
+      "Zhizhou Zhang",
+      "Zeyu Xia",
+      "Youjia Wu",
+      "Hang Su",
+      "Jun Zhu"
+    ],
+    "abstract": "Large language models (LLMs) with reasoning abilities have demonstrated \ngrowing promise for tackling complex scientific problems. Yet such tasks are inherently domain-specific, unbounded and open-ended, demanding exploration across vast and flexible solution spaces. Existing approaches, whether purely learning-based or reliant on carefully designed workflows, often suffer from limited exploration efficiency and poor generalization. \nTo overcome these challenges, we present **HELIX**---a \n**H**ierarchical **E**volutionary reinforcement **L**earning framework with **I**n-context e**X**periences. HELIX introduces two key novelties: (i) a diverse yet high-quality pool of candidate solutions that broadens exploration through in-context learning, and (ii) reinforcement learning for iterative policy refinement that progressively elevates solution quality. This synergy enables the discovery of more advanced solutions. On the circle packing task, HELIX achieves state-of-the-art result with a sum of radii of 2.63598308 using only a 14B model. Across standard machine learning benchmarks, HELIX further surpasses GPT-4o with a carefully engineered pipeline, delivering an average F1 improvement of 5.95 points on the Adult and Bank Marketing datasets.",
+    "TLDR": "We introduce HELIX, a Hierarchical Evolutionary Reinforcement Learning framework with In-context eXperiences, achieving superior performance over GPT-4o pipelines on open-ended scientific tasks",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Large Language Models",
+      "Reinforcement Learning",
+      "Evolution Strategies",
+      "Scientific Discovery"
+    ],
+    "pdf": "/pdf/f622dd28f53d61769c726c523dcf27c1758eda26.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission20166/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission20166/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission20166/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758303224678,
+    "mdate": 1775877309806
+  },
+  {
+    "id": "lfsjVdi72l",
+    "forum_url": "https://openreview.net/forum?id=lfsjVdi72l",
+    "status": 200,
+    "title": "SEED-SET: Scalable Evolving Experimental Design for System-level Ethical Testing",
+    "authors": [
+      "Anjali Parashar",
+      "Yingke Li",
+      "Eric Yang Yu",
+      "Fei Chen",
+      "James Neidhoefer",
+      "Devesh Upadhyay",
+      "Chuchu Fan"
+    ],
+    "abstract": "As autonomous systems such as drones, become increasingly deployed in high-stakes, human-centric domains, it is critical to evaluate the ethical alignment since failure to do so imposes imminent danger to human lives, and long term bias in decision-making. Automated ethical benchmarking of these systems is understudied due to the lack of ubiquitous, well-defined metrics for evaluation, and stakeholder-specific subjectivity, which cannot be modeled analytically.  To address these challenges, we propose SEED-SET, a Bayesian experimental design framework that incorporates domain-specific objective evaluations, and subjective value judgments from stakeholders. SEED-SET models both evaluation types separately with hierarchical Gaussian Processes, and uses a novel acquisition strategy to propose interesting test candidates based on learnt qualitative preferences and objectives that align with the stakeholder preferences.\n    We validate our approach for ethical benchmarking of autonomous agents on two applications and find our method to perform the best. Our method provides an interpretable and efficient trade-off between exploration and exploitation, by generating up to $2\\times$ optimal test candidates compared to baselines, with $1.25\\times$ improvement in coverage of high dimensional search spaces.",
+    "TLDR": "We propose SEED-SET, a scalable Bayesian framework for ethical testing that aligns system metrics with evolving human values using hierarchical models and LLM proxies.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Ethical AI",
+      "Bayesian Experimental Design",
+      "System-level Evaluation"
+    ],
+    "pdf": "/pdf/72b0b6c83346d630363517f17c0874de85d08a23.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission13745/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission13745/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission13745/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758221954802,
+    "mdate": 1775877165313
+  },
+  {
+    "id": "fHsVNklKOc",
+    "forum_url": "https://openreview.net/forum?id=fHsVNklKOc",
+    "status": 200,
+    "title": "Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis",
+    "authors": [
+      "Penny Chong",
+      "Harshavardhan Abichandani",
+      "Jiyuan SHEN",
+      "Atin Ghosh",
+      "Min Pyae Moe",
+      "Yifan Mai",
+      "Daniel Dahlmeier"
+    ],
+    "abstract": "Agent applications are increasingly adopted to automate workflows across diverse tasks. However, due to the heterogeneous domains they operate in, it is challenging to create a scalable evaluation framework. Prior works each employ their own methods to determine task success, such as database lookups, regex match, etc., adding complexity to the development of a unified agent evaluation approach. Moreover, they do not systematically account for the user’s role nor expertise in the interaction, providing incomplete insights into the agent’s performance. We argue that effective agent evaluation goes beyond correctness alone, incorporating conversation quality, efficiency and systematic diagnosis of agent errors. To address this, we introduce the TED framework (Talk, Evaluate, Diagnose). (1) Talk: We leverage reusable, generic expert and non-expert user persona templates for user-agent interaction. (2) Evaluate: We adapt existing datasets by representing subgoals—such as tool signatures, and responses—as natural language grading notes, evaluated automatically with LLM-as-a-judge. We propose new metrics that capture both turn efficiency and intermediate progress of the agent complementing the user-aware setup. (3) Diagnose: We introduce an automated error analysis tool that analyzes the inconsistencies of the judge and agents, uncovering common errors, and providing actionable feedback for agent improvement. We show that our TED framework reveals new insights regarding agent performance across models and user expertise levels. We also demonstrate potential gains in agent\nperformance with peaks of 8-10% on our proposed metrics after incorporating the identified error remedies into the agent’s design.",
+    "TLDR": "User-aware agent evaluation approach with automated error analysis",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "agent evaluation",
+      "metric",
+      "LLM agents",
+      "error analysis"
+    ],
+    "pdf": "/pdf/f4af02ee7f58402e6ce0224c4db75112fff9c257.pdf",
+    "supplementary_material": "/attachment/ed883fe5f2a74c6643d8ef6a695525ef08820adf.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission8972/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission8972/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission8972/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758105113529,
+    "mdate": 1775877038281
+  },
+  {
+    "id": "ndHE6IfOnw",
+    "forum_url": "https://openreview.net/forum?id=ndHE6IfOnw",
+    "status": 200,
+    "title": "Discovering Architectures via an Evolutionary Agentic Framework",
+    "authors": [
+      "Weixian Xu",
+      "Yixiu Liu",
+      "Yang Nan",
+      "Lyumanshan Ye",
+      "Xiangkun Hu",
+      "Zhen Qin",
+      "Pengfei Liu"
+    ],
+    "abstract": "In complex, long-horizon tasks such as scientific discovery, Large Language Models (LLMs) have primarily served as assistants to human researchers rather than acting as autonomous agents capable of driving innovation from hypothesis to discovery. In this paper, we attempt to empower an LLM to not only conduct the entire scientific workflow end-to-end but also to evolve its strategies by learning from experimental outcomes. Our system manages the process from hypothesizing novel ideas and implementing code to conducting experiments and analyzing results. Specifically, we introduce the \\modelname framework, which utilizes specialized agents—a Researcher for proposing ideas, an Engineer for evaluation, and an Analyst for interpreting outcomes—to autonomously navigate the research lifecycle. We validated our approach in the challenging domain of linear attention, where our LLM agent conducted 1,773 iterative experiments, leading to the discovery of 105 entirely new architectures. These novel designs outperform existing state-of-the-art (SOTA) models, with their effectiveness confirmed across various model scales and benchmarks. In addition, we conducted a detailed analysis of the LLM's emergent design patterns, providing valuable insights for the research community. We have open-sourced our code and the collection of discovered SOTA models.",
+    "TLDR": "We created an LLM-powered agent that automates the entire scientific research loop. We pointed it at the linear attention problem, and it autonomously discovered 105 novel architectures that beat current SOTA models.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "LLM; Agent; Linear attention"
+    ],
+    "pdf": "/pdf/a8146991d33de3e6520382968b19eba13ee632c3.pdf",
+    "supplementary_material": "/attachment/61309091ea0507ab931a79bdfaa58c7a4fabfe8f.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission8555/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission8555/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758090810028,
+    "mdate": 1770804914896
+  },
+  {
+    "id": "AJMgU3Rspx",
+    "forum_url": "https://openreview.net/forum?id=AJMgU3Rspx",
+    "status": 200,
+    "title": "SpeechQC-Agent: A Natural Language Driven Multi-Agent System for Speech Dataset Quality",
+    "authors": [
+      "Rishabh Kumar",
+      "Abhinav Painuli",
+      "Chriss Philip Saji",
+      "Devesh Soni",
+      "Ganesh Ramakrishnan"
+    ],
+    "abstract": "Ensuring the quality of large-scale datasets is a prerequisite for reliable machine learning, yet current verification pipelines are static, domain-specific, and heavily reliant on human experts. We introduce **SpeechQC-Agent**, the first natural language-driven agentic framework for dataset quality control that generalizes across modalities, vendors, and languages. A central planner LLM decomposes user queries into directed acyclic graph (DAG) workflows executed by modular sub-agents that combine reusable tools with LLM-synthesized functions, enabling flexible and scalable verification. Unlike rule-based scripts, this design supports parallelism, dependency management, and adaptive extension to novel schemas. To benchmark verification systems, we release **SpeechQC-Dataset**, a multilingual speech corpus with controlled perturbations spanning audio, transcripts, and metadata, allowing systematic evaluation of 24 verification tasks. Experiments show that SpeechQC-Agent achieves 80-90\\% of expert level accuracy while operating at less than 20\\% of cost and time and generalizes from synthetic perturbations to real vendor-supplied corpora. Comparative analysis across multiple planner LLMs highlights trade-offs between fidelity (GPT-4.1-mini), efficiency (LLaMA-3.3-70B), and reasoning strength (DeepSeek-R1). Beyond speech, our approach establishes a general paradigm for LLM-driven workflow generation in dataset quality assurance, with implications for the curation of multimodal and multilingual resources on scale.",
+    "TLDR": "SpeechQC-Agent is a natural language-driven multi-agent system that transforms user instructions into structured validation workflows for scalable and automated speech dataset quality checks.",
+    "venue": "ICLR 2026 Conference Withdrawn Submission",
+    "venueid": "ICLR.cc/2026/Conference/Withdrawn_Submission",
+    "keywords": [
+      "low resource",
+      "multi agent",
+      "large language model",
+      "automatic speech recognition"
+    ],
+    "pdf": "/pdf/0084fc72860fd6942d58e690a862d130a7d87965.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission16482/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Withdrawn_Submission"
+    ],
+    "cdate": 1758265020218,
+    "mdate": 1766343219283
+  },
+  {
+    "id": "EtzJy9yI5J",
+    "forum_url": "https://openreview.net/forum?id=EtzJy9yI5J",
+    "status": 200,
+    "title": "DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle",
+    "authors": [
+      "Fangyu Lei",
+      "Jinxiang Meng",
+      "Yiming Huang",
+      "Junjie zhao",
+      "Yitong Zhang",
+      "Jianwen Luo",
+      "Xin Zou",
+      "Ruiyi Yang",
+      "Wenbo Shi",
+      "Yan Gao",
+      "Shizhu He",
+      "Jun Zhao",
+      "Zuo Wang",
+      "Qian Liu",
+      "Yang Wang",
+      "WANG KE",
+      "Kang Liu"
+    ],
+    "abstract": "Real-world enterprise data intelligence workflows encompass data engineering that turns raw sources into analytical-ready tables and data analysis that convert those tables into decision-oriented insights. \nWe introduce DAComp, a benchmark of 210 tasks that mirrors these complex workflows.\nData engineering (DE) tasks require repository-level engineering on industrial schemas, including designing and building multi-stage SQL pipelines from scratch and evolving existing systems under evolving requirements. \nData analysis (DA) tasks pose open-ended business problems that demand strategic planning, exploratory analysis through iterative coding, interpretation of intermediate results, and the synthesis of actionable recommendations.\nEngineering tasks are scored through execution-based, multi-metric evaluation.\nOpen-ended tasks are assessed by a reliable, experimentally validated LLM-judge, which is guided by hierarchical, meticulously crafted rubrics.\nOur experiments reveal that even state-of-the-art agents falter on DAComp. Performance on DE tasks is particularly low, with success rates under 20\\%, exposing a critical bottleneck in holistic pipeline orchestration, not merely code generation. Scores on DA tasks also average below 40\\%, highlighting profound deficiencies in open-ended reasoning and demonstrating that engineering and analysis are distinct capabilities.\nBy clearly diagnosing these limitations, DAComp provides a rigorous and realistic testbed to drive the development of truly capable autonomous data agents for enterprise settings.\nOur data and code are available at \\url{da-comp.github.io}.",
+    "TLDR": "We introduce DAComp, the first benchmark for the full data intelligence lifecycle.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Data Agent",
+      "Code Generation",
+      "LLM Benchmark"
+    ],
+    "pdf": "/pdf/f5f906a30c043e21fa3f5354ad6bbad25705aa04.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission3303/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission3303/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission3303/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1757396992561,
+    "mdate": 1775876919850
+  },
+  {
+    "id": "sZIkXA6pMh",
+    "forum_url": "https://openreview.net/forum?id=sZIkXA6pMh",
+    "status": 200,
+    "title": "LLM-REVal: Can We Trust LLM Reviewers Yet?",
+    "authors": [
+      "Rui Li",
+      "Jia-Chen Gu",
+      "Po-Nien Kung",
+      "Heming Xia",
+      "Junfeng liu",
+      "Xiangwen Kong",
+      "Zhifang Sui",
+      "Nanyun Peng"
+    ],
+    "abstract": "The rapid advancement of large language models (LLMs) has inspired researchers to integrate them extensively into the academic workflow, potentially reshaping how research is practiced and reviewed. \nWhile previous studies highlight the potential of LLMs in supporting research and peer review, their dual roles in the academic workflow and the complex interplay between research and review bring new risks that remain largely underexplored. \nIn this study, we focus on how the deep integration of LLMs into both peer-review and research processes may influence scholarly fairness, examining the potential risks of using LLMs as reviewers by simulation.\nThis simulation incorporates a research agent, which generates papers and revises, alongside a review agent, which assesses the submissions. \nBased on the simulation results, we conduct human annotations and identify pronounced misalignment between LLM-based reviews and human judgments:\n(1) LLM reviewers systematically inflate scores for LLM-authored papers, assigning them markedly higher scores than human-authored ones;\n(2) LLM reviewers persistently underrate human-authored papers with critical statements (e.g., risk, fairness), even after multiple revisions.\nOur analysis reveals that these stem from two primary biases in LLM reviewers: a linguistic feature bias favoring LLM-generated writing styles, and an aversion toward critical statements.\nThese results highlight the risks and equity concerns posed to human authors and academic research if LLMs are deployed in the peer review cycle without adequate caution. \nOn the other hand, revisions guided by LLM reviews yield quality gains in both LLM-based and human evaluations, illustrating the potential of the LLMs-as-reviewers for early-stage researchers and enhancing low-quality papers.",
+    "TLDR": "We focus on how the deep integration of LLMs into both peer-review and research processes may influence scholarly fairness, examining the potential risks of using LLMs as reviewers by simulation.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "AI in research",
+      "AI in review",
+      "systematic bias",
+      "fairness"
+    ],
+    "pdf": "/pdf/643065b8815dfb0578c6ad8a862a262d20780d02.pdf",
+    "supplementary_material": "/attachment/8ad6f5386836fe958316a8019de0716c46de8366.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission10409/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission10409/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758170539862,
+    "mdate": 1770804944827
+  },
+  {
+    "id": "tQJYKwc3n4",
+    "forum_url": "https://openreview.net/forum?id=tQJYKwc3n4",
+    "status": 200,
+    "title": "RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots",
+    "authors": [
+      "Soroush Nasiriany",
+      "Sepehr Nasiriany",
+      "Abhiram Maddukuri",
+      "Yuke Zhu"
+    ],
+    "abstract": "Recent advances in robot learning have accelerated progress toward generalist robots that can perform everyday tasks in human environments. Yet it remains difficult to gauge how close we are to this vision. The field lacks a reproducible, large-scale benchmark for systematic evaluation. To fill this gap, we present RoboCasa365, a comprehensive simulation benchmark for household mobile manipulation. Built on the RoboCasa platform, RoboCasa365 introduces 365 everyday tasks across 2,500 diverse kitchen environments, with over 600 hours of human demonstration data and over 1600 hours of synthetically generated demonstration data---making it one of the most diverse and large-scale resources for studying generalist policies. RoboCasa365 is designed to support systematic evaluations for different problem settings, including multi-task learning, robot foundation model training, and lifelong learning. We conduct extensive experiments on this benchmark with state-of-the-art methods and analyze the impacts of task diversity, dataset scale, and environment variation on generalization. Our results provide new insights into what factors most strongly affect the performance of generalist robots and inform strategies for future progress in the field.",
+    "TLDR": "RoboCasa365 is a large-scale benchmark of 365 everyday tasks that advances the study and evaluation of generalist robots across diverse environments and data.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Robot Datasets and Benchmarking",
+      "Vision-Language-Action Models",
+      "Robot Simulation"
+    ],
+    "pdf": "/pdf/9f0ef5cd7a44233fc06f8d5bbacfba0cbe04e008.pdf",
+    "supplementary_material": "/attachment/17863d93ce39c19692c5912fe70f8e990fed84b5.zip",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission22486/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission22486/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission22486/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758331742065,
+    "mdate": 1775877350094
+  },
+  {
+    "id": "nESyz4PvJL",
+    "forum_url": "https://openreview.net/forum?id=nESyz4PvJL",
+    "status": 200,
+    "title": "VLMgineer: Vision-Language Models as Robotic Toolsmiths",
+    "authors": [
+      "George Jiayuan Gao",
+      "Tianyu Li",
+      "Junyao Shi",
+      "Yihan Li",
+      "Zizhe Zhang",
+      "Nadia Figueroa",
+      "Dinesh Jayaraman"
+    ],
+    "abstract": "Tool design and use reflect the ability to understand and manipulate the physical world through creativity, planning, and foresight. As such, it is often regarded as a measurable indicator of cognitive intelligence across biological species. While much of today’s research on robotics intelligence focuses on generating better control strategies, inventing smarter tools offers a complementary form of physical intelligence: moving the problem-solving onus into the tool’s geometry so that control becomes simpler. This motivates us to ask: can today’s foundation models offer useful priors to automatically invent—and effectively wield—such tools? We present VLMgineer, the first fully automatic framework designs tools and actions from scratch by harnessing the creativity of Vision–Language Models (VLMs) together with evolutionary search. We evaluate VLMgineer on a diverse benchmark of everyday manipulation scenarios that demand creative tool design and use. Across this suite, VLMgineer consistently discovers tools and policies that solve tasks more effectively and innovatively, transforming challenging robotics problems into straightforward executions. It also consistently outperforms VLM-generated designs from human specifications and existing human-crafted tools for everyday tasks. We further demonstrate that VLMgineer’s automatically designed tools and action policies transfer seamlessly to real-world task execution on a physical robot. To facilitate future research on automated tool invention, we will release our benchmark and code. Project Website: https://vlmgineer.github.io/.",
+    "TLDR": "We introduce VLMgineer, a novel VLM-driven evolutionary framework that automatically co-design tools and actions to solve robotics task.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "robotic manipulation",
+      "robotic tool use",
+      "vision language models"
+    ],
+    "pdf": "/pdf/f3cdc21da06f7a3141ece03cbb6ac9e399db6a90.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission21394/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission21394/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission21394/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758317106239,
+    "mdate": 1775877333787
+  },
+  {
+    "id": "EOoinHRJ0P",
+    "forum_url": "https://openreview.net/forum?id=EOoinHRJ0P",
+    "status": 200,
+    "title": "Impermanent: A Live Benchmark for Temporal Generalization in Time Series Forecasting",
+    "authors": [
+      "Azul Garza",
+      "Renee Rosillo Garcia",
+      "Rodrigo Mendoza Smith",
+      "David Salinas",
+      "Andrew Robert Williams",
+      "Arjun Ashok",
+      "Mononito Goswami",
+      "José Martín Juárez Vargas"
+    ],
+    "abstract": "Recent advances in time-series forecasting increasingly rely on  pre-trained foundation-style models. While these models often claim broad generalization, existing evaluation protocols provide limited evidence. Indeed, most current benchmarks use static train-test splits that can easily lead to contamination as foundation models can inadvertently train on test data or perform model selection using test scores, which can inflate performance.\n\nWe introduce Impermanent, a live benchmark that evaluates forecasting models under open-world temporal change by scoring forecasts sequentially over time on continuously updated data streams, enabling the study of temporal robustness, distributional shift, and performance stability rather than one-off accuracy on a frozen test set. \n\nImpermanent is instantiated on GitHub open-source activity, providing a naturally live and highly non-stationary dataset shaped by releases, shifting contributor behavior, platform/tooling changes, and external events.\n\nWe focus on the top 400 repositories by star count and construct time series from issues opened, pull requests opened, push events, and new stargazers, evaluated over a rolling window with daily updates, alongside standardized protocols and leaderboards for reproducible, ongoing comparison.\n\nBy shifting evaluation from static accuracy to sustained performance, Impermanent takes a concrete step toward assessing when—and whether—foundation-level generalization in time-series forecasting can be meaningfully claimed. Code and a live dashboard are available at https://github.com/TimeCopilot/impermanent and https://impermanent.timecopilot.dev.",
+    "TLDR": "Impermanent is a live benchmark for time-series forecasting, that replaces contamination prone static evaluations. Model performance is evaluated on streams of data updated daily to test temporal robustness and true generalization.",
+    "venue": "ICLR 2026 TSALM Workshop Poster",
+    "venueid": "ICLR.cc/2026/Workshop/TSALM",
+    "track": "Research Track (max 4 pages)",
+    "keywords": [
+      "forecasting",
+      "benchmark",
+      "datasets",
+      "time series foundation models"
+    ],
+    "pdf": "/pdf/6aa172e3192d9732a2dd4be0a88739553510fbb6.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Workshop/TSALM/-/Submission",
+      "ICLR.cc/2026/Workshop/TSALM/-/Post_Submission",
+      "ICLR.cc/2026/Workshop/TSALM/-/Edit",
+      "ICLR.cc/2026/Workshop/TSALM/Submission90/-/Camera-Ready_Submission"
+    ],
+    "cdate": 1771130163887,
+    "mdate": 1775860807675
+  },
+  {
+    "id": "Vjruxvp1Xd",
+    "forum_url": "https://openreview.net/forum?id=Vjruxvp1Xd",
+    "status": 200,
+    "title": "Agent-X: Evaluating Deep Multimodal Reasoning in Vision-Centric Agentic Tasks",
+    "authors": [
+      "Tajamul Ashraf",
+      "Amal Saqib",
+      "Hanan Gani",
+      "Muhra AlMahri",
+      "Yuhao Li",
+      "Noor Ahsan",
+      "Umair Nawaz",
+      "Jean Lahoud",
+      "Hisham Cholakkal",
+      "Mubarak Shah",
+      "Philip Torr",
+      "Fahad Shahbaz Khan",
+      "Rao Muhammad Anwer",
+      "Salman Khan"
+    ],
+    "abstract": "Deep reasoning is fundamental for solving complex tasks, especially in vision-centric scenarios that demand sequential, multimodal understanding. However, existing benchmarks typically evaluate agents with fully synthetic, single-turn queries, limited visual modalities, and lack a framework to assess reasoning quality over multiple steps as required in real-world settings. To address this, we introduce Agent-X, a large-scale benchmark for evaluating vision-centric agents’ multistep and deep reasoning capabilities in real-world, multimodal settings. AgentX features 828 agentic tasks with authentic visual contexts, including images, multi-image comparisons, videos, and instructional text. These tasks span six major agentic environments: general visual reasoning, web browsing, security and surveillance, autonomous driving, sports, and math reasoning. Our benchmark requires agents to integrate tool use with explicit, stepwise decision-making in these diverse settings. In addition, we propose a fine-grained, step-level evaluation framework that assesses the correctness and logical coherence of each reasoning step and the effectiveness of tool usage throughout the task. Our results reveal that even the best-performing models, including GPT, Gemini, and Qwen families, struggle to solve multi-step vision tasks, achieving less than 50% full-chain success. These findings highlight key bottlenecks in current LMM reasoning and tool-use capabilities and identify future research directions in vision-centric agentic reasoning models",
+    "TLDR": "Agent-X benchmark (828 multimodal tasks) tests deep, stepwise reasoning in vision agents; SOTA models score <50%, revealing major gaps in multimodal reasoning and tool use.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Vision centric Agents",
+      "Deep Reasoning",
+      "VLMs",
+      "Tool Use Evaluation"
+    ],
+    "pdf": "/pdf/db9e2ac44b3f4dac5f886a45798568bce058447e.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission15196/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission15196/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission15196/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1758248896852,
+    "mdate": 1775877204432
+  },
+  {
+    "id": "eMuJZXwAn1",
+    "forum_url": "https://openreview.net/forum?id=eMuJZXwAn1",
+    "status": 200,
+    "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
+    "authors": [
+      "Imene Kerboua",
+      "Fatemeh Pesaran zadeh",
+      "Xing Han Lù",
+      "Weijian Qi",
+      "Alexander Miller",
+      "Junyi Song",
+      "Yunjia Tian",
+      "Dongjin Kang",
+      "Seyeon Choi",
+      "Marzia Nouri",
+      "Ewen Gueguen",
+      "Matteo Boglioni",
+      "Fengyuan Liu",
+      "Zeyi Liao",
+      "Mengqi Yuan",
+      "Yue Li",
+      "Alexandre Lacoste",
+      "Alexandre Drouin",
+      "Spandana Gella",
+      "Huan Sun",
+      "Gunhee Kim",
+      "Siva Reddy"
+    ],
+    "abstract": "Web agents powered by large language and vision-language models are increasingly applied to realistic browser work that spans heterogeneous applications, multimodal content, and stateful workflows. However, existing reproducible web-agent benchmarks cover only a small number of web applications drawn from a few software categories, and restrict modality to text and vision. Live benchmarks broaden site coverage but sacrifice reproducibility, since pages and data drift between runs. Moreover, existing benchmarks do not meaningfully evaluate whether agents can understand and use audio and video content embedded within web tasks. To address these gaps, we introduce WebArena-Pro, a benchmark comprising 300 tasks across 20 self-hosted web applications in six domain categories, spanning distinct interface conventions, workflows, and data models. Across the evaluated agents, the best performance is achieved by Gemini 3.1 Pro, which attains 37.0 % success under a 50-step budget, while open-source models' performance does not exceed 27.7% success. Among reproducible, human-curated web agent benchmarks, WebArena-Pro provides the broadest application coverage and the most comprehensive multimodal support to date. The benchmark treats audio and video as core observations alongside text and vision, with dedicated actions for extracting information from each. WebArena-Pro runs each task in isolation and supports reproducible, parallel evaluation. Tasks are authored through a dedicated annotator interface, filtered by LLM-assisted triage, and finally validated by humans before release.",
+    "TLDR": "WebArena-Pro is a 500-task web agent benchmark spanning 20 apps and 6 domains that adds audio/video support, isolated task environments, and rubric-based judge scoring to address the limitations of existing benchmarks.",
+    "venue": "ICML 2026 AIWILD",
+    "venueid": "ICML.cc/2026/Workshop/AIWILD",
+    "track": "Regular Paper (9 pages)",
+    "keywords": [
+      "Web Agents",
+      "LLM Agents",
+      "Benchmark",
+      "Environments"
+    ],
+    "invitations": [
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Change_Before_Bidding",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Change_Before_Reviewing",
+      "ICML.cc/2026/Workshop/AIWILD/-/Edit",
+      "ICML.cc/2026/Workshop/AIWILD/-/Submission_Release"
+    ],
+    "cdate": 1778256703182,
+    "mdate": 1779518204472
+  },
+  {
+    "id": "nPvEFTxoHw",
+    "forum_url": "https://openreview.net/forum?id=nPvEFTxoHw",
+    "status": 200,
+    "title": "VizAgentBench: Benchmarking Multimodal Agent Reasoning on Coordinated Multi-View Visual Analytics Tasks",
+    "authors": [
+      "Guande Wu",
+      "Canwen Xu",
+      "Eden Wu",
+      "Zhewei Yao",
+      "Yuxiong He"
+    ],
+    "abstract": "Multimodal Large Language Models (MLLMs) can now act as full-fledged desktop agents, yet their visual reasoning skills remain largely evaluated on single, static charts. Real decision making, however, happens in dashboards that combine multiple coordinated views (MCVs) and rely on rich interactions such as brushing, filtering, and drilling down. We introduce VizAgentBench, the first benchmark that challenges agents to perceive screenshots of a live MCV dashboard, issue declarative interaction commands, and answer analytical questions whose solutions may be hidden behind dynamic tooltips or axis changes. VizAgentBench is constructed by (1) surveying 14 visualization research papers to derive a design space of chart-and-interaction templates; (2) mining 10 public Kaggle datasets across finance, healthcare, sports, and socio-economics; and (3) generating 192 dashboards paired with same number of question–answer tasks using a large language model plus manual validation by a group of graduate students in data science. On our benchmark, state-of-the-art LLM agents achieve only 40% accuracy, revealing substantial headroom. We release the dashboards, data, and an open-source API that separates perception from action, lowering the barrier to agent research on interactive visualization.",
+    "TLDR": "VizAgentBench is a new visual question answering benchmark for LLM agents that evaluates their ability to perceive interactive visualizations, perform visualization interactions, and answer complex analytical questions.",
+    "venue": "Submitted to ICLR 2026",
+    "venueid": "ICLR.cc/2026/Conference/Rejected_Submission",
+    "keywords": [
+      "vision question answering",
+      "multimodality"
+    ],
+    "pdf": "/pdf/fc29bffb58d90484ba22643fc6a23fef73c43d37.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission23509/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758344739305,
+    "mdate": 1770805177619
+  },
+  {
+    "id": "r6p9eaJP5d",
+    "forum_url": "https://openreview.net/forum?id=r6p9eaJP5d",
+    "status": 200,
+    "title": "STAR: Next-Scaled Autoregressive Model for Time Series Forecasting",
+    "authors": [
+      "Minh-Tuan Tran",
+      "Xuan-May Le",
+      "Ling Luo",
+      "Uwe Aickelin",
+      "Dinh Phung",
+      "Trung Le"
+    ],
+    "abstract": "We present the Next-Scaled Time-Series Autoregressive Model (STAR), a novel and effective method for time series forecasting that captures both the global structure and local details of temporal data. The architecture of STAR consists of two core components that work in tandem to improve the accuracy of the forecast. First, a transformer-based module models the coarse, long-term dynamics of the target series at a reduced scale, effectively capturing extended temporal dependencies. Second, a next-scale autoregressive module progressively refines forecasts from coarse to fine scales. It iteratively improves predictions using information from the preceding coarser scale, enabling precise reconstruction of fine-grained temporal dynamics. We conducted extensive experiments on seven widely used benchmark datasets in the time series forecasting domain. The results consistently demonstrate that STAR achieves state-of-the-art performance, significantly outperforming existing diffusion-based and transformer-based forecasting models across multiple evaluation metrics. Our code is available at \\url{https://anonymous.4open.science/r/STAR-TSF/}.",
+    "TLDR": "STAR is a novel time series forecasting model that captures both global trends and fine-grained details, achieving state-of-the-art accuracy across benchmarks.",
+    "venue": "ICLR 2026 Conference Desk Rejected Submission",
+    "venueid": "ICLR.cc/2026/Conference/Desk_Rejected_Submission",
+    "keywords": [
+      "Time Series",
+      "Time Series Forecasting",
+      "Next-scaled",
+      "Autoregressive Model"
+    ],
+    "pdf": "/pdf/06ef27b89f674b1377f2b77b3dbc0843493a449d.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission20160/-/Full_Submission",
+      "ICLR.cc/2026/Conference/-/Desk_Rejected_Submission",
+      "ICLR.cc/2026/Conference/-/Edit"
+    ],
+    "cdate": 1758303182954,
+    "mdate": 1770907885926
+  },
+  {
+    "id": "4bnCXOtHTm",
+    "forum_url": "https://openreview.net/forum?id=4bnCXOtHTm",
+    "status": 200,
+    "title": "Learning Dynamic Causal Graphs Under Parametric Uncertainty via Polynomial Chaos Expansions",
+    "authors": [
+      "Liang Cao"
+    ],
+    "abstract": "Existing causal discovery methods are fundamentally limited by the assumption of a static causal graph, a constraint that fails in real-world systems where causal relationships dynamically vary with underlying system parameters. This discrepancy prevents the application of causal discovery in critical domains such as industrial process control, where understanding how causal effects change is essential. We address this gap by proposing a new paradigm that moves beyond static graphs to learn functional causal representations. We introduce a framework that models each causal link not as a static weight but as a function of measurable system parameters. By representing these functions using Polynomial Chaos Expansions (PCE), we develop a tractable method to learn the complete parametric causal structure from observational data. We provide theoretical proofs for the identifiability of these functional models and introduce a novel, provably convergent learning algorithm. On a large-scale chemical reactor dataset, our method learns the dynamic causal structure with a 90.9% F1-score, nearly doubling the performance of state-of-the-art baselines and providing an interpretable model of how causal mechanisms evolve.",
+    "venue": "ICLR 2026 Poster",
+    "venueid": "ICLR.cc/2026/Conference",
+    "keywords": [
+      "Causal Discovery",
+      "Polynomial Chaos Expansion",
+      "Parametric Uncertainty",
+      "Functional Causal Models",
+      "Uncertainty Quantification"
+    ],
+    "pdf": "/pdf/8d2519db89671e347329e57d28c219551ab6e699.pdf",
+    "invitations": [
+      "ICLR.cc/2026/Conference/-/Submission",
+      "ICLR.cc/2026/Conference/-/Post_Submission",
+      "ICLR.cc/2026/Conference/Submission605/-/Full_Submission",
+      "ICLR.cc/2026/Conference/Submission605/-/Rebuttal_Revision",
+      "ICLR.cc/2026/Conference/-/Edit",
+      "ICLR.cc/2026/Conference/Submission605/-/Camera_Ready_Revision"
+    ],
+    "cdate": 1756753335968,
+    "mdate": 1775876870200
+  }
+]

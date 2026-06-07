@@ -1,0 +1,256 @@
+{
+  "schema_version": "2.0.0",
+  "graph_type": "ego-exo-self-coached-vla-research",
+  "created_at": "2026-05-19T09:20:00+08:00",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "nodes": {
+    "P001": {
+      "type": "paper",
+      "label": "Step Differences in Instructional Video",
+      "arxiv_id": " Nagarajan & Torresani, 2024",
+      "key_contribution": "显式比较参考how-to与用户执行视频，识别步骤差异并排序严重度。与方案第三步高度同域：执行对照评估而非纯视频理解",
+      "similarity_to_our_approach": "极高",
+      "data_availability": "数据发布仓库已开源"
+    },
+    "P002": {
+      "type": "paper",
+      "label": "Exo2EgoDVC",
+      "year": 2025,
+      "authors": "Ohkawa et al.",
+      "key_contribution": "从第三人称web instructional videos迁移到第一人称dense captioning，直接桥接第三人称→第一人称步骤文本。建了EgoYC2数据集：226个第一人称厨房视频、44位参与者，步骤语义与YouCook2对齐",
+      "similarity_to_our_approach": "极高",
+      "data_availability": "代码/数据公开",
+      "our_assessment": "是Exo-to-Schema模块的直接基线"
+    },
+    "P003": {
+      "type": "paper",
+      "label": "EgoExoLearn",
+      "year": 2024,
+      "key_contribution": "异步双视角demonstration-following：参与者先看示范视频再录制第一人称执行视频，形成120小时异步ego/exo数据。提供cross-view association、cross-view action planning、cross-view referenced skill assessment等基准",
+      "similarity_to_our_approach": "高",
+      "data_availability": "代码/数据公开",
+      "our_assessment": "Ego Execution Critic的重要数据集支撑"
+    },
+    "P004": {
+      "type": "paper",
+      "label": "GUIDE",
+      "year": 2024,
+      "authors": "Liang et al. (哈工大/鹏城实验室/快手)",
+      "key_contribution": "引入task-level guideline，使视频步骤不只是细碎字幕而是结构化教程。包含3.5K视频、560个任务、15K步骤段。mPLUG-Owl step captioning仅5.5 METEOR，证明VLM结构化步骤拆解仍然很弱，需要guideline-guided",
+      "similarity_to_our_approach": "高",
+      "data_availability": "代码/数据公开",
+      "our_assessment": "验证了'guideline约束'而非纯VLM的重要性，支持我们的Skill Schema三分法"
+    },
+    "P005": {
+      "type": "paper",
+      "label": "RL-VLM-F",
+      "year": 2024,
+      "key_contribution": "用VLM对视觉观测做偏好反馈，再学习reward model。关键：不是让VLM直接输出原始分数，而是pairwise preference，因为直接打分噪声大、不一致",
+      "similarity_to_our_approach": "高",
+      "our_assessment": "Critique不直接给标量reward而做偏好学习的理论基础"
+    },
+    "P006": {
+      "type": "paper",
+      "label": "GR-1",
+      "key_contribution": "使用大规模视频生成式预训练提升visual robot manipulation。在CALVIN上成功率从88.9%提到94.9%，零样本未见场景从53.3%提到85.4%。代码公开",
+      "similarity_to_our_approach": "高",
+      "our_assessment": "VLA基线的合适起点，Stage 2可用"
+    },
+    "P007": {
+      "type": "paper",
+      "label": "EgoPER",
+      "year": 2024,
+      "authors": "Lee et al.",
+      "key_contribution": "基于正常视频学习错误检测。在EgoPER上EDA达57.0%，显著优于S3R(43.0%)和HF2-VAD(27.0%)。提供213个正常视频和173个错误视频",
+      "similarity_to_our_approach": "高",
+      "data_availability": "代码公开",
+      "our_assessment": "Ego Execution Critic中failure detection的直接基线"
+    },
+    "P008": {
+      "type": "paper",
+      "label": "ProTAS",
+      "year": 2024,
+      "authors": "Shen & Elhamifar",
+      "key_contribution": "针对egocentric procedural video的在线动作分割，把动作进度作为主变量。ASFormer离线81.8%→在线19.8%（巨大退化）。Causal online设计后EgoPER F1@0.5从11.9%→39.4%",
+      "similarity_to_our_approach": "高",
+      "data_availability": "代码公开",
+      "our_assessment": "验证'完成度确实可以通过时序状态建模，但必须面向在线与部分可见信息设计'"
+    },
+    "P009": {
+      "type": "paper",
+      "label": "Sync",
+      "year": 2024,
+      "authors": "Quattrocchi et al.",
+      "key_contribution": "利用未标注同步ego/exo视频对，把exo训练好的时序分割器迁移到ego上。Assembly101 edit score从12.60→28.59，EgoExo4D上+3.32改善",
+      "similarity_to_our_approach": "高",
+      "data_availability": "代码公开",
+      "our_assessment": "跨视角迁移的实证支持"
+    },
+    "P010": {
+      "type": "paper",
+      "label": "CrossTask",
+      "year": 2019,
+      "authors": "Zhukov et al.",
+      "key_contribution": "用步骤有序列表与narration做弱监督，学习instructional video的步骤定位。约4.7K视频、83个任务、374小时教程数据",
+      "similarity_to_our_approach": "中高",
+      "data_availability": "数据公开，GitHub可用",
+      "our_assessment": "关键步定位的经典基线"
+    },
+    "P011": {
+      "type": "paper",
+      "label": "LocVTP",
+      "year": 2022,
+      "authors": "Cao et al. (北大/腾讯/鹏城实验室)",
+      "key_contribution": "面向temporal localization的视频-文本预训练。在CrossTask上CTR达51.7%，比VideoClip高4.4个点",
+      "similarity_to_our_approach": "中高",
+      "data_availability": "代码公开",
+      "our_assessment": "视频-文本定位的代表性方法"
+    },
+    "P012": {
+      "type": "paper",
+      "label": "EgoExoBench",
+      "year": 2026,
+      "key_contribution": "测试13个SOTA MLLM在语义对齐、视角关联、时序推理上表现吃力。揭示跨视角一致性问题",
+      "our_assessment": "验证'不能仅依赖通用VLM零样本判断'，支持Schema-grounded方法"
+    },
+    "P013": {
+      "type": "paper",
+      "label": "VLM-RMs",
+      "year": 2025,
+      "key_contribution": "用视觉语言模型学习机器人操作奖励函数，报告稳定成功率提升",
+      "similarity_to_our_approach": "高",
+      "our_assessment": "VLM reward model方向的代表"
+    },
+    "P014": {
+      "type": "paper",
+      "label": "XIRL",
+      "key_contribution": "利用solution video的执行顺序学习跨embodiment奖励",
+      "similarity_to_our_approach": "中",
+      "our_assessment": "跨embodiment reward学习的早期工作"
+    },
+    "P015": {
+      "type": "paper",
+      "label": "CaptainCook4D",
+      "key_contribution": "384段、94.5小时真实厨房执行视频，5.3K步骤标注、10K细粒度动作标注。2025跟进方法报告66.8 Precision、72.3 EDA、60.2 AUC",
+      "similarity_to_our_approach": "高",
+      "our_assessment": "大规模错误检测数据集"
+    },
+    "M001": {
+      "type": "method",
+      "label": "Exo-to-Schema",
+      "description": "从第三人称教学视频构建可执行技能图谱，含observed_from_exo / inferred_physical_priors / required_ego_verification三分法",
+      "source": "本项目创新"
+    },
+    "M002": {
+      "type": "method",
+      "label": "Schema-grounded Ego Critic",
+      "description": "用第一人称执行视频+机器人状态对照Skill Schema输出结构化诊断，含封闭failure_mode taxonomy",
+      "source": "本项目创新"
+    },
+    "M003": {
+      "type": "method",
+      "label": "Critique-conditioned Hindsight Replay (Language-HER)",
+      "description": "失败轨迹+诊断→检索/构造纠错训练样本。版本A(检索)+版本C(Oracle)混合模式",
+      "source": "本项目创新，类比Hindsight Experience Replay"
+    },
+    "M004": {
+      "type": "method",
+      "label": "Constrained Decoding for VLM Critic",
+      "description": "用Pydantic/JSON Schema约束VLM输出，保证failure_mode闭集、evidence半开放、correction自然语言",
+      "source": "本项目工程创新"
+    },
+    "P016": {
+      "type": "paper",
+      "label": "Hindsight Experience Replay (HER)",
+      "year": 2017,
+      "authors": "Andrychowicz et al.",
+      "key_contribution": "经典RL方法：失败轨迹可被重新解释为'达成了另一个目标'的成功经验，从而缓解稀疏奖励问题。Language-HER的思想来源",
+      "our_assessment": "HER不需要修改动作只需重标目标；Language-HER需要corrected actions，这是核心挑战"
+    },
+    "P017": {
+      "type": "paper",
+      "label": "Reflexion",
+      "year": 2023,
+      "key_contribution": "语言智能体通过口头强化学习self-correction。把verbal feedback写入episodic memory，用语言反思改善后续决策",
+      "our_assessment": "Critique-conditioned VLA与Reflexion思想相通"
+    },
+    "P018": {
+      "type": "paper",
+      "label": "OpenVLA",
+      "key_contribution": "开源7B VLA，训练于970k真实机器人demonstrations，支持新任务fine-tuning",
+      "our_assessment": "Stage 2 VLA基线之一"
+    },
+    "P019": {
+      "type": "paper",
+      "label": "Octo",
+      "key_contribution": "开源generalist robot policy，训练于80万Open X-Embodiment轨迹，可在消费级GPU上微调",
+      "our_assessment": "Stage 2 VLA基线之一"
+    },
+    "P020": {
+      "type": "paper",
+      "label": "CALVIN",
+      "year": 2021,
+      "key_contribution": "Language-conditioned long-horizon manipulation benchmark，适合测试语言步骤+顺序一致性+子任务组合。提供多种任务和评估协议",
+      "our_assessment": "Stage 0/1首选仿真环境"
+    },
+    "P021": {
+      "type": "paper",
+      "label": "Vid2Seq",
+      "key_contribution": "用时间token让单阶段模型直接输出'事件边界+文本描述'序列，大规模narrated video预训练提升dense event captioning可扩展性",
+      "our_assessment": "Dense captioning技术参考"
+    }
+  },
+  "edges": [
+    {"from": "M001", "relation": "是", "to": "P002", "note": "Exo2EgoDVC是Exo-to-Schema的直接基线"},
+    {"from": "M001", "relation": "是", "to": "P004", "note": "GUIDE验证guideline-guided重要性"},
+    {"from": "M002", "relation": "是", "to": "P007", "note": "EgoPER是failure detection基线"},
+    {"from": "M002", "relation": "是", "to": "P008", "note": "ProTAS验证在线进度建模重要性"},
+    {"from": "M003", "relation": "类比", "to": "P016", "note": "Language-HER类比HER，但需要解决corrected actions来源问题"},
+    {"from": "M003", "relation": "相关", "to": "P017", "note": "Reflexion是语言反思改善决策的同类工作"},
+    {"from": "M003", "relation": "是", "to": "P005", "note": "RL-VLM-F的pairwise preference是corrected actions替代方案"},
+    {"from": "P012", "relation": "揭示", "to": "M001", "note": "EgoExoBench揭示跨视角一致性瓶颈，支持Schema必要性"},
+    {"from": "P003", "relation": "支撑", "to": "M002", "note": "EgoExoLearn提供异步双视角数据集"},
+    {"from": "P020", "relation": "提供仿真环境", "to": "M003", "note": "CALVIN是Stage 0/1验证的首选环境"},
+    {"from": "P006", "relation": "候选基线", "to": "M003", "note": "GR-1是VLA policy improvement候选"},
+    {"from": "P018", "relation": "候选基线", "to": "M003", "note": "OpenVLA是Stage 2 VLA基线"},
+    {"from": "P019", "relation": "候选基线", "to": "M003", "note": "Octo是Stage 2 VLA基线"}
+  ],
+  "gaps_identified": [
+    {
+      "gap_id": "G001",
+      "description": "现有VLM在结构化步骤拆解上仍然很弱（GUIDE: mPLUG-Owl仅5.5 METEOR），需要guideline/schema约束",
+      "our_response": "Skill Schema三分法 + constrained decoding"
+    },
+    {
+      "gap_id": "G002",
+      "description": "跨视角一致性是核心瓶颈：第三人称'看起来完成'≠第一人称'真正达成'",
+      "our_response": "Schema三分法：observed/exo + physical priors + required ego verification"
+    },
+    {
+      "gap_id": "G003",
+      "description": "VLM reward容易被策略钻空子（'看起来像倒水'≠真的倒进去）",
+      "our_response": "physical priors + 环境启发式惩罚兜底 + proprioception"
+    },
+    {
+      "gap_id": "G004",
+      "description": "在线时序模型退化严重（ASFormer: 81.8%→19.8%）",
+      "our_response": "离线验证优先，Stage 0不涉及在线RL"
+    },
+    {
+      "gap_id": "G005",
+      "description": "Language-HER中corrected actions从哪来是核心挑战",
+      "our_response": "版本A检索 + 版本C Oracle混合模式"
+    }
+  ],
+  "research_direction": {
+    "title": "Ego-Exo Self-Coached VLA",
+    "full_name": "Learning Robot Policies from Ego-Exo Procedural Critique",
+    "target_venue": "CoRL / ICRA / RSS",
+    "core_claim": "把'给分'的依据从通用成功判断收紧成对标准步骤答案的逐步对照，让reward更结构化、更稳定可校准"
+  },
+  "experiment_plan": {
+    "stage0": "诊断验证（不训策略）- CALVIN open_drawer",
+    "stage1": "Critique-conditioned Replay - Diffusion Policy / ACT",
+    "stage2": "OpenVLA/Octo微调对比"
+  }
+}

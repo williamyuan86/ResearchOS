@@ -1,0 +1,138 @@
+{
+  "project": "Action-dependent POMDP for Embodied AI",
+  "core_problem": "P(o_t | s_t, a_t) - 动作引起的不完全观测",
+  "application": "双臂焊接系统",
+  "triage_date": "2026-03-22",
+  "papers": [
+    {
+      "id": 1,
+      "arxiv_id": "2603.19201",
+      "title": "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+      "priority": "HIGH",
+      "verdict": "DEEP_READ",
+      "relevance_score": 5,
+      "evaluation": {
+        "core_problem相关性": "⭐⭐⭐⭐ 高度相关。直接研究触觉感知如何受动作影响，是P(o_t|s_t,a_t)的具体体现。核心贡献在于预测短期接触演化(contact evolution)和60Hz闭环触觉反馈。",
+        "方法论贡献": "两流视觉-触觉世界模型(two-stream visuo-tactile world model)、接触感知融合策略、反射控制器。关键思想：动作会改变触觉观测，这正是action-dependent POMDP的核心。",
+        "实验场景": "86个任务，100+物体，6种物理交互模式(接触丰富操作：擦拭、装配)。真实机器人实验验证。",
+        "可扩展性": "⭐⭐⭐⭐ 触觉建模思想可直接迁移到焊接场景。双臂操作中的接触力感知、不完全观测场景高度相关。"
+      },
+      "key_insight": "将触觉信号从被动观测转变为主动建模contact dynamics的工具，是action-dependent perception的典型案例"
+    },
+    {
+      "id": 2,
+      "arxiv_id": "2603.18336",
+      "title": "ManiDreams: Uncertainty-aware Manipulation via Intuitive Physics",
+      "priority": "HIGH",
+      "verdict": "DEEP_READ",
+      "relevance_score": 5,
+      "evaluation": {
+        "core_problem相关性": "⭐⭐⭐⭐ 高度相关。明确提出三种不确定性(感知、参数、结构)需要在规划循环中表示、传播和约束。这与POMDP处理部分可观测性的核心思想完全一致。",
+        "方法论贡献": "分布式状态表示(distributional state representation)、后端无关的动力学预测、声明式约束规范。sample-predict-constrain循环评估候选动作。",
+        "实验场景": "ManiSkill任务，推送、拾取、抓取等。扰动下保持鲁棒性能，显著优于RL baseline。",
+        "可扩展性": "⭐⭐⭐⭐ 不确定性传播思想对焊接场景至关重要。焊缝跟踪、接触力变化都可以用该框架建模。"
+      },
+      "key_insight": "将不确定性从需要消除的噪声转变为需要建模和约束的实体，这与POMDP的概率信念更新高度一致"
+    },
+    {
+      "id": 3,
+      "arxiv_id": "2603.18400",
+      "title": "GoC-MPC: Graph-of-Constraints Model Predictive Control for Reactive Multi-agent TAMP",
+      "priority": "HIGH",
+      "verdict": "SKIM_ONLY",
+      "relevance_score": 3,
+      "evaluation": {
+        "core_problem相关性": "⭐⭐⭐ 中等相关。使用MPC处理约束序列、部分有序任务、动态智能体分配。但核心关注点是约束满足而非action-dependent perception。",
+        "方法论贡献": "约束图建模、3D关键点跟踪、无需训练数据或环境模型的视觉反馈适应。",
+        "实验场景": "多智能体manipulation任务，干扰恢复，真实世界扰动下的适应性。",
+        "可扩展性": "⭐⭐ 可用于双臂协调的约束建模，但非核心问题。"
+      },
+      "key_insight": "约束图方法可用于建模双臂焊接中的几何约束，但对P(o_t|s_t,a_t)建模贡献有限"
+    },
+    {
+      "id": 4,
+      "arxiv_id": "2603.19137",
+      "title": "GSMem: 3D Gaussian Splatting as Persistent Spatial Memory",
+      "priority": "MEDIUM",
+      "verdict": "REJECT",
+      "relevance_score": 2,
+      "evaluation": {
+        "core_problem相关性": "⭐⭐ 较低。关注空间记忆和场景重建(Spatial Recollection)，研究post-hoc re-observability，但与action如何影响观测无直接关联。",
+        "方法论贡献": "3D高斯溅射作为持久空间记忆、并行目标级场景图、语义级语言场、VLM推理。",
+        "实验场景": "embodied question answering, lifelong navigation。",
+        "可扩展性": "⭐⭐ 可用于焊接场景的空间建模，但不是核心问题。"
+      },
+      "key_insight": "空间记忆有价值，但对action-dependent POMDP的直接贡献有限"
+    },
+    {
+      "id": 5,
+      "arxiv_id": "2603.19029",
+      "title": "ATG-MoE: Autoregressive Trajectory Generation with Mixture-of-Experts for Assembly Skill Learning",
+      "priority": "MEDIUM",
+      "verdict": "SKIM_ONLY",
+      "relevance_score": 3,
+      "evaluation": {
+        "core_problem相关性": "⭐⭐ 中等相关。端到端多模态到轨迹的映射，自回归生成，但缺乏对action如何改变观测的显式建模。",
+        "方法论贡献": "多模态特征融合、自回归序列建模、MoE统一多技能学习。",
+        "实验场景": "8种装配技能，减压阀装配任务。模拟96.3%抓取成功率，91.8%整体成功率。真实世界验证。",
+        "可扩展性": "⭐⭐⭐ 可用于装配/焊接任务的轨迹生成，但缺乏不确定性建模。"
+      },
+      "key_insight": "多技能学习有价值，但需要与POMDP框架结合才能处理不完全观测"
+    },
+    {
+      "id": 6,
+      "arxiv_id": "2603.18494",
+      "title": "MemoAct: Atkinson-Shiffrin-Inspired Memory-Augmented Visuomotor Policy",
+      "priority": "MEDIUM",
+      "verdict": "SKIM_ONLY",
+      "relevance_score": 3,
+      "evaluation": {
+        "core_problem相关性": "⭐⭐ 中等相关。关注长期记忆和任务状态跟踪，但action-conditioned perception不是核心焦点。",
+        "方法论贡献": " Atkinson-Shiffrin记忆模型：短期无损记忆(精确状态跟踪) + 长期压缩记忆(长程保留)。",
+        "实验场景": "MemoryRTBench，基于RoboTwin 2.0。模拟和真实场景实验。",
+        "可扩展性": "⭐⭐⭐ 记忆机制对长程焊接任务有价值，但需要与action-dependent perception结合。"
+      },
+      "key_insight": "层次记忆设计对长任务有价值，但与POMDP的结合需要进一步探索"
+    },
+    {
+      "id": 7,
+      "arxiv_id": "2603.19078",
+      "title": "ABD-Net: Articulated-Body Dynamics Network for Robot Learning",
+      "priority": "MEDIUM",
+      "verdict": "REJECT",
+      "relevance_score": 1,
+      "evaluation": {
+        "core_problem相关性": "⭐ 较低。专注于机械体操纵的物理先验(连接性、动力学)，而非action如何影响观测。",
+        "方法论贡献": "惯量传播机制(inertia propagation)、图神经网络架构、动力学信息表征。",
+        "实验场景": "人形、quadruped、hopper的locomotion。真实机器人验证(Unitree G1, Go2)。",
+        "可扩展性": "⭐ 与焊接场景的关联较弱。"
+      },
+      "key_insight": "物理先验有价值，但对P(o_t|s_t,a_t)建模无直接贡献"
+    },
+    {
+      "id": 8,
+      "arxiv_id": "2603.18669",
+      "title": "CSSDF-Net: Safe Motion Planning Based on Neural Implicit Representations of Configuration Space Distance Field",
+      "priority": "MEDIUM",
+      "verdict": "REJECT",
+      "relevance_score": 1,
+      "evaluation": {
+        "core_problem相关性": "⭐ 较低。专注于运动规划中的碰撞避免(配置空间SDF)，与action-dependent perception无关。",
+        "方法论贡献": "配置空间符号距离场、空间哈希数据生成pipeline、安全约束轨迹优化、滚动 horizon MPC。",
+        "实验场景": "平面臂、7-DoF机械臂的静态/动态场景。",
+        "可扩展性": "⭐ 可用于机械臂运动规划，但不是核心研究问题。"
+      },
+      "key_insight": "碰撞避免有价值，但对理解动作如何影响观测无贡献"
+    }
+  ],
+  "summary": {
+    "total_papers": 8,
+    "deep_read": 2,
+    "skim_only": 3,
+    "reject": 3,
+    "top_recommendations": [
+      "OmniVTA (2603.19201) - 触觉感知与动作的耦合建模，是action-dependent POMDP的典型案例",
+      "ManiDreams (2603.18336) - 不确定性感知框架，与POMDP的概率信念更新高度一致"
+    ]
+  }
+}

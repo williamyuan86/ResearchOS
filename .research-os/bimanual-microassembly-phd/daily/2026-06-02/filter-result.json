@@ -1,0 +1,58 @@
+{
+  "total": 4,
+  "already_known_count": 1,
+  "genuinely_new_count": 3,
+  "assets_indexed": {
+    "arxiv": 193,
+    "doi": 0,
+    "title": 203
+  },
+  "already_known": [
+    {
+      "id": "D01",
+      "title": "BiNoMaP: Learning Category-Level Bimanual Non-Prehensile Manipulation Primitives",
+      "year": 2025,
+      "venue": "ICLR 2026 submission / OpenReview",
+      "arxiv_id": "2509.21256",
+      "doi": "",
+      "match_key": "2509_21256",
+      "reason": "arXiv ID 精确匹配 → paper_arxiv_2509_21256.json",
+      "asset_file": "paper_arxiv_2509_21256.json"
+    }
+  ],
+  "genuinely_new": [
+    {
+      "id": "D02",
+      "title": "Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",
+      "year": 2025,
+      "venue": "RSS 2025",
+      "arxiv_id": "2503.02881",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D03",
+      "title": "Physics-Driven Data Generation for Contact-Rich Manipulation via Trajectory Optimization",
+      "year": 2025,
+      "venue": "RSS 2025",
+      "arxiv_id": "2502.20382",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    },
+    {
+      "id": "D04",
+      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+      "year": 2024,
+      "venue": "RSS 2025",
+      "arxiv_id": "2410.24164",
+      "doi": "",
+      "match_key": "",
+      "reason": "",
+      "asset_file": ""
+    }
+  ]
+}

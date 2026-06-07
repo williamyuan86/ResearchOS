@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-06-02T06:41:12+0800",
+  "records": [
+    {
+      "line_id": "L1",
+      "core_query": "ego-exo video robot skill schema executable",
+      "query": "site:openreview.net \"ego-exo\" video robot skill schema executable",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net+%22ego-exo%22+video+robot+skill+schema+executable&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x75a9d0637d90>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": [
+          {
+            "title": "EgoExoBench: A Benchmark for First- and Third-person View Video ...",
+            "url": "https://openreview.net/pdf?id=Tpb7uKAN3H",
+            "snippet": "Replicating thisego-exoreasoning in artificial systems offers a promising path toward more capable embodied agents.Robotsthat could align large-scale exocentric knowledge, such as instructionalvideo, can execute tasks more effectively and better perform imitation learning [58, 1, 57]. Bridging first- and third-person perspectives is also essential for seamless human-robot..."
+          },
+          {
+            "title": "EgoExoBench: A Benchmark for First- and Third-person View Video ...",
+            "url": "https://openreview.net/forum?id=Tpb7uKAN3H",
+            "snippet": "Novelty: EgoExoBench is the first benchmark specifically designed to evaluate cross-perspectivevideounderstanding in MLLMs, setting it apart from single-view benchmarks. Breadth: It covers three coreego-exotasks and eleven subtasks, spanning diverse scenarios and activities."
+          },
+          {
+            "title": "Learning Fine-grained View-Invariant Representations from Unpaired...",
+            "url": "https://openreview.net/forum?id=Pj6X6GqNy8",
+            "snippet": "For evaluation, we establish a benchmark for fine-grainedvideounderstanding in theego-exocontext, comprising four datasets---including anegotennis forehand dataset we collected, along with dense per-frame labels we annotated for each dataset."
+          },
+          {
+            "title": "Egoexo-con: Exploring View-invariant Video Temporal Understanding",
+            "url": "https://openreview.net/pdf?id=PJH4DhtksK",
+            "snippet": "the 072 071 essence of dynamic events ind 073 • We study the robustness ofVideo-LLMs in cross-viewvideotemporal understanding and introduce 074EgoExo-Con, a synchronizedego-exobenchmark constructed with manual annotation efforts."
+          },
+          {
+            "title": "From My View to Yours: Ego-Augmented Learning in Large ... - OpenReview",
+            "url": "https://openreview.net/pdf?id=OzWo1a6iJK",
+            "snippet": "Our benchmark is generated through a systematic process leveraging synchronizedego-exovideosfrom EgoExo4D [28], consisting of 3,881 human-verified multiple-choice questions (MCQs) that probe LVLMs' ability to understandegocues fromexovideos."
+          },
+          {
+            "title": "EVGAP: Egocentric-Exocentric Video Groups Alignment Pre-training",
+            "url": "https://openreview.net/forum?id=F0K0zxi62U",
+            "snippet": "Aligning egocentric and exocentricvideosfacilitates the learning of view-invariant features, which significantly contributes tovideounderstanding. While previous approaches have primarily focused on aligning individualego-exovideopairs, our method extends this concept by aligning groups of synchronized egocentric and exocentricvideos."
+          },
+          {
+            "title": "PDFRobust Ego-Exo Correspondence with Long-Term Memory",
+            "url": "https://openreview.net/pdf/aff737fa23d8c61508a15298632420a61a53a068.pdf",
+            "snippet": "The recent work EgoExo4D [1] makes significant contributions to establishing object-level corre-spondence between theseego-exoviews by introducing a benchmark featuring annotated, temporally synchronized egocentric and exocentricvideosalong with object segmentation masks."
+          }
+        ]
+      }
+    },
+    {
+      "line_id": "L1",
+      "core_query": "ego-exo video robot skill schema executable",
+      "query": "site:openreview.net/forum?id= ego exo robot skill schema video",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+ego+exo+robot+skill+schema+video&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x77bfd478bc40>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L1",
+      "core_query": "ego-exo video robot skill schema executable",
+      "query": "site:roboticsconference.org OR site:corl.org OR site:ras.papercept.net ego exo robot skill schema video",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aroboticsconference.org+OR+site%3Acorl.org+OR+site%3Aras.papercept.net+ego+exo+robot+skill+schema+video&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x78ec9c86bf70>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L2",
+      "core_query": "third-person to first-person robot learning instructional video",
+      "query": "site:openreview.net \"third-person\" \"first-person\" robot learning instructional video",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net+%22third-person%22+%22first-person%22+robot+learning+instructional+video&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7b42ae70c3d0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L2",
+      "core_query": "third-person to first-person robot learning instructional video",
+      "query": "site:openreview.net/forum?id= \"third person\" \"first person\" robot learning video",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+%22third+person%22+%22first+person%22+robot+learning+video&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e33cd587fa0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L2",
+      "core_query": "third-person to first-person robot learning instructional video",
+      "query": "site:roboticsconference.org OR site:corl.org OR site:ras.papercept.net OR site:proceedings.mlr.press \"third-person\" robot learning video",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aroboticsconference.org+OR+site%3Acorl.org+OR+site%3Aras.papercept.net+OR+site%3Aproceedings.mlr.press+%22third-person%22+robot+learning+video&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x74f37850c3d0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L3",
+      "core_query": "VLM reward robot manipulation critique-conditioned",
+      "query": "site:openreview.net \"VLM reward\" robot manipulation critique conditioned",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net+%22VLM+reward%22+robot+manipulation+critique+conditioned&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x70a510fabc40>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L3",
+      "core_query": "VLM reward robot manipulation critique-conditioned",
+      "query": "site:openreview.net/forum?id= \"VLM\" \"reward\" \"robot manipulation\"",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+%22VLM%22+%22reward%22+%22robot+manipulation%22&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x70c06f9abc10>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": {
+          "error": "Search failed: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)')))"
+        }
+      }
+    },
+    {
+      "line_id": "L3",
+      "core_query": "VLM reward robot manipulation critique-conditioned",
+      "query": "site:papers.nips.cc OR site:proceedings.mlr.press OR site:corl.org \"VLM reward\" robot manipulation",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Apapers.nips.cc+OR+site%3Aproceedings.mlr.press+OR+site%3Acorl.org+%22VLM+reward%22+robot+manipulation&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x705a71a57eb0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L4",
+      "core_query": "hindsight experience replay language robot",
+      "query": "site:openreview.net \"hindsight experience replay\" language robot manipulation",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net+%22hindsight+experience+replay%22+language+robot+manipulation&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x72c4795fc340>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L4",
+      "core_query": "hindsight experience replay language robot",
+      "query": "site:openreview.net/forum?id= \"hindsight\" \"language\" \"robot manipulation\"",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+%22hindsight%22+%22language%22+%22robot+manipulation%22&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7c962850c370>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L4",
+      "core_query": "hindsight experience replay language robot",
+      "query": "site:papers.nips.cc OR site:proceedings.mlr.press OR site:corl.org \"hindsight experience replay\" robot",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Apapers.nips.cc+OR+site%3Aproceedings.mlr.press+OR+site%3Acorl.org+%22hindsight+experience+replay%22+robot&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7076fcbabc40>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L5",
+      "core_query": "CALVIN open drawer robot manipulation",
+      "query": "site:openreview.net CALVIN \"open drawer\" robot manipulation",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net+CALVIN+%22open+drawer%22+robot+manipulation&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x78207be1ba90>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    },
+    {
+      "line_id": "L5",
+      "core_query": "CALVIN open drawer robot manipulation",
+      "query": "site:openreview.net/forum?id= CALVIN \"open drawer\" robot manipulation",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Aopenreview.net%2Fforum%3Fid%3D+CALVIN+%22open+drawer%22+robot+manipulation&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x715ed7787be0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": {
+          "error": "Search failed: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)')))"
+        }
+      }
+    },
+    {
+      "line_id": "L5",
+      "core_query": "CALVIN open drawer robot manipulation",
+      "query": "site:papers.nips.cc OR site:proceedings.mlr.press OR site:roboticsconference.org OR site:corl.org CALVIN \"open drawer\" robot",
+      "engines": {
+        "searxng": {
+          "error": "Search failed: HTTPConnectionPool(host='localhost', port=54280): Max retries exceeded with url: /search?q=site%3Apapers.nips.cc+OR+site%3Aproceedings.mlr.press+OR+site%3Aroboticsconference.org+OR+site%3Acorl.org+CALVIN+%22open+drawer%22+robot&format=json&pageno=1&engines=baidu%2C360search%2Cbing (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7eb9b8e57ee0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+        },
+        "duckduckgo": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "project_id": "proj_bimanual-microassembly-phd",
+  "project_name": "bimanual-microassembly-phd",
+  "schema_version": "2.0.0",
+  "orchestrator_version": "2.1.0",
+  "language": "zh",
+  "auto_mode": true,
+  "debug_mode": false,
+  "cache_policy": "reuse_if_same_input",
+  "retention_mode": "debug",
+  "current_phase": "DAILY_DISCOVERY",
+  "current_state": "PROJECT_COMPLETE",
+  "runtime_state": null,
+  "created_at": "2026-03-18T19:15:00+08:00",
+  "updated_at": "2026-05-08T06:10:00+08:00",
+  "active_graph_backend": "sqlite+neo4j",
+  "4.1-experiment-planning": {
+    "status": "completed",
+    "timestamp": "2026-03-19T10:10:00+08:00",
+    "core_approach": "视觉-力觉融合 + 高频残差策略",
+    "baselines": [
+      "CR-DAgger",
+      "ALOHA 扩散策略",
+      "行为克隆"
+    ],
+    "key_experiments": [
+      "消融实验",
+      "泛化实验",
+      "基线对比",
+      "难度梯度"
+    ]
+  },
+  "topic_selection": {
+    "iteration": 0,
+    "max": 3
+  },
+  "experiment": {
+    "iteration": 0,
+    "max": 2
+  },
+  "skill_outputs": {
+    "1.1-discovery": {
+      "status": "completed",
+      "timestamp": "2026-04-10T06:00:00+08:00",
+      "papers_found": 10,
+      "recommended_for_triage": 10,
+      "search_lines": [
+        "keywords_expansion (arXiv bimanual robot manipulation)",
+        "顶尖科学家追踪 (Chelsea Finn Cosmos Policy)",
+        "HuggingFace Papers trending + GitHub API code search"
+      ],
+      "duplicates_found": 0
+    },
+    "1.2-triage": {
+      "status": "completed",
+      "timestamp": "2026-04-10T06:00:00+08:00",
+      "total_papers": 10,
+      "deep_read": 3,
+      "skim_only": 5,
+      "reject": 2,
+      "execution_source": "local_llm (100%)"
+    },
+    "1.3-deep-analysis": {
+      "status": "completed",
+      "timestamp": "2026-03-19T20:04:00+08:00",
+      "papers_analyzed": 15,
+      "papers_saved": 15,
+      "execution_source": "ai_studio (100%)",
+      "key_findings": "15篇论文8维度完整分析已保存到deep-analysis目录"
+    },
+    "1.5-gap-finding": {
+      "status": "pending",
+      "timestamp": "",
+      "note": "Waiting for 1.3 Deep Analysis completion"
+    },
+    "2.1-topic-assessment": {
+      "status": "pending",
+      "timestamp": "",
+      "note": "Waiting for 1.5 Gap Finding completion"
+    }
+  },
+  "decision_log": [
+    {
+      "step": "init",
+      "action": "project_created",
+      "timestamp": "2026-03-18T19:15:00+08:00",
+      "result": "New project initialized for bimanual micro-assembly research"
+    },
+    {
+      "step": "1.1",
+      "action": "paper-discovery completed",
+      "timestamp": "2026-03-18T19:25:00+08:00",
+      "result": "50 papers discovered from arXiv"
+    },
+    {
+      "step": "1.2",
+      "action": "paper-triage completed",
+      "timestamp": "2026-03-18T22:30:00+08:00",
+      "result": "6 DEEP_READ, 1 SKIM_ONLY"
+    },
+    {
+      "step": "1.3",
+      "action": "deep-analysis completed",
+      "timestamp": "2026-03-18T23:00:00+08:00",
+      "result": "6 papers deeply analyzed"
+    },
+    {
+      "step": "1.5",
+      "action": "gap-finding completed",
+      "timestamp": "2026-03-18T23:30:00+08:00",
+      "result": "5 research gaps identified"
+    },
+    {
+      "step": "2.1",
+      "action": "topic-assessment completed",
+      "timestamp": "2026-03-18T23:45:00+08:00",
+      "result": "Score: 7.1/10, recommend proceed"
+    },
+    {
+      "step": "daily-2026-04-03",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-03T10:20:00+08:00",
+      "result": "10 candidates discovered from 3 search lines; 3 DEEP_READ (DemoBot, ManiGaussian++, StARe-VLA); kg新增12节点12关系"
+    },
+    {
+      "step": "daily-2026-04-04",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-04T22:00:00+08:00",
+      "result": "12 candidates discovered from 3 search lines; 4 DEEP_READ (SoftMimicGen, Touch G.O.G., AnyPos, GraphGarment); 4 SKIM_ONLY; 2 REJECT; kg新增17节点~19关系; papers P19-P22 added"
+    },
+    {
+      "step": "daily-2026-04-05",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-05T06:00:00+08:00",
+      "result": "30 candidates discovered from 3 search lines; 13 DEEP_READ, 14 SKIM_ONLY, 3 REJECT; kg新增13论文+14方法+7问题+~52关系; papers P23-P48 added; DEEP_READ核心: EquiBim, Bi-HIL, RoTri-Diff, Temporal Structure, PhysGraph, Contact Coverage, Tactile Diffusion, TacUMI, Hierarchical DLO-v2, RL Cable Insertion, Bridging Sim2Real, MEM, World Action Verifier"
+    },
+    {
+      "step": "daily-2026-04-07",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-07T06:00:00+08:00",
+      "result": "11 candidates discovered from 3 search lines; 5 DEEP_READ, 4 SKIM_ONLY, 2 REJECT; kg新增5论文+10方法+5问题+3数据集+~15关系; papers P32-P36 added"
+    },
+    {
+      "step": "daily-2026-04-10",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-10T06:00:00+08:00",
+      "result": "10 candidates discovered from arXiv search; 3 DEEP_READ (BiCoord, TAMEn, PVI), 5 SKIM_ONLY, 2 REJECT; kg新增3论文+7方法+5问题+3数据集+~20关系; papers P51-P53 added"
+    },
+    {
+      "step": "daily-2026-04-14",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-14T06:00:00+08:00",
+      "result": "14 new candidates from 5 search lines (3 arXiv keyword + 2 scientist tracking); 8 DEEP_READ, 5 SKIM_ONLY, 0 REJECT; kg新增4论文(P51-P54)+5方法(M51-M55)+3问题(Prob39-Prob41)+~16关系; HN fetch failed; papers P51(duplicate already existed as BiCoord), P52 EnergyAction, P53 Cross-Hand, P54 HowToPeel added"
+    },
+    {
+      "step": "daily-2026-04-15",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-15T06:00:00+08:00",
+      "result": "4 candidates from 3 search lines; 3 DEEP_READ (Task-Aware Bimanual Affordance, WAV, Data Analogies), 1 SKIM_ONLY (ADA); kg新增1论文+3方法+1问题+6关系"
+    },
+    {
+      "step": "daily-2026-04-17",
+      "action": "daily-discovery + triage + kg-update completed",
+      "timestamp": "2026-04-17T06:01:00+08:00",
+      "result": "44 new candidates from 2 arXiv search paths (bimanual manipulation title + deformable object title); 4 DEEP_READ (BiPreManip CVPR 2026, RoTri-Diff ICRA 2026, HSC-VLA, Bi-HIL), 20 SKIM_ONLY, 20 REJECT (including duplicates with existing KG); kg新增4论文+4方法+6问题+~20关系; papers P58-P61 added; HN unavailable"
+    },
+    {
+      "step": "daily-2026-05-08",
+      "action": "daily-discovery + triage completed (local_llm)",
+      "timestamp": "2026-05-08T06:10:00+08:00",
+      "result": "12 candidates from 2 search paths (bimanual daily arXiv + author tracking); 7 DEEP_READ (P62-P66, P71), 4 SKIM_ONLY (P67-P70), 1 REJECT; triage via local_llm; results in search CSV"
+    }
+  ],
+  "artifact_refs": {
+    "papers_registered": 0,
+    "llm_traces": 0,
+    "cache_hits": 0,
+    "graph_updates": 4,
+    "failures_logged": 0
+  },
+  "parsed_input": {
+    "topic": "面向高密度微型装配任务的双臂柔性体精细操作与长视距高可靠执行",
+    "scope": {
+      "years": "2020-2026",
+      "venues": [
+        "ICRA",
+        "IROS",
+        "RA-L",
+        "T-RO",
+        "RSS",
+        "CoRL"
+      ],
+      "keywords": [
+        "bimanual manipulation",
+        "deformable object manipulation",
+        "cable manipulation",
+        "micro-assembly",
+        "dense packing manipulation",
+        "dual-arm coordination",
+        "residual policy",
+        "vision-force fusion",
+        "human-in-the-loop",
+        "anomaly detection",
+        "shared autonomy"
+      ]
+    },
+    "local_pdf_dir": null,
+    "target_venue": "ICRA/RA-L/RSS",
+    "papers": {
+      "Paper A": {
+        "title": "Neural State Estimation for Deformable Cables in Bimanual Micro-assembly under Occlusion",
+        "focus": "双臂遮挡环境下的柔性线缆三维状态估计 + 神经表示学习"
+      },
+      "Paper B": {
+        "title": "Residual Diffusion Policy for Vision-Force Bimanual Fine Manipulation",
+        "focus": "分层控制 + 残差策略 + 视觉-力觉融合微观操作"
+      },
+      "Paper C": {
+        "title": "Anomaly Detection and Human-in-the-loop Recovery for Long-horizon Soldering Tasks",
+        "focus": "长视距任务异常检测 + 共享自治 + 人在环路恢复"
+      }
+    },
+    "scenario_transition": {
+      "from": "大型结构件连续轨迹熔焊",
+      "to": "微小电路板双臂点焊/锡焊",
+      "key_changes": [
+        "硬刚体 → 柔性线缆 (Deformable)",
+        "厘米/毫米级 → 毫米/亚毫米级 (Micro)",
+        "单臂 → 双臂协同 (Bimanual)",
+        "可修复 → 零容忍 (High-reliability)"
+      ]
+    }
+  },
+  "papers": {
+    "P37": {
+      "title": "CRAFT: Video Diffusion for Bimanual Robot Data Generation",
+      "venue": "arXiv:2604.03552",
+      "year": 2026,
+      "source": "daily-2026-04-08",
+      "status": "deep_read"
+    },
+    "P38": {
+      "title": "Real-Time Projected Adaptive Control for Closed-Chain Co-Manipulative Continuum Robots",
+      "venue": "arXiv:2604.04286",
+      "year": 2026,
+      "source": "daily-2026-04-08",
+      "status": "deep_read"
+    },
+    "P39": {
+      "title": "Adaptive Action Chunking at Inference-time for Vision-Language-Action Models",
+      "venue": "CVPR 2026",
+      "year": 2026,
+      "source": "daily-2026-04-08",
+      "status": "deep_read"
+    },
+    "P40": {
+      "title": "GRIT: Learning Dexterous Grasping from Sparse Taxonomy Guidance",
+      "venue": "arXiv:2604.04138",
+      "year": 2026,
+      "source": "daily-2026-04-08",
+      "status": "deep_read"
+    },
+    "P41": {
+      "title": "Vision-Language-Guided Neuro-Symbolic Imitation Learning",
+      "venue": "arXiv:2604.03759",
+      "year": 2026,
+      "source": "daily-2026-04-08",
+      "status": "deep_read"
+    },
+    "P42": {
+      "title": "MEM: Multi-Scale Embodied Memory for VLA",
+      "venue": "arXiv",
+      "year": 2026,
+      "source": "Levine-Finn-2026-03",
+      "status": "deep_read"
+    },
+    "P43": {
+      "title": "World Action Verifier",
+      "venue": "arXiv",
+      "year": 2026,
+      "source": "Finn-2026-04",
+      "status": "deep_read"
+    },
+    "P44": {
+      "title": "Data Analogies Enable Efficient Cross-Embodiment Transfer",
+      "venue": "arXiv",
+      "year": 2026,
+      "source": "Finn-2026-03",
+      "status": "deep_read"
+    },
+    "P51": {
+      "title": "BiCoord: A Bimanual Manipulation Benchmark towards Long-Horizon Spatial-Temporal Coordination",
+      "venue": "arXiv:2604.05831",
+      "year": 2026,
+      "source": "daily-2026-04-10",
+      "status": "deep_read"
+    },
+    "P52": {
+      "title": "TAMEn: Tactile-Aware Manipulation Engine for Closed-Loop Data Collection in Contact-Rich Tasks",
+      "venue": "arXiv:2604.07335",
+      "year": 2026,
+      "source": "daily-2026-04-10",
+      "status": "deep_read"
+    },
+    "P53": {
+      "title": "PVI: Plug-in Visual Injection for Vision-Language-Action Models",
+      "venue": "arXiv:2603.12772",
+      "year": 2026,
+      "source": "daily-2026-04-10",
+      "status": "deep_read"
+    },
+    "P54": {
+      "title": "EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models",
+      "venue": "arXiv:2603",
+      "year": 2026,
+      "source": "daily-2026-04-14",
+      "status": "deep_read"
+    },
+    "P55": {
+      "title": "Cross-Hand Latent Representation for Vision-Language-Action Models",
+      "venue": "arXiv:2603",
+      "year": 2026,
+      "source": "daily-2026-04-14",
+      "status": "deep_read"
+    },
+    "P56": {
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "venue": "arXiv:2603",
+      "year": 2026,
+      "source": "daily-2026-04-14",
+      "status": "deep_read"
+    },
+    "P57": {
+      "title": "Task-Aware Bimanual Affordance Prediction via VLM-Guided Semantic-Geometric Reasoning",
+      "venue": "arXiv:2604.08726",
+      "year": 2026,
+      "source": "daily-2026-04-15",
+      "status": "deep_read"
+    },
+    "P58": {
+      "title": "BiPreManip: Learning Affordance-Based Bimanual Preparatory Manipulation through Anticipatory Collaboration",
+      "venue": "CVPR 2026",
+      "year": 2026,
+      "source": "daily-2026-04-17",
+      "status": "deep_read"
+    },
+    "P59": {
+      "title": "RoTri-Diff: A Spatial Robot-Object Triadic Interaction-Guided Diffusion Model for Bimanual Manipulation",
+      "venue": "ICRA 2026",
+      "year": 2026,
+      "source": "daily-2026-04-17",
+      "status": "deep_read"
+    },
+    "P60": {
+      "title": "HSC-VLA: Hierarchical Scene-Clearing for Robust Bimanual Manipulation in Dense Clutter",
+      "venue": "arXiv:2603.07484",
+      "year": 2026,
+      "source": "daily-2026-04-17",
+      "status": "deep_read"
+    },
+    "P61": {
+      "title": "Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning for Long-Horizon Contact-Rich Robotic Manipulation",
+      "venue": "arXiv:2603.13315",
+      "year": 2026,
+      "source": "daily-2026-04-17",
+      "status": "deep_read"
+    },
+    "P62": {
+      "title": "ALOHA Unleashed: A Simple Recipe for Robot Dexterity",
+      "venue": "NeurIPS 2024",
+      "year": 2024,
+      "arxiv_id": "2410.13126",
+      "source": "daily-2026-05-08",
+      "status": "deep_read"
+    },
+    "P63": {
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ALOHA/ACT)",
+      "venue": "CoRL 2023",
+      "year": 2023,
+      "arxiv_id": "2304.13705",
+      "source": "daily-2026-05-08",
+      "status": "deep_read"
+    },
+    "P64": {
+      "title": "DECO: Decoupled Multimodal Diffusion Transformer for Bimanual Dexterous Manipulation",
+      "venue": "arXiv:2602.05513",
+      "year": 2026,
+      "arxiv_id": "2602.05513",
+      "source": "daily-2026-05-08",
+      "status": "deep_read"
+    },
+    "P65": {
+      "title": "UltraDexGrasp: Learning Universal Dexterous Grasping for Bimanual Robots",
+      "venue": "arXiv:2603.05312",
+      "year": 2026,
+      "arxiv_id": "2603.05312",
+      "source": "daily-2026-05-08",
+      "status": "deep_read"
+    },
+    "P66": {
+      "title": "π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+      "venue": "arXiv:2604.15483",
+      "year": 2026,
+      "arxiv_id": "2604.15483",
+      "source": "daily-2026-05-08",
+      "status": "deep_read"
+    },
+    "P67": {
+      "title": "π0.5: Vision-Language-Action Model with Open-World Generalization",
+      "venue": "arXiv:2504.16054",
+      "year": 2025,
+      "arxiv_id": "2504.16054",
+      "source": "daily-2026-05-08",
+      "status": "skim_only"
+    },
+    "P68": {
+      "title": "π0: Vision-Language-Action Flow Model for General Robot Control",
+      "venue": "arXiv:2410.24164",
+      "year": 2024,
+      "arxiv_id": "2410.24164",
+      "source": "daily-2026-05-08",
+      "status": "skim_only"
+    },
+    "P69": {
+      "title": "One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation",
+      "venue": "arXiv:2512.09297",
+      "year": 2025,
+      "arxiv_id": "2512.09297",
+      "source": "daily-2026-05-08",
+      "status": "skim_only"
+    },
+    "P70": {
+      "title": "The Ingredients for Robotic Diffusion Transformers",
+      "venue": "arXiv:2410.10088",
+      "year": 2024,
+      "arxiv_id": "2410.10088",
+      "source": "daily-2026-05-08",
+      "status": "skim_only"
+    },
+    "P71": {
+      "title": "UniBiDex: Unified Teleoperation Framework for Bimanual Dexterous Manipulation",
+      "venue": "arXiv:2601.04629",
+      "year": 2026,
+      "arxiv_id": "2601.04629",
+      "source": "daily-2026-05-08",
+      "status": "deep_read"
+    }
+  },
+  "stages": {
+    "1.2-triage": {
+      "runs": [
+        {
+          "run_id": "run_20260428_0600",
+          "timestamp": "2026-04-28T06:00:00+08:00",
+          "cron_id": "878910b3-f928-45ad-a4d3-c6bc6cf968e6",
+          "total_candidates": 60,
+          "deep_read": 15,
+          "skim_only": 29,
+          "reject": 16,
+          "de_dup_result": {
+            "genuinely_new": 15,
+            "already_known": 0
+          },
+          "deep_read_ids": [
+            "C12",
+            "C14",
+            "C15",
+            "C16",
+            "C24",
+            "C25",
+            "C28",
+            "C42",
+            "C43",
+            "C44",
+            "C45",
+            "C53",
+            "C55",
+            "C59",
+            "C60"
+          ],
+          "model": "local_llm"
+        }
+      ]
+    }
+  },
+  "last_updated": "2026-05-07T06:00:00+08:00",
+  "last_daily_run": "2026-05-08"
+}

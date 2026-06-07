@@ -1,0 +1,35 @@
+{
+  "paper_id": "paper_openreview_vPKy3qQG3W",
+  "title": "From Human Hands to Robot Arms: Manipulation Skills Transfer via Trajectory Alignment",
+  "item_status": "terminal",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "one_line_reason": "3D trajectory as embodiment bridge is reasonable but co-denoising is relatively straightforward; baseline only π0 (stronger recent VLA models not compared)",
+  "method_snapshot": {
+    "core_problem": "Bridges human-robot embodiment gap using 3D trajectory as intermediate representation. Co-denoising ",
+    "problem_solved": "From Human Hands to Robot Arms: Manipulation Skills Transfer via Trajectory Alignment",
+    "importance": "One of 10 papers in this batch",
+    "method_overview": "See one_line_reason",
+    "key_components": [],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "N/A"
+    },
+    "innovations": {
+      "method": "3D trajectory as embodiment bridge is reasonable but co-denoising is relatively straightforward; baseline only π0 (stronger recent VLA models not compared)",
+      "theory": "",
+      "system": "",
+      "experiment": ""
+    },
+    "core_difference_vs_sota": "3D trajectory as embodiment bridge is reasonable but co-denoising is relatively straightforward; baseline only π0 (stronger recent VLA models not compared)",
+    "experiment_takeaway": "",
+    "limitations_and_future_work": "",
+    "one_line_summary": "3D trajectory as embodiment bridge is reasonable but co-denoising is relatively straightforward; baseline only π0 (stronger recent VLA models not compared)"
+  }
+}

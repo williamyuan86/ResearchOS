@@ -1,0 +1,37 @@
+{
+  "verification_id": "verify_1.2_20260605a",
+  "stage_run_id": "run_1.2_20260605a",
+  "phase": "1.2",
+  "skill": "paper-triage",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "verified_status": "verified_complete",
+  "completion_ratio": 1.0,
+  "expected_items": [
+    "paper_arxiv_2605_30834",
+    "paper_arxiv_2605_28726",
+    "paper_arxiv_2603_02115",
+    "paper_arxiv_2605_30484",
+    "paper_arxiv_2603_21669",
+    "paper_arxiv_2605_00159",
+    "paper_arxiv_2605_30671"
+  ],
+  "produced_items": [
+    "paper_arxiv_2605_30834",
+    "paper_arxiv_2605_28726",
+    "paper_arxiv_2603_02115",
+    "paper_arxiv_2605_30484",
+    "paper_arxiv_2603_21669",
+    "paper_arxiv_2605_00159",
+    "paper_arxiv_2605_30671"
+  ],
+  "missing_items": [],
+  "invalid_items": [],
+  "checks": [
+    "item output exists",
+    "legal verdict",
+    "method_snapshot exists",
+    "model_used exists",
+    "item_status terminal"
+  ],
+  "notes": "All triage items were written to by-paper and included in batch manifest."
+}

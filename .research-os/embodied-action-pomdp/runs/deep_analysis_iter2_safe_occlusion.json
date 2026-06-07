@@ -1,0 +1,46 @@
+{
+  "paper_id": "2412.13157",
+  "title": "Learning Visuotactile Estimation and Control for Non-prehensile Manipulation under Occlusions",
+  "authors": ["Juan Del Aguila Ferrandis", "João Moura", "Sethu Vijayakumar"],
+  "venue": "arXiv (CoRL 2024)",
+  "year": 2024,
+  "arxiv_id": "2412.13157",
+  "core_contribution": "提出视觉-触觉状态估计和不确定性感知控制策略，用于遮挡下的非抓取操作，通过贝叶斯深度学习框架建模不确定性，将估计器融入强化学习循环，实现仅用 onboard camera 的 sim-to-real 迁移",
+  "relevance_score": 8,
+  "method_analysis": {
+    "core_methods": [
+      "贝叶斯深度学习状态估计器",
+      "视觉-触觉融合",
+      "不确定性感知控制策略",
+      "特权策略训练",
+      "Sim-to-real迁移"
+    ],
+    "action_dependent_pomdp_connection": [
+      "遮挡下的状态估计对应部分可观测POMDP",
+      "不确定性建模是POMDP信念状态的核心",
+      "触觉补偿视觉遮挡是动作依赖感知的具体体现"
+    ],
+    "migration_to_welding": [
+      "视觉-触觉融合思想可用于焊接中的多传感器融合",
+      "不确定性感知控制对焊接质量控制有价值",
+      "遮挡处理对焊接自遮挡场景有意义"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["非抓取操作任务"],
+    "baselines": ["现有非抓取操作方法"],
+    "evaluation_metrics": ["估计精度", "控制成功率", "Sim-to-real迁移效果"]
+  },
+  "implications": {
+    "借鉴点": [
+      "多模态感知（视觉+触觉）缓解动作引起的遮挡",
+      "贝叶斯不确定性建模框架",
+      "特权策略训练范式"
+    ],
+    "three_paper_framework_mapping": {
+      "paper1_ate_visibility": "支撑论文 - 遮挡处理与动作依赖感知"
+    }
+  },
+  "open_source": null,
+  "timestamp": "2026-03-22T13:45:00Z"
+}

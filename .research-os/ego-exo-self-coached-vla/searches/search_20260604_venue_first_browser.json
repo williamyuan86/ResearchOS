@@ -1,0 +1,118 @@
+{
+  "search_run_id": "search_20260604_venue_first_browser",
+  "generated_at": "2026-06-04T07:00:00+08:00",
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "source_priority": "OpenReview / official proceedings > conference/journal page > project/code page > arXiv",
+  "browser_search_engine": "DuckDuckGo HTML via OpenClaw browser, one reused search tab",
+  "openreview_api_status": "OpenReview API tested first; exact core queries mostly 0; broader API reached HTTP 429, stopped to respect rate limits",
+  "arxiv_status": "arXiv API attempted only as supplemental fallback; export API returned HTTP 500 / read timeouts, no arXiv-only candidate promoted",
+  "records": [
+    {
+      "line_id": "L1",
+      "core_query": "ego-exo video robot skill schema executable",
+      "category": "openreview_site_search",
+      "query": "site:openreview.net ego-exo video robot skill schema executable",
+      "result_count": 5,
+      "hits": [
+        "EgoExo-Gen: Ego-centric Video Prediction by Watching Exo-centric Videos (OpenReview forum?id=8J2DrrWDKE)",
+        "EgoExoBench: A Benchmark for First- and Third-person View Video Understanding in MLLMs (OpenReview pdf/forum id=Tpb7uKAN3H)",
+        "Learning Fine-grained View-Invariant Representations from Unpaired Ego/Exo Videos (OpenReview pdf id=Pj6X6GqNy8)"
+      ],
+      "status": "candidate_hits_from_openreview"
+    },
+    {
+      "line_id": "L1",
+      "core_query": "ego-exo video robot skill schema executable",
+      "category": "official_proceedings_site_search",
+      "query": "site:roboticsconference.org OR site:corl.org OR site:ras.papercept.net ego-exo video robot skill schema executable",
+      "result_count": 5,
+      "hits": [
+        "CoRL 2025 Main Conference page (DreamGen / video world model mention)",
+        "CoRL 2024 Papers index",
+        "RSS Accepted Papers index"
+      ],
+      "status": "official_pages_hit_but_no_exact_new_paper"
+    },
+    {
+      "line_id": "L2",
+      "core_query": "third-person to first-person robot learning instructional video",
+      "category": "openreview_forum_site_search",
+      "query": "site:openreview.net/forum?id= \"third-person\" \"first-person\" robot learning instructional video",
+      "result_count": 0,
+      "hits": [],
+      "status": "zero_results"
+    },
+    {
+      "line_id": "L2",
+      "core_query": "third-person to first-person robot learning instructional video",
+      "category": "official_proceedings_site_search",
+      "query": "site:papers.nips.cc OR site:proceedings.mlr.press \"third-person\" \"first-person\" robot learning instructional video",
+      "result_count": 0,
+      "hits": [],
+      "status": "zero_results"
+    },
+    {
+      "line_id": "L3",
+      "core_query": "VLM reward robot manipulation critique-conditioned",
+      "category": "openreview_site_search",
+      "query": "site:openreview.net \"VLM reward\" robot manipulation critique-conditioned",
+      "result_count": 0,
+      "hits": [],
+      "status": "zero_results_for_exact_query; May29 broader query already found V-TIFA/RoboReward/MVR/DeepThinkVLA"
+    },
+    {
+      "line_id": "L3",
+      "core_query": "VLM reward robot manipulation critique-conditioned",
+      "category": "official_proceedings_site_search",
+      "query": "site:papers.nips.cc OR site:proceedings.mlr.press OR site:corl.org \"VLM reward\" robot manipulation critique-conditioned",
+      "result_count": 0,
+      "hits": [],
+      "status": "zero_results"
+    },
+    {
+      "line_id": "L4",
+      "core_query": "hindsight experience replay language robot",
+      "category": "openreview_site_search",
+      "query": "site:openreview.net \"hindsight experience replay\" language robot",
+      "result_count": 4,
+      "hits": [
+        "Improving Option Learning with Hindsight Experience Replay (OpenReview forum?id=Thkq0xE2Th)",
+        "USHER: Unbiased Sampling for Hindsight Experience Replay (OpenReview forum?id=6gEyD5zg0dt)",
+        "Self-Educated Language Agent with Hindsight Experience Replay / THER (OpenReview forum?id=S1g_t1StDB)",
+        "Curriculum-guided Hindsight Experience Replay (OpenReview forum?id=BJed9HHeIr)"
+      ],
+      "status": "openreview_hits; mostly older/non-robot-specific HER variants, useful for HER design background"
+    },
+    {
+      "line_id": "L4",
+      "core_query": "hindsight experience replay language robot",
+      "category": "official_proceedings_site_search",
+      "query": "site:papers.nips.cc OR site:proceedings.mlr.press \"hindsight experience replay\" language robot",
+      "result_count": 0,
+      "hits": [],
+      "status": "zero_results"
+    },
+    {
+      "line_id": "L5",
+      "core_query": "CALVIN open drawer robot manipulation",
+      "category": "openreview_site_search",
+      "query": "site:openreview.net CALVIN \"open drawer\" robot manipulation",
+      "result_count": 3,
+      "hits": [
+        "TriVLA: A Triple-System-Based Unified Vision-Language-Action Model (OpenReview forum?id=tmIRNo66Rg)",
+        "How to Prompt Your Robot: A PromptBook for Manipulation Skills with LLMs (OpenReview forum?id=1aRNtmy5zX)",
+        "How to Prompt Your Robot PDF mirror (OpenReview pdf?id=T8AiZj1QdN)"
+      ],
+      "status": "candidate_hits_from_openreview; CALVIN/open-drawer appears mainly as benchmark/task mention"
+    },
+    {
+      "line_id": "L5",
+      "core_query": "CALVIN open drawer robot manipulation",
+      "category": "official_proceedings_site_search",
+      "query": "site:roboticsconference.org OR site:corl.org OR site:ras.papercept.net CALVIN \"open drawer\" robot manipulation",
+      "result_count": 0,
+      "hits": [],
+      "status": "zero_results"
+    }
+  ]
+}

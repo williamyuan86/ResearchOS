@@ -1,0 +1,66 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "paper_id": "paper_arxiv_2605_28726",
+  "title": "How VLAs Fail Differently: Black-Box Action Monitoring Reveals Architecture-Specific Failure Signatures",
+  "verdict": "DEEP_READ",
+  "triage_score": 4,
+  "one_line_reason": "Architecture-specific motor-command failure signatures are highly valuable for designing closed failure taxonomies and runtime diagnostics for Self-Coached VLA.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 1,
+    "baseline_fair": 1,
+    "extensible": 1,
+    "total": 4
+  },
+  "method_snapshot": {
+    "core_problem": "Current VLA safety/failure checks often assume generic metrics, but different action-model architectures can fail in systematically different motor-command patterns.",
+    "problem_solved": "Identifies black-box action-level signatures that predict failures across VQ-BeT, Diffusion Policy, and ACT.",
+    "importance": "Our Ego Critic should not only output semantic failure modes; it also needs low-level action/state evidence such as jerk, reversal, and unstable control. This paper provides concrete candidates for the failure taxonomy and reward evidence fields.",
+    "method_overview": "The method monitors action trajectories under identical evaluation protocols and measures architecture-dependent indicators such as direction reversal, jerk, and velocity violations. Reported direction-reversal AUROC is high across architectures, while jerk is architecture-specific.",
+    "key_components": [
+      {
+        "name": "black-box action monitor",
+        "function": "computes motor-command signatures without model internals",
+        "coordination": "runs alongside VLA policy"
+      },
+      {
+        "name": "failure-signature taxonomy",
+        "function": "maps action statistics to likely failures",
+        "coordination": "can augment Schema-grounded Ego Critic evidence"
+      },
+      {
+        "name": "architecture comparison",
+        "function": "separates universal vs model-specific failure predictors",
+        "coordination": "helps choose diagnostics for OpenVLA/ACT/Diffusion Policy baselines"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [
+        "direction reversal rate",
+        "jerk monitoring",
+        "velocity violation metrics"
+      ],
+      "optimization_target": "Not primarily an optimization paper; evaluates predictive diagnostics for failures."
+    },
+    "innovations": {
+      "method": "Black-box action-monitoring signatures for VLA failure.",
+      "theory": "Empirical architecture-specific failure characterization.",
+      "system": "Deployable monitor independent of model internals.",
+      "experiment": "450 episodes across PushT and ALOHA 14-DOF bimanual manipulation per stored abstract."
+    },
+    "core_difference_vs_sota": "Instead of relying on common velocity checks, it shows which action-level indicators actually predict failures for different VLA families.",
+    "experiment_takeaway": "Direction reversal appears to be a strong universal predictor; velocity checks may be misleading.",
+    "limitations_and_future_work": "May not connect action-level signatures to semantic object/step-level critique; needs integration with schema alignment.",
+    "one_line_summary": "A high-priority failure-diagnostics paper for grounding Ego Critic outputs in measurable action signals."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

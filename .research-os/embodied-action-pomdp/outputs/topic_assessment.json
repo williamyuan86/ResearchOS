@@ -1,0 +1,271 @@
+{
+  "project": "Action-dependent POMDP for Embodied AI",
+  "core_problem": "P(o_t | s_t, a_t) - 动作引起的不完全观测",
+  "application": "双臂焊接系统",
+  "assessment_date": "2026-03-22",
+  "assessor": "Topic Assessor",
+  "ideas": [
+    {
+      "id": "Idea-1",
+      "title": "动作引导的可见性预测网络",
+      "category": "Paper 1 - 可见性控制",
+      "original_score": 8.0,
+      "innovation": 8,
+      "feasibility": 7,
+      "impact": 8,
+      "risk": 6,
+      "total": 29,
+      "strengths": [
+        "直接针对核心问题P(o_t | s_t, a_t)",
+        "动作引导的视觉预测是较新方向",
+        "与焊接场景的可见性需求高度契合"
+      ],
+      "weaknesses": [
+        "需要大量不同姿态下的视觉数据",
+        "极端姿态下预测准确性可能下降",
+        "训练数据采集成本较高"
+      ],
+      "risk_factors": [
+        "数据不足导致泛化性能差",
+        "遮挡情况下预测失败",
+        "实时性要求与计算复杂度矛盾"
+      ],
+      "recommendation": "优先推进，基础问题清晰"
+    },
+    {
+      "id": "Idea-2",
+      "title": "多步可见性规划器",
+      "category": "Paper 1 - 可见性控制",
+      "innovation": 7,
+      "feasibility": 6,
+      "impact": 7,
+      "risk": 7,
+      "total": 27,
+      "strengths": [
+        "将可见性预测融入规划框架",
+        "适合长期任务规划",
+        "与Idea-1形成互补"
+      ],
+      "weaknesses": [
+        "技术复杂度较高",
+        "规划空间与预测空间需要对齐",
+        "计算成本可能影响实时性"
+      ],
+      "risk_factors": [
+        "计算复杂度爆炸",
+        "规划与实际执行的偏差累积",
+        "多步预测误差传播"
+      ],
+      "recommendation": "可作为后续工作，依赖Idea-1的基础"
+    },
+    {
+      "id": "Idea-3",
+      "title": "干预不变状态表示",
+      "category": "Paper 2 - 因果状态估计",
+      "innovation": 8,
+      "feasibility": 6,
+      "impact": 8,
+      "risk": 7,
+      "total": 29,
+      "strengths": [
+        "因果学习与POMDP的结合点新颖",
+        "干预不变表示增强鲁棒性",
+        "理论上具有较强泛化能力"
+      ],
+      "weaknesses": [
+        "需要大量标注数据和因果假设",
+        "干预变量的定义和获取困难",
+        "与现有POMDP框架的融合需要创新"
+      ],
+      "risk_factors": [
+        "因果假设难以验证",
+        "数据不足影响因果发现",
+        "理论分析与实际效果的差距"
+      ],
+      "recommendation": "有潜力但需要扎实的基础工作"
+    },
+    {
+      "id": "Idea-4",
+      "title": "动作条件潜变量模型",
+      "category": "Paper 2 - 因果状态估计",
+      "innovation": 7,
+      "feasibility": 7,
+      "impact": 8,
+      "risk": 6,
+      "total": 28,
+      "strengths": [
+        "显式建模动作对观测的影响",
+        "变分推断技术成熟",
+        "与POMDP的潜变量解释天然契合"
+      ],
+      "weaknesses": [
+        "模型容量和训练稳定性需要调试",
+        "潜变量空间的物理意义需要解释",
+        "推理效率可能影响实时性"
+      ],
+      "risk_factors": [
+        "模型坍塌风险",
+        "潜变量可解释性不足",
+        "动作条件与观测分布的匹配问题"
+      ],
+      "recommendation": "技术路径清晰，值得尝试"
+    },
+    {
+      "id": "Idea-5",
+      "title": "因果图驱动的故障诊断与恢复",
+      "category": "Paper 3 - 因果决策恢复",
+      "original_score": 8.0,
+      "innovation": 8,
+      "feasibility": 7,
+      "impact": 8,
+      "risk": 6,
+      "total": 29,
+      "strengths": [
+        "因果图与故障诊断的结合",
+        "工业应用价值明确",
+        "故障恢复是可验证的任务"
+      ],
+      "weaknesses": [
+        "因果图的构建需要领域知识",
+        "故障类型的覆盖需要完整",
+        "恢复策略的有效性难以保证"
+      ],
+      "risk_factors": [
+        "因果图不完整导致漏诊",
+        "新故障类型无法处理",
+        "恢复策略失败的风险"
+      ],
+      "recommendation": "应用导向明确，可与焊接系统结合"
+    },
+    {
+      "id": "Idea-6",
+      "title": "反事实错误恢复",
+      "category": "Paper 3 - 因果决策恢复",
+      "innovation": 8,
+      "feasibility": 6,
+      "impact": 8,
+      "risk": 8,
+      "total": 30,
+      "strengths": [
+        "反事实推理的前沿应用",
+        "增强机器人自主性",
+        "理论上可解释性强"
+      ],
+      "weaknesses": [
+        "反事实推理技术尚不成熟",
+        "需要准确的因果模型",
+        ""如果-那样"的预测难以验证"
+      ],
+      "risk_factors": [
+        "反事实预测准确性不足",
+        "因果模型错误导致错误恢复",
+        "评估指标难以定义"
+      ],
+      "recommendation": "创新性高但风险大，建议作为远期目标"
+    },
+    {
+      "id": "Idea-7",
+      "title": "统一动作-因果-POMDP框架",
+      "category": "综合方法",
+      "original_score": 8.5,
+      "innovation": 9,
+      "feasibility": 5,
+      "impact": 9,
+      "risk": 8,
+      "total": 31,
+      "strengths": [
+        "统一的理论框架野心十足",
+        "如果成功将是重要理论贡献",
+        "覆盖问题全面"
+      ],
+      "weaknesses": [
+        "框架设计复杂度极高",
+        "需要大量创新性工作",
+        "验证和实验设计困难"
+      ],
+      "risk_factors": [
+        "野心过大导致无法完成",
+        "框架过于复杂难以实现",
+        "理论与实践脱节"
+      ],
+      "recommendation": "作为长期愿景，需分解为具体可执行的子问题"
+    },
+    {
+      "id": "Idea-8",
+      "title": "极端条件适配器",
+      "category": "综合方法",
+      "innovation": 7,
+      "feasibility": 6,
+      "impact": 7,
+      "risk": 7,
+      "total": 27,
+      "strengths": [
+        "针对边缘情况的实用方法",
+        "与安全关键系统需求契合",
+        "可作为辅助模块集成"
+      ],
+      "weaknesses": [
+        "极端条件定义困难",
+        "数据收集成本高",
+        "覆盖范围难以保证"
+      ],
+      "risk_factors": [
+        "极端条件定义主观",
+        "适配器过拟合到特定条件",
+        "正常条件下的性能损失"
+      ],
+      "recommendation": "可作为补充性工作，后期考虑"
+    }
+  ],
+  "summary": {
+    "top_ideas": [
+      {
+        "id": "Idea-7",
+        "title": "统一动作-因果-POMDP框架",
+        "total": 31,
+        "note": "创新性和影响力最高，但可行性最低"
+      },
+      {
+        "id": "Idea-6",
+        "title": "反事实错误恢复",
+        "total": 30,
+        "note": "创新性强但技术风险高"
+      },
+      {
+        "id": "Idea-1",
+        "title": "动作引导的可见性预测网络",
+        "total": 29,
+        "note": "平衡性好，与核心问题直接相关"
+      },
+      {
+        "id": "Idea-5",
+        "title": "因果图驱动的故障诊断与恢复",
+        "total": 29,
+        "note": "应用价值明确"
+      },
+      {
+        "id": "Idea-3",
+        "title": "干预不变状态表示",
+        "total": 29,
+        "note": "理论潜力大"
+      }
+    ],
+    "recommended_priority": [
+      "Idea-1 (动作引导的可见性预测网络)",
+      "Idea-4 (动作条件潜变量模型)",
+      "Idea-5 (因果图驱动的故障诊断与恢复)",
+      "Idea-3 (干预不变状态表示)",
+      "Idea-6 (反事实错误恢复)"
+    ],
+    "overall_assessment": {
+      "project_viability": "高",
+      "main_challenges": [
+        "数据收集和标注成本",
+        "因果推断与POMDP的深度融合",
+        "实时性与复杂性的平衡"
+      ],
+      "key_advantage": "核心问题P(o_t | s_t, a_t)明确，应用场景具体（双臂焊接）",
+      "risk_mitigation": "建议采用渐进式策略，从具体子问题入手，逐步构建统一框架"
+    }
+  }
+}

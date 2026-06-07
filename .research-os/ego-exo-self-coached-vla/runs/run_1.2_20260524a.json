@@ -1,0 +1,38 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage": "1.2_triage",
+  "run_id": "run_1.2_20260524a",
+  "pipeline_snapshot_url": ".research-memory/projects/ego-exo-self-coached-vla/pipeline-state.json",
+  "timestamp": "2026-05-24T06:30:00+08:00",
+  "trigger": "daily_cron",
+  "claimed_status": "completed",
+  "papers_processed": 5,
+  "total_papers_in_queue": 69,
+  "papers_triaged_before": 3,
+  "papers_triaged_after": 8,
+  "papers_remaining": 61,
+  "deep_read_count": 3,
+  "skim_only_count": 2,
+  "reject_count": 0,
+  "papers_processed_ids": [
+    "paper_arxiv_2605_13105",
+    "paper_arxiv_2603_26666",
+    "paper_arxiv_2605_11114",
+    "paper_arxiv_2605_19294",
+    "paper_arxiv_2510_22672"
+  ],
+  "execution_path": "local_llm",
+  "execution_summary": {
+    "ai_studio_path": "failed (AI Studio tab timed out, likely login/proxy)",
+    "local_llm_path": "succeeded (5/5 papers processed)",
+    "notes": "Browser AI Studio login appears broken as previously noted. All processing done via local session model."
+  },
+  "deliverables": [
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_pair_vla.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_vla_opd.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_sevo.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_deflect.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/by-paper/paper_look_and_tell.json",
+    ".research-os/ego-exo-self-coached-vla/outputs/1.2-triage/triage-batch-20260524.json"
+  ]
+}

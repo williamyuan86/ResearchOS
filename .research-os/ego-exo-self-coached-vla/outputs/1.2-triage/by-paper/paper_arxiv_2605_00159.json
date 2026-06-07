@@ -1,0 +1,57 @@
+{
+  "project_id": "proj_ego-exo-self-coached-vla",
+  "stage_run_id": "run_1.2_20260605a",
+  "timestamp": "2026-06-05T07:26:00+08:00",
+  "paper_id": "paper_arxiv_2605_00159",
+  "title": "E2 DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "one_line_reason": "Experience-aware sampling is relevant to replay weighting, but it appears generic Decision Transformer work rather than language/critique-conditioned HER.",
+  "scores": {
+    "problem_clear": 1,
+    "idea_nontrivial": 0,
+    "baseline_fair": 0,
+    "extensible": 1,
+    "total": 2
+  },
+  "method_snapshot": {
+    "core_problem": "Decision Transformers can be inefficient or sample poorly from robot experience buffers.",
+    "problem_solved": "Improves robotic manipulation DT training with experience-aware sampling.",
+    "importance": "It may inform replay prioritization in Language-HER, but the match is indirect because it does not appear to generate language critique or corrected actions.",
+    "method_overview": "The transferable abstraction is experience-aware replay/sample selection for sequence-model policies. It could inspire weighting failed/successful fragments after Ego Critic labeling, but not the core self-coaching contribution.",
+    "key_components": [
+      {
+        "name": "experience-aware sampling",
+        "function": "prioritizes useful trajectories/transitions",
+        "coordination": "feeds DT training"
+      },
+      {
+        "name": "Decision Transformer policy",
+        "function": "sequence-model control",
+        "coordination": "alternative policy backbone"
+      }
+    ],
+    "math_summary": {
+      "important_formulas": [],
+      "optimization_target": "DT behavior modeling with improved sampling; exact objective unknown."
+    },
+    "innovations": {
+      "method": "Sampling strategy for DT robot manipulation.",
+      "theory": "Not visible.",
+      "system": "Policy training pipeline.",
+      "experiment": "Needs only skim unless DT backbone becomes relevant."
+    },
+    "core_difference_vs_sota": "Focuses on sampling efficiency rather than new reward/critique generation.",
+    "experiment_takeaway": "Could provide replay-weighting baseline but not core.",
+    "limitations_and_future_work": "No apparent ego-exo, schema, VLM reward, or language critique component.",
+    "one_line_summary": "Useful replay-policy background, not a core Self-Coached VLA paper."
+  },
+  "item_status": "terminal",
+  "source": "local_llm",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "schema_version": "2.7.0"
+}

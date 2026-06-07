@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_02577",
+  "title": "RoboDream: Compositional World Models for Scalable Robot Data Synthesis",
+  "authors": "Junjie Ye, Rong Xue, Basile Van Hoorick, Runhao Li, Harshitha Rajaprakash, Pavel Tokmakov, Muhammad Zubair Irshad, Vitor Guizilini, Yue Wang",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.02577",
+  "abstract": "Embodiment-centric world model synthesizes photorealistic demonstrations with novel objects/scenes/viewpoints by anchoring generation to rendered robot motion and explicit scene/object priors; generated data improves downstream policy performance and reduces real-world data needs.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Very close TRE test case: same motion/trajectory skeleton can be reborn into many contexts; directly probes whether task-relevant reusable structure rather than raw teleop volume drives sample efficiency.",
+  "added_date": "2026-06-03"
+}

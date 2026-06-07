@@ -1,0 +1,80 @@
+{
+  "batch": "B",
+  "papers": [
+    {
+      "id": "paper-4",
+      "arXiv": "2509.19524",
+      "title": "Score the Steps, Not Just the Goal: VLM-Based Subgoal Evaluation for Robotic Manipulation",
+      "verdict": "SKIM_ONLY",
+      "scorecard": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 0,
+        "extensible": 1
+      },
+      "total": "2/4",
+      "source": "local_llm",
+      "model": "minimax-m2.7",
+      "one_liner": "提出了subgoal级评估的设计原则（而非具体方法），缺乏实验验证，仅是开放源代码蓝图提案，创新性有限但问题定义清晰。",
+      "method_snapshot": {
+        "core_problem": "机器人学习论文仅报告二元成功/失败，掩盖了多步操纵任务中策略成功或失败的具体位置。",
+        "what_it_solves": "提出StepEval框架，用VLM作为自动评判器，从图像/视频中判断子目标成果，输出per-subgoal SR向量。",
+        "overall_approach": "利用VLM对记录图像/视频进行子目标结果判断，设计cost-aware的插件式评估框架，输出per-subgoal成功率向量作为主要评估产物。",
+        "key_techniques": "VLM作为评判器、per-subgoal SR向量、cost-accuracy权衡诊断、模型无关性设计、单机/多视角输入支持。",
+        "core_innovation": "将评估粒度从整体二元成功下沉到子目标级别，使部分能力可见（如抓取vs.倒水）；提出社区驱动的开放方向而非具体实现。",
+        "key_difference_from_existing": "现有方法只用最终成功/失败衡量；StepEval将评价粒度细化到每步子目标，且框架设计为可扩展的开源代码种子。",
+        "summary": "StepEval是一个基于VLM的子目标评估框架蓝图，核心贡献是per-subgoal SR向量这一评估产物和模块化开放设计思路，但缺乏具体实现和实验验证。"
+      }
+    },
+    {
+      "id": "paper-5",
+      "arXiv": "2506.06677",
+      "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
+      "verdict": "DEEP_READ",
+      "scorecard": {
+        "problem_clear": 1,
+        "idea_nontrivial": 1,
+        "baseline_fair": 1,
+        "extensible": 1
+      },
+      "total": "4/4",
+      "source": "local_llm",
+      "model": "minimax-m2.7",
+      "one_liner": "提出了面向长期规划推理的层次化机器人基准数据集与System 1-System 2评估协议，数据规模大、结构清晰、方法框架有实质创新。",
+      "method_snapshot": {
+        "core_problem": "现有基准测试缺乏时序跨度和结构复杂度，无法评估VLM在长期任务中的System 2（深思熟虑式、目标导向）规划推理能力。",
+        "what_it_solves": "RoboCerebra提供了大规模仿真数据集、层次化VLM规划器+VLA控制器框架、以及针对规划、反思和记忆的评估协议。",
+        "overall_approach": "自顶向下构建数据集（GPT生成任务指令并分解为子任务序列，人类操作员在仿真中执行），结合层次化System 1-System 2交互进行评估。",
+        "key_techniques": "GPT生成+分解任务指令、仿真中人类执行产生高质量轨迹、动态物体变化、层次化VLM planner（System 2）+ VLA controller（System 1）、规划/反思/记忆三维评估协议。",
+        "core_innovation": "首次提出专门评估System 2长期规划能力的机器人基准，引入System 1-System 2交互评估框架，显著延长动作序列并加密标注密度。",
+        "key_difference_from_existing": "现有基准多为反应式System 1策略设计，时序短；RoboCerebra明确针对System 2的语义推理和长期规划能力，结构复杂度更高。",
+        "summary": "RoboCerebra是首个面向长期任务层次化规划的机器人操纵大规模基准，结合System 1-System 2评估协议，对VLM规划能力的评测具有实质性贡献。"
+      }
+    },
+    {
+      "id": "paper-6",
+      "arXiv": "2512.04308",
+      "title": "ResponsibleRobotBench: Benchmarking Responsible Robot Manipulation with Multi-Dimensional Metrics",
+      "verdict": "REJECT",
+      "scorecard": {
+        "problem_clear": 1,
+        "idea_nontrivial": 0,
+        "baseline_fair": 0,
+        "extensible": 1
+      },
+      "total": "2/4",
+      "source": "local_llm",
+      "model": "minimax-m2.7",
+      "one_liner": "提出多维安全感知指标的思路有价值，但信息极度有限（仅搜索摘要），无法判断创新性、实验充分性，实质内容存疑。",
+      "method_snapshot": {
+        "core_problem": "现有机器人基准主要关注任务成功率，缺乏对安全感知任务成功、人为干预和任务成本的多维联合评估。",
+        "what_it_solves": "ResponsibleRobotBench提出多维指标体系，联合捕获安全感知任务成功、人为干预和任务成本。",
+        "overall_approach": "设计多维评估指标，模块化架构允许研究者插入新组件，使用统一框架联合评估安全性、成功率和成本。",
+        "key_techniques": "多维指标联合建模（安全感知成功率+人为干预+任务成本）、模块化插件设计。",
+        "core_innovation": "将安全、成本、人为干预纳入统一的机器人评估框架，多维联合评估而非单一成功率。",
+        "key_difference_from_existing": "现有基准多以单一任务成功率为核心指标；本工作将安全性、效率和人为干预纳入联合评估维度。",
+        "summary": "ResponsibleRobotBench提出多维负责任机器人评估指标，思路方向正确但仅得搜索摘要，信息量不足以深入评判其创新性和实验设计质量。"
+      }
+    }
+  ]
+}

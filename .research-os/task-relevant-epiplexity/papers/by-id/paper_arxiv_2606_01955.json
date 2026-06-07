@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_01955",
+  "title": "WALL-WM: Carving World Action Modeling at the Event Joints",
+  "authors": "Shalfun Li, Victor Yao, Charles Yang, Truth Qu et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.01955",
+  "abstract": "World-action modeling organized around event joints; abstract/page partially truncated during fetch, enough to identify it as event-structured WAM.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "SKIM_ONLY",
+  "triage_reason": "Potentially relevant event-structured world model, but abstract extraction was incomplete today; keep as skim until full text verified.",
+  "added_date": "2026-06-03"
+}

@@ -1,0 +1,7 @@
+search_id,query,source,venue_confirmed,results_count,openreview_hits,papers_nips_hits,proceedings_mlr_hits,arxiv_only,top_paper_id,verdict,notes
+search_20260529_L1a,site:openreview.net "ego exo" robot skill schema executable,Google Search,false,0,0,0,0,true,N/A,N/A,"zero results; phrase too specific"
+search_20260529_L1b,robot manipulation ego exo third-person instructional video,OpenReview direct,false,0,0,0,0,true,N/A,N/A,"OpenReview JS-gated; login wall"
+search_20260529_L2a,site:openreview.net OR site:papers.nips.cc "third person" OR "first person" robot learning instructional video 2025,Google Search,false,0,0,0,0,true,N/A,N/A,"zero results; query too broad for site filter"
+search_20260529_L3a,"VLM reward" robot manipulation critique conditioned 2024 2025,Google Search (multi-site),true,9,9,0,0,false,HTpyexVwlI,DEEP_READ,"V-TIFA, RoboReward, VLP, MVR, DeepThinkVLA, Rank-Then-Act, GoalLadder, ENHANCING ZERO-SHOT VLM"
+search_20260529_L4a,"hindsight experience replay" OR "language goal" robot manipulation 2024 2025,Google Search (multi-site),true,10,10,0,0,false,YjlepjYxAd,REJECT (withdrawn),"LGR2 (withdrawn), Hyper-GoalNet, A Single Goal, Relay HER, HPL, TRANSLATING FLOW TO POLICY, etc."
+search_20260529_L5a,CALVIN open drawer robot benchmark 2024 2025 (multi-site),Google Search (multi-site),false,0,0,0,0,true,N/A,N/A,"CALVIN is dataset; not a paper topic; zero conference hits"

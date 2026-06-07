@@ -1,0 +1,290 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/0MjdxBjSCtaXSRQExVzRhl1TTvs</id>
+  <title>arXiv Query: search_query=all:ego-exo OR all:robot OR all:manipulation OR all:skill&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-05-20T22:18:57Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:ego-exo+OR+(all:robot+OR+(all:manipulation+OR+all:skill))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>85828</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20174v1</id>
+    <title>Multi-axis Analysis of Image Manipulation Localization</title>
+    <updated>2026-05-19T17:54:33Z</updated>
+    <link href="https://arxiv.org/abs/2605.20174v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20174v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advanced image editing software enables easy creation of highly convincing image manipulations, which has been made even more accessible in recent years due to advances in generative AI. Manipulated images, while often harmless, could spread misinformation, create false narratives, and influence people's opinions on important issues. Despite this growing threat, there is limited research on detecting advanced manipulations across different visual domains. Thus, we introduce Analysis Under Domain-shifts, qualIty, Type, and Size (AUDITS), a comprehensive benchmark designed for studying axes of analysis in image manipulation detection. AUDITS comprises over 530K images from two distinct sources (user and news photos). We curate our dataset to support analysis across multiple axes using recent diffusion-based inpaintings, spanning a diverse range of manipulation types and sizes. We conduct experiments under different types of domain shift to evaluate robustness of existing image manipulation detection methods. Our goal is to drive further research in this area by offering new insights that would help develop more reliable and generalizable image manipulation detection methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:54:33Z</published>
+    <arxiv:comment>28 pages, 5 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Keanu Nichols</name>
+    </author>
+    <author>
+      <name>Divya Appapogu</name>
+    </author>
+    <author>
+      <name>Giscard Biamby</name>
+    </author>
+    <author>
+      <name>Dina Bashkirova</name>
+    </author>
+    <author>
+      <name>Anna Rohrbach</name>
+    </author>
+    <author>
+      <name>Bryan A. Plummer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20157v1</id>
+    <title>SAGE: Scalable Automatic Gating Ensemble for Confident Negative Harvesting in Fraud Detection</title>
+    <updated>2026-05-19T17:46:31Z</updated>
+    <link href="https://arxiv.org/abs/2605.20157v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20157v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Music streaming fraud, where bad actors artificially inflate stream counts to manipulate chart rankings and royalty payments, poses a significant threat to streaming services and legitimate content creators. Traditional fraud detection approaches struggle with a critical challenge: many legitimate edge cases, including super-fans and sleep-music sessions, exhibit activity patterns that closely mimic those of coordinated fraud. We present SAGE, a novel counterfactual-aware negative harvesting approach that combines SimHash-based stratified sampling with a modular gating ensemble for confident negative identification from unlabeled data. Our ensemble architecture employs pluggable statistical gates (currently instantiated with Mahalanobis distance and k-NN density) with configurable voting thresholds enabling adaptive precision-recall trade-offs. This addresses the representation bias problem in Positive-Unlabeled learning by ensuring comprehensive coverage of rare behavioral cohorts through floor-constrained sampling. Evaluation demonstrates strong precision and recall on held-out data. The approach generalizes across fraud detection domains, achieving strong performance on both customer-level and artist-level fraud without modification to the core methodology.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T17:46:31Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>WSDM Companion '26: Nineteenth ACM International Conference on Web Search and Data Mining, 2026, Pages 34 - 38</arxiv:journal_ref>
+    <author>
+      <name>Sudheer Tubati</name>
+    </author>
+    <author>
+      <name>Amit Goyal</name>
+    </author>
+    <arxiv:doi>10.1145/3779211.3793166</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3779211.3793166" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20085v1</id>
+    <title>Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation</title>
+    <updated>2026-05-19T16:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2605.20085v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20085v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robotic manipulation is often specified through language instructions or task identifiers, yet cluttered environments with similar objects are better handled by spatially indicating what to move and where to place it. Addressing the vision-centric challenge of object and goal specification, we present, to the best of our knowledge, the first formalization of Spatially Prompted Visual Trajectory Prediction (SP-VTP). This novel setting utilizes initial spatial prompts (like bounding boxes or points) to define task objectives, tasking the model with forecasting future end-effector trajectories from egocentric streams. To study this problem, we collect and annotate EgoSPT, a dataset of egocentric spatially prompted manipulation trajectories with first-frame object and target grounding annotations and recovered 3D end-effector motion. SP-VTP is challenging because the task specification is static, while the scene configuration evolves over time. To solve this problem, we propose SPOT(Spatially Prompted Object-Target Policy), which combines a task encoder for first-frame visual and coordinate spatial prompts, an observation encoder for current visual and history context, and a trajectory generator for future end-effector motion. Experiments under strict scene-level splits show that SPOT improves cross-scene trajectory prediction over non-prompted or single-source prompted baselines. Together, EgoSPT and SPOT establish a new spatial prompting problem SP-VTP, as a simple and scalable task condition for egocentric manipulation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:39:30Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yifan Li</name>
+    </author>
+    <author>
+      <name>Xinyu Zhou</name>
+    </author>
+    <author>
+      <name>Yunhao Ge</name>
+    </author>
+    <author>
+      <name>Yu Kong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20072v1</id>
+    <title>Probing Embodied LLMs: When Higher Observation Fidelity Hurts Problem Solving</title>
+    <updated>2026-05-19T16:27:00Z</updated>
+    <link href="https://arxiv.org/abs/2605.20072v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20072v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models are increasingly proposed as cognitive components for robotic systems, yet their opaque decision processes make it difficult to explain success or failure in closed-loop embodied tasks. Following an empirical AI methodology, we study embodied LLM agents behaviorally by varying the information available to the agent and measuring the resulting changes in behavior. Using the Lockbox, a sequential mechanical puzzle with hidden interdependencies, we evaluate LLMs across RGB, RGB-D, and ground-truth symbolic observations in a physical robotic setup and use controlled simulation to probe the resulting behavior. Counterintuitively, agents perform best under raw RGB input and worst under perfect ground-truth observations. In simulation, we probe this effect by randomly flipping perceived action outcomes and find that moderate noise improves performance, peaking at a 40% flip probability with a 2.85-fold success rate increase over the noise-free baseline. Further analysis links this gain to a reduction in repetitive action loops. These findings suggest that success rates alone are insufficient for evaluating LLMs, as measured performance may reflect the interaction between perceptual errors and reasoning failures rather than robust problem solving.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:27:00Z</published>
+    <arxiv:comment>Submitted to From Animals to Animats: The 18th International Conference on the Simulation of Adaptive Behavior (SAB)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Oussama Zenkri</name>
+    </author>
+    <author>
+      <name>Oliver Brock</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20055v1</id>
+    <title>Towards LLM-Assisted Architecture Recovery for Real-World ROS~2 Systems: An Agent-Based Multi-Level Approach to Hierarchical Structural Architecture Reconstruction</title>
+    <updated>2026-05-19T16:14:33Z</updated>
+    <link href="https://arxiv.org/abs/2605.20055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Explicit software architecture models are essential artifacts for communicating, analyzing, and evolving complex software-intensive systems. In ROS~2-based robotic systems, however, structural (de-)composition and integration semantics are often only implicitly encoded across distributed artifacts such as source code and launch files, making recovery of hierarchical architecture particularly difficult. Existing approaches mainly focus on node-level entities and communication wiring, while providing limited support for recovering hierarchical structural (de-)composition across multiple abstraction levels.
+  In this paper, we extend our previously proposed blueprint-guided LLM-assisted architecture recovery pipeline for ROS~2 systems through two major enhancements: (1) refined prompting to improve the consistency and controllability of architecture synthesis, and (2) a staged recovery strategy based on multi-level intermediate architectural representations that incorporate the atomic ROS node list and launch file dependencies, thereby enabling structurally constrained reconstruction across multiple abstraction levels.
+  The approach is evaluated on a real-world automated product disassembly system based on cooperative robotic arms and heterogeneous ROS~2 artifacts. Compared to our previous work, the considered case study exhibits substantially higher integration complexity and richer functionality. The results demonstrate improved structural consistency, scalability, and robustness of architecture recovery, while also revealing remaining challenges related to dynamic integration semantics in large-scale ROS~2 systems.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T16:14:33Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Dominique Briechle</name>
+    </author>
+    <author>
+      <name>Raj Chanchad</name>
+    </author>
+    <author>
+      <name>Tobias Geger</name>
+    </author>
+    <author>
+      <name>Ruidi He</name>
+    </author>
+    <author>
+      <name>Dhruv Jajadiya</name>
+    </author>
+    <author>
+      <name>Dhruv Kapadiya</name>
+    </author>
+    <author>
+      <name>Andreas Rausch</name>
+    </author>
+    <author>
+      <name>Meng Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20023v1</id>
+    <title>When Skills Don't Help: A Negative Result on Procedural Knowledge for Tool-Grounded Agents in Offensive Cybersecurity</title>
+    <updated>2026-05-19T15:48:35Z</updated>
+    <link href="https://arxiv.org/abs/2605.20023v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20023v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agent Skills, structured packages of procedural knowledge loaded into an LLM agent at inference time, are widely reported to improve task pass rates by an average of 16.2~percentage points across diverse domains. Yet the same benchmarks show wide variance, with 16 of 84 tasks suffering negative deltas when Skills are introduced. The community has not yet articulated a clean mechanism for \emph{when} Skills help and when they are merely redundant overhead. We re-analyze a recently published 180-run controlled study of an MCP-grounded autonomous Capture-the-Flag (CTF) agent under four documentation conditions of increasing richness (55, 1{,}478, 1{,}976, and 4{,}147 lines), and show that these conditions correspond almost exactly to a No-Skills, Experiential-Skills, Curated-Skills, and Comprehensive-Skills ablation. In offensive cybersecurity, a domain not deeply covered by existing Skills benchmarks, the marginal benefit of Skills collapses. The spread between the no-Skills and full-Skills conditions is only 8.9~pp ($p = 0.71$, $χ^2$; $p = 0.25$, Cochran--Armitage trend test; five of six pairwise Cohen's $h$ values fall below the $0.2$ small-effect threshold). We argue that the missing variable is \emph{environment-feedback bandwidth}. When an agent's tool layer returns strict, schema-validated, low-latency observations, the environment itself supplies the procedural correction signal that Skills are normally needed to provide. As a result, the marginal benefit of curated Skills diminishes substantially, and, in some cases (e.g., our timing side-channel setting), actively degrades performance. We articulate a falsifiable hypothesis, sketch its design implications for compound AI systems, and will release the reanalysis pipeline to support replication.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T15:48:35Z</published>
+    <arxiv:comment>Accepted as a poster at ACM CAIS 2026 AgentSkills Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Samuel Jacob Chacko</name>
+    </author>
+    <author>
+      <name>James Hugglestone</name>
+    </author>
+    <author>
+      <name>Chashi Mahiul Islam</name>
+    </author>
+    <author>
+      <name>Xiuwen Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.20021v1</id>
+    <title>Spin Response Properties in Electronically Robust Ferromagnetic Strained $\text{CrSiSe}_3$ Monolayer under External Electric Fields</title>
+    <updated>2026-05-19T15:47:26Z</updated>
+    <link href="https://arxiv.org/abs/2605.20021v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20021v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Integrating two-dimensional van der Waals magnets into field-effect spintronic devices requires robust charge stability and tunable spin responses. In this study, we investigate the electronic, topological, magnonic, and magneto-optical properties of the strain-engineered ferromagnetic $\text{CrSiSe}_3$ monolayer under out-of-plane external electric fields by using first-principles calculations. We find that for this material, the intrinsic charge sector, including the indirect band gap, charge Berry curvature, optical conductivities, and magneto-optical Kerr effect spectra, exhibits exceptional robustness against applied fields up to 0.3 V/$Å$. Conversely, the spin degrees of freedom demonstrate highly sensitive tunability. Electrostatic gating significantly modulates the spin Berry-like curvature, driving a non-monotonic enhancement in the spin Hall conductivity. Furthermore, external fields effectively tune collective magnon excitations by modifying microscopic Heisenberg exchange interactions. Such coexistence of robust charge immunity and flexible spin manipulation establishes the strained $\text{CrSiSe}_3$ monolayer as a promising platform for stable spintronic devices.</summary>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T15:47:26Z</published>
+    <arxiv:primary_category term="cond-mat.mtrl-sci"/>
+    <author>
+      <name>S. Solihin</name>
+    </author>
+    <author>
+      <name>Ahmad R. T. Nugraha</name>
+    </author>
+    <author>
+      <name>Muhammad Aziz Majidi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.19990v1</id>
+    <title>Minimalist Visual Inertial Odometry</title>
+    <updated>2026-05-19T15:27:28Z</updated>
+    <link href="https://arxiv.org/abs/2605.19990v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19990v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual-Inertial Odometry(VIO), which is critical to mobile robot navigation, uses cameras with a large number of pixels. Capturing and processing camera images requires significant resources. This work presents a minimalist approach to planar odometry, demonstrating that just four visual measurements and an IMU can provide robust motion estimation for differential-drive robots. Our key insight is that four downward-facing photodiodes that sense the world through optical Gabor masks produce signals that encode speed. Based on this, we jointly optimize the mask parameters alongside a Temporal Convolutional Network (TCN) using a physically-grounded simulator. The resulting model decodes speed from just the four measurements produced by the photodiodes. Pairing these estimates with the angular speed from an IMU yields a continuous planar trajectory. We validate our approach with a prototype sensor mounted on a differential drive robot. Across diverse indoor and outdoor terrains, our system closely tracks the reference ground truth without any real-world fine-tuning. Our work shows that minimalist sensing enables efficient and accurate planar odometry.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T15:27:28Z</published>
+    <arxiv:comment>This work has been submitted to the IEEE for possible publication</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Francesco Pasti</name>
+    </author>
+    <author>
+      <name>Jeremy Klotz</name>
+    </author>
+    <author>
+      <name>Nicola Bellotto</name>
+    </author>
+    <author>
+      <name>Shree K. Nayar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.19988v1</id>
+    <title>A Case for Agentic Tuning: From Documentation to Action in PostgreSQL</title>
+    <updated>2026-05-19T15:26:28Z</updated>
+    <link href="https://arxiv.org/abs/2605.19988v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19988v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Documentation has long guided computer system tuning by distilling expert knowledge into per-parameter recommendations. Yet such guides capture only what experts conclude, discarding how they reason. This fundamental gap manifests in three concrete deficiencies: documentation grows stale as software evolves, fails under heterogeneous workloads, and ignores inter-parameter dependencies.
+  We propose shifting from static documentation to dynamic action for system tuning. We introduce PerfEvolve, which translates expert tuning methodologies into executable skills that equip LLM-based agents to perform version-consistency verification, workload-specific profiling, and multi-parameter joint optimization. Evaluated on PostgreSQL under TPC-C and TPC-H benchmarks, PerfEvolve outperforms state-of-the-art documentation-driven tuning baselines by up to 35.2%. The tool is available at https://github.com/ISCAS-OSLab/PerfEvolve.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T15:26:28Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Hongyu Lin</name>
+    </author>
+    <author>
+      <name>Mingyu Li</name>
+    </author>
+    <author>
+      <name>Weichen Zhang</name>
+    </author>
+    <author>
+      <name>Yihang Lou</name>
+    </author>
+    <author>
+      <name>Mingjie Xing</name>
+    </author>
+    <author>
+      <name>Yanjun Wu</name>
+    </author>
+    <author>
+      <name>Haibo Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.19986v1</id>
+    <title>Beyond Binary Success: A Diagnostic Meta-Evaluation Framework for Fine-Grained Manipulation</title>
+    <updated>2026-05-19T15:25:13Z</updated>
+    <link href="https://arxiv.org/abs/2605.19986v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19986v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-grained manipulation marks a regime where global scene context no longer suffices, and success hinges on the tight coupling of local attribute grounding, high-fidelity spatial perception, and constraint-respecting motor execution. However, current embodied AI benchmarks collapse these capacities into binary success rates, systematically inflating reported capabilities by up to 70% and masking the architectural bottlenecks that impede real-world deployment. We introduce MetaFine, a diagnostic meta-evaluation framework that disentangles manipulation competency along three axes: understanding, perception, and controlled behavior. Built on a compositional task graph, MetaFine absorbs heterogeneous external benchmarks and reconstructs them into diagnostic scenarios of varying complexity under a unified protocol. Evaluating state-of-the-art vision-language-action (VLA) models through this lens exposes severe dimension-specific failures invisible to conventional metrics. Through targeted causal intervention, we identify the visual encoder's ability to preserve local spatial structure as a key bottleneck for fine-grained precision: improving it directly unlocks previously inaccessible manipulation capabilities without modifying downstream policies. MetaFine further supports hybrid real-sim validation, using limited paired real-world rollouts to calibrate scalable simulation-based estimates for more stable physical benchmarking. By shifting evaluation from ranking to diagnosis, MetaFine turns benchmarking into an actionable compass for repairing the layered capacities underlying genuine physical dexterity. The MetaFine framework, benchmarks, and supporting resources will be publicly released at our project page: https://metafine.github.io/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T15:25:13Z</published>
+    <arxiv:comment>Project page: https://metafine.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>He-Yang Xu</name>
+    </author>
+    <author>
+      <name>Pengyuan Zhang</name>
+    </author>
+    <author>
+      <name>Zongyuan Ge</name>
+    </author>
+    <author>
+      <name>Xiaoshuai Hao</name>
+    </author>
+    <author>
+      <name>Serge Belongie</name>
+    </author>
+    <author>
+      <name>Xin Geng</name>
+    </author>
+    <author>
+      <name>Yuxin Peng</name>
+    </author>
+    <author>
+      <name>Xiu-Shen Wei</name>
+    </author>
+  </entry>
+</feed>

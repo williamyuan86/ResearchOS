@@ -1,0 +1,67 @@
+{
+  "date": "2026-05-19",
+  "run_id": "tre-daily-discovery-2026-05-19",
+  "project": "task-relevant-epiplexity",
+  "search_method": "arXiv cs.RO API (direct HTTP, DNS 8.8.8.8)",
+  "submission_date_filtered": "2026-05-15",
+  "total_submitted_2026_05_15": 46,
+  "dedup_candidates": 15,
+  "truly_new_count": 15,
+  "deep_read": 2,
+  "skim_only": 6,
+  "reject": 7,
+  "search_queries": [
+    "arXiv cs.RO API: submittedDate 2026-05-15, max_results=100",
+    "filter_known_papers.py: 15/46 confirmed genuinely new vs global paper library"
+  ],
+  "competitor_check": {
+    "Level1_SkiP_2605.15536": "NEW DEEP_READ - action-variation frame scoring",
+    "Level1_FrameSkip_2605.13757": "NEW DEEP_READ - action-variation frame selection",
+    "Level1_GAP_2605.15836": "SKIM_ONLY",
+    "Level1_ProbChunkMask_2605.16154": "SKIM_ONLY - advantage variance compute",
+    "Level1_FocalPolicy_2605.15944": "SKIM_ONLY",
+    "Level1_FeedbackWM_2605.15705": "SKIM_ONLY",
+    "Level1_DiLA_2605.15725": "SKIM_ONLY",
+    "ADO_2410.11820": "Not in today\'s new listing",
+    "SelfPlayLIG_2603.02218": "Not in today\'s new listing",
+    "Epiplexity_2601.03220": "No direct robot follow-up today"
+  },
+  "epiplexity_followup": "No direct epiplexity follow-up from 2601.03220 authors. However, FrameSkip and SkiP both use action-variation as task-relevance scoring signal — conceptually aligned with TRE proxy design.",
+  "deep_read_papers": [
+    {
+      "arxiv_id": "2605.15536",
+      "title": "SkiP: When to Skip and When to Refine for Efficient Robot Manipulation",
+      "authors": ["SkiP Team"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Action-relabeling mechanism that skips free-space steps (low task-relevance) and intensively refines at key steps (contacts/grasps/alignment). Scores trajectory frames via action variation to identify task-relevant segments.",
+      "tre_relevance": "EMPIRICAL TRE PROXY — action variation as task-relevance scoring; skip segments = structured data transformation; validates that not all trajectory bytes are equal."
+    },
+    {
+      "arxiv_id": "2605.13757",
+      "title": "FrameSkip: Learning from Fewer but More Informative Frames in VLA Training",
+      "authors": ["FrameSkip Team"],
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "summary": "Frame selection via action variation + visual-action coherence for VLA training. Dense supervision creates temporal imbalance; manipulation-critical transitions (alignment, contact, grasp, release) appear sparsely. Scores frames using action variation to select informative frames and skip low-change segments.",
+      "tre_relevance": "DIRECT TRE PROXY APPLICATION — action variation scoring frames; explicitly argues dense supervision is suboptimal because task-critical transitions are sparse. Most TRE-adjacent work published to date."
+    }
+  ],
+  "skim_only_papers": [
+    {"arxiv_id": "2605.15836", "title": "GAP: Geometric Anchor Pre-training for Data-Efficient Visuomotor Learning", "verdict": "SKIM_ONLY", "reason": "Representation learning for data efficiency; not data transformation measurement"},
+    {"arxiv_id": "2605.16154", "title": "Learn Where Outcomes Diverge: Efficient VLA RL via Probabilistic Chunk Masking", "verdict": "SKIM_ONLY", "reason": "Advantage variance in GRPO = no learning signal for zero-variance phases; compute budget framing"},
+    {"arxiv_id": "2605.15944", "title": "FocalPolicy: Frequency-Optimized Chunking for Coherent Visuomotor Policy", "verdict": "SKIM_ONLY", "reason": "Inter-chunk coherence via frequency domain; inference quality, not data efficiency"},
+    {"arxiv_id": "2605.15705", "title": "Feedback World Model Enables Precise Guidance of Diffusion Policy", "verdict": "SKIM_ONLY", "reason": "Execution feedback for world model OOD correction; not data transformation measurement"},
+    {"arxiv_id": "2605.15725", "title": "DiLA: Disentangled Latent Action World Models", "verdict": "SKIM_ONLY", "reason": "Latent action abstraction vs fidelity trade-off; unlabeled video efficiency"},
+    {"arxiv_id": "2605.15971", "title": "OHP-RL: Online Human Preference as Guidance in RL for Robot Manipulation", "verdict": "SKIM_ONLY", "reason": "Human preference richer than action cloning signal; not TRE measurement"}
+  ],
+  "reject_papers": [
+    {"arxiv_id": "2605.15492", "reason": "Inference latency optimization, not data efficiency"},
+    {"arxiv_id": "2605.15157", "reason": "Dexterous VLA correction mechanism, not data efficiency"},
+    {"arxiv_id": "2605.15559", "reason": "Sim-to-real transfer framework, not data efficiency"},
+    {"arxiv_id": "2605.13996", "reason": "Ergodic metric too generic; not specific to TRE"},
+    {"arxiv_id": "2605.13778", "reason": "Speculative inference for VLAs, not data efficiency"},
+    {"arxiv_id": "2605.14106", "reason": "Low-resolution active perception task, not TRE"},
+    {"arxiv_id": "2605.15548", "reason": "Kinematic metric for manipulation, not data efficiency"}
+  ]
+}

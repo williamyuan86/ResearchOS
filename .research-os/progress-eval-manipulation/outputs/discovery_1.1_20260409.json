@@ -1,0 +1,490 @@
+{
+  "skill": "paper-discovery",
+  "skill_version": "2.2.0",
+  "schema_version": "2.0.0",
+  "orchestrator_version": "2.4.0",
+  "timestamp": "2026-04-09T21:22:00+08:00",
+  "language": "zh",
+  "project": "progress-eval-manipulation",
+  "project_id": "proj_progress-eval-manipulation",
+  "phase": "1.1",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  },
+  "output": {
+    "search_queries": [
+      {
+        "query": "long-horizon robotic manipulation evaluation metrics benchmark beyond success rate",
+        "results_count": 10,
+        "engines": ["duckduckgo", "searxng"]
+      },
+      {
+        "query": "task success rate insufficient robotic manipulation evaluation trajectory level progress",
+        "results_count": 10,
+        "engines": ["duckduckgo", "searxng"]
+      },
+      {
+        "query": "TCC AUTCC trajectory manipulation evaluation calibration robotic",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "RoboEval robotic manipulation evaluation beyond success metrics",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "RoboCerebra long-horizon robotic benchmark",
+        "results_count": 6,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "CALVIN benchmark long-horizon robot manipulation evaluation",
+        "results_count": 5,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "task completion curve robot evaluation",
+        "results_count": 10,
+        "engines": ["searxng"]
+      },
+      {
+        "query": "binary success rate insufficient robot task evaluation",
+        "results_count": 10,
+        "engines": ["searxng"]
+      },
+      {
+        "query": "StepEval subgoal robot manipulation",
+        "results_count": 10,
+        "engines": ["google"]
+      },
+      {
+        "query": "Eval-Actions robot manipulation benchmark",
+        "results_count": 10,
+        "engines": ["google"]
+      },
+      {
+        "query": "RLBench Franka manipulation benchmark evaluation",
+        "results_count": 6,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "action economy efficiency robot manipulation evaluation metric",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "LIBERO robot benchmark evaluation metrics language conditioned",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "subgoal based manipulation evaluation partial completion metric",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "METRA mujoco manipulation benchmark evaluation",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "progress reward model robot manipulation evaluation",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "trajectory smoothness robot manipulation metric jerk",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "OXE open x embodiment robot manipulation evaluation",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "Score the Steps Not Just the Goal subgoal evaluation robot manipulation",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "dense evaluation robot manipulation trajectory",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      },
+      {
+        "query": "RoboPulse benchmark fine-grained robot evaluation",
+        "results_count": 10,
+        "engines": ["duckduckgo"]
+      }
+    ],
+    "papers_discovered": [
+      {
+        "paper_id": "paper_arxiv_2603_21669",
+        "arxiv_id": "2603.21669",
+        "title": "PRM-as-a-Judge: A Dense Evaluation Paradigm for Fine-Grained Robotic Auditing",
+        "authors": ["Yuheng Ji", "Yuyang Liu", "Huajie Tan", "Xuchuan Huang", "Fanding Huang", "Yijie Xu", "Cheng Chi", "Yuting Zhao", "Huaihai Lyu", "Peterson Co", "Mingyu Cao", "Qiongyu Zhang", "Zhe Li", "Enshen Zhou", "Pengwei Wang", "Zhongyuan Wang", "Shanghang Zhang", "Xiaolong Zheng"],
+        "venue": "arXiv 2026",
+        "submitted_to": "TBD",
+        "date": "2026-03-23",
+        "relevance_score": 10,
+        "relevance_rationale": "Most directly aligned with paper thesis. OPD (Outcome-Process-Diagnosis) metric system, macro-consistency, micro-resolution axioms. Uses PRMs for dense evaluation. Very recent (March 2026). Key reference for 'beyond binary success' narrative.",
+        "key_claims": [
+          "Binary success rate collapses execution into terminal outcome, obscuring progress/efficiency/stability",
+          "OPD metric system formalizes execution quality via task-aligned progress potential",
+          "Macro-consistency requires additive and path-consistent aggregation",
+          "Micro-resolution requires sensitivity to fine-grained physical evolution",
+          "RoboPulse benchmark probes micro-scale progress discrimination"
+        ],
+        "connection_to_project": "Strongest competitor/convergent work. Similar core thesis but different instantiation (PRM-based vs TCC/AUTCC). Differentiator: TCC/AUTCC are model-free metrics, PRM-as-a-Judge requires trained PRM models.",
+        "open_source_code": {
+          "available": false,
+          "notes": "Not yet confirmed. Check paper github link."
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2603_13616",
+        "arxiv_id": "2603.13616",
+        "title": "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison",
+        "authors": ["David Snyder"],
+        "venue": "arXiv 2026",
+        "submitted_to": "TBD",
+        "date": "2026-03-13",
+        "relevance_score": 9,
+        "relevance_rationale": "Very recent (March 2026), directly continues the 'beyond binary success' theme. Uses fine-grained task progress for sample-efficient evaluation. Shows competing policies separated more quickly with fine-grained metrics vs binary success.",
+        "key_claims": [
+          "Binary success limits evaluation to small number of hardware rollouts",
+          "SAVI-based test procedure allows sequential stopping with pre-specified confidence",
+          "Fine-grained task progress enables faster policy separation than binary success",
+          "Up to 70% reduction in evaluation burden vs batch methods",
+          "Covers discrete partial credit, continuous reward, trajectory smoothness metrics"
+        ],
+        "connection_to_project": "Highly aligned. Statistical evaluation framework complements our metric design. Shows empirical advantage of fine-grained metrics over SR.",
+        "open_source_code": {
+          "available": false,
+          "notes": "Not yet confirmed."
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2507_00435",
+        "arxiv_id": "2507.00435",
+        "title": "RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation",
+        "authors": ["Yi Ru Wang", "Carter Ung", "Grant Tannert", "Jiafei Duan", "Josephine Li", "Amy Le", "Rishabh Oswal", "Markus Grotz", "Wilbert Pumacay", "Yuquan Deng", "Ranjay Krishna", "Dieter Fox", "Siddhartha Srinivasa"],
+        "venue": "arXiv 2025 (UW + Allen Institute for AI + Intel)",
+        "submitted_to": "TBD",
+        "date": "2025-07-01",
+        "relevance_score": 10,
+        "relevance_rationale": "Extremely aligned. Core message: 'go beyond success alone'. Multi-dimensional metrics including Task Progression (similar to TCC). Failure mode heatmaps. Behavioral metrics. 10 bimanual tasks with 3000+ human demonstrations.",
+        "key_claims": [
+          "Binary success conceals coordination failures, slipping, asymmetric arm usage",
+          "Policies with similar SR diverge in how tasks are executed",
+          "Task Progression metric measures how far execution advances through staged sub-goals",
+          "Behavioral metrics correlate with success in over half of task-metric pairs",
+          "Fine-grained metrics remain informative when binary success saturates"
+        ],
+        "connection_to_project": "Closest published work in spirit. Key differentiator: Our paper proposes TCC/AUTCC as single scalar + trajectory-level framework with formal axiomatic properties. RoboEval has per-metric reporting. Also our paper explicitly positions AEI/HKA as secondary diagnostics.",
+        "open_source_code": {
+          "available": true,
+          "repo_url": "https://robo-eval.github.io/",
+          "official": true,
+          "discovered_via": "project_page",
+          "notes": "Project page available; code availability to be confirmed"
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2509_19524",
+        "arxiv_id": "2509.19524",
+        "title": "Score the Steps, Not Just the Goal: VLM-Based Subgoal Evaluation for Robotic Manipulation",
+        "authors": ["Ramy ElMallah", "Krish Chhajer", "Chi-Guhn Lee"],
+        "venue": "CoRL 2025 Eval&Deploy Workshop",
+        "submitted_to": "CoRL Workshop",
+        "date": "2025-09-23",
+        "relevance_score": 9,
+        "relevance_rationale": "Argues exactly the same core thesis: binary SR obscures partial competence. Proposes per-subgoal SR vectors. Uses VLMs as automated judges. Design principles for community-driven evaluation.",
+        "key_claims": [
+          "Single binary SR obscures where policy succeeds or fails along multi-step tasks",
+          "Per-subgoal SR vectors make partial competence visible",
+          "VLM-based automated judging enables scalable evaluation",
+          "Subgoal-level reporting should become standard practice"
+        ],
+        "connection_to_project": "Highly aligned but different instantiation. Our TCC/AUTCC are continuous trajectory-level metrics; StepEval is discrete per-subgoal binary. Complementary rather than competing.",
+        "open_source_code": {
+          "available": false,
+          "notes": "Workshop paper; open-source project intended but not yet confirmed"
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2506_06677",
+        "arxiv_id": "2506.06677",
+        "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
+        "authors": ["Songhao Han", "et al."],
+        "venue": "NeurIPS 2025",
+        "submitted_to": "NeurIPS",
+        "date": "2025-06-07 (v1), accepted NeurIPS 2025",
+        "relevance_score": 8,
+        "relevance_rationale": "NeurIPS 2025 paper on long-horizon manipulation benchmark. Multi-dimensional evaluation protocol. System 2 reasoning evaluation. Provides dataset and evaluation framework.",
+        "key_claims": [
+          "Existing benchmarks limited in temporal scale and structural complexity",
+          "RoboCerebra features significantly longer action sequences and denser annotations",
+          "Multi-dimensional evaluation protocol targeting planning, reflection, memory",
+          "Four complementary evaluation metrics for System 2 behavior"
+        ],
+        "connection_to_project": "Provides long-horizon benchmark context. Multi-dimensional evaluation aligns with our secondary analysis framing. Our differentiator: RoboCerebra is a benchmark paper; ours is a methodology/evaluation theory paper.",
+        "open_source_code": {
+          "available": true,
+          "repo_url": "https://robocerebra.github.io/",
+          "official": true,
+          "discovered_via": "project_page",
+          "notes": "NeurIPS 2025, project page available"
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2509_25358",
+        "arxiv_id": "2509.25358",
+        "title": "SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation",
+        "authors": ["et al."],
+        "venue": "arXiv 2025 / OpenReview",
+        "submitted_to": "TBD",
+        "date": "2025-09",
+        "relevance_score": 7,
+        "relevance_rationale": "Stage-aware reward modeling for long-horizon manipulation. Progress signals from natural-language subtask annotations. Addresses reward model limitations for fine-grained progress.",
+        "key_claims": [
+          "PRMs lack step-aware understanding for fine-grained manipulation progress",
+          "Stage-aware reward modeling jointly predicts task stage and progress",
+          "Ground-truth subgoal labels enable better reward shaping"
+        ],
+        "connection_to_project": "Related work on progress evaluation but from reward modeling perspective. Our TCC/AUTCC are evaluation metrics, not training rewards. Complementary.",
+        "open_source_code": {
+          "available": false,
+          "notes": "Not yet confirmed"
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2503_24278",
+        "arxiv_id": "2503.24278",
+        "title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+        "authors": ["et al."],
+        "venue": "arXiv 2025 (Berkeley)",
+        "submitted_to": "TBD",
+        "date": "2025-03",
+        "relevance_score": 7,
+        "relevance_rationale": "Addresses scalable evaluation of robot policies. Uses robust success classifiers and reset policies. 24/7 autonomous evaluation.",
+        "key_claims": [
+          "Real-world evaluation is costly and requires minimal human intervention",
+          "AutoEval uses foundation models for success detection and reset",
+          "Evaluation results correlate with ground-truth human-run evaluations"
+        ],
+        "connection_to_project": "Related evaluation infrastructure work but focused on autonomous success detection. Our work is about what metrics to use, not how to automate evaluation.",
+        "open_source_code": {
+          "available": true,
+          "repo_url": "https://github.com/zhouzypaul/auto_eval",
+          "official": true,
+          "discovered_via": "github",
+          "notes": "GitHub repo available"
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_1909_12271",
+        "arxiv_id": "1909.12271",
+        "title": "RLBench: The Robot Learning Benchmark & Learning Environment",
+        "authors": ["Stephen James", "et al."],
+        "venue": "ICRA/IROS Workshop or Similar",
+        "submitted_to": "ICRA/IROS",
+        "date": "2019",
+        "relevance_score": 7,
+        "relevance_rationale": "Standard large-scale manipulation benchmark with 100+ tasks. Widely used as evaluation suite. Has staged tasks and task variations.",
+        "key_claims": [
+          "100+ unique hand-designed tasks from simple to multi-stage",
+          "Comprehensive sensor modalities (RGB, depth, segmentation, proprioception)",
+          "Task system allows custom task definitions and success conditions"
+        ],
+        "connection_to_project": "Potential evaluation benchmark for our metrics. Multi-stage tasks enable progress evaluation. Widely adopted baseline for comparison.",
+        "open_source_code": {
+          "available": true,
+          "repo_url": "https://github.com/stepjam/RLBench",
+          "official": true,
+          "discovered_via": "github",
+          "license": "MIT",
+          "notes": "Well-established benchmark with code"
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2310_08864",
+        "arxiv_id": "2310.08864",
+        "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+        "authors": ["Octo扁", "et al. (Google DeepMind + collaborators)"],
+        "venue": "ICRA/IROS 2024 / Science Robotics",
+        "submitted_to": "Science Robotics or ICRA",
+        "date": "2023-10",
+        "relevance_score": 6,
+        "relevance_rationale": "Foundational dataset paper. RT-X models trained on unified data format across 60+ datasets. Enables cross-embodiment generalization. Background context for where manipulation policies are.",
+        "key_claims": [
+          "Unified data format across 60+ robot datasets",
+          "RT-2-X models show cross-embodiment generalization",
+          "OpenX-Embodiment enables data-efficient robot learning"
+        ],
+        "connection_to_project": "Contextual background. Explains why evaluation needs to be more sophisticated as policies become more general.",
+        "open_source_code": {
+          "available": true,
+          "repo_url": "https://github.com/google-deepmind/open_x_embodiment",
+          "official": true,
+          "discovered_via": "github",
+          "notes": "Large-scale foundational dataset"
+        }
+      },
+      {
+        "paper_id": "paper_robo_eval_github",
+        "title": "Robo-Dopamine: Process Reward Models for Robotic Manipulation with Step-Aware Understanding",
+        "authors": ["et al."],
+        "venue": "Project Page",
+        "date": "2025",
+        "relevance_score": 6,
+        "relevance_rationale": "PRM work for manipulation. Addresses reward model limitations: lack of step-aware understanding, single-view perception. Progress on fine-grained manipulation evaluation.",
+        "key_claims": [
+          "PRMs lack step-aware understanding for fine-grained manipulation",
+          "Single-view perception leads to unreliable progress assessment",
+          "Reward shaping procedures affected by these limitations"
+        ],
+        "connection_to_project": "Related work on progress-based reward. Our TCC/AUTCC are model-free evaluation metrics.",
+        "open_source_code": {
+          "available": false,
+          "notes": "Project page: robo-dopamine.github.io"
+        }
+      },
+      {
+        "paper_id": "paper_calvin",
+        "title": "CALVIN: Composing Actions from Language and Vision - Long-Horizon Robot Learning Benchmark",
+        "authors": ["et al."],
+        "venue": "NeurIPS 2022 Competition / Paper",
+        "submitted_to": "NeurIPS",
+        "date": "2022",
+        "relevance_score": 6,
+        "relevance_rationale": "Long-horizon language-conditioned manipulation benchmark. Multi-step tasks. Open-source. Used as baseline comparison.",
+        "key_claims": [
+          "CALVIN benchmark for learning long-horizon language-conditioned tasks",
+          "More complex in sequence length and instruction diversity than prior benchmarks",
+          "Supports multi-task and few-shot learning research"
+        ],
+        "connection_to_project": "Existing long-horizon benchmark. Potential comparison target for our evaluation framework.",
+        "open_source_code": {
+          "available": true,
+          "repo_url": "https://github.com/mees/calvin",
+          "official": true,
+          "discovered_via": "github",
+          "notes": "Well-established benchmark with code"
+        }
+      },
+      {
+        "paper_id": "paper_arxiv_2512_04308",
+        "arxiv_id": "2512.04308",
+        "title": "ResponsibleRobotBench: Benchmarking Responsible Robot Manipulation with Multi-Dimensional Metrics",
+        "authors": ["et al."],
+        "venue": "arXiv 2025",
+        "submitted_to": "TBD",
+        "date": "2025-12",
+        "relevance_score": 7,
+        "relevance_rationale": "Multi-dimensional evaluation including safety-aware task success, human intervention, and task cost. Similar spirit of going beyond single metrics.",
+        "key_claims": [
+          "Proposes multi-dimensional metrics jointly capturing safety-aware task success",
+          "Evaluates human intervention frequency and task cost",
+          "Modular design allows researchers to plug in novel components"
+        ],
+        "connection_to_project": "Convergent work on multi-dimensional evaluation. Our contribution frames this as process-aware vs outcome-based, with layered metrics.",
+        "open_source_code": {
+          "available": false,
+          "notes": "arXiv 2512.04308"
+        }
+      },
+      {
+        "paper_id": "paper_mdpi_metrics_2023",
+        "title": "Measuring Performance: Metrics for Manipulator Design, Control, and Optimization",
+        "authors": ["et al."],
+        "venue": "MDPI Robotics 2023",
+        "submitted_to": "MDPI Robotics",
+        "date": "2023",
+        "relevance_score": 5,
+        "relevance_rationale": "Survey of performance metrics for industrial robots. Fragmented landscape of metrics. Discusses need for unified framework.",
+        "key_claims": [
+          "Performance metrics landscape for industrial manipulators is fragmented",
+          "Limited effort toward unified framework",
+          "Survey covers mechanical performance metrics"
+        ],
+        "connection_to_project": "Background survey. Positions our work within the broader evaluation methodology landscape.",
+        "open_source_code": {
+          "available": false,
+          "notes": "Survey paper"
+        }
+      }
+    ],
+    "ranked_candidates": [
+      "paper_arxiv_2603_21669",
+      "paper_arxiv_2507_00435",
+      "paper_arxiv_2603_13616",
+      "paper_arxiv_2509_19524",
+      "paper_arxiv_2506_06677",
+      "paper_arxiv_2512_04308",
+      "paper_arxiv_2509_25358",
+      "paper_arxiv_2503_24278",
+      "paper_arxiv_1909_12271",
+      "paper_arxiv_2310_08864",
+      "paper_robo_eval_github",
+      "paper_calvin",
+      "paper_mdpi_metrics_2023"
+    ],
+    "discovery_summary": {
+      "total_papers_found": 13,
+      "high_relevance": 5,
+      "medium_relevance": 5,
+      "background_context": 3,
+      "most_critical_competitors": [
+        "PRM-as-a-Judge (arXiv:2603.21669) - most recent, strongest alignment",
+        "RoboEval (arXiv:2507.00435) - closest published work in spirit"
+      ],
+      "key_themes_in_landscape": [
+        "Beyond binary success / process-aware evaluation (RoboEval, StepEval, PRM-as-a-Judge, Beyond Binary Success)",
+        "Long-horizon benchmark design (RoboCerebra, CALVIN, RLBench)",
+        "Progress/reward modeling (SARM, Robo-Dopamine, PRM-as-a-Judge)",
+        "Multi-dimensional / fine-grained evaluation (RoboEval, ResponsibleRobotBench, Eval-Actions)",
+        "Statistical evaluation frameworks (Beyond Binary Success)"
+      ],
+      "competitive_position_analysis": "The space of 'beyond success rate' evaluation for robotic manipulation is getting increasingly crowded in 2025-2026. However, existing work differs in: (1) instantiation method (VLM-based vs model-free metrics), (2) whether they propose new benchmarks vs evaluation theory, (3) whether they treat action efficiency and motion quality as primary or secondary. Our paper's TCC/AUTCC approach is model-free (doesn't require trained PRMs), positioned as evaluation methodology (not new benchmark), and explicitly layered with AEI/HKA as secondary diagnostics."
+    }
+  },
+  "execution_truth": {
+    "stage_run_id": "run_1.1_20260409",
+    "claimed_status": "completed",
+    "expected_items_count": 0,
+    "terminal_items_count": 13,
+    "item_manifest_path": ".research-os/progress-eval-manipulation/runs/run_1.1_20260409.json"
+  },
+  "context_block": {
+    "papers_analyzed": [],
+    "key_findings": [
+      "PRM-as-a-Judge (March 2026) is the most recent and closest aligned work",
+      "RoboEval (July 2025) is the closest published work with nearly identical thesis",
+      "Beyond Binary Success (March 2026) provides statistical framework for fine-grained metrics",
+      "StepEval (Sep 2025) proposes subgoal-level SR vectors",
+      "The evaluation-beyond-SR space is active and convergent in 2025-2026",
+      "Key differentiator for our paper: model-free TCC/AUTCC vs PRM-based approaches"
+    ],
+    "next_suggested_skill": "paper-triage"
+  },
+  "artifacts_created": [
+    ".research-os/progress-eval-manipulation/runs/run_1.1_20260409.json",
+    ".research-os/progress-eval-manipulation/outputs/discovery_1.1_20260409.json"
+  ],
+  "cache_keys": [],
+  "provenance": {
+    "project_id": "proj_progress-eval-manipulation",
+    "source_inputs": ["web_search (duckduckgo, searxng, google)", "web_fetch (arXiv pages, project pages)"],
+    "llm_trace_ids": [],
+    "event_ids": []
+  },
+  "performance": {
+    "latency_ms": 0,
+    "cache_hit": false
+  }
+}

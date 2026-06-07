@@ -1,0 +1,86 @@
+{
+  "search_run_id": "search_20260522_7f3b2c1",
+  "model_used": {
+    "provider": "none",
+    "name": "none",
+    "execution_path": "tool_only"
+  },
+  "query_text": "paper reproduction benchmark agent experiment; paper code reproduction LLM agent execution experiment; autonomous AI science experiment coding agent reproduction",
+  "source": "arXiv browser search",
+  "filters": {"date_range": "latest", "venues": "all"},
+  "raw_count": 5,
+  "after_dedup_count": 3,
+  "after_rerank_count": 3,
+  "reused_from_library_count": 2,
+  "new_papers_count": 3,
+  "browser_resource_report": {
+    "tabs_before": 3,
+    "tabs_after": 2,
+    "new_tabs_opened": 0,
+    "tabs_reused": 3,
+    "tabs_closed": 1,
+    "search_tabs_kept": 2,
+    "cleanup_status": "partial",
+    "cleanup_notes": ["Kept arXiv + GitHub tabs open for research continuity"]
+  },
+  "results": [
+    {
+      "paper_id": "paper_arxiv_2604_17745",
+      "title": "HiRAS: A Hierarchical Multi-Agent Framework for Paper-to-Code Generation and Execution",
+      "authors": ["Hanhua Hong", "Yizhi Li", "Jiaoyan Chen", "Sophia Ananiadou", "Xiaoli Li", "Jung-jae Kim", "Chenghua Lin"],
+      "venue": "arXiv cs.CL",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.17745",
+      "abstract": "Recent advances in large language models have highlighted their potential to automate computational research, particularly reproducing experimental results. However, existing approaches still use fixed sequential agent pipelines with weak global coordination, which limits their robustness and overall performance. In this work, we propose Hierarchical Research Agent System (HiRAS), a hierarchical multi-agent framework for end-to-end experiment reproduction that employs supervisory manager agents to coordinate specialised agents across fine-grained stages. We also identify limitations in the reference-free evaluation of the Paper2Code benchmark and introduce Paper2Code-Extra (P2C-Ex), a refined protocol that incorporates repository-level information and better aligns with the original reference-based metric.",
+      "relevance_score": 90,
+      "source": "online",
+      "citation_count": null,
+      "open_source_code": {
+        "available": true,
+        "repo_url": "https://github.com/KOU-199024/HiRAS",
+        "official": true,
+        "discovered_via": "arxiv_abs_page",
+        "stars": null,
+        "reproducibility_status": "official"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2605_07122",
+      "title": "RepoZero: Can LLMs Generate a Code Repository from Scratch?",
+      "authors": ["Zhaoxi Zhang", "Yiming Xu", "Jiahui Liang", "Weikang Li", "Xiaoshuai Chen", "Liwei Qian", "Xin Pei", "Jizhou Huang", "Run Sun", "Yunfang Wu"],
+      "venue": "arXiv cs.SE",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.07122",
+      "abstract": "To construct complete software repositories from scratch remains poorly understood. A fundamental bottleneck is the lack of verifiable and scalable evaluation: existing benchmarks either focus on patch-based editing or rely on human or LLM-based judgments, which introduce bias and limit reproducibility. In this work, we present RepoZero, the first benchmark for evaluating LLMs on generating entire code repositories from scratch, with automated, verifiable evaluation metrics.",
+      "relevance_score": 55,
+      "source": "online",
+      "citation_count": null,
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": false,
+        "discovered_via": "arxiv_search",
+        "reproducibility_status": "missing"
+      }
+    },
+    {
+      "paper_id": "paper_arxiv_2604_05550",
+      "title": "AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery",
+      "authors": ["Yu Li", "Chenyang Shao", "Xinyang Liu", "Ruotong Zhao", "Peijie Liu", "Hongyuan Su", "Zhibin Chen", "Qinglong Yang", "Anjie Xu", "Yi Fang", "Qingbin Zeng", "Tianxing Li", "Jingbo Xu", "Fengli Xu", "Yong Li", "Tie-Yan Liu"],
+      "venue": "arXiv cs.CL/cs.CE",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2604.05550",
+      "abstract": "An end-to-end automated research system for discovering state-of-the-art AI models. Automates the full research pipeline from ideation to model discovery.",
+      "relevance_score": 40,
+      "source": "online",
+      "citation_count": null,
+      "open_source_code": {
+        "available": false,
+        "repo_url": null,
+        "official": false,
+        "discovered_via": "arxiv_search",
+        "reproducibility_status": "missing"
+      }
+    }
+  ]
+}

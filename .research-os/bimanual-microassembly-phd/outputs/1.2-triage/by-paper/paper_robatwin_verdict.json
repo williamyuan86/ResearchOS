@@ -1,0 +1,11 @@
+{
+  "paper_id": "paper_arxiv_2506_23351",
+  "title": "Ag2x2: Robust Agent-Agnostic Visual Representations for Zero-Shot Bimanual Manipulation",
+  "verdict": "SKIM_ONLY",
+  "triage_score": 2,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "已在本项目知识图谱中（P11），为IROS 2025 Oral论文。零样本双臂泛化有参考价值，但其核心工作（协调感知视觉表示）已在KG中有记录。最新发现仅补全引用信息。",
+  "key_memory_point": "已在KG中为P11节点，无需重复深度分析"
+}

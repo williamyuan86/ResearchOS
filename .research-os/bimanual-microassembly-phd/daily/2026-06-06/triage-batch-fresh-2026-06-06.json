@@ -1,0 +1,243 @@
+{
+  "schema_version": "2.0.0",
+  "project": "bimanual-microassembly-phd",
+  "run_date": "2026-06-06",
+  "discovery_run": "search_20260606_b0419",
+  "queries_executed": [
+    "site:openreview.net bimanual manipulation contact rich 2025 (brave)",
+    "site:openreview.net CoRL 2025 bimanual OR dual-arm manipulation (brave)",
+    "Sergey Levine OR Pieter Abbeel OR Chelsea Finn bimanual manipulation 2025 openreview (brave)",
+    "NVIDIA GR00T bimanual OR dual-arm manipulation 2025 foundation model (brave)",
+    "site:news.ycombinator.com bimanual OR dual-arm robot manipulation (brave)",
+    "arxiv abs bimanual manipulation micro-assembly contact-rich May 2026 (brave)",
+    "\"VT-Refine\" OR \"HumanoidGen\" OR \"COMBO-Grasp\" OR \"SafeBimanual\" arxiv bimanual (brave)",
+    "arxiv.org/abs/2605.21710 PGDG",
+    "arxiv.org/abs/2604.07335 TAMEn",
+    "arxiv.org/abs/2603.01495 Bimanual XR",
+    "arxiv.org/abs/2605.13452 CUBic",
+    "arxiv.org/abs/2605.20433 SO-TA",
+    "arxiv.org/abs/2508.21063 Prompt-to-Product",
+    "arxiv.org/abs/2502.05086 REASSEMBLE",
+    "arxiv.org/abs/2412.02676 GLIDE",
+    "arxiv.org/abs/2502.16908 ARMADA",
+    "arxiv.org/abs/2503.14734 GR00T N1",
+    "arxiv.org/abs/2502.08054 COMBO-Grasp",
+    "arxiv.org/abs/2507.00833 HumanoidGen",
+    "arxiv.org/abs/2508.18268 SafeBimanual",
+    "arxiv.org/abs/2505.13667 ADCS"
+  ],
+  "source_coverage": {
+    "openreview": true,
+    "openreview_forum": true,
+    "official_proceedings_mlr_press": false,
+    "official_proceedings_corl": true,
+    "official_proceedings_icra": true,
+    "arxiv_supplement": true,
+    "news_ycombinator": true,
+    "fallback_warnings": [
+      "MLR Press 官方 proceedings 搜索未产出新候选（搜索接口被反爬）",
+      "roboticsconference.org 官方 ICRA proceedings 搜索未直接产出（仅通过 arXiv 兜底）"
+    ]
+  },
+  "counts": {
+    "DEEP_READ": 6,
+    "SKIM_ONLY": 7,
+    "REJECT": 0,
+    "KNOWN_PRIOR": 3,
+    "total_candidates": 16
+  },
+  "deep_read": [
+    {
+      "id": "D13",
+      "title": "PGDG: Physically Grounded Data Generation for Robust Bimanual Policy Learning from a Single Demonstration",
+      "arxiv_id": "2605.21710",
+      "venue": "arXiv preprint (May 2026)",
+      "year": 2026,
+      "authors": [
+        "PGDG team (single demo data generation)"
+      ],
+      "reason": "针对 bimanual contact-rich manipulation 数据稀缺问题，从单一演示生成多样化恢复行为数据；RotateBox-Pitch 任务上 35%→82% real-world success；并展示对 GR00T 等基础模型 fine-tuning 增益（46%→77%）。对微装配的单次演示扩展、接触动态数据合成有直接方法价值。",
+      "method": "Physics-grounded sampler + dataset curator 交替迭代 + 短时域采样控制 relabel",
+      "datasets": [
+        "4 bimanual manipulation tasks (incl. RotateBox-Pitch)",
+        "GR00T fine-tuning suite"
+      ],
+      "tasks": [
+        "bimanual contact-rich policy from single demo",
+        "zero-shot real-world transfer",
+        "foundation-model fine-tuning"
+      ]
+    },
+    {
+      "id": "D14",
+      "title": "TAMEn: Tactile-Aware Manipulation Engine for Closed-Loop Data Collection in Contact-Rich Tasks",
+      "arxiv_id": "2604.07335",
+      "venue": "arXiv preprint (April 2026)",
+      "year": 2026,
+      "authors": [
+        "TAMEn team (wearable tactile interface)"
+      ],
+      "reason": "可穿戴跨形态 tactile 接口 + dual-modal acquisition (mocap + VR) + pyramid 数据 regime（tactile pretrain + task demo + recovery），bimanual 任务成功率 34%→75%；硬件与数据集开源。对微装配的触觉感知闭环、bimanual contact-rich 数据收集有硬件-方法双重借鉴价值。",
+      "method": "Cross-morphology wearable tactile gripper + dual-mode acquisition + pyramid tactile pretrain + HIL recovery data",
+      "datasets": [
+        "TAMEn bimanual contact-rich benchmark (open-source hardware + dataset)"
+      ],
+      "tasks": [
+        "visuo-tactile bimanual contact-rich manipulation",
+        "closed-loop recovery teleoperation",
+        "in-the-wild tactile demonstration"
+      ]
+    },
+    {
+      "id": "D16",
+      "title": "GLIDE: Planning-Guided Diffusion Policy Learning for Generalizable Contact-Rich Bimanual Manipulation",
+      "arxiv_id": "2412.02676",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "authors": [
+        "GLIDE team (planning-guided diffusion)"
+      ],
+      "reason": "用 model-based 运动规划器在随机化环境中生成大规模 contact-rich bimanual 合成演示，再训练 task-conditioned diffusion policy；显式讨论 sim-to-real gap 的 feature/action/augmentation 设计选项；面向 diverse geometries/dimensions/properties 泛化。是合成数据驱动 bimanual 微装配策略的典型方法学样板。",
+      "method": "Model-based planning in randomized sim → large-scale synthetic demos → task-conditioned diffusion policy BC",
+      "datasets": [
+        "GLIDE synthetic bimanual contact-rich trajectories",
+        "real-world bimanual diverse objects"
+      ],
+      "tasks": [
+        "contact-rich bimanual manipulation",
+        "sim-to-real generalization",
+        "task-conditioned visuomotor policy"
+      ]
+    },
+    {
+      "id": "D17",
+      "title": "COMBO-Grasp: Learning Constraint-Based Manipulation for Bimanual Occluded Grasping",
+      "arxiv_id": "2502.08054",
+      "venue": "CoRL 2025 (arXiv preprint)",
+      "year": 2025,
+      "authors": [
+        "Jun Yamada and 3 others"
+      ],
+      "reason": "CoRL 2025 接收的 bimanual occluded grasping 框架：constraint policy 产生 stabilizing pose + grasping policy 用 RL 重新定向抓取 + value function-guided policy coordination 实现跨策略梯度协调。直接对应 bimanual 微装配中一个手臂稳定/夹持、另一只手臂精细操作的角色分工范式。",
+      "method": "Two coordinated policies (constraint self-supervised + grasping RL) with value-function gradient coordination + teacher-student point-cloud distillation",
+      "datasets": [
+        "bimanual occluded grasping benchmark (sim + real)"
+      ],
+      "tasks": [
+        "bimanual occluded grasping",
+        "policy coordination via value function gradient",
+        "real-world point cloud deployment"
+      ]
+    },
+    {
+      "id": "D18",
+      "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
+      "arxiv_id": "2507.00833",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "authors": [
+        "HumanoidGen team"
+      ],
+      "reason": "针对 humanoid 平台 bimanual + dexterous hands 演示稀缺问题，用 atomic dexterous operations + LLM planner 生成 relational constraints + MCTS 提升 long-horizon 推理；2D/3D diffusion policy 都可随数据规模提升。微装配中可以借鉴 LLM+MCTS 自动生成装配任务-约束组合的思路。",
+      "method": "Atomic dexterous operations + LLM planner with MCTS + 2D/3D diffusion policy data scaling",
+      "datasets": [
+        "HumanoidGen benchmark (augmented scenarios)"
+      ],
+      "tasks": [
+        "bimanual dexterous manipulation data scaling",
+        "long-horizon LLM planning",
+        "humanoid dual-arm assembly"
+      ]
+    },
+    {
+      "id": "D19",
+      "title": "SafeBimanual: Diffusion-based Trajectory Optimization for Safe Bimanual Manipulation",
+      "arxiv_id": "2508.18268",
+      "venue": "CoRL 2025 (arXiv preprint)",
+      "year": 2025,
+      "authors": [
+        "SafeBimanual team"
+      ],
+      "reason": "CoRL 2025 工作，针对 bimanual diffusion policy 物理安全问题（撕裂物体、两臂/物碰撞）提出 test-time trajectory optimization；用 VLM schedule 多种 cost function（tearing、collision、proximity）通过 guided diffusion sampling 优化动作。RoboTwin 8 任务 +13.7% 成功率、−18.8% 危险交互；real-world 4 任务 +32.5%。对微装配中 contact-rich bimanual 安全约束的工程实现直接相关。",
+      "method": "VLM-scheduled cost functions (tearing/collision/proximity) + guided sampling on pre-trained diffusion policy",
+      "datasets": [
+        "RoboTwin 8 simulated bimanual tasks",
+        "4 real-world bimanual tasks"
+      ],
+      "tasks": [
+        "safe bimanual diffusion policy",
+        "VLM-keypoint cost scheduling",
+        "test-time trajectory optimization"
+      ]
+    }
+  ],
+  "skim_only": [
+    {
+      "id": "D20",
+      "title": "ARMADA: A low-cost and lightweight 6 DoF bimanual arm for dynamic and contact-rich manipulation",
+      "arxiv_id": "2502.16908",
+      "reason": "硬件平台 paper：$6,100 全开源 6DoF 双臂，6.16m/s 速度，针对 dynamic manipulation（snatching, hammering, throwing）。与微装配的方法学杠杆偏低，标记 SKIM 供硬件参考。",
+      "year": 2025
+    },
+    {
+      "id": "D21",
+      "title": "Prompt-to-Product: Generative Assembly via Bimanual Manipulation",
+      "arxiv_id": "2508.21063",
+      "reason": "LLM 文本 → LEGO 设计 + bimanual 实体拼装 pipeline；属于创意-装配桥梁工作，与微装配工艺本体相关性中等，标记 SKIM 关注 generative assembly 方向。",
+      "year": 2025
+    },
+    {
+      "id": "D22",
+      "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+      "arxiv_id": "2503.14734",
+      "reason": "NVIDIA 通用 humanoid VLA 基础模型，dual-system（VLM + diffusion transformer）；bimanual 是其多种 embodiment 之一。范围过广，对微装配针对性有限，标记 SKIM（已存于 NVIDIA 路线图）。",
+      "year": 2025
+    },
+    {
+      "id": "D23",
+      "title": "REASSEMBLE: A Multimodal Dataset for Contact-rich Robotic Assembly and Disassembly",
+      "arxiv_id": "2502.05086",
+      "reason": "单臂 NIST 装配板多模态数据集（event camera、force-torque、mic、RGB）；对 bimanual 微装配数据集设计有借鉴，但本体为单臂，标记 SKIM。",
+      "year": 2025
+    },
+    {
+      "id": "D25",
+      "title": "Bimanual XR Specification of Relative and Absolute Assembly Hierarchies for Teleoperation",
+      "arxiv_id": "2603.01495",
+      "reason": "HCI/VR 论文：用 XR 指定 bimanual 装配任务层次结构（relative/absolute 6DoF pose group）。偏 teleoperation specification 而非策略学习，标记 SKIM 关注 teleop 编程方向。",
+      "year": 2026
+    },
+    {
+      "id": "D26",
+      "title": "Spacetime Optimal-Transport Attention for Visuo-Haptic Imitation Learning of Contact-Rich Manipulation",
+      "arxiv_id": "2605.20433",
+      "reason": "tri-modal (vision + F/T + proprio) OT-based attention 用于 peg-in-hole / connector insertion；任务为单臂 contact-rich，与 bimanual 微装配方法学相关但 bimanual 维度弱，标记 SKIM 关注 tri-modal fusion 思路。",
+      "year": 2026
+    },
+    {
+      "id": "D27",
+      "title": "AnyBimanual: Transferring Unimanual Policy for General Bimanual Manipulation",
+      "arxiv_id": "2412.06779",
+      "reason": "将单臂策略迁移到 bimanual 任务以减少 bimanual 演示成本；通过原子运动参数化与角色分配（stabilizing vs acting arm）。与微装配中的演示数据效率相关但方法偏 imitation 通用化，标记 SKIM。",
+      "year": 2024
+    }
+  ],
+  "reject": [],
+  "browser_resource_report": {
+    "tabs_before_run": 0,
+    "tabs_after_run": 0,
+    "ai_studio_tabs_opened": 0,
+    "new_tabs_opened_this_run": 0,
+    "tabs_reused": 1,
+    "tabs_closed": 0,
+    "search_tabs_kept": 0,
+    "cleanup_status": "completed",
+    "cleanup_notes": [
+      "Single active search tab reused for ~30 navigations (Google → Brave → DuckDuckGo → OpenReview → arXiv)",
+      "No new tabs created beyond the initial single search tab; all detail pages navigated in same tab",
+      "browser_session.py cleanup ran: 0 tabs closed, 1 active tab present",
+      "browser_session.py close ran: browser session terminated",
+      "Final tab list returns connection-refused (browser fully closed) - confirmed zero tabs after task"
+    ]
+  }
+}

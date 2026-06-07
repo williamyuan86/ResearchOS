@@ -1,0 +1,154 @@
+{
+  "paper_id": "arxiv_2507.00435",
+  "metadata": {
+    "title": "RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation",
+    "arXiv": "2507.00435",
+    "venue": "arXiv 2025-07-01",
+    "authors": ["Yi Ru Wang", "Carter Ung", "Grant Tannert", "Jiafei Duan", "Josephine Li", "Amy Le", "Rishabh Oswal", "Markus Grotz", "Wilbert Pumacay", "Yuquan Deng", "Ranjay Krishna", "Dieter Fox", "Siddhartha Srinivasa"],
+    "institutions": ["University of Washington", "University of Houston", "Allen Institute for AI"],
+    "subjects": ["cs.RO", "cs.AI", "cs.CV"]
+  },
+  "analysis": {
+    "1_core_problem": {
+      "problem_posed": "Current manipulation benchmarks reduce performance to binary success, which conceals critical policy weaknesses — poor coordination, slipping, asymmetric arm usage — especially in bimanual manipulation tasks.",
+      "is_real_problem": true,
+      "problem_rationale": "真问题。Binary success saturation is well-documented: when tasks become easy or hard enough, success rate becomes uninformative. The paper empirically validates this (59.4% of task-metric pairs show behavioral metrics correlating with success even when binary success saturates). The field has lacked structured diagnostic tools for bimanual coordination specifically.",
+      "importance": "High。论文揭示了评估基础设施落后于算法进步的现状。Bimanual manipulation adds substantial coordination complexity (spatial alignment, temporal synchronization, asymmetric control) that unimanual benchmarks cannot capture. The need for fine-grained behavioral diagnostics is genuine and timely.",
+      "gap_addressed": "没有精细化、可诊断的bimanual manipulation评估框架。现有的BiGym、PerAct2、RoboTwin都缺乏系统化的failure mode分析能力。"
+    },
+    "2_competitive_analysis": {
+      "position_vs_TCC_AUTCC": "背景 + 互补",
+      "TCC_AUTCC_context": "TCC/AUTCC框架的核心是Task Progression——通过任务进度状态机捕获执行轨迹中的阶段转换信号。如果TCC/AUTCC的论文研究如何通过progress信号改善策略学习，那RoboEval研究的是如何更好地评估策略的execution quality。两者是正交的：RoboEval提供评估维度，TCC/AUTCC提供学习信号。",
+      "task_progression_vs_TCC": {
+        "mechanism": "RoboEval's Task Progression is a logging/evaluation concept — it decomposes tasks into semantically grounded stages (skill-specific) and logs stage-wise success flags as binary indicators. TCC/AUTCC's Task Progression is a learning signal — it uses progress state transitions to modulate policy behavior (e.g., predict what comes next, detect stuck states, adapt control).",
+        "core_assumptions": "RoboEval assumes that behavioral metrics (trajectory, spatial, coordination) and stage-wise outcomes together reveal policy deficiencies. TCC/AUTCC assumes that the structure of task progression (ordered state transitions) is itself informative for learning better policies.",
+        "scope": "RoboEval is evaluation-only (diagnostic). TCC/AUTCC is learning-oriented (generative).",
+        "complementarity": "RoboEval can serve as the evaluation substrate for TCC/AUTCC policies — providing the fine-grained metrics to validate that TCC progress signals actually produce better execution quality, not just higher binary success."
+      },
+      "key_difference": "RoboEval tells you HOW and WHY a policy fails (diagnostic). TCC/AUTCC uses failure signals to make the policy learn better (generative).",
+      "potential_friction": "如果TCC/AUTCC论文声称'progress signal improves coordination'，RoboEval提供了验证这种claim的精确工具。"
+    },
+    "3_core_innovations": {
+      "method_innovations": [
+        {
+          "innovation": "Multi-dimensional metric taxonomy",
+          "description": "4类metric体系：trajectory-based (joint/cartesian path length, jerk), spatial (self-collision, environment collision, object slip), coordination (height discrepancy Δz, velocity divergence Δv), outcome (stage-wise success, binary success)",
+          "significance": "首个针对bimanual manipulation的完整metric taxonomy"
+        },
+        {
+          "innovation": "Tiered task structure with coordination taxonomy",
+          "description": "8个基础任务，每个3-5个变体；协调分类涵盖：unimanual, bimanual uncoordinated, loosely coordinated, tightly coordinated symmetric/asymmetric",
+          "significance": "从非抓住推到双臂同步提升，系统性覆盖bimanual技能空间"
+        },
+        {
+          "innovation": "VR-based teleoperation data collection",
+          "description": "3000+人类演示，通过VR系统采集，保证演示质量和协调多样性",
+          "significance": "高质量human-in-the-loop数据"
+        }
+      ],
+      "experimental_findings": [
+        "Binary success saturates for very easy or very hard tasks; behavioral metrics remain diagnostic",
+        "59.4% of task-metric pairs show behavioral metrics correlating significantly with success",
+        "Some policies consistently fail at specific substages (lifting, coordinated bimanual actions)",
+        "Asymmetric failure patterns across arms are policy-specific and detectable",
+        "Task difficulty modulates metric utility"
+      ]
+    },
+    "4_weaknesses_and_failure_modes": {
+      "intrinsic_weaknesses": [
+        {
+          "weakness": "Evaluation-only, not learning-inclusive",
+          "severity": "medium",
+          "description": "RoboEval本身不提供学习算法或训练框架。它只能告诉你policy怎么样，但不能直接帮助改善policy。这与TCC/AUTCC形成对比——后者用progress signal改善学习。"
+        },
+        {
+          "weakness": "Single embodiment (dual-arm manipulators)",
+          "severity": "medium",
+          "description": "专注于双臂机械臂，缺乏灵巧手(dexterous hand)或人形机器人(humanoid)设置。限制了向其他形态的泛化。"
+        },
+        {
+          "weakness": "Simulation-only",
+          "severity": "medium",
+          "description": "纯仿真环境，sim-to-real gap未验证。对于实际部署价值存疑。"
+        },
+        {
+          "weakness": "Limited task diversity (8 base tasks)",
+          "severity": "low-medium",
+          "description": "初始版本仅8个任务，PerAct2、RoboTwin已有更多。论文依赖任务扩展性声明，但尚未验证。"
+        },
+        {
+          "weakness": "Metric interpretability boundary unclear",
+          "severity": "low",
+          "description": "论文建立了metric与success的相关性，但没有建立因果关系——metric好是否真的意味着policy更好，还是只是一个代理指标？"
+        },
+        {
+          "weakness": "No learning-from-metrics",
+          "severity": "low-medium",
+          "description": "没有展示如何将诊断信号反馈到训练过程，形成'评估->诊断->改进'的闭环。"
+        }
+      ],
+      "failure_modes_of_approach": [
+        "当behavioral metric与success的相关性在某些任务类型中不成立时（~40%），这些metric的价值存疑",
+        "Metrics的weighting scheme未给出——如何综合成一个policy score不明确",
+        "人类演示的自然变异性是否足够覆盖failure mode的完整空间？"
+      ]
+    },
+    "5_implications_for_TCC_AUTCC": {
+      "what_to_adopt": [
+        "The metric taxonomy provides concrete dimensions (Δz, Δv, jerk, slip rate) that could serve as Observable Events in the TCC state machine — providing richer 'what happened' signals beyond binary success.",
+        "The stage decomposition methodology validates the assumption that bimanual tasks have ordered, skill-specific stages — directly analogous to the TCC Task Progression concept.",
+        "The finding that 'behavioral metrics remain informative when binary success saturates' is a direct motivation for why progress-based signals (TCC/AUTCC) are necessary rather than relying on success alone."
+      ],
+      "opportunity_from_weakness": [
+        "RoboEval诊断了failure modes但不修复它们 → TCC/AUTCC可以填补'使用progress signal自适应修正bimanual coordination'的学习方法",
+        "RoboEval只评估了现成policy（ACT, Diffusion Policy, BC, OpenVLA），没有展示如何基于诊断改善policy → 这正是TCC/AUTCC可以超越的切入点",
+        "The lack of learning-from-metrics means there's no baseline for 'metric-guided policy improvement' in bimanual setting → TCC/AUTCC的目标应用场景"
+      ],
+      "synergy_ potential": "TCC/AUTCC的progress signal机制 + RoboEval的诊断metrics = 完整的'评估-诊断-学习-再评估'闭环。RoboEval可作为TCC/AUTCC论文的evaluation substrate，证明progress-aware policy比non-progress-aware policy产生更好的coordination metrics。"
+    },
+    "6_knowledge_graph": {
+      "entities": [
+        {"id": "E1", "type": "Benchmark", "name": "RoboEval"},
+        {"id": "E2", "type": "Task", "name": "Bimanual Manipulation"},
+        {"id": "E3", "type": "Metric", "name": "Binary Success Rate"},
+        {"id": "E4", "type": "Metric", "name": "Behavioral Metrics"},
+        {"id": "E5", "type": "Metric", "name": "Coordination Metrics (Δz, Δv)"},
+        {"id": "E6", "type": "Metric", "name": "Task Progression"},
+        {"id": "E7", "type": "Metric", "name": "Trajectory Jerk"},
+        {"id": "E8", "type": "Metric", "name": "Object Slip Rate"},
+        {"id": "E9", "type": "Policy", "name": "ACT"},
+        {"id": "E10", "type": "Policy", "name": "Diffusion Policy"},
+        {"id": "E11", "type": "Policy", "name": "OpenVLA"},
+        {"id": "E12", "type": "Data", "name": "3000+ Human Demonstrations"},
+        {"id": "E13", "type": "Benchmark", "name": "RLBench"},
+        {"id": "E14", "type": "Benchmark", "name": "Meta-World"},
+        {"id": "E15", "type": "Benchmark", "name": "BiGym"},
+        {"id": "E16", "type": "Benchmark", "name": "PerAct2"},
+        {"id": "E17", "type": "Benchmark", "name": "RoboTwin"},
+        {"id": "E18", "type": "Concept", "name": "Coordination Taxonomy"},
+        {"id": "E19", "type": "Concept", "name": "Skill-specific Stages"},
+        {"id": "E20", "type": "Concept", "name": "Asymmetric Arm Failure"},
+        {"id": "E21", "type": "Concept", "name": "Binary Success Saturation"}
+      ],
+      "relations": [
+        {"from": "E1", "to": "E2", "relation": "evaluates", "weight": 1.0},
+        {"from": "E1", "to": "E4", "relation": "introduces_metric", "weight": 1.0},
+        {"from": "E1", "to": "E5", "relation": "introduces_metric", "weight": 1.0},
+        {"from": "E1", "to": "E6", "relation": "measures", "weight": 1.0},
+        {"from": "E1", "to": "E12", "relation": "provides", "weight": 1.0},
+        {"from": "E1", "to": "E18", "relation": "classifies_by", "weight": 0.9},
+        {"from": "E1", "to": "E19", "relation": "decomposes_into", "weight": 1.0},
+        {"from": "E4", "to": "E3", "relation": "complements_when_saturates", "weight": 0.9},
+        {"from": "E5", "to": "E18", "relation": "operationalizes", "weight": 0.8},
+        {"from": "E9", "to": "E1", "relation": "evaluated_on", "weight": 1.0},
+        {"from": "E10", "to": "E1", "relation": "evaluated_on", "weight": 1.0},
+        {"from": "E11", "to": "E1", "relation": "evaluated_on", "weight": 1.0},
+        {"from": "E21", "to": "E3", "relation": "motivates", "weight": 1.0},
+        {"from": "E1", "to": "E13", "relation": "extends_beyond", "weight": 0.8},
+        {"from": "E1", "to": "E14", "relation": "extends_beyond", "weight": 0.8},
+        {"from": "E1", "to": "E15", "relation": "extends_beyond", "weight": 0.8},
+        {"from": "E20", "to": "E5", "relation": "detected_by", "weight": 0.9}
+      ]
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "arxiv": "2603.13616",
+  "title": "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison",
+  "published": "2026-03-13",
+  "venue": "arXiv",
+  "deep_analysis": {
+    "1_core_problem": {
+      "problem_statement": "通用机器人操作策略在真实硬件评估中受限于极少量rollout，但现有评估方法：(1)二元成功率信息损失严重；(2)标准统计方法(如固定样本量t-test)需要大量样本，效率低下；(3)缺乏统一的统计框架同时处理离散和连续指标。",
+      "is_real_problem": true,
+      "problem_importance": "是真问题，且是工程落地瓶颈。核心矛盾：评估需求(高精度区分策略) vs 资源约束(硬件rollout极贵极少)。这个问题对整个领域benchmark文化有根本影响：当前很多论文只报告5-10次rollout的SR，无法区分策略的微小差异，导致虚假繁荣的SR数字。SAVI框架的价值在于：不降低统计可信度的前提下将样本需求降低70%。",
+      "why_now": "机器人策略能力接近实用门槛，真实硬件评估成为必选；统计方法(SAVI/e-value)在2022-2025年理论成熟，有现成工具可用。",
+      "key_constraint_addressed": "小样本下的统计可信度——同时解决评估信息量(细粒度指标)和评估效率(样本量)两个维度。"
+    },
+    "2_competitive_analysis": {
+      "position_vs_tcc_autcc": "互补+方法层协同。Beyond Binary Success与TCC/AUTCC处理同一个宏观问题(小样本细粒度评估)的不同子问题。",
+      "mechanism_comparison": {
+        "beyond_binary_success": {
+          "core_method": "SAVI (Safe, Anytime-Valid Inference)",
+          "key_property": "序贯测试(sequential testing)——可提前停止",
+          "output": "在预置置信度下做策略比较决策(二选一或继续评估)",
+          "handles": "离散partial credit + 连续reward/smoothness；参数化和非参数化",
+          "focus": "评估流程/测试程序设计"
+        },
+        "tcc_autcc": {
+          "core_method": "进度函数P(s_t) + AUC聚合",
+          "key_property": "单一可比较标量(AUTCC)",
+          "output": "策略排序 + 轨迹质量诊断",
+          "handles": "任意进度函数实例化",
+          "focus": "指标定义/聚合方法"
+        }
+      },
+      "complementary_aspects": [
+        "Beyond Binary Success解决'如何高效做统计推断'，TCC/AUTCC解决'用什么指标推断'——正交互补",
+        "SAVI可以和AUTCC结合：用AUTCC作为SAVI的测试统计量(AUTCC差值的sequential test)",
+        "Beyond Binary Success的实证发现'细粒度进度比二元成功能更快区分策略'，直接支持TCC/AUTCC的必要性论点"
+      ],
+      "competing_aspects": [
+        "两者都声称'超越二元成功'——存在叙事上的竞争，但实质是协同的",
+        "Beyond Binary Success中partial credit的离散化设计(0到max的分段)与TCC/AUTCC的连续进度曲线是不同粒度——但连续覆盖离散"
+      ],
+      "scope_comparison": {
+        "beyond_binary_success": "policy A vs B的比较决策，二元结论(哪个更好/无法区分)",
+        "tcc_autcc": "多个策略的相对排序，单策略的质量诊断"
+      }
+    },
+    "3_core_innovations": {
+      "method_innovations": [
+        "SAVI应用于机器人评估：首次将safe anytime-valid inference从理论统计引入机器人评估流程",
+        "统一框架：同时处理离散(partial credit)和连续(episodic reward, trajectory smoothness)指标，参数化和非参数化问题",
+        "序贯测试程序：允许提前停止，在证据充分时立即决策，节省70%样本——这对真实硬件评估有直接工程价值",
+        "无统计显著性损失：强调不因样本效率牺牲可信度，与某些'少样本捷径'有本质区别"
+      ],
+      "theory_innovations": [
+        "SAVI test的robotics adaptation：证明了在什么条件下sequential test在机器人评估场景下合法(安全)",
+        "部分credit指标的统计处理：离散partial credit到连续reward的映射合理性论证",
+        "与二元成功对比的实证理论：证明了细粒度指标提供更大的统计功效(更快分离策略)"
+      ],
+      "experiment_highlights": [
+        "70%样本节省 vs 标准batch方法，50%节省 vs 二元success的sequential方法——量化结果极有价值",
+        "模拟和真实硬件数据双重验证：说明方法不只在simulation有效",
+        "覆盖多种指标类型：离散partial credit、连续reward、轨迹平滑度——覆盖面广"
+      ]
+    },
+    "4_weaknesses_and_failure_modes": {
+      "unaddressed_problems": [
+        "没有处理多策略同时比较(>2)：目前是成对比较，多个策略需要两两比较或多重校正",
+        "没有处理指标本身的信效度：只关注如何高效比较给定指标，不关注指标是否真的有信息量",
+        "没有处理跨任务泛化性：结论是否在任务A上学到的比较结论能泛化到任务B",
+        "没有处理AUTCC式的面积指标的具体统计性质：SAVI需要测试统计量满足martingale结构，AUTCC作为积分面积是否满足需要验证"
+      ],
+      "contested_assumptions": [
+        "SAVI的安全性依赖于e-value的martingale结构假设——在什么条件下机器人rollout序列构成合法martingale？",
+        "sequential test的'早点停止'假设评估者愿意接受不确定性的提前决策——实际中用户可能宁愿多跑几轮",
+        "partial credit的离散化是否真的比连续进度有优势：论文声称细粒度更好，但AUTCC式的连续曲线是否在统计上更有效？"
+      ],
+      "insufficient_evidence": [
+        "真实硬件数据规模较小(只有部分实验在真实硬件上)",
+        "没有和TCC/AUTCC直接对比——没有讨论他们的方法能否用于AUTCC指标的统计比较",
+        "Robustness analysis缺失：SAVI在分布偏移、异常值、非平稳性下的表现没有充分讨论"
+      ],
+      "failure_modes": [
+        "如果任务间方差很大(high variance across tasks)，SAVI的e-value可能需要很长时间才能积累足够证据",
+        "对手动设计指标(hand-crafted metrics)有效，对自动指标(如PRM-as-a-Judge的输出)可能不稳定",
+        "成对比较的复杂度是O(n²)，在大量策略比较时不可扩展"
+      ]
+    },
+    "5_implications_for_progress-eval-manipulation": {
+      "borrowable_elements": [
+        "SAVI作为TCC/AUTCC的统计推断引擎：设计'AUTCC-SAVI'测试程序，用AUTCC差值的sequential test实现样本高效比较",
+        "细粒度指标提供更快分离的实证：直接引用作为motivation，增强TCC/AUTCC的必要性论据",
+        "评估效率的量化框架：可以建立'TCC效率'指标——多少样本达到预置信度比较",
+        "序贯评估的实验设计思路：未来论文可以用这种设计减少实验样本需求"
+      ],
+      "exploitable_weaknesses": [
+        "没有处理AUTCC式连续面积指标的统计推断：这是一个具体的技术机会点",
+        "没有讨论成对比较之外的多策略排序：可以设计'AUTCC-ALL'多策略同时比较框架",
+        "没有处理指标质量评估：可以建立'指标效率'概念，衡量单位样本信息量"
+      ],
+      "differentiation_from_tcc_autcc": [
+        "Beyond Binary Success = 评估统计方法论(如何用少样本做可信比较)",
+        "TCC/AUTCC = 指标定义与聚合(衡量什么)",
+        "结合点：用TCC/AUTCC定义指标，用SAVI做统计推断——形成完整的'指标定义-样本高效比较' pipeline",
+        "核心差异：Beyond Binary Success回答'需要多少样本'，TCC/AUTCC回答'如何定义进步'"
+      ]
+    },
+    "6_knowledge_graph": {
+      "entities": [
+        {"id": "Beyond-Binary-Success", "type": "Paper", "label": "Beyond Binary Success (2603.13616)"},
+        {"id": "SAVI", "type": "Method", "label": "Safe Anytime-Valid Inference (SAVI)"},
+        {"id": "e-value", "type": "Concept", "label": "E-Value / E-Detector"},
+        {"id": "sequential_testing", "type": "Method", "label": "Sequential Testing Procedure"},
+        {"id": "anytime_valid", "type": "Property", "label": "Anytime-Valid Property"},
+        {"id": "partial_credit", "type": "Metric", "label": "Partial Credit Progress Metric"},
+        {"id": "episodic_reward", "type": "Metric", "label": "Episodic Reward"},
+        {"id": "trajectory_smoothness", "type": "Metric", "label": "Trajectory Smoothness"},
+        {"id": "sample_efficiency", "type": "Concept", "label": "Sample Efficiency in Evaluation"},
+        {"id": "statistical_rigor", "type": "Concept", "label": "Statistical Rigor in Robot Eval"},
+        {"id": "policy_comparison", "type": "Task", "label": "Robot Policy Comparison"},
+        {"id": "binary_success", "type": "Metric", "label": "Binary Success Rate"},
+        {"id": "batch_eval", "type": "Method", "label": "Batch Evaluation"},
+        {"id": "confidence_level", "type": "Parameter", "label": "Pre-Specified Confidence Level"},
+        {"id": "early_stopping", "type": "Procedure", "label": "Early Stopping in Evaluation"},
+        {"id": "TCC", "type": "Metric", "label": "Trajectory Completion Curve (TCC)"},
+        {"id": "AUTCC", "type": "Metric", "label": "Area Under TCC"},
+        {"id": "parametric_test", "type": "Method", "label": "Parametric Comparison"},
+        {"id": "nonparametric_test", "type": "Method", "label": "Nonparametric Comparison"},
+        {"id": "martingale", "type": "MathematicalObject", "label": "Martingale Structure"}
+      ],
+      "relations": [
+        {"from": "Beyond-Binary-Success", "relation": "uses", "to": "SAVI"},
+        {"from": "Beyond-Binary-Success", "relation": "proposes", "to": "sequential_testing"},
+        {"from": "SAVI", "relation": "provides", "to": "anytime_valid"},
+        {"from": "e-value", "relation": "is_core_of", "to": "SAVI"},
+        {"from": "sequential_testing", "relation": "enables", "to": "early_stopping"},
+        {"from": "sequential_testing", "relation": "achieves", "to": "sample_efficiency"},
+        {"from": "Beyond-Binary-Success", "relation": "handles", "to": "partial_credit"},
+        {"from": "Beyond-Binary-Success", "relation": "handles", "to": "episodic_reward"},
+        {"from": "Beyond-Binary-Success", "relation": "handles", "to": "trajectory_smoothness"},
+        {"from": "Beyond-Binary-Success", "relation": "achieves", "to": "statistical_rigor"},
+        {"from": "Beyond-Binary-Success", "relation": "outperforms", "to": "batch_eval"},
+        {"from": "Beyond-Binary-Success", "relation": "outperforms", "to": "binary_success"},
+        {"from": "SAVI", "relation": "applied_to", "to": "policy_comparison"},
+        {"from": "AUTCC", "relation": "can_be_input_to", "to": "SAVI"},
+        {"from": "TCC", "relation": "can_be_input_to", "to": "SAVI"},
+        {"from": "Beyond-Binary-Success", "relation": "supports", "to": "TCC"},
+        {"from": "Beyond-Binary-Success", "relation": "supports", "to": "AUTCC"},
+        {"from": "early_stopping", "relation": "maintains", "to": "confidence_level"},
+        {"from": "sequential_testing", "relation": "requires", "to": "martingale"}
+      ]
+    }
+  }
+}

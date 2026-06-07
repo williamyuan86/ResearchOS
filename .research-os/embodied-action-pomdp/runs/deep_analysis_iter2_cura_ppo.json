@@ -1,0 +1,46 @@
+{
+  "paper_id": "2602.01731",
+  "title": "CURA-PPO: Uncertainty-Aware Non-Prehensile Manipulation with Mobile Manipulators under Object-Induced Occlusion",
+  "authors": ["Jiwoo Hwang", "Taegeun Yang", "Jeil Jeong", "Minsung Yoon", "Sung-Eui Yoon"],
+  "venue": "arXiv (Accepted to ICRA 2026)",
+  "year": 2026,
+  "arxiv_id": "2602.01731",
+  "core_contribution": "提出CURA-PPO框架，通过不确定性建模和主动感知解决物体引起的遮挡问题，预测碰撞可能性分布，提取风险和不确定性引导动作，实现同时操作和信息采集",
+  "relevance_score": 10,
+  "method_analysis": {
+    "core_methods": [
+      "不确定性感知强化学习",
+      "碰撞可能性分布预测",
+      "风险和不确定性引导动作",
+      "主动感知策略",
+      "置信度图(Confidence Maps)捕捉观测可靠性"
+    ],
+    "action_dependent_pomdp_connection": [
+      "物体移动导致遮挡是action-dependent partial observability的典型案例",
+      "不确定性建模是POMDP信念状态估计的核心",
+      "同时操作和信息采集体现了POMDP中探索-利用的平衡"
+    ],
+    "migration_to_welding": [
+      "焊接中工件移动导致的自遮挡可以建模为物体引起遮挡",
+      "不确定性感知对于焊接中的熔透控制至关重要",
+      "置信度图可用于评估焊接观测的可靠性"
+    ]
+  },
+  "experiment_settings": {
+    "datasets": ["移动机械臂非抓取操作任务"],
+    "baselines": ["现有遮挡处理方法"],
+    "evaluation_metrics": ["成功率", "遮挡处理能力"]
+  },
+  "implications": {
+    "借鉴点": [
+      "物体移动导致的遮挡是action-dependent POMDP的核心问题",
+      "不确定性传播是POMDP理论基础",
+      "主动感知+操作同时进行的思想"
+    ],
+    "three_paper_framework_mapping": {
+      "paper1_ate_visibility": "核心支撑论文 - 直接研究动作引起的遮挡问题"
+    }
+  },
+  "open_source": "https://jiw0o.github.io/cura-ppo/",
+  "timestamp": "2026-03-22T13:45:00Z"
+}

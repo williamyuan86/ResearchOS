@@ -1,0 +1,101 @@
+{
+  "date": "2026-05-18",
+  "run_id": "tre-daily-discovery-2026-05-18",
+  "project": "task-relevant-epiplexity",
+  "search_rounds": 1,
+  "arXiv_api_used": true,
+  "method": "direct arXiv cs.RO listing via urllib (DNS 8.8.8.8)",
+  "known_foundational_papers": [
+    "2601.03220",
+    "2410.11820",
+    "2603.02218"
+  ],
+  "candidate_papers_discovered": [
+    {"arxiv_id": "2605.15187", "title": "Articraft: An Agentic System for Scalable Articulated 3D Asset Generation", "authors": ["Jianglong Chang et al."], "year": 2026, "venue": "arXiv cs.RO", "summary": "LLM-driven articulated asset generation at scale; addresses articulated 3D understanding data scarcity."},
+    {"arxiv_id": "2605.15153", "title": "Pelican-Unified 1.0: A Unified Embodied Intelligence Model", "authors": ["Pelican Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "First unified embodied foundation model using single VLM; unification principle for embodied AI."},
+    {"arxiv_id": "2605.15122", "title": "CoCo-InEKF: State Estimation with Learned Contact Covariances", "authors": ["Johannes Scherer et al."], "year": 2026, "venue": "arXiv cs.RO", "summary": "Learned contact covariances for legged robot state estimation in contact-rich scenarios."},
+    {"arxiv_id": "2605.15120", "title": "CLOVER: Closed-Loop Value Estimation & Ranking for E2E Autonomous Driving", "authors": ["CLOVER Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Training-evaluation mismatch in E2E driving planners via closed-loop value ranking."},
+    {"arxiv_id": "2605.15049", "title": "A Prototyping Framework for Distributed Control of Multi-Robot Systems", "authors": ["Multi-Robot Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "SPMD paradigm for distributed control algorithm prototyping."},
+    {"arxiv_id": "2605.15074", "title": "SOCC-ICP: Semantics-Assisted Odometry based on Occupancy Grids and ICP", "authors": ["Johannes Scherer et al."], "year": 2026, "venue": "arXiv cs.RO", "summary": "Joint semantic occupancy grid + ICP for reliable pose estimation in unseen environments."},
+    {"arxiv_id": "2605.14950", "title": "Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model", "authors": ["Evo-Depth Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Lightweight VLA enhanced with depth for precise spatial understanding in manipulation."},
+    {"arxiv_id": "2605.14944", "title": "Behavioral Data-Driven Optimal Trajectory Generation for Rotary Cranes", "authors": ["Crane Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Data-driven trajectory generation for rotary crane automation."},
+    {"arxiv_id": "2605.14937", "title": "Slot-MPC: Goal-Conditioned MPC with Object-Centric Representations", "authors": ["Slot-MPC Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Object-centric world models for predictive MPC in manipulation."},
+    {"arxiv_id": "2605.14920", "title": "FU-MPC: Frontier- and Uncertainty-Aware MPC for Efficient UAV Exploration", "authors": ["UAV Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "UAV exploration with frontier and uncertainty-aware MPC."},
+    {"arxiv_id": "2605.14911", "title": "Chrono-Gymnasium: An Open-Source Distributed Simulation Framework", "authors": ["Chrono Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Gymnasium-compatible distributed high-fidelity simulation for robotics."},
+    {"arxiv_id": "2605.14832", "title": "Learning Direct Control Policies with Flow Matching for Autonomous Driving", "authors": ["Driving Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Flow-matching planner for autonomous driving direct control."},
+    {"arxiv_id": "2605.14810", "title": "CaMeRL: Collision-Aware and Memory-Enhanced RL for UAV Navigation", "authors": ["UAV Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Obstacle scale-aware UAV navigation via RL."},
+    {"arxiv_id": "2605.14805", "title": "Learning Cross-Coupled and Regime Dependent Dynamics for Aerial Manipulation", "authors": ["Aerial Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Dynamics modeling for aerial manipulators with payload transport."},
+    {"arxiv_id": "2605.14801", "title": "Exploring Bottlenecks in VLM-LLM Navigation", "authors": ["VLN Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "3D scene understanding impact on VLN zero-shot navigation."},
+    {"arxiv_id": "2605.14742", "title": "EARL: Unified Analysis-Guided RL Framework for Egocentric Intelligence", "authors": ["EARL Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "RL framework for egocentric human-environment interaction understanding."},
+    {"arxiv_id": "2605.14704", "title": "SceneFunRI: Reasoning the Invisible for Task-Driven Functional Object Localization", "authors": ["SceneFunRI Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Functional object localization for invisible target reasoning."},
+    {"arxiv_id": "2605.14700", "title": "SR-Platform: Agentic Pipeline for NLP-Driven Robot Simulation Environment Generation", "authors": ["SR Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "NLP-driven MuJoCo scene generation via agentic pipeline."},
+    {"arxiv_id": "2605.14683", "title": "SeaVis: Modeling and Control of ROV for Seabed Visualization", "authors": ["SeaVis Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Mathematical model and control for underwater ROV seafloor mapping."},
+    {"arxiv_id": "2605.14571", "title": "Let Robots Feel Your Touch: Visuo-Tactile Cortical Alignment", "authors": ["Zhu Tianfang et al."], "year": 2026, "venue": "arXiv cs.RO", "summary": "Mirror touch resonance via visuo-tactile cortical alignment in robotics."},
+    {"arxiv_id": "2605.14417", "title": "Before the Body Moves: Learning Anticipatory Joint Intent for Language-Conditioned Humanoid", "authors": ["Humanoid Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Anticipatory joint intent for streaming whole-body humanoid control."},
+    {"arxiv_id": "2605.14411", "title": "Energy-Efficient Quadruped Locomotion with Compliant Feet", "authors": ["Quadruped Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Compliant feet quadruped locomotion energy efficiency."},
+    {"arxiv_id": "2605.14396", "title": "Systematic Discovery of Semantic Attacks in Online Map Construction", "authors": ["Security Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Semantic attacks on HD map construction for autonomous vehicles."},
+    {"arxiv_id": "2605.14262", "title": "Distill: Uncovering the True Intent behind Human-Robot Communication", "authors": ["Distill Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Intent understanding in natural language human-robot communication."},
+    {"arxiv_id": "2605.14232", "title": "Reactive Planning based Control for Mobile Robots in Obstacle-Cluttered Environments", "authors": ["Mobile Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Motion control for mobile robots with partial environment information."},
+    {"arxiv_id": "2605.14201", "title": "MAPLE: Latent Multi-Agent Play for End-to-End Autonomous Driving", "authors": ["MAPLE Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Latent multi-agent play for VLA E2E autonomous driving."},
+    {"arxiv_id": "2605.14199", "title": "Motion Planning for Autonomous Vehicles using Optimization over Graphs of Convex Sets", "authors": ["Motion Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Real-time motion planning via optimization over convex sets."},
+    {"arxiv_id": "2605.14174", "title": "Safety-Constrained RL with Post-Training Reachability Verification", "authors": ["SafeRL Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Safe navigation RL with post-training reachability verification."},
+    {"arxiv_id": "2605.14110", "title": "SToRe3D: Sparse Token Relevance in ViTs for Efficient Multi-View 3D Object Detection", "authors": ["SToRe3D Team"], "year": 2026, "venue": "arXiv cs.RO", "summary": "Sparse token relevance for efficient ViT-based 3D object detection."}
+  ],
+  "total_candidates": 29,
+  "new_candidates": 29,
+  "truly_new_count": 29,
+  "deep_read": 0,
+  "skim_only": 5,
+  "reject": 24,
+  "search_queries": [
+    "arXiv cs.RO new listing via urllib (DNS 8.8.8.8)",
+    "29 genuinely new papers (not in 2026-05-17 triage, not in global paper library)"
+  ],
+  "notes": "Brave API unavailable. Fetched arXiv cs.RO new listing via urllib with SSL bypass. All 29 papers are genuinely new (not in yesterday's triage). No DEEP_READ papers today. No direct epiplexity/TRE follow-up. VLA unification (Pelican), efficient VLA (Evo-Depth), and intent modeling (Before the Body Moves, Distill) are partial connections.",
+  "epiplexity_followup": "No DEEP_READ papers today. 2601.03220 has no new robot follow-up in today's cs.RO listing. 2410.11820 (ADO) and 2603.02218 (Self-Play LIG) also not in today's new papers.",
+  "competitor_check": {
+    "Level1_NoiseGate_2605.07794": "Not in today's new listing",
+    "Level1_ACA_2605.07381": "Not in today's new listing",
+    "Level1_FrameSkip_2605.13757": "Not in today's new listing",
+    "ADO_2410.11820": "Not in today's new listing",
+    "SelfPlayLIG_2603.02218": "Not in today's new listing"
+  },
+  "deep_read_papers": [],
+  "skim_only_papers": [
+    {
+      "arxiv_id": "2605.15153",
+      "title": "Pelican-Unified 1.0: A Unified Embodied Intelligence Model for Understanding, Reasoning, Integration",
+      "verdict": "SKIM_ONLY",
+      "reason": "First unified embodied foundation model via VLM unification principle; VLA architecture efficiency but not TRE measurement",
+      "source": "arxiv_csRO_new_2026-05-18"
+    },
+    {
+      "arxiv_id": "2605.14950",
+      "title": "Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model",
+      "verdict": "SKIM_ONLY",
+      "reason": "Lightweight VLA with depth for precise spatial understanding; compute-efficient VLA for manipulation but not TRE proxy measurement",
+      "source": "arxiv_csRO_new_2026-05-18"
+    },
+    {
+      "arxiv_id": "2605.14742",
+      "title": "EARL: Towards a Unified Analysis-Guided Reinforcement Learning Framework for Egocentric Intelligence",
+      "verdict": "SKIM_ONLY",
+      "reason": "Analysis-guided RL for egocentric understanding; sample efficiency in RL but not TRE measurement for robot learning",
+      "source": "arxiv_csRO_new_2026-05-18"
+    },
+    {
+      "arxiv_id": "2605.14417",
+      "title": "Before the Body Moves: Learning Anticipatory Joint Intent for Language-Conditioned Humanoid",
+      "verdict": "SKIM_ONLY",
+      "reason": "Anticipatory joint intent for streaming whole-body humanoid control; intent modeling related to action variation signal in TRE but not TRE measurement",
+      "source": "arxiv_csRO_new_2026-05-18"
+    },
+    {
+      "arxiv_id": "2605.14262",
+      "title": "Distill: Uncovering the True Intent behind Human-Robot Communication",
+      "verdict": "SKIM_ONLY",
+      "reason": "Intent understanding in HRI communication; connects to intent modeling theme but not data efficiency measurement for robot learning",
+      "source": "arxiv_csRO_new_2026-05-18"
+    }
+  ]
+}

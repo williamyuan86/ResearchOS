@@ -1,0 +1,10 @@
+{
+  "paper_id": "paper_reject_in_kg",
+  "title": "Papers already in knowledge graph: ManiGaussian++, ALOHA Unleashed, Learning Coordinated Bimanual, RoboTwin, HANDLOOM, Bimanual Deformable Bag",
+  "verdict": "REJECT",
+  "triage_score": 0,
+  "item_status": "terminal",
+  "source": "local_analysis",
+  "model": "session-default",
+  "verdict_reason": "已在本项目知识图谱中（P2,P5,P6,P8,P13,P15），无需重复分析。已由2026-04-03更新覆盖。"
+}

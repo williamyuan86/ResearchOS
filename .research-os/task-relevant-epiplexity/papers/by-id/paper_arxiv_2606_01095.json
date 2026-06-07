@@ -1,0 +1,13 @@
+{
+  "id": "paper_arxiv_2606_01095",
+  "title": "Beyond Task Success: Behavioral and Representational Diagnostics for WAM and VLA",
+  "authors": "Phan Quoc Hung Mai et al.",
+  "year": 2026,
+  "venue": "arXiv cs.RO",
+  "arxiv_id": "2606.01095",
+  "abstract": "Model-agnostic diagnostics compare WAMs and VLAs via behavioral rollout analysis and sparse-autoencoder feature analysis, measuring predictive/reactive/memorized internal representations and runtime cost.",
+  "source": "arXiv cs.RO recent supplement",
+  "tre_verdict": "DEEP_READ",
+  "triage_reason": "Useful instrumentation paper for TRE: goes beyond success to detect behaviorally actionable future-oriented structure and runtime cost.",
+  "added_date": "2026-06-03"
+}

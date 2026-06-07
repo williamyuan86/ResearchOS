@@ -1,0 +1,208 @@
+{
+  "project_id": "proj_paper-to-experiment-compiler",
+  "stage_run_id": "run_1.2_05250623",
+  "timestamp": "2026-05-25T06:23:00+08:00",
+  "model_used": {
+    "provider": "local",
+    "name": "session-default",
+    "execution_path": "local_llm"
+  },
+  "claimed_status": "completed",
+  "expected_paper_ids": [
+    "paper_2602_11354_replicatorbench",
+    "paper_2602_10046_artisan",
+    "paper_2603_00805_nerfify",
+    "paper_2604_24658_ara",
+    "paper_2604_13018_aiscientist",
+    "paper_2605_20563_storm"
+  ],
+  "completed_paper_ids": [
+    "paper_2602_11354_replicatorbench",
+    "paper_2602_10046_artisan",
+    "paper_2603_00805_nerfify",
+    "paper_2604_24658_ara",
+    "paper_2604_13018_aiscientist",
+    "paper_2605_20563_storm"
+  ],
+  "missing_paper_ids": [],
+  "total_papers": 6,
+  "deep_read_count": 6,
+  "skim_only_count": 0,
+  "reject_count": 0,
+  "execution_summary": {
+    "ai_studio_count": 0,
+    "local_llm_count": 6
+  },
+  "verdicts": [
+    {
+      "paper_id": "paper_2602_11354_replicatorbench",
+      "title": "ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "现有论文复现基准（PaperBench, CORE-Bench）只评测计算层面的 reproduction（有代码和数据时复现结果），忽略了两大问题：(1) 新数据不可用时的 replication 困难，(2) 无法检测不可复现研究。",
+        "problem_solved": "提出 ReplicatorBench，包含人工验证的 replicable 和 non-replicable 研究声明，三阶段评估 AI agent 的复现能力。",
+        "importance": "首次将「识别不可复现研究」纳入基准，更贴近真实科学复现场景。",
+        "method_overview": "ReplicatorBench 定义了三阶段复现流程：(1) 提取和检索复现所需数据，(2) 设计和执行计算实验，(3) 解释结果。配套 ReplicatorAgent 框架提供了 web search 和沙箱环境交互能力。评估覆盖 4 种 LLM、不同编程语言和代码访问级别。",
+        "key_components": [
+          {"name": "ReplicatorBench 基准", "function": "包含已验证可复现和不可复现声明的评测集", "coordination": "提供 ground truth 用于评估 agent 三阶段表现"},
+          {"name": "ReplicatorAgent 框架", "function": "集成 web search、沙箱交互的工具型 agent", "coordination": "在基准上执行三阶段任务"},
+          {"name": "三阶段评估协议", "function": "数据检索→实验执行→结果解释的渐进式评测", "coordination": "各阶段独立评分，揭示 agent 在哪一阶段失败"}
+        ],
+        "innovations": {
+          "method": "首次将非复现性检测纳入基准",
+          "theory": "区分 reproduction（同数据复现）和 replication（新数据验证）",
+          "system": "ReplicatorAgent 的端到端复现管线",
+          "experiment": "Cross-LLM 评估 + 多语言支持 + 不同代码访问级别"
+        },
+        "core_difference_vs_sota": "不同于 PaperBench/CORE-Bench 只关注计算复现，ReplicatorBench 同时评估 agent 识别不可复现研究的能力，覆盖了更多真实科学场景。",
+        "experiment_takeaway": "LLM agent 在实验设计/执行上表现良好，但在资源检索（获取新数据）阶段能力不足",
+        "limitations_and_future_work": "目前仅覆盖社会科学和行为科学，可扩展至其他领域",
+        "one_line_summary": "AI agent 能跑代码但不会找数据——ReplicatorBench 首次把「找新数据验证」纳入评测。"
+      }
+    },
+    {
+      "paper_id": "paper_2602_10046_artisan",
+      "title": "Artisan: Agentic Artifact Evaluation",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "artifact evaluation 是 SE 社区标准实践，但人工评估劳动密集，仅覆盖少部分论文的一次性评估。",
+        "problem_solved": "提出 Artisan，自动生成 reproduction script 并自动评判结果。",
+        "importance": "把复现形式化为脚本生成问题，使复现过程和 agent 解耦，支持细粒度评估。",
+        "method_overview": "Artisan 将论文复现视为代码生成任务：给定论文和工件，生成可独立执行的 reproduction script。关键创新：(1) 自动评判机制引导 agent 朝预期结果靠拢但不暴露真值，(2) 防止简单复制已签入结果。Artisan-Bench 包含 60 tasks from 23 SE papers。",
+        "key_components": [
+          {"name": "Reproduction Script 生成器", "function": "将论文+工件编译为可执行脚本", "coordination": "脚本独立运行，与 agent 解耦"},
+          {"name": "自动评判机制", "function": "引导 agent 接近预期结果但不泄露真值", "coordination": "在脚本执行后自动评分"},
+          {"name": "Anti-trivial 保护", "function": "防止 agent 直接复制已签入结果", "coordination": "与评判机制共同保证评估有效"}
+        ],
+        "innovations": {
+          "method": "reproduction-as-script-generation 形式化",
+          "theory": "独立可执行脚本使复现可审计、可重放",
+          "system": "Artisan-Bench：首个 SE 论文复现脚本生成基准",
+          "experiment": "44/60 成功率，3.14× 优于 vanilla agent，发现 20 个新错误"
+        },
+        "core_difference_vs_sota": "将复现从 agent 端到端操作转为 script-as-spec 范式，与我们的 spec-driven 理念高度一致",
+        "experiment_takeaway": "script-to-reproduce 范式有效，成本 $0.45 + 48 分钟/篇",
+        "limitations_and_future_work": "仅限 SE 领域 23 篇论文的可复现子集",
+        "one_line_summary": "把复现变成写脚本——自动生成+自动评判，不仅验证了论文，还找到了新错误。"
+      }
+    },
+    {
+      "paper_id": "paper_2603_00805_nerfify",
+      "title": "NERFIFY: A Multi-Agent Framework for Turning NeRF Papers into Code",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 3,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "NeRF 领域论文激增，复现每篇论文需要大量工程工作，通用 paper-to-code 方法和 frontier 模型通常无法生成可运行代码。",
+        "problem_solved": "提出 NERFIFY，领域特定的多 agent 框架，可靠地将 NeRF 论文转换为可训练的 Nerfstudio 插件。",
+        "importance": "证明了 domain-aware structured generation 比通用 agent 方法更有效——这正是我们的核心假设。",
+        "method_overview": "NERFIFY 通过 6 项创新实现可靠性：(1) CFG 约束——Nerfstudio 的 CFG 限制 LLM 输出格式和架构，保证架构不变性，(2) Graph-of-Thought 拓扑依赖生成，(3) 引文恢复，(4) 视觉反馈（PSNR 分析+跨视图验证+VLM 引导修复），(5) 知识增强，(6) 30 篇论文基准。",
+        "key_components": [
+          {"name": "CFG (Context-Free Grammar) 约束", "function": "将 Nerfstudio 架构形式化为 CFG，保证生成代码符合架构约束", "coordination": "约束 LLM 输出空间，避免架构违规"},
+          {"name": "Graph-of-Thought code synthesis", "function": "多文件按拓扑依赖顺序生成，验证节点间契约", "coordination": "与 CFG 协同保证生成代码的一致性"},
+          {"name": "视觉反馈回路", "function": "PSNR-minima ROI 分析 + 跨视图验证 + VLM 引导打补丁", "coordination": "迭代改善渲染质量"},
+          {"name": "组成性引文恢复", "function": "自动从引用图中检索和集成必要组件", "coordination": "补充生成所需的外部依赖"}
+        ],
+        "innovations": {
+          "method": "CFG 约束的 LLM 代码生成",
+          "system": "多 agent + 拓扑依赖 + 视觉反馈的闭环",
+          "experiment": "30 篇 NeRF 论文基准，匹配人类专家水平"
+        },
+        "core_difference_vs_sota": "通用 paper-to-code 方法（GPT-5 etc.）通常无法生成可运行代码，NERFIFY 通过 domain-specific CFG 约束实现可靠性",
+        "experiment_takeaway": "在 30 篇无公开代码的论文上，视觉质量匹配人类专家（±0.5dB PSNR），时间从周降到分钟",
+        "limitations_and_future_work": "仅限 NeRF 领域，CFG 需要领域专家手动设计",
+        "one_line_summary": "给 LLM 一个专领域语法手册——代码生成从"猜"变成"填空"，效果吊打 GPT-5。"
+      }
+    },
+    {
+      "paper_id": "paper_2604_24658_ara",
+      "title": "The Last Human-Written Paper: Agent-Native Research Artifacts",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "科学出版将迭代式研究过程压缩为线性叙事，造成「叙事税」（丢弃失败实验、被否假设、分支探索）和「工程税」（关键实现细节未被书写），对 AI agent 理解和复现工作构成核心障碍。",
+        "problem_solved": "提出 Agent-Native Research Artifact (ARA) 协议——用可执行研究包代替叙事论文。",
+        "importance": "本质上是「论文格式的重新设计」，使得 agent-native 理解和复现成为可能。其评估数据直接可用于对照我们的方法。",
+        "method_overview": "ARA 包含四层：科学逻辑层（研究问题、假设、推理链）、可执行代码层（完整规格规范）、探索图（保留叙事丢弃的失败轨迹）、证据层（每个主张关联原始输出）。三生态系统支撑：Live Research Manager（开发时自动捕获）、ARA Compiler（将遗留 PDF 和 repo 编译为 ARA）、ARA-native Review（自动检查客观标准，人类只关注 significance/novelty/taste）。",
+        "key_components": [
+          {"name": "ARA 四层协议", "function": "科学逻辑 + 代码规范 + 探索图 + 证据", "coordination": "各层从抽象到具体构成完整研究包"},
+          {"name": "ARA Compiler", "function": "将遗留 PDF+repo 编译为 ARA 格式", "coordination": "解决遗留论文的兼容性"},
+          {"name": "Live Research Manager", "function": "在常规开发时自动捕获决策和死路", "coordination": "确保 ARA 自动生成而非事后补充"},
+          {"name": "ARA-native 评审系统", "function": "自动化客观检查", "coordination": "人类 reviewer 只需关注 significance 和 novelty"}
+        ],
+        "innovations": {
+          "method": "探索图表征取代线性叙事",
+          "system": "ARA 协议 + Compiler + Live Manager + Review 全生态",
+          "experiment": "PaperBench/RE-Bench 上的系统评估"
+        },
+        "core_difference_vs_sota": "现有工作假设论文格式不变并训练 agent 适应它；ARA 重新设计格式以适应 agent",
+        "experiment_takeaway": "QA acc 72.4%→93.7%, reproduction success 57.4%→64.4%",
+        "limitations_and_future_work": "新格式的采用障碍、兼容遗留论文的代价、agent 可能被探索图限制跳出框架",
+        "one_line_summary": "与其训练 AI 读论文，不如让论文本身就为 AI 写——把研究包从叙事改成可执行。"
+      }
+    },
+    {
+      "paper_id": "paper_2604_13018_aiscientist",
+      "title": "Toward Autonomous Long-Horizon Engineering for ML Research",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "长时间范围的 ML 研究工程仍然困难：agent 必须在数小时到数天内保持任务理解、环境搭建、实现、实验和调试的连贯进展。",
+        "problem_solved": "提出 AiScientist：层级编排 + File-as-Bus 工作空间协议实现长时间范围的自主工程。",
+        "importance": "证明 long-horizon ML research engineering 是系统编排问题而非纯推理问题——呼应我们的 thesis。",
+        "method_overview": "AiScientist 结合层级编排和 permission-scoped File-as-Bus 工作空间：(1) 顶层 Orchestrator 通过简洁摘要和工作空间图维持阶段级控制，(2) 专业 agent 基于永久 artifact 反复重新落地而非对话交接，(3) 设计哲学：thin control over thick state。",
+        "key_components": [
+          {"name": "Orchestrator", "function": "通过总结和工作空间图进行阶段级的 thin control", "coordination": "不干预细节，只在阶段过渡点介入"},
+          {"name": "File-as-Bus 协议", "function": "agent 通过写文件和读文件通信，而非对话", "coordination": "Orchestrator 管理文件权限，agent 操作文件"},
+          {"name": "Specialized Agents", "function": "专业 agent 处理各阶段任务", "coordination": "基于文件 artifact 重新落地，不保留对话上下文"}
+        ],
+        "innovations": {
+          "system": "File-as-Bus 取代对话式 agent 通信",
+          "experiment": "PaperBench +10.54, MLE-Bench Lite 81.82%"
+        },
+        "core_difference_vs_sota": "现有系统依赖对话式 handoff，AiScientist 使用文件作为总线，实现 thin control over thick state",
+        "experiment_takeaway": "File-as-Bus 去掉后 PaperBench 降 6.41，MLE-Bench Lite 降 31.82——证明了 artifact-based state 的关键作用",
+        "limitations_and_future_work": "尚未覆盖全流程自动科研（idea→publication）；嵌套编排复杂度",
+        "one_line_summary": "别让 AI agent 聊天写代码——让它写文件读文件，编排层只管发总结。"
+      }
+    },
+    {
+      "paper_id": "paper_2605_20563_storm",
+      "title": "Multi-agent Collaboration with State Management (STORM)",
+      "item_status": "terminal",
+      "verdict": "DEEP_READ",
+      "triage_score": 4,
+      "source": "local_llm",
+      "method_snapshot": {
+        "core_problem": "多 agent 共编代码库时，无声冲突和不一致视图导致集成失败。现有方案（git worktree 隔离）将冲突推迟到后合并阶段。",
+        "problem_solved": "提出 STORM：写时冲突检测与解决，替代 worktree 隔离的后期合并模式。",
+        "importance": "多 agent 编排的底层基础设施问题，直接影响我们 7 类 agent 的协作。",
+        "method_overview": "STORM 通过管理中心 agent 与共享工作空间的交互，确保每个 agent 看到一致的代码库视图，冲突在写操作时即被检测和解决。可无缝插入任何多 agent 系统。",
+        "key_components": [
+          {"name": "状态管理中心", "function": "中介所有 agent 对共享工作空间的写操作", "coordination": "写时检测冲突，决定是否允许写入"},
+          {"name": "一致性视图提供器", "function": "确保每个 agent 看到最新的一致代码状态", "coordination": "防止 agent 基于过时信息做修改"},
+          {"name": "写时冲突解决器", "function": "在冲突发生时立即解析", "coordination": "替代 git worktree 的 post-hoc merge"}
+        ],
+        "innovations": {
+          "system": "写时冲突管理替代工作空间隔离"
+        },
+        "core_difference_vs_sota": "现有多 agent 系统使用工作空间隔离（每个 agent 独立副本）然后后合并；STORM 在写入时解决冲突",
+        "experiment_takeaway": "Commit0-Lite +18.7, PaperBench +1.4 vs git-worktree baseline",
+        "limitations_and_future_work": "冲突解决策略的复杂度与参与 agent 数量相关",
+        "one_line_summary": "多 agent 写同一份代码时，别等搞砸再合并——写之前就先查冲突。"
+      }
+    }
+  ],
+  "schema_version": "2.7.0"
+}

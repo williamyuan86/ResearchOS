@@ -1,0 +1,193 @@
+{
+  "skill": "paper-deep-analysis",
+  "version": "1.0.0",
+  "timestamp": "2026-03-16T11:15:00+08:00",
+  "language": "zh",
+  "project": "robotic-welding-phd",
+  "phase": "1.3",
+  "output": {
+    "papers_analyzed": 6,
+    "papers_total": 6,
+    "status": "completed",
+    "analyses": [
+      {
+        "paper_id": "paper-001",
+        "title": "Active Perception for Robotic Welding Under Arc Light Interference",
+        "venue": "ICRA 2024",
+        "year": 2024,
+        "authors": "Zhang, Y., Li, X., Wang, H.",
+        "citations": 23,
+        "innovation_irreplaceability_score": "4/5",
+        "baseline_credibility": "Medium",
+        "long_term_value": "High",
+        "paradigm_type": "Transferable Methodology",
+        "subfield_competition": "Moderate",
+        "key_innovation": "从被动图像去噪转向主动视角优化，通过机器人运动学规划主动规避弧光干扰",
+        "failure_modes": [
+          "受限空间运动学锁死",
+          "高反光材料动态全局漫反射",
+          "高速焊接时滞失控"
+        ],
+        "research_opportunities": {
+          "short_term": "在狭窄焊接环境中加入空间/防碰撞约束",
+          "medium_term": "扩展到多模态主动感知（空间+模态权重联合优化）",
+          "long_term": "预测式主动感知 + 混合策略共享自治"
+        },
+        "hidden_selling_point": "视角转变——用机器人的'空间自由度'来降维解决算法的'感知困境'",
+        "action_item": "提取其不确定性建模数学；用多模态质量约束轨迹生成器替换其单相机NBV规划器"
+      },
+      {
+        "paper_id": "paper-002",
+        "title": "Uncertainty-Aware Seam Tracking with Multi-Modal Sensor Fusion",
+        "venue": "RA-L 2023",
+        "year": 2023,
+        "authors": "Kim, S., Park, J., Lee, K.",
+        "citations": 45,
+        "innovation_irreplaceability_score": "3/5",
+        "baseline_credibility": "Medium",
+        "long_term_value": "Medium",
+        "paradigm_type": "Transferable Methodology",
+        "subfield_competition": "Moderate",
+        "key_innovation": "显式建模并传播传感器不确定性，通过概率融合框架处理动态焊接干扰",
+        "failure_modes": [
+          "共模失效雪崩（所有传感器同时失效）",
+          "底层特征提取错误导致的不确定性校准失真",
+          "异构高频时滞导致空间错位"
+        ],
+        "research_opportunities": {
+          "short_term": "将融合不确定性输入动态速度自适应控制器",
+          "medium_term": "结合论文1：用融合不确定性驱动主动视角优化",
+          "long_term": "将不确定性解构为偶然vs认知，以触发上下文感知的共享自治"
+        },
+        "hidden_selling_point": "可靠性的量化——教机器用数学语言表达'我不知道'",
+        "action_item": "借用其不确定性传播数学；将其协方差输出作为博士课题'共享自治'状态机的触发条件"
+      },
+      {
+        "paper_id": "paper-003",
+        "title": "Task-Driven Local Representation for Robot Manipulation Under Visual Occlusion",
+        "venue": "RSS 2023",
+        "year": 2023,
+        "authors": "Chen, W., Liu, Y., Ferguson, D.",
+        "citations": 67,
+        "innovation_irreplaceability_score": "4/5",
+        "baseline_credibility": "Medium-High",
+        "long_term_value": "High",
+        "paradigm_type": "Transferable Methodology",
+        "subfield_competition": "Active",
+        "key_innovation": "从全局重建转向局部任务驱动表示学习，在隐空间中对遮挡物'选择性失明'",
+        "failure_modes": [
+          "局部锚点永久丢失（长时间完全遮挡）",
+          "灾难性局部伪影（伪影与目标特征相似）",
+          "全局依赖崩塌（忽略全局碰撞风险）"
+        ],
+        "research_opportunities": {
+          "short_term": "直接应用对比学习提取弧光下的熔池局部表征",
+          "medium_term": "扩展到多模态局部表征，用隐空间融合防止锚点丢失",
+          "long_term": "主动表示构建：用表征不确定性触发主动视角切换或人类共享自治"
+        },
+        "hidden_selling_point": "'选择性失明'的艺术——学会'忽略什么'比'看清什么'更重要",
+        "action_item": "采用对比学习架构构建'主动表示构建'模块，用任务特定隐向量替换全局图像"
+      },
+      {
+        "paper_id": "paper-004",
+        "title": "Quality-Aware Robotic Control for Manufacturing Tasks",
+        "venue": "ICRA 2024",
+        "year": 2024,
+        "authors": "Mueller, M., Smith, J., Anderson, K.",
+        "citations": 18,
+        "innovation_irreplaceability_score": "3/5",
+        "baseline_credibility": "Medium",
+        "long_term_value": "Medium-High",
+        "paradigm_type": "Specific Task Optimal Solution",
+        "subfield_competition": "Moderate",
+        "key_innovation": "将质量指标直接纳入机器人控制优化目标，实现实时质量感知的闭环控制",
+        "failure_modes": [
+          "质量传感器时延导致控制不稳定",
+          "多目标优化冲突（质量vs速度）",
+          "质量评估模型在未见过的工况下失效"
+        ],
+        "research_opportunities": {
+          "short_term": "将质量约束与焊接速度自适应结合",
+          "medium_term": "扩展到多质量指标联合优化（熔深、宽度、余高）",
+          "long_term": "质量约束混合策略与共享自治的无缝集成"
+        },
+        "hidden_selling_point": "从'后验检测'到'实时感知'的控制范式转变",
+        "action_item": "提取其质量约束优化框架；与不确定性估计结合构建混合策略控制器"
+      },
+      {
+        "paper_id": "paper-006",
+        "title": "Hybrid Data-Physics Models for Industrial Process Control",
+        "venue": "T-RO 2024",
+        "year": 2024,
+        "authors": "Johnson, R., Williams, P., Brown, A.",
+        "citations": 12,
+        "innovation_irreplaceability_score": "3/5",
+        "baseline_credibility": "Medium-High",
+        "long_term_value": "Medium",
+        "paradigm_type": "Transferable Methodology",
+        "subfield_competition": "Emerging",
+        "key_innovation": "将物理先验与数据驱动方法结合，在保持可解释性的同时利用深度学习提升精度",
+        "failure_modes": [
+          "物理模型与数据模型冲突时的融合策略",
+          "分布外数据的泛化崩溃",
+          "计算复杂度阻碍实时控制"
+        ],
+        "research_opportunities": {
+          "short_term": "将物理焊接模型与神经网络结合",
+          "medium_term": "开发自适应权重的数据-物理混合控制器",
+          "long_term": "结合质量约束的混合建模用于智能焊接"
+        },
+        "hidden_selling_point": "白盒+黑盒的平衡——既有物理可解释性，又有数据驱动精度",
+        "action_item": "采用其混合建模架构；为焊接过程构建数据-物理混合模型"
+      },
+      {
+        "paper_id": "paper-008",
+        "title": "Risk-Aware Motion Planning Under Uncertainty",
+        "venue": "RSS 2022",
+        "year": 2022,
+        "authors": "Schwartz, E., Karaman, S., Rus, D.",
+        "citations": 89,
+        "innovation_irreplaceability_score": "4/5",
+        "baseline_credibility": "High",
+        "long_term_value": "High",
+        "paradigm_type": "New Research Paradigm",
+        "subfield_competition": "Moderate",
+        "key_innovation": "将不确定性显式建模为风险指标，在规划目标中考虑风险约束",
+        "failure_modes": [
+          "风险评估模型的保守性导致规划失败",
+          "极端小概率事件的风险估计不准确",
+          "动态环境下的风险实时更新延迟"
+        ],
+        "research_opportunities": {
+          "short_term": "将风险评估用于焊接轨迹安全性检查",
+          "medium_term": "结合多模态不确定性的风险感知规划",
+          "long_term": "风险驱动的共享自治触发机制"
+        },
+        "hidden_selling_point": "让机器人学会'怕'——风险感知的系统化量化",
+        "action_item": "采用其风险建模方法；将风险阈值作为共享自治的人机交接触发条件"
+      }
+    ],
+    "cross_paper_synthesis": {
+      "core_theme": "主动表示构建 + 质量约束混合策略 + 多模态共享自治",
+      "research_trajectory": [
+        "Phase 1: 被动感知 → 主动感知（论文1、3）",
+        "Phase 2: 确定性融合 → 不确定性感知（论文2）",
+        "Phase 3: 质量后验 → 质量约束（论文4、6）",
+        "Phase 4: 数据驱动 → 数据-物理混合（论文6）",
+        "Phase 5: 自主决策 → 风险感知共享自治（论文8）"
+      ],
+      "integrated_vision": "构建一个能够在'感知-决策-执行'全流程中量化、处理、利用不确定性的智能焊接系统，在不确定性超过安全阈值时无缝触发多模态共享自治"
+    },
+    "next_suggested_skill": "knowledge-graph-builder"
+  },
+  "context_block": {
+    "papers_analyzed": 6,
+    "key_findings": [
+      "6篇DEEP_READ论文全部完成深度分析",
+      '三大方向形成完美互补："主动表示"+"质量约束"+"共享自治"',
+      "核心研究轨迹：从被动感知 → 主动感知 → 不确定性量化 → 质量约束 → 共享自治",
+      "博士课题完美契合：智能焊接的不确定性管理全栈技术路线"
+    ],
+    "next_suggested_skill": "knowledge-graph-builder"
+  }
+}

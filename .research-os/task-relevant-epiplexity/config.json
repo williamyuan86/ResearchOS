@@ -1,0 +1,145 @@
+{
+  "project_name": "task-relevant-epiplexity",
+  "created": "2026-05-07T23:37:00+08:00",
+  "core_research_question": "如何测量训练数据中任务相关结构信息的密度，并在计算受限条件下用它提升机器人策略学习的样本效率？",
+  "research_abstraction": "在计算受限机器人学习中，决定策略学习成败的不是「观测轨迹原始字节数」，而是「在给定 FLOPs/budget 下，模型能从轨迹里高效抽出多少与任务执行相关的可复用结构」。Task-Relevant Epiplexity (TRE) 是这个问题的代理度量。",
+  "novelty_window": "当前 VLA/机器人 foundation model 主线仍以「扩大模型与数据规模」为主；效率派在压缩模型/系统层面，而不是显式建模「每单位 FLOP 能吸收多少任务相关结构」。这是真实空白。",
+  "must_avoid_framing": "不是「计算了真正的 epiplexity」，不是信息论大统一理论；必须是「提出并验证一个 TRE proxy，证明它在小模型/低算力/强 OOD 机器人策略学习中比数据量更能解释成功率」",
+  "must_show_experiments": [
+    "等 token 控制：同 FLOPs/token budget 下，高 TRE 数据 vs 低 TRE 数据 → 成功率差异",
+    "等成功率控制：达同成功率所需轨迹数量 → TRE 数据效率优势",
+    "等轨迹长度控制：相同交互长度 → 样本效率对比",
+    "TRE proxy 估计方法：prequential/requential coding、scaling-law、loss 曲线",
+    "compute/latency/energy 指标：固定算力预算下的策略性能",
+    "OOD stress test：因果混淆场景，TRE 能否预测泛化差距"
+  ],
+  "key_foundational_papers": [
+    {
+      "id": "F1",
+      "title": "From Entropy to Epiplexity",
+      "arxiv": "2601.03220",
+      "year": 2026,
+      "core": "把信息拆为 epiplexity（可学习结构）和 time-bounded entropy（剩余随机性）；用 time-bounded MDL 程序长度近似",
+      "relevance": "理论基础；非机器人论文，需要重新定义 task-relevant proxy"
+    },
+    {
+      "id": "F2",
+      "title": "Self-Play Only Evolves When Synthetic Pipeline Ensures Learnable Information Gain",
+      "arxiv": "2603.02218",
+      "year": 2026,
+      "core": "把 epiplexity 式「learnable information」用于诊断 self-play 合成数据是否持续提升",
+      "relevance": "最接近的领域内后续；更多是诊断而非控制策略"
+    },
+    {
+      "id": "F3",
+      "title": "Adaptive Data Optimization",
+      "arxiv": "2410.11820",
+      "year": 2024,
+      "core": "在线利用 per-domain scaling laws 调整预训练数据混合",
+      "relevance": "数据混合动态调整；排序依据是 loss 潜力，不是任务相关结构"
+    }
+  ],
+  "vla_competitors_map": {
+    "scale_camp": [
+      "Open X-Embodiment",
+      "Octo",
+      "OpenVLA",
+      "RDT-1B",
+      "π0",
+      "GR00T N1"
+    ],
+    "efficiency_camp": [
+      "OpenVLA-OFT",
+      "SmolVLA",
+      "Gemini Robotics On-Device",
+      "LightDP"
+    ],
+    "differentiation": "效率派在压缩模型/系统层面；没有回答「哪些 demonstration 在同样 FLOPs 下让小策略吸收更多可复用任务结构」"
+  },
+  "search_strategy": {
+    "line_1_epiplexity_robot": [
+      "epiplexity robot learning compute-bounded",
+      "task-relevant information robot data efficiency",
+      "learnable information robot manipulation",
+      "MDL robot policy learning",
+      "data complexity measure robot imitation learning"
+    ],
+    "line_2_sample_efficiency_curriculum": [
+      "sample efficient robot learning low compute",
+      "curriculum learning robot manipulation data selection",
+      "data filtering imitation learning robot",
+      "compute efficient robot policy",
+      "OOD generalization robot training data"
+    ],
+    "line_3_small_model_robot": [
+      "small model robot learning efficient",
+      "compute budget robot policy learning",
+      "low data robot manipulation generalization",
+      "SmolVLA LightDP robot efficiency",
+      "robot foundation model efficiency training data"
+    ],
+    "line_4_author_tracking": [
+      "Physical Intelligence epiplexity structured data robot",
+      "NVIDIA robot learning efficiency data",
+      "Stanford Berkeley robot policy efficiency"
+    ]
+  },
+  "level1_competitors": [
+    {
+      "name": "Adaptive Data Optimization (ADO)",
+      "arxiv": "2410.11820",
+      "danger": "最接近的数据混合动态调整；但排序依据是 loss 潜力，不是任务相关结构。审稿人会问'你们和 ADO 的区别是什么？'",
+      "diff": "你们用 TRE 而非 loss潜力作为排序依据；目标是小模型低算力 regime，而非大模型预训练"
+    },
+    {
+      "name": "Self-Play Learnable Information Gain",
+      "arxiv": "2603.02218",
+      "danger": "最接近的 epiplexity 后续；但用于诊断而非控制；不是机器人论文",
+      "diff": "你们把 learnable information 设计为可测量的 TRE proxy 并用于机器人数据选择"
+    },
+    {
+      "name": "General Curriculum Learning Methods",
+      "danger": "审稿人会问'你们是不是 curriculum learning 换皮？'",
+      "diff": "必须显式证明 TRE 与成功率/样本效率的相关性，且控制住难度/loss/confidence 等混淆变量"
+    }
+  ],
+  "discovery_source_policy": {
+    "source_priority": [
+      "OpenReview / official proceedings",
+      "conference_or_journal_page",
+      "project_or_code_page",
+      "arXiv"
+    ],
+    "required_browser_site_queries_per_core_line": [
+      "site:openreview.net <query>",
+      "site:openreview.net/forum?id= <query>",
+      "site:papers.nips.cc <query>",
+      "site:proceedings.mlr.press <query>",
+      "site:roboticsconference.org <query>",
+      "site:corl.org <query>",
+      "site:ieee-ras.org <query>",
+      "site:ras.papercept.net <query>"
+    ],
+    "minimum_required_categories_per_line": 2,
+    "arxiv_role": "supplement_only_for_new_preprints_pdf_ids_and_deduplication",
+    "reporting_requirement": "daily report/search log must list actual OpenReview/official proceedings queries and mark arXiv-only fallback as source_coverage_warning"
+  },
+  "browser_resource_policy": {
+    "reuse_existing_tabs": true,
+    "max_total_tabs": 6,
+    "max_tabs_per_domain": 2,
+    "max_search_tabs": 1,
+    "close_transient_pages_after_extraction": true,
+    "final_cleanup_commands": [
+      "python3 /home/wyuan/.openclaw/workspace/skills/web-pilot/scripts/browser_session.py cleanup || true",
+      "python3 /home/wyuan/.openclaw/workspace/skills/web-pilot/scripts/browser_session.py close || true"
+    ],
+    "final_report_required_fields": [
+      "browser_resource_report.cleanup_status",
+      "browser_resource_report.tabs_closed",
+      "browser_resource_report.tabs_after",
+      "browser_resource_report.reused_existing_tabs",
+      "browser_resource_report.leaked_tabs_detected"
+    ]
+  }
+}

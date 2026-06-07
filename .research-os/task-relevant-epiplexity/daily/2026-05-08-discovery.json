@@ -1,0 +1,71 @@
+{
+  "date": "2026-05-08",
+  "run_id": "tre-daily-discovery-2026-05-08",
+  "project": "task-relevant-epiplexity",
+  "search_rounds": 3,
+  "known_papers_verified": [
+    "2601.03220",
+    "2410.11820",
+    "2603.02218"
+  ],
+  "candidate_papers": [
+    {
+      "arxiv_id": "2601.03220",
+      "title": "From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence",
+      "authors": "Marc Finzi, Shikai Qiu, Yiding Jiang, Pavel Izmailov, J. Zico Kolter, Andrew Gordon Wilson",
+      "year": 2026,
+      "venue": "arXiv cs.LG",
+      "triage": "FOUNDATIONAL",
+      "reason": "核心基础论文：epiplexity 定义，非机器人场景但方法论直接支撑 TRE proxy 设计"
+    },
+    {
+      "arxiv_id": "2410.11820",
+      "title": "Adaptive Data Optimization: Dynamic Sample Selection with Scaling Laws",
+      "authors": "Yiding Jiang, Allan Zhou, Zhili Feng, Sadhika Malladi, J. Zico Kolter",
+      "year": 2024,
+      "venue": "arXiv cs.LG",
+      "triage": "COMPETITOR",
+      "reason": "ADO，per-domain scaling laws 做数据选择，与 TRE 数据选择框架直接竞争"
+    },
+    {
+      "arxiv_id": "2603.02218",
+      "title": "Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain",
+      "authors": "Wei Liu, Siya Qi, Yali Du, Yulan He",
+      "year": 2026,
+      "venue": "arXiv cs.LG",
+      "triage": "COMPETITOR",
+      "reason": "Self-Play Learnable Information Gain，triadic roles（Proposer/Solver/Verifier），与 TRE 共享 learnable information 概念"
+    },
+    {
+      "arxiv_id": "2603.00615",
+      "title": "TGM-VLA: Task-Guided Mixup for Sampling-Efficient and Robust Robotic Manipulation",
+      "authors": "Fanqi Pu, Lei Jiang, Wenming Yang",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "triage": "SKIM_ONLY",
+      "reason": "keyframe 采样优化 + task-guided mixup，提升采样效率（减少 80% 内存，5x 训练加速），方法相关但方向不同（非结构度量）"
+    },
+    {
+      "arxiv_id": "2601.17135",
+      "title": "ConceptACT: Episode-Level Concepts for Sample-Efficient Robotic Imitation Learning",
+      "authors": "Jakob Karalus, Friedhelm Schwenker",
+      "year": 2026,
+      "venue": "arXiv cs.RO",
+      "triage": "SKIM_ONLY",
+      "reason": "episode-level abstraction + sample-efficient IL，与 TRE 的 episode 结构压缩概念相关但方法不同"
+    },
+    {
+      "arxiv_id": "2605.03065",
+      "title": "OGPO: Sample Efficient Full-Finetuning of Generative Control Policies",
+      "authors": "Sarvesh Patil, Mitsuhiko Nakamoto, et al.",
+      "year": 2026,
+      "venue": "arXiv cs.LG cs.RO",
+      "triage": "SKIM_ONLY",
+      "reason": "off-policy critic + 数据复用提升 sample efficiency，关注 diffusion/flow GCPs，与 TRE 样本效率研究相关但方向不同"
+    }
+  ],
+  "new_papers_today": [],
+  "de_dup_note": "filter_known_papers.py 不存在，无法做 arXiv ID 精确匹配去重；3 篇已知论文手动确认，本次搜索候选中无全新论文",
+  "epiplexity_search_result": "无 direct follow-up；epiplexity 在 robot learning 领域的引用/应用尚未出现独立工作",
+  "summary": "本次扫描未发现 TRE/Epiplexity × Robot Learning 的新论文。3 篇已知核心论文已确认。候选中新发现 TGM-VLA（采样效率）和 ConceptACT（episode-level abstraction），均归 SKIM_ONLY 类。搜索覆盖面：arXiv cs.RO 2025-2026，146 篇机器人 imitative learning 论文，未见与 epiplexity 相关的新工作。"
+}
