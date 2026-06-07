@@ -1,7 +1,7 @@
 ---
 name: paper-discovery
 description: Discover relevant academic papers through online search, local PDFs, and citation chain tracking
-version: 1.0.0
+version: 1.1.0
 ---
 
 # 论文发现：三路采集
@@ -27,20 +27,74 @@ version: 1.0.0
 
 ## 路径一：在线检索（质量过滤）
 
-使用可用的网络搜索工具，依次查询以下学术数据库：
+### 已验证搜索源注册表
 
-- Google Scholar
-- Semantic Scholar
-- arXiv
-- OpenReview
-- DBLP
-- Papers with Code（优先关注有代码实现的论文，可获取 GitHub stars、复现状态等信息）
+使用前请先阅读以下注册表，根据来源选择正确的访问方式：
+
+| 来源 | 访问方式 | URL 模板 | 备注 |
+|------|---------|---------|------|
+| **arXiv** | `curl` 或 `browser` | `https://arxiv.org/search/?searchtype=all&query=<QUERY>&start=0&max_results=20` | ✅ GET，curl 可用；结果 JS 渲染，建议 browser snapshot |
+| **DBLP** | `curl` | `https://dblp.org/search?q=<QUERY>` | ✅ GET，返回结构化 HTML，含 title/author/venue/年份 |
+| **Google Scholar** | `web_search` + `site:` | `site:scholar.google.com <QUERY>` | ✅ Brave/Perplexity web_search；curl 被 block |
+| **Baidu Scholar** | `web_search` + `site:` | `site:scholar.baidu.com <QUERY>` | ✅ 兜底；中文 paper 优先 |
+| **OpenReview** | `browser` | `https://openreview.net/search?q=<QUERY>&group=<VENUE>` | ⚠️ JS 渲染；必须 browser.navigate + snapshot |
+| **CVF (CVPR/ICCV/WACV)** | `browser` | 导航到 `https://openaccess.thecvf.com/<VENUE>` → 在页面搜索框输入 → 提交表单 | ⚠️ POST 表单；`browser.navigate` 到 ?search= 无效；必须交互式输入 |
+| **PMLR (ICML/CoRL/COLT)** | `browser` | `https://proceedings.mlr.press/search/?q=<QUERY>` | ⚠️ curl 返回空；必须 browser |
+| **ACL Anthology (ACL/EMNLP/NAACL)** | `browser` 或 `web_search` | `https://aclanthology.org/search/?q=<QUERY>` | ⚠️ curl 不稳定；优先 browser 或 site: scholar.google.com |
+| **NeurIPS Proceedings** | `browser` | 导航到 `https://proceedings.neurips.cc/paper_files/paper/<YEAR>/search` | ⚠️ 必须 browser |
+| **IEEE Xplore (ICRA/IROS)** | `web_search` `site:` | `site:ieeexplore.ieee.org <QUERY>` | ⚠️ 需登录；site: 兜底 |
+| **Papers with Code** | `web_search` | `site:paperswithcode.com <QUERY>` | ✅ 优先搜 code 实现 |
+| **Semantic Scholar** | API（需 key） | `https://api.semanticscholar.org/graph/v1/paper/search?query=<QUERY>&fields=title,authors,year,venue&limit=20` | ⚠️ 公开 key 限速 429；自用需申请 API key |
+
+### 执行策略（按优先级）
+
+**优先用 browser 的来源**（必须交互）：
+1. `browser.navigate` 打开会议搜索页
+2. `browser.snapshot` 获取结果列表
+3. 提取标题、摘要、作者、年份、arXiv ID
+
+**可直接 curl 的来源**：
+- arXiv: `curl -s "https://arxiv.org/search/?searchtype=all&query=<Q>&max_results=20"` → 用 `grep` 或 `sed` 提取标题
+- DBLP: `curl -s "https://dblp.org/search?q=<Q>"` → 提取 `.title` / `.entry` 块
+
+**Fallback 兜底策略**（当 browser/curl 都失败时）：
+1. `web_search` + `site:scholar.google.com <QUERY> <VENUE>`
+2. `web_search` + `site:scholar.baidu.com <QUERY>`（中文 paper 优先）
+
+### 顶会分区 URL 参考
+
+```
+# CVF
+CVPR 2026:  https://openaccess.thecvf.com/CVPR2026        → 页面搜索框输入 query
+ICCV 2025:  https://openaccess.thecvf.com/ICCV2025
+WACV 2026:  https://openaccess.thecvf.com/WACV2026
+
+# OpenReview 顶会分组
+ICLR 2026:   https://openreview.net/search?q=<Q>&group=ICLR.cc/2026/Conference
+NeurIPS 2025: https://openreview.net/search?q=<Q>&group=NeurIPS.cc/2025/Conference
+
+# PMLR
+ICML:        https://proceedings.mlr.press/search/?q=<QUERY>
+CoRL:         https://proceedings.mlr.press/CoRL/2025/search/?q=<QUERY>
+COLT:         https://proceedings.mlr.press/COLT/2025/search/?q=<QUERY>
+
+# ACL Anthology
+主站:         https://aclanthology.org/search/?q=<QUERY>&start=0
+
+# NeurIPS
+Proceedings: https://proceedings.neurips.cc/paper_files/paper/<YEAR>/search
+```
 
 ### 检索策略
 
 1. 使用用户提供的主题描述提取主关键词
 2. 扩展同义词和相关术语，构造多组查询
 3. 对每组查询在各数据库中执行搜索
+4. **按 venue 分组执行**：同一 query 在多个 venue 搜索，收集该 venue 的 paper list
+5. **Browser 交互规范**：
+   - 打开搜索页后，等待 2-3 秒让 JS 渲染完成
+   - snapshot 提取前先确认页面有 `<h2>` 或 paper 列表 DOM
+   - 每个 venue 搜索最多开 2 个 tab，避免资源泄漏
 
 ### 会议/期刊优先级
 
@@ -165,14 +219,70 @@ The user provides a research topic description and search scope. Your task is to
 
 ## Path 1: Online Search (Quality-Filtered)
 
-Use available web search tools to query the following academic databases:
+### Verified Search Source Registry
 
-- Google Scholar
-- Semantic Scholar
-- arXiv
-- OpenReview
-- DBLP
-- Papers with Code (prioritize papers with code implementations; capture GitHub stars, reproduction status)
+| Source | Method | URL Template | Notes |
+|--------|--------|-------------|-------|
+| **arXiv** | `curl` or `browser` | `https://arxiv.org/search/?searchtype=all&query=<QUERY>&start=0&max_results=20` | ✅ GET works; results JS-rendered — use browser snapshot for full extraction |
+| **DBLP** | `curl` | `https://dblp.org/search?q=<QUERY>` | ✅ GET, returns structured HTML with title/author/venue/year |
+| **Google Scholar** | `web_search` + `site:` | `site:scholar.google.com <QUERY>` | ✅ Brave/Perplexity web_search; curl blocked |
+| **Baidu Scholar** | `web_search` + `site:` | `site:scholar.baidu.com <QUERY>` | ✅ Fallback; Chinese papers preferred |
+| **OpenReview** | `browser` | `https://openreview.net/search?q=<QUERY>&group=<VENUE>` | ⚠️ JS-heavy; must use browser.navigate + snapshot |
+| **CVF (CVPR/ICCV/WACV)** | `browser` | Navigate to `https://openaccess.thecvf.com/<VENUE>` → type in search box → submit | ⚠️ POST form; `?search=` URL param does NOT work; must interact |
+| **PMLR (ICML/CoRL/COLT)** | `browser` | `https://proceedings.mlr.press/search/?q=<QUERY>` | ⚠️ curl returns empty; must use browser |
+| **ACL Anthology (ACL/EMNLP/NAACL)** | `browser` or `web_search` | `https://aclanthology.org/search/?q=<QUERY>` | ⚠️ curl unstable; prefer browser or site: fallback |
+| **NeurIPS Proceedings** | `browser` | Navigate to `https://proceedings.neurips.cc/paper_files/paper/<YEAR>/search` | ⚠️ Must use browser |
+| **IEEE Xplore (ICRA/IROS)** | `web_search` `site:` | `site:ieeexplore.ieee.org <QUERY>` | ⚠️ Requires login; site: fallback |
+| **Papers with Code** | `web_search` | `site:paperswithcode.com <QUERY>` | ✅ Prioritize code implementations |
+| **Semantic Scholar** | API (needs key) | `https://api.semanticscholar.org/graph/v1/paper/search?query=<QUERY>&fields=title,authors,year,venue&limit=20` | ⚠️ Public key rate-limited to 429; get your own API key |
+
+### Execution Priority
+
+**Browser-first sources** (require interaction):
+1. `browser.navigate` to conference search page
+2. `browser.snapshot` to get result list
+3. Extract title, abstract, authors, year, arXiv ID
+
+**curl-able sources**:
+- arXiv: `curl -s "https://arxiv.org/search/?searchtype=all&query=<Q>&max_results=20"` → grep/sed for titles
+- DBLP: `curl -s "https://dblp.org/search?q=<Q>"` → extract `.title` / `.entry` blocks
+
+**Fallback hierarchy** (when browser/curl both fail):
+1. `web_search` + `site:scholar.google.com <QUERY> <VENUE>`
+2. `web_search` + `site:scholar.baidu.com <QUERY>` (Chinese papers preferred)
+
+### Venue Partition Reference
+```
+# CVF
+CVPR 2026:  https://openaccess.thecvf.com/CVPR2026        → type in page search box
+ICCV 2025:  https://openaccess.thecvf.com/ICCV2025
+WACV 2026:  https://openaccess.thecvf.com/WACV2026
+
+# OpenReview venue groups
+ICLR 2026:   https://openreview.net/search?q=<Q>&group=ICLR.cc/2026/Conference
+NeurIPS 2025: https://openreview.net/search?q=<Q>&group=NeurIPS.cc/2025/Conference
+
+# PMLR
+ICML:        https://proceedings.mlr.press/search/?q=<QUERY>
+CoRL:         https://proceedings.mlr.press/CoRL/2025/search/?q=<QUERY>
+COLT:         https://proceedings.mlr.press/COLT/2025/search/?q=<QUERY>
+
+# ACL Anthology
+Main:         https://aclanthology.org/search/?q=<QUERY>&start=0
+
+# NeurIPS
+Proceedings: https://proceedings.neurips.cc/paper_files/paper/<YEAR>/search
+```
+
+### Search Strategy
+
+1. Extract primary keywords from the user's topic description
+2. Expand with synonyms and related terms to build multiple query sets
+3. Execute each query set across venues — collect papers per venue
+4. **Browser interaction rules:**
+   - After navigating, wait 2-3s for JS to render
+   - Snapshot to confirm `<h2>` or paper list DOM exists before extracting
+   - Max 2 tabs per venue search; close/reuse when done
 
 ### Search Strategy
 
