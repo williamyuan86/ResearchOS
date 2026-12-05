@@ -2,11 +2,11 @@
 
 **AI-Powered Academic Research Pipeline** | **AI 驱动的科研全流程技能套件**
 
-> 1 orchestrator + 14 composable skills covering the full research lifecycle — from literature mining to rebuttal writing.
+> 1 orchestrator + 16 composable skills covering the full research lifecycle — from literature mining to rebuttal writing.
 
-ResearchOS is a set of prompt-based skills that turn any LLM (Claude, GPT, etc.) into a structured research assistant. It covers **5 stages** of the academic workflow through **15 skills** that can work standalone or be orchestrated as an automated pipeline.
+ResearchOS is a set of prompt-based skills that turn any LLM (Claude, GPT, etc.) into a structured research assistant. It covers **5 stages** of the academic workflow through **17 skills** that can work standalone or be orchestrated as an automated pipeline.
 
-ResearchOS 是一套基于提示词的技能集，可将任何 LLM 转化为结构化的科研助手。通过 **15 个技能**覆盖学术工作流的 **5 个阶段**，既可独立使用，也可通过编排器串联为自动化流水线。
+ResearchOS 是一套基于提示词的技能集，可将任何 LLM 转化为结构化的科研助手。通过 **17 个技能**覆盖学术工作流的 **5 个阶段**，既可独立使用，也可通过编排器串联为自动化流水线。
 
 ---
 
@@ -75,6 +75,8 @@ Experiment System                    Paper Production
 | 12 | **reviewer-simulator** | Paper Production | Adversarial review simulation (8+1 attack dimensions) |
 | 13 | **rebuttal-writer** | Paper Production | Structured rebuttal with per-comment-type strategies |
 | 14 | **deep-researcher** | General | Rigorous research with APA 7 citations and 3 user checkpoints |
+| 15 | **experiment-pivot-audit** | Experiment System | Turns flat/noisy domain experiments into publishable evidence: split-leakage audit, ablation-gap decomposition, proxy-vs-estimand diagnosis, semi-synthetic planted-mechanism benchmarks |
+| 16 | **paper-polish-overleaf** | Paper Production | End-to-end polish + Overleaf release: buried selling points, self-defeating prose, Fig. 1/Fig. 2 design, `.bib` audit, package overflow and font-metric checks |
 
 ---
 
@@ -107,7 +109,7 @@ git clone https://github.com/<your-username>/ResearchOS.git
 cp -r ResearchOS/skills/*-1.0.0 ~/.openclaw/skills/
 ```
 
-> **Note**: If you install `research-os-1.0.0` (the orchestrator), install all 14 sub-skills — the pipeline needs them.
+> **Note**: If you install `research-os-1.0.0` (the orchestrator), install all 16 sub-skills — the pipeline needs them.
 
 ### Claude Code
 
@@ -165,12 +167,16 @@ ResearchOS/
 │   ├── paper-refiner-1.0.0/
 │   ├── reviewer-simulator-1.0.0/
 │   ├── rebuttal-writer-1.0.0/
-│   └── deep-researcher-1.0.0/
+│   ├── deep-researcher-1.0.0/
+│   ├── experiment-pivot-audit-1.0.0/
+│   └── paper-polish-overleaf-1.0.0/
 └── claude_skills/                   # Claude Code format (no version suffix)
     ├── research-os/
     ├── paper-discovery/
     ├── ...
-    └── deep-researcher/
+    ├── deep-researcher/
+    ├── experiment-pivot-audit/
+    └── paper-polish-overleaf/
 ```
 
 ---
