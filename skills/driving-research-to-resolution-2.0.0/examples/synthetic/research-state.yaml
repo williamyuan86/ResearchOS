@@ -1,0 +1,28 @@
+schema_version: drtr-v2
+research_id: synthetic-example
+title: Synthetic continuous loop
+core_question: Does the generated score pass 0.8?
+hypothesis: The generated score is at least 0.8.
+stage: KILL_TEST
+terminal_status: null
+active_attempt:
+  attempt_id: attempt_001
+  output_dir: outputs/attempt_001
+  contract_path: contract.yaml
+  workflow:
+  - id: produce
+    kind: command
+    command_key: produce
+  - id: validate
+    kind: artifact_validation
+    contract_key: summary
+  - id: gate
+    kind: gate
+    gate_key: score
+    on_pass:
+      terminal_status: SUCCESS
+    on_fail:
+      terminal_status: HYPOTHESIS_REJECTED
+evidence: []
+stop_conditions:
+- Reject if the frozen score gate fails.

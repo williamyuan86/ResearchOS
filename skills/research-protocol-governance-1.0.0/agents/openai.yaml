@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Protocol Governance"
+  short_description: "Audit sampling, tuning, confirmation and timing protocols"
+  default_prompt: "Use $research-protocol-governance to make a scoped decision from the supplied original evidence."

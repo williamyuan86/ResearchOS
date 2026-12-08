@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DRTR V2 Project Adapter",
+  "type": "object",
+  "required": ["schema_version", "project", "commands", "result_contracts", "gates"],
+  "properties": {
+    "schema_version": {"const": "drtr-project-adapter-v2"},
+    "project": {"type": "object", "required": ["root"]},
+    "commands": {"type": "object", "minProperties": 1},
+    "result_contracts": {"type": "object"},
+    "gates": {"type": "object"},
+    "controller": {"type": "object"}
+  }
+}

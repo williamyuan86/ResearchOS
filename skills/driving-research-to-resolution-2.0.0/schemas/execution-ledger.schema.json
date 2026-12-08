@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DRTR V2 Execution Ledger",
+  "type": "object",
+  "required": ["schema_version", "research_id", "controller_status", "current_step_index", "history"],
+  "properties": {
+    "schema_version": {"const": "drtr-execution-ledger-v2"},
+    "current_step_index": {"type": "integer", "minimum": 0},
+    "history": {"type": "array"}
+  }
+}

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [ "$#" -lt 3 ]; then
+  echo "usage: complete-agent-action PROJECT_ROOT ACTION_ID DONE|FAILED|BLOCKED [RESULT_JSON]" >&2
+  exit 2
+fi
+ROOT=$1
+ACTION_ID=$2
+STATUS=$3
+RESULT_JSON=${4:-{}}
+SKILL_ROOT=$(cd "$(dirname "$0")/.." && pwd)
+export PYTHONPATH="$SKILL_ROOT${PYTHONPATH:+:$PYTHONPATH}"
+exec python -m controller.cli --root "$ROOT" complete-action --action-id "$ACTION_ID" --status "$STATUS" --result-json "$RESULT_JSON"

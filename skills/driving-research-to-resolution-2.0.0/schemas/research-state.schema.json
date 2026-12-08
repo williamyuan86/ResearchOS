@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DRTR V2 Research State",
+  "type": "object",
+  "required": ["schema_version", "research_id", "core_question", "hypothesis", "stage", "active_attempt", "evidence", "stop_conditions"],
+  "properties": {
+    "schema_version": {"const": "drtr-v2"},
+    "terminal_status": {"type": ["string", "null"]},
+    "active_attempt": {
+      "type": "object",
+      "required": ["attempt_id", "output_dir", "workflow"]
+    }
+  }
+}

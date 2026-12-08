@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Stage Diagnosis"
+  short_description: "Locate pipeline failures and make finite evidence decisions"
+  default_prompt: "Use $research-stage-diagnosis to make a scoped decision from the supplied original evidence."

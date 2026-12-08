@@ -1,0 +1,39 @@
+schema_version: drtr-project-adapter-v2
+project:
+  root: .
+runtime:
+  shell: bash
+  default_timeout_seconds: 14400
+  env: {}
+commands:
+  unit_test:
+    command: python -m pytest -q
+    cwd: '{project_root}'
+    timeout_seconds: 1800
+  smoke:
+    command: python scripts/run_smoke.py --contract '{contract_path}' --output-dir '{output_dir}'
+    cwd: '{project_root}'
+  formal:
+    command: python scripts/run_formal.py --contract '{contract_path}' --output-dir '{output_dir}'
+    cwd: '{project_root}'
+result_contracts:
+  smoke:
+    required_files: [smoke_summary.json]
+    json_files:
+      smoke_summary.json:
+        required_paths: [status, provenance]
+  formal:
+    required_files: [formal_summary.json, rollouts.jsonl, provenance.json]
+    json_files:
+      formal_summary.json:
+        required_paths: [metrics]
+gates:
+  primary_gate:
+    all:
+      - file: formal_summary.json
+        path: metrics.primary
+        op: '>='
+        value: 0.0
+controller:
+  max_repair_rounds: 3
+  poll_seconds: 10

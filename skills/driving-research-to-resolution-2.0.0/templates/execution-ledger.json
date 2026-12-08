@@ -1,0 +1,14 @@
+{
+  "schema_version": "drtr-execution-ledger-v2",
+  "research_id": "generated-by-init",
+  "controller_status": "IDLE",
+  "current_attempt_id": null,
+  "attempt_output_dir": null,
+  "current_step_index": 0,
+  "running_process": null,
+  "pending_action": null,
+  "agent_actions": [],
+  "repair_rounds": {},
+  "history": [],
+  "attempt_registry": {}
+}

@@ -1,0 +1,6 @@
+schema_version: drtr-experiment-contract-v2
+attempt_id: attempt_001
+question: Does the synthetic generator produce score >= 0.8?
+pass_rule: score >= 0.8
+fail_rule: score < 0.8
+output_dir: outputs/attempt_001

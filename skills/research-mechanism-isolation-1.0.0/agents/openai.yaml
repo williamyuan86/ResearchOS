@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Mechanism Isolation"
+  short_description: "Choose matched contrasts and separate numerical outcomes"
+  default_prompt: "Use $research-mechanism-isolation to make a scoped decision from the supplied original evidence."

@@ -1,0 +1,24 @@
+schema_version: drtr-project-adapter-v2
+project:
+  root: .
+runtime:
+  default_timeout_seconds: 30
+commands:
+  produce:
+    command: python produce_summary.py --output-dir '{output_dir}'
+result_contracts:
+  summary:
+    required_files: [summary.json]
+    json_files:
+      summary.json:
+        required_paths: [metrics.score, provenance.synthetic]
+gates:
+  score:
+    all:
+      - file: summary.json
+        path: metrics.score
+        op: '>='
+        value: 0.8
+controller:
+  max_repair_rounds: 2
+  poll_seconds: 0.05

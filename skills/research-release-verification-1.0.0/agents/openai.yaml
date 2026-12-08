@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Release Verification"
+  short_description: "Distinguish verification tiers and freeze traceable releases"
+  default_prompt: "Use $research-release-verification to make a scoped decision from the supplied original evidence."

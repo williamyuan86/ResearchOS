@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Theory Interfaces"
+  short_description: "Check assumptions, operators and theorem transfer limits"
+  default_prompt: "Use $research-theory-interfaces to make a scoped decision from the supplied original evidence."

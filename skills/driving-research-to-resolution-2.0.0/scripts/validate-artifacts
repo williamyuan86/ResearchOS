@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [ "$#" -lt 2 ]; then
+  echo "usage: validate-artifacts PROJECT_ROOT CONTRACT_KEY [OUTPUT_DIR]" >&2
+  exit 2
+fi
+ROOT=$1
+KEY=$2
+OUTPUT=${3:-}
+SKILL_ROOT=$(cd "$(dirname "$0")/.." && pwd)
+export PYTHONPATH="$SKILL_ROOT${PYTHONPATH:+:$PYTHONPATH}"
+ARGS=(--root "$ROOT" validate-artifacts --contract-key "$KEY")
+if [ -n "$OUTPUT" ]; then ARGS+=(--output-dir "$OUTPUT"); fi
+exec python -m controller.cli "${ARGS[@]}"

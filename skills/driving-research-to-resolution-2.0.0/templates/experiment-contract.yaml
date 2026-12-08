@@ -1,0 +1,19 @@
+schema_version: drtr-experiment-contract-v2
+attempt_id: attempt_001
+question: Replace with one question
+hypothesis: Replace with one falsifiable hypothesis
+intervention: Replace with exact intervention
+control: Replace with exact control
+experimental_unit: Replace with unit
+baseline_capability_gate: Replace with gate
+metrics: []
+statistics: Replace with paired analysis
+pass_rule: Replace with immutable PASS rule
+fail_rule: Replace with immutable FAIL rule
+invalid_rule: Replace with implementation/protocol invalidity rule
+unclear_rule: Replace with floor/ceiling/power rule
+output_dir: outputs/attempt_001
+next_on_pass: Replace with confirmation or success
+next_on_fail: Replace with narrowing or rejection
+next_on_invalid: Repair verified defect in a new immutable attempt
+next_on_unclear: Qualify baseline or redesign measurement

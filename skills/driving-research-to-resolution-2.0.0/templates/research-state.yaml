@@ -1,0 +1,42 @@
+schema_version: drtr-v2
+research_id: replace-me
+title: Replace with research title
+core_question: Replace with one falsifiable question
+hypothesis: Replace with a falsifiable mechanism claim
+stage: FRAMING
+terminal_status: null
+active_attempt:
+  attempt_id: attempt_001
+  output_dir: outputs/attempt_001
+  contract_path: contracts/attempt_001.yaml
+  workflow:
+    - id: implement
+      kind: agent
+      role: implementer
+      required_skill: superpowers:subagent-driven-development
+      brief: Implement the frozen attempt using TDD and repository conventions.
+    - id: tests
+      kind: command
+      command_key: unit_test
+    - id: smoke
+      kind: command
+      command_key: smoke
+    - id: validate-smoke
+      kind: artifact_validation
+      contract_key: smoke
+    - id: formal
+      kind: command
+      command_key: formal
+    - id: validate-formal
+      kind: artifact_validation
+      contract_key: formal
+    - id: primary-gate
+      kind: gate
+      gate_key: primary_gate
+      on_pass:
+        terminal_status: SUCCESS
+      on_fail:
+        terminal_status: HYPOTHESIS_REJECTED
+evidence: []
+stop_conditions:
+  - Reject when the frozen primary gate fails under a valid and powered protocol.

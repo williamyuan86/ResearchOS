@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Evidence Writing"
+  short_description: "Reconcile scientific claims with evidence across documents"
+  default_prompt: "Use $research-evidence-writing to make a scoped decision from the supplied original evidence."

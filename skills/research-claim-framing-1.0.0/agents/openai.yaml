@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Claim Framing"
+  short_description: "Frame falsifiable claims and separate contribution types"
+  default_prompt: "Use $research-claim-framing to make a scoped decision from the supplied original evidence."
